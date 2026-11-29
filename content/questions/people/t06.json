@@ -1,0 +1,143 @@
+{
+  "domain": "people",
+  "task": 6,
+  "questions": [
+    {
+      "id": "PEO-T06-0001",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Bâtir Horizon, une entreprise de construction, pour l'édification du siège régional d'une mutuelle de santé. La charte du projet vient d'être approuvée et le projet suit une approche prédictive, avec un plan de management du projet à établir avant les études détaillées. Lors de la réunion de lancement, la directrice générale de la mutuelle annonce qu'elle attend « un bâtiment exemplaire », sans plus de précision. Le service d'exploitation de Bâtir Horizon, qui assurera la maintenance du bâtiment pendant dix ans après la livraison, n'a pas encore été consulté. Vous commencez la collecte des exigences. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Élaborer la structure de découpage du projet (WBS) à partir du cahier des charges, puis la soumettre à la mutuelle pour validation, afin de sécuriser rapidement la base du plan." },
+        { "id": "b", "text": "Demander au sponsor de Bâtir Horizon d'obtenir lui-même auprès de la directrice une définition précise du mot « exemplaire »." },
+        { "id": "c", "text": "Organiser des entretiens avec la directrice de la mutuelle et le service d'exploitation pour recueillir et documenter leurs attentes." },
+        { "id": "d", "text": "Reprendre les exigences d'un siège similaire livré l'an dernier, disponibles dans les actifs organisationnels, et les adapter." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La WBS se construit à partir des exigences et de l'énoncé du périmètre. La rédiger avant d'avoir clarifié les attentes revient à agir avant d'analyser, au risque de décliner un périmètre mal compris.",
+        "b": "Aller vers les parties prenantes fait partie du rôle du chef de projet, qui peut traiter ce sujet lui-même. Solliciter le sponsor serait une escalade inutile qui en ferait un simple intermédiaire.",
+        "d": "Les actifs organisationnels (OPA) sont une aide précieuse, mais les attentes de cette cliente et du service d'exploitation sont propres au projet. Les supposer identiques à celles d'un autre client crée un risque d'écart."
+      },
+      "explanation": "La bonne réponse consiste à recueillir directement les attentes des deux catégories de clients : le client externe (la mutuelle) et le client interne (le service d'exploitation, qui vivra avec le bâtiment pendant dix ans). Une attente vague comme « exemplaire » doit être explicitée, par exemple en performance énergétique, en confort ou en image, avant de devenir des exigences mesurables. Les résultats alimentent le registre des parties prenantes (stakeholder register) et la documentation des exigences (requirements documentation). Selon le mindset PMI, le chef de projet comprend d'abord les besoins avant de planifier : ni une WBS ni un modèle repris d'un autre projet ne remplacent ce dialogue. Oublier un client interne est une cause fréquente d'insatisfaction tardive, lorsque l'exploitation découvre des choix qui compliquent la maintenance. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Avant de planifier : identifier et documenter les attentes de chaque client, externe comme interne.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T06-0002",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet et tenez le rôle de Scrum Master auprès d'une équipe qui développe l'application mobile d'une banque coopérative. Lors de la Sprint Review, les développeurs présentent la fonction de virement instantané, conforme aux critères d'acceptation définis par le Product Owner. La responsable du service client, invitée pour la première fois, se montre déçue : elle s'attendait à une confirmation par SMS et à un plafond paramétrable, deux demandes fréquentes des sociétaires. Le Product Owner reconnaît ne pas l'avoir consultée pendant l'affinage du backlog. Un développeur propose de coder ces ajouts « en deux jours » dès le début du prochain sprint. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Aider le Product Owner à recueillir ces retours pendant la Sprint Review et à les traduire en éléments du backlog produit à prioriser." },
+        { "id": "b", "text": "Accepter la proposition du développeur et inscrire les deux ajouts en tête du prochain sprint pour rassurer rapidement le service client." },
+        { "id": "c", "text": "Rappeler à la responsable que l'incrément respecte les critères d'acceptation validés et que la fonction est donc terminée." },
+        { "id": "d", "text": "Clore la démonstration et proposer une réunion avec la direction de la banque pour arbitrer entre le Product Owner et le service client." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Ni le Scrum Master ni les développeurs ne décident du contenu et de la priorité du travail à venir : le Product Owner ordonne le backlog produit et doit comparer ces ajouts aux autres éléments en attente.",
+        "c": "Se retrancher derrière les critères d'acceptation ignore l'écart entre l'incrément et les attentes d'un client interne. La Sprint Review sert justement à inspecter le résultat et à adapter le backlog.",
+        "d": "Le Product Owner a l'autorité pour intégrer ces retours, donc le sujet se traite au sein de l'équipe Scrum. Escalader vers la direction est prématuré et prive la Sprint Review de son rôle."
+      },
+      "explanation": "La Sprint Review est l'événement prévu pour inspecter l'incrément avec les parties prenantes et adapter le backlog produit (product backlog) en fonction de leurs retours. La déception de la responsable du service client révèle un écart entre le résultat livré et les attentes d'un client interne : c'est une information précieuse, pas un échec. Le Scrum Master, leader-serviteur, aide le Product Owner à capter ces retours et à les transformer en éléments de backlog, que celui-ci priorisera selon la valeur. Il peut aussi lui suggérer d'associer désormais le service client à l'affinage du backlog (backlog refinement) pour réduire ce type d'écart. Laisser un développeur fixer le contenu du sprint suivant contournerait le rôle du Product Owner, même avec une bonne intention. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Écart révélé en Sprint Review : les retours vont au backlog produit, priorisés par le Product Owner.",
+      "tags": ["backlog", "scrum-roles"]
+    },
+    {
+      "id": "PEO-T06-0003",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [3],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet dans un centre hospitalier pour le déploiement d'un dossier patient informatisé. Le projet est hybride : l'infrastructure et la validation réglementaire suivent des phases prédictives avec jalons, tandis que le module de soins infirmiers est développé en itérations de trois semaines. Vous avez instauré une enquête mensuelle de satisfaction auprès des utilisateurs. Les jalons sont respectés et la cadre de santé, présente à chaque démonstration d'itération, approuve les incréments. Pourtant, la satisfaction des infirmiers de nuit vient de chuter de 4,1 à 2,7 sur 5, avec des commentaires peu détaillés. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Présenter ces résultats au comité de pilotage et lui demander de décider des mesures à prendre auprès des équipes de nuit." },
+        { "id": "b", "text": "Considérer la baisse comme passagère, puisque les jalons sont tenus et que la cadre de santé approuve chaque incrément." },
+        { "id": "c", "text": "Inviter les infirmiers de nuit à la prochaine démonstration d'itération afin qu'ils constatent les progrès accomplis." },
+        { "id": "d", "text": "Rencontrer des représentants des infirmiers de nuit pour comprendre l'origine de leur insatisfaction et leurs attentes." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le chef de projet dispose des leviers pour analyser ce signal, et le comité de pilotage n'a pas à décider à sa place. Escalader avant de connaître la cause est prématuré.",
+        "b": "Ignorer un indicateur de satisfaction en baisse contredit la raison d'être du suivi. L'approbation de la cadre de santé ne reflète pas forcément les attentes des équipes de nuit, dont les conditions de travail diffèrent.",
+        "c": "Associer les infirmiers de nuit aux démonstrations pourra être utile, mais chercher d'abord à les convaincre des progrès traite le symptôme. Il faut commencer par comprendre ce qui ne répond pas à leurs attentes."
+      },
+      "explanation": "Superviser la satisfaction n'a de sens que si l'on réagit aux signaux. Ici, l'écart est net et localisé : les infirmiers de nuit, clients internes du projet, ne se retrouvent pas dans le résultat, alors que les jalons et les démonstrations semblent positifs. Les commentaires sont trop vagues pour agir ; le chef de projet doit donc parler directement aux personnes concernées pour identifier la cause racine (root cause) : ergonomie en faible luminosité, temps de connexion, charge de travail propre à la nuit, etc. Il pourra ensuite, avec l'équipe et le responsable du module, ajuster le backlog des itérations ou les mesures d'accompagnement. Le détail clé est que la seule représentante présente aux démonstrations ne couvre pas tous les profils d'utilisateurs. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Satisfaction en baisse : aller voir les personnes concernées et trouver la cause avant d'agir ou d'escalader.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T06-0004",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [1, 3],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet agile pour une enseigne de jardineries qui développe sa plateforme de vente en ligne avec retrait en magasin. L'équipe Scrum livre une nouvelle version toutes les deux semaines. Les clients en ligne, clients externes, attribuent une note stable à l'application. En revanche, les préparateurs de commandes en magasin, clients internes, se plaignent de façon informelle de l'écran de préparation, sans que ces remarques parviennent au Product Owner. Vous souhaitez mettre en place un moyen durable de suivre les attentes et la satisfaction de ces deux publics. Quelles actions devez-vous privilégier ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Inviter des préparateurs de commandes aux Sprint Reviews pour qu'ils manipulent l'incrément et donnent leur avis directement." },
+        { "id": "b", "text": "Demander aux développeurs d'intégrer au sprint en cours les remarques des préparateurs, pour corriger l'écran au plus vite." },
+        { "id": "c", "text": "S'appuyer sur l'enquête annuelle du service marketing, qui mesure déjà la satisfaction des clients de l'enseigne." },
+        { "id": "d", "text": "Définir avec le Product Owner un indicateur de satisfaction court pour chaque public, mesuré à chaque version et revu lors de l'affinage." },
+        { "id": "e", "text": "Demander au directeur des magasins de centraliser les plaintes du personnel et de vous les transmettre chaque trimestre." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "Ajouter du travail au sprint en cours sans passer par le Product Owner contourne le cadre Scrum et ne crée aucun dispositif de suivi durable : c'est une réaction ponctuelle.",
+        "c": "Une enquête annuelle est trop espacée pour une équipe qui livre toutes les deux semaines, et elle ne couvre pas les clients internes que sont les préparateurs.",
+        "e": "Un relais trimestriel par la hiérarchie filtre et retarde les retours. Le suivi des attentes gagne à être direct et fréquent."
+      },
+      "explanation": "Les deux bonnes réponses créent une boucle de rétroaction régulière qui couvre les deux publics. Inviter les préparateurs aux Sprint Reviews leur donne une voix directe : ils inspectent l'incrément et leurs retours arrivent au Product Owner sans intermédiaire. Définir avec le Product Owner un indicateur court, par exemple une question de satisfaction après chaque version, pour les clients en ligne comme pour les préparateurs, permet de suivre la tendance et d'en tenir compte lors de l'affinage du backlog (backlog refinement). Le chef de projet agile joue ici un rôle de facilitateur : il rend visibles des attentes jusque-là informelles et laisse au Product Owner la décision sur les priorités. Une note stable des clients externes ne garantit pas la satisfaction des clients internes, dont les difficultés finissent souvent par dégrader le service rendu aux clients finaux. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Suivi des attentes en agile : retours directs en Sprint Review et indicateur de satisfaction fréquent, pour clients internes et externes.",
+      "tags": ["valeur", "backlog"]
+    },
+    {
+      "id": "PEO-T06-0005",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Mécanova, un intégrateur industriel, pour l'installation d'une ligne de conditionnement chez Laiterie des Combes, client externe. Le projet suit une approche prédictive : les exigences et les critères d'acceptation ont été signés au lancement par le directeur industriel du client. Chaque mois, une revue d'avancement s'est tenue avec le responsable méthodes du client, qui a validé tous les jalons. Il y a six mois, un nouveau directeur industriel a remplacé le signataire. À la réception, il refuse la ligne : les cadences contractuelles sont atteintes, mais il attendait un changement de format en moins de dix minutes, ce qui n'avait jamais été demandé. Qu'aurait dû faire le chef de projet pour éviter cette situation ?",
+      "options": [
+        { "id": "a", "text": "Faire contresigner les exigences par le comité de direction du client, afin qu'un changement de directeur ne remette pas l'accord en cause." },
+        { "id": "b", "text": "Mettre à jour le registre des parties prenantes à l'arrivée du nouveau directeur, recueillir ses attentes et revalider avec lui les critères d'acceptation." },
+        { "id": "c", "text": "Inviter le nouveau directeur aux revues d'avancement mensuelles, afin qu'il suive l'état des jalons validés par le responsable méthodes." },
+        { "id": "d", "text": "Renforcer les essais en usine chez Mécanova pour démontrer, résultats chiffrés à l'appui, que la ligne respecte toutes les spécifications signées." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Multiplier les signatures sécurise le contrat, pas les attentes. Le nouveau directeur aurait pu refuser la ligne pour la même raison, car son besoin n'aurait toujours pas été identifié.",
+        "c": "Associer le directeur aux revues est utile, mais des revues centrées sur l'état des jalons comparent l'avancement aux exigences existantes. Une attente jamais exprimée n'y apparaît pas sans une démarche explicite de recueil.",
+        "d": "Prouver la conformité aux spécifications ne réduit pas l'écart avec les attentes : la ligne est déjà conforme, et c'est justement ce qui ne suffit pas au client."
+      },
+      "explanation": "L'arrivée d'un nouveau décideur chez le client impose de réévaluer les parties prenantes : mise à jour du registre des parties prenantes (stakeholder register), analyse de son influence et de ses attentes, puis revalidation des exigences et des critères d'acceptation. C'est la seule option qui aurait fait émerger, des mois avant la réception, l'attente sur le changement de format. Le chef de projet aurait alors pu l'analyser et, si elle était retenue, la traiter par une demande de changement (change request) soumise au comité de contrôle des changements (CCB). L'option qui invite le directeur aux revues mensuelles est défendable, mais le détail clé du scénario est que ces revues portaient sur des jalons validés au regard d'exigences qui ne contenaient pas cette attente : suivre l'avancement ne revient pas à recueillir des attentes. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Nouveau décideur chez le client : réévaluer la partie prenante, recueillir ses attentes et revalider les critères d'acceptation.",
+      "tags": []
+    }
+  ]
+}

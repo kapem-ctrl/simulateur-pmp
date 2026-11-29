@@ -1,0 +1,143 @@
+{
+  "domain": "people",
+  "task": 8,
+  "questions": [
+    {
+      "id": "PEO-T08-0001",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour le prolongement d'une ligne de tramway de 6 km dans une métropole. La charte du projet vient d'être approuvée et le registre des parties prenantes (stakeholder register) recense une trentaine de groupes : élus, riverains, commerçants, exploitant du réseau, gestionnaires de réseaux souterrains et entreprises de travaux. Le plan de management du projet est en cours d'élaboration et les références de base (baselines) sont attendues dans un mois. Lors des premiers échanges, l'association des commerçants dit craindre d'apprendre les fermetures de rues au dernier moment, tandis que l'exploitant réclame chaque semaine des données techniques détaillées. Quelle est la MEILLEURE action du chef de projet à ce stade ?",
+      "options": [
+        { "id": "a", "text": "Analyser les besoins d'information de chaque groupe, puis les formaliser dans le plan de management des communications." },
+        { "id": "b", "text": "Mettre en place une lettre d'information hebdomadaire unique, envoyée à l'ensemble des parties prenantes et reprenant toutes les données du projet, y compris les indicateurs de coûts et de risques." },
+        { "id": "c", "text": "Demander au sponsor de définir quelles informations peuvent être communiquées à chaque groupe avant de diffuser le moindre message." },
+        { "id": "d", "text": "Organiser une réunion publique de lancement avec tous les groupes, puis répondre aux demandes au cas par cas lorsqu'elles se présentent." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Une communication identique pour tous ignore les besoins propres à chaque groupe : les riverains seraient submergés de détails techniques et l'exploitant manquerait de précision.",
+        "c": "Définir la stratégie de communication relève du chef de projet. Le sponsor peut valider des messages sensibles, mais lui confier toute l'analyse est une escalade prématurée.",
+        "d": "Une réunion de lancement est utile, mais traiter ensuite les demandes au cas par cas est réactif et reproduit exactement la crainte exprimée par les commerçants."
+      },
+      "explanation": "La bonne réponse est a. Les parties prenantes ont des besoins d'information très différents : les commerçants veulent être prévenus à l'avance des fermetures de rues, l'exploitant attend des données techniques hebdomadaires. Le chef de projet établit donc une stratégie de communication en analysant les exigences de communication de chaque groupe : quoi, à qui, quand, par quel canal et par qui. Il la formalise dans le plan de management des communications (communications management plan), composante du plan de management du projet, puis l'ajuste au fil du projet. Une lettre unique noierait certains destinataires et laisserait les autres sans l'information utile. Le chef de projet n'attend pas que les demandes arrivent et ne délègue pas cette analyse au sponsor : il anticipe. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Avant de communiquer, analyser les besoins de chaque partie prenante et les formaliser dans le plan de management des communications.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T08-0002",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une enseigne de magasins de bricolage développe son application mobile de fidélité avec une équipe Scrum de sept personnes. Les responsables marketing et les directeurs régionaux interrompent régulièrement les développeurs pour connaître l'avancement et la date de sortie des fonctionnalités. La Product Owner, Inès, tient le backlog produit dans un outil auquel seule l'équipe a accès, et peu de parties prenantes assistent à la revue de sprint (Sprint Review). Les développeurs disent perdre du temps et donnent des réponses différentes selon leurs interlocuteurs. Vous êtes le Scrum Master de l'équipe. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Rédiger chaque vendredi un rapport d'avancement détaillé pour le marketing et les directeurs régionaux, afin qu'ils cessent de solliciter l'équipe." },
+        { "id": "b", "text": "Avec la Product Owner, afficher l'avancement par des radiateurs d'information et les inviter à la revue de sprint." },
+        { "id": "c", "text": "Demander à la Product Owner d'interdire aux parties prenantes de contacter les développeurs et de faire passer toutes leurs questions par elle." },
+        { "id": "d", "text": "Ouvrir le Daily Scrum aux responsables marketing et aux directeurs régionaux pour qu'ils y posent leurs questions sur l'avancement." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un rapport rédigé à la main ajoute une charge, est déjà daté quand il est lu et reste une communication à sens unique, alors que l'information existe déjà dans le backlog.",
+        "c": "Interdire le contact relève du contrôle : cela réduit la collaboration et fait de la Product Owner un goulot d'étranglement, sans rendre l'avancement plus visible.",
+        "d": "Le Daily Scrum est conçu pour les développeurs, qui y inspectent leur progression vers l'objectif de sprint ; en faire un point d'avancement pour des tiers le détourne de son but."
+      },
+      "explanation": "La bonne réponse est b. La transparence est un pilier de Scrum : l'avancement doit être visible de tous sans que les parties prenantes aient à interroger les développeurs. Des radiateurs d'information (information radiators), comme un tableau des tâches, un graphique d'avancement (burnup chart) ou une feuille de route (roadmap) affichés ou partagés en lecture, offrent une source unique et à jour, ce qui met aussi fin aux réponses divergentes. Inviter le marketing et les directeurs régionaux à la revue de sprint leur donne le lieu de collaboration prévu pour inspecter l'incrément et ajuster le backlog avec la Product Owner. Le Scrum Master facilite ainsi la communication au lieu de produire un document de plus ou de filtrer les échanges. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "En agile, rendre le travail visible (radiateurs d'information, revue de sprint) plutôt que multiplier les rapports d'avancement.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "PEO-T08-0003",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [3],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez la modernisation du système d'information d'une université. Le projet suit une approche hybride : le remplacement de l'infrastructure se déroule en phases prédictives ponctuées de jalons de validation, tandis que le nouveau portail des enseignants est développé en itérations de trois semaines priorisées par un Product Owner. Vous diffusez une lettre d'information mensuelle et une vidéo de démonstration à la fin de chaque itération. Pourtant, une enquête interne révèle que les enseignants jugent le portail « conçu sans eux » et ne savent pas comment faire remonter leurs remarques. Quelle est la MEILLEURE action du chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Augmenter la fréquence de la lettre d'information et y ajouter un dossier détaillé sur les fonctionnalités livrées à chaque itération, pour répondre à leur besoin d'information." },
+        { "id": "b", "text": "Prévoir un atelier de recueil des remarques des enseignants lors de la revue de fin de phase, afin d'alimenter le retour d'expérience." },
+        { "id": "c", "text": "Mettre en place avec le Product Owner un circuit de retour : recueil après chaque démonstration, analyse, puis réponse visible sur les suites données." },
+        { "id": "d", "text": "Inscrire directement les demandes des enseignants dans l'itération en cours afin de leur montrer rapidement qu'ils sont entendus." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Diffuser davantage ne crée aucun canal de retour : le problème signalé est l'absence d'écoute, pas le manque de messages.",
+        "b": "Attendre la revue de fin de phase est trop tardif : plusieurs itérations du portail seraient livrées sans tenir compte des enseignants.",
+        "d": "Ajouter des demandes à l'itération en cours sans le Product Owner contourne la priorisation du backlog et perturbe l'engagement de l'équipe."
+      },
+      "explanation": "La bonne réponse est c. Les communications actuelles sont à sens unique : en diffuser davantage ne règle pas le problème. Le chef de projet établit une boucle de retour d'information (feedback loop) : des canaux simples pour recueillir les remarques (court questionnaire après chaque démonstration, référents par faculté, permanences), leur analyse avec le Product Owner, qui décide de leur priorité dans le backlog produit, puis un retour explicite aux enseignants sur ce qui a été retenu ou non, et pourquoi. C'est ce dernier maillon qui ferme la boucle et rétablit la confiance. Dans un projet hybride, la partie itérative se prête à des retours fréquents ; attendre la fin de phase ferait perdre plusieurs itérations. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Une communication efficace est bidirectionnelle : recueillir les retours, les traiter, puis dire ce qu'on en a fait.",
+      "tags": ["backlog"]
+    },
+    {
+      "id": "PEO-T08-0004",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [4, 5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la construction d'une centrale solaire de 80 MW, menée selon une approche prédictive avec des références de base (baselines) approuvées. Chaque mois, vous transmettez au comité de pilotage (steering committee), présidé par la sponsor, le rapport standard exigé par le bureau des projets (PMO) : 25 pages d'indicateurs de valeur acquise (earned value), de risques et d'avancement, que le PMO consolide pour la revue du portefeuille. La sponsor, Mme Adebayo, vous confie qu'elle ne le lit plus : elle veut savoir rapidement si les objectifs sont menacés et quelles décisions on attend d'elle. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Clarifier avec la sponsor ses attentes, puis supprimer le rapport standard exigé par le PMO pour le remplacer par un tableau de bord d'une page centré sur les décisions." },
+        { "id": "b", "text": "Conserver le rapport actuel, conforme au modèle du PMO, et rappeler à la sponsor qu'il contient toutes les informations utiles à ses décisions." },
+        { "id": "c", "text": "Demander au PMO d'alléger le modèle de rapport pour tous les projets du portefeuille et attendre sa décision avant de modifier quoi que ce soit." },
+        { "id": "d", "text": "Clarifier avec la sponsor ses besoins, ajouter en tête du rapport standard une synthèse décisionnelle d'une page et l'inscrire au plan de communication." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Elle répond bien à la sponsor, mais supprime de sa propre initiative le rapport exigé par le PMO, qui en a besoin pour consolider le portefeuille : le chef de projet ne peut pas s'affranchir seul de la gouvernance.",
+        "b": "Le respect du modèle ne suffit pas : un rapport que la sponsor ne lit plus ne remplit pas sa fonction, et lui rappeler son contenu ignore le besoin qu'elle vient d'exprimer.",
+        "c": "Proposer une évolution du modèle commun peut venir plus tard, mais attendre une décision portant sur tout le portefeuille laisse la sponsor sans l'information dont elle a besoin maintenant."
+      },
+      "explanation": "La bonne réponse est d. Deux exigences coexistent : celle de la gouvernance, puisque le PMO consolide le rapport standard pour la revue du portefeuille, et celle de la sponsor, qui a besoin d'une vision synthétique orientée décision. Le chef de projet commence par comprendre ces exigences en matière de rapports, puis crée un rapport adapté à son destinataire : une synthèse décisionnelle (executive summary) placée en tête du rapport standard, qui présente l'état des objectifs, les prévisions, les risques majeurs et les décisions attendues. Il consigne cette adaptation dans le plan de management des communications. L'option a est séduisante, car elle répond bien à la sponsor, mais elle supprime un livrable exigé par la gouvernance et prive le PMO de ses données de consolidation. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Adapter le rapport à son destinataire sans sortir du cadre de la gouvernance : synthèse pour le sponsor, format standard pour le PMO.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "PEO-T08-0005",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [6],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Une banque de détail développe une fonctionnalité de demande de prêt en ligne avec une équipe agile qui travaille en sprints de deux semaines, et un Product Owner qui priorise le backlog. La gouvernance de la banque impose un rapport de statut mensuel au comité des risques. Pour gagner du temps, la cheffe de projet, Sofia, fait générer un brouillon par l'assistant d'IA intégré à l'outil de gestion du backlog. À la relecture, elle constate que le texte affirme que « tous les objectifs du trimestre sont atteints », alors que deux objectifs de sprint ont été manqués, et qu'il reprend des extraits de tickets contenant les noms et revenus de clients. Que doit faire Sofia avant toute diffusion ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Confronter chaque affirmation du brouillon aux données sources (backlog, objectifs de sprint, graphique d'avancement) et corriger les écarts avec le Product Owner." },
+        { "id": "b", "text": "Transmettre le brouillon dans les délais en précisant qu'il a été généré par une IA, afin que le comité en relativise le contenu." },
+        { "id": "c", "text": "Retirer du rapport les extraits contenant des données personnelles de clients, conformément à la politique de protection des données de la banque." },
+        { "id": "d", "text": "Remplacer le rapport mensuel par un accès en lecture du comité des risques au tableau de l'équipe, plus transparent et toujours à jour." },
+        { "id": "e", "text": "Cesser d'utiliser l'assistant d'IA et interdire à l'équipe d'y recourir pour rédiger les futurs rapports de statut." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Signaler l'usage de l'IA est une bonne pratique de transparence, mais transmettre un contenu faux et des données de clients reporte sur le comité une vérification qui incombe à la cheffe de projet.",
+        "d": "La transparence agile ne permet pas de modifier seule une exigence de gouvernance : le comité attend un rapport, et l'accès au tableau ne corrige ni l'erreur ni l'exposition des données.",
+        "e": "Interdire l'outil est une réaction disproportionnée qui relève du contrôle ; le problème se traite par la vérification humaine et des règles d'usage, pas par l'abandon de l'outil."
+      },
+      "explanation": "Les bonnes réponses sont a et c. Un assistant d'IA peut accélérer la rédaction, mais la cheffe de projet reste responsable de ce qu'elle transmet à la gouvernance. Elle assure donc une vérification humaine (human in the loop) : confronter chaque affirmation aux données sources et corriger l'erreur sur les objectifs de sprint (Sprint Goals), car un rapport trop optimiste fausserait les décisions du comité des risques et contreviendrait à l'exigence d'honnêteté du code de déontologie du PMI. Elle doit aussi retirer les données personnelles des clients, dont la diffusion enfreindrait la politique de protection des données de la banque. Mentionner le recours à l'IA ne dispense pas de ces contrôles, et la gouvernance ne se contourne pas au nom de la transparence. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Un rapport généré par IA reste un brouillon : le chef de projet vérifie les faits et la confidentialité avant toute diffusion.",
+      "tags": ["ia", "gouvernance"]
+    }
+  ]
+}

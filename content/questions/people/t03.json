@@ -1,0 +1,143 @@
+{
+  "domain": "people",
+  "task": 3,
+  "questions": [
+    {
+      "id": "PEO-T03-0001",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [7],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet et assurez le rôle de Scrum Master auprès d'une équipe qui développe l'application de fidélité de BricoNova, une chaîne de magasins de bricolage. Depuis trois sprints, la Product Owner, Ayumi, passe l'essentiel de son temps à tester elle-même chaque fonctionnalité et à ouvrir des tickets d'anomalie. Les développeurs, pourtant à l'aise avec les tests automatisés, en écrivent de moins en moins, estimant qu'Ayumi vérifiera de toute façon. L'affinage du backlog (backlog refinement) est sans cesse repoussé et plusieurs items arrivent en Sprint Planning sans critères d'acceptation. Ayumi se dit épuisée, mais refuse de « laisser passer des bugs ». Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Proposer d'intégrer un testeur QA dédié afin de décharger Ayumi des vérifications avant chaque Sprint Review, quitte à augmenter le coût." },
+        { "id": "b", "text": "Demander à Ayumi de poursuivre ses tests, mais de bloquer deux demi-journées par sprint pour affiner le backlog avec l'équipe." },
+        { "id": "c", "text": "Réviser avec l'équipe Scrum la définition de terminé pour y inclure les tests des développeurs, et recentrer Ayumi sur le travail de backlog du Product Owner." },
+        { "id": "d", "text": "Signaler au responsable d'Ayumi qu'elle n'assume pas son rôle de Product Owner et lui demander de désigner un remplaçant." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Ajouter un testeur traite le symptôme : la qualité resterait vérifiée en bout de chaîne, hors de la définition de terminé, et les développeurs continueraient de s'en décharger.",
+        "b": "Cette option entérine le rôle de testeuse de la Product Owner et ne fait que dégager un peu de temps ; la cause, des développeurs qui ne testent plus, reste intacte.",
+        "d": "Escalade prématurée et posture de blâme : Ayumi cherche à protéger la qualité, et le Scrum Master peut traiter le sujet par le coaching."
+      },
+      "explanation": "La bonne réponse est c. Le problème de fond est une confusion des rôles : la Product Owner fait le travail de vérification qui revient aux développeurs, ce qui l'empêche d'assumer sa responsabilité principale, ordonner le backlog et préciser le « quoi » avec des critères d'acceptation. En Scrum, la qualité est l'affaire de toute l'équipe : la définition de terminé (Definition of Done) fixe le niveau attendu, tests compris, et ce sont les développeurs qui s'y engagent. Le PO accepte ou refuse un item selon les critères d'acceptation ; il n'est pas le filet de sécurité de la qualité. En tant que Scrum Master, le chef de projet coache l'équipe sur le cadre et rétablit des responsabilités claires, plutôt que d'ajouter une ressource ou d'escalader. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Le PO décide du quoi et accepte selon les critères d'acceptation ; la qualité est garantie par les développeurs via la Definition of Done.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "PEO-T03-0002",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Une chef de projet assure le rôle de Scrum Master pour une équipe qui développe l'application mobile de Banque Alizé, une banque coopérative. Lors du Sprint Planning, le Product Owner, Rafael, présente les items les plus prioritaires du backlog produit, puis annonce que l'équipe doit en prendre pour 42 points, alors que sa vélocité moyenne est de 27. Il répartit ensuite lui-même les tâches entre les développeurs et impose l'architecture technique du module de virement. Les développeurs ne protestent pas, mais plusieurs semblent démotivés. Quelles sont les DEUX meilleures actions de la chef de projet ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rappeler en séance que les développeurs fixent le volume du sprint selon leur capacité, et faciliter un objectif de sprint (Sprint Goal)." },
+        { "id": "b", "text": "Accepter les 42 points pour ce sprint en prévoyant des heures supplémentaires, puis analyser l'écart lors de la rétrospective." },
+        { "id": "c", "text": "Répartir elle-même les tâches de façon plus équilibrée que Rafael, afin qu'aucun développeur ne se retrouve surchargé." },
+        { "id": "d", "text": "Coacher Rafael en privé sur son rôle : il ordonne le backlog et explique la valeur attendue, les développeurs décident du comment." },
+        { "id": "e", "text": "Demander au sponsor de rappeler à Rafael les limites de son rôle avant de reprendre le Sprint Planning." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "Accepter un volume très supérieur à la vélocité impose un rythme non soutenable et valide le fait que le PO fixe la capacité à la place des développeurs.",
+        "c": "La Scrum Master remplacerait un donneur d'ordres par un autre : dans une équipe autogérée, ce sont les développeurs qui se répartissent le travail.",
+        "e": "Escalade prématurée : la Scrum Master dispose du coaching pour traiter la situation, et impliquer le sponsor mettrait le PO en défaut sans nécessité."
+      },
+      "explanation": "Les bonnes réponses sont a et d. Le Guide Scrum répartit clairement les responsabilités : le Product Owner décide du « quoi » et de l'ordre du backlog produit ; les développeurs, autogérés (self-managing), choisissent combien d'items ils peuvent prendre selon leur capacité et décident du « comment » dans le sprint backlog. En pleine séance, la chef de projet, en Scrum Master, protège ce cadre en recentrant la sélection sur la capacité réelle et sur un objectif de sprint commun (a). Elle traite ensuite le comportement de Rafael en privé, par le coaching plutôt que par la confrontation publique ou l'escalade (d). Donner plus d'autonomie à l'équipe, c'est lui rendre les décisions qui lui appartiennent, pas remplacer un donneur d'ordres par un autre. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Sprint Planning : le PO apporte le quoi et la priorité, les développeurs fixent le volume selon leur capacité et décident du comment.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "PEO-T03-0003",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [3],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Laboratoires Vireo, qui développe une plateforme de suivi des essais cliniques. Le projet est hybride : des phases prédictives ponctuées de revues de phase (phase gates) pour la validation réglementaire, et un développement logiciel en sprints de deux semaines. Le sponsor a désigné une analyste métier, Fatou, comme Product Owner, mais tout changement de priorité dans le backlog doit être approuvé par le comité de pilotage, qui se réunit une fois par mois. Ce comité valide presque toujours les propositions de Fatou sans les modifier. Les développeurs attendent souvent plus d'une semaine une décision et entament des items peu utiles pour rester occupés. Quelle est la MEILLEURE action pour résoudre ce problème ?",
+      "options": [
+        { "id": "a", "text": "Proposer au sponsor de déléguer à Fatou l'ordonnancement du backlog dans l'enveloppe validée en revue de phase, le comité n'arbitrant qu'au-delà de cette enveloppe, lors de ses séances." },
+        { "id": "b", "text": "Demander au comité de pilotage de se réunir chaque semaine pendant les sprints afin de raccourcir le délai des arbitrages de priorité." },
+        { "id": "c", "text": "Autoriser les développeurs à choisir eux-mêmes les prochains items quand la décision du comité tarde, afin de préserver leur vélocité." },
+        { "id": "d", "text": "Arbitrer vous-même les priorités du backlog entre deux réunions du comité, puisque vous êtes responsable du projet, quitte à les faire valider ensuite par le comité." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Défendable, car l'attente diminuerait, mais la Product Owner resterait sans pouvoir de décision et l'équipe pourrait encore attendre une semaine sur un sprint de deux.",
+        "c": "Les développeurs décident du comment, pas de la priorité : ils prendraient la place de la Product Owner et risqueraient de livrer moins de valeur.",
+        "d": "Le chef de projet s'arrogerait le rôle du PO par une action unilatérale ; il déplacerait le goulot d'étranglement au lieu de le supprimer."
+      },
+      "explanation": "La bonne réponse est a. La cause racine n'est pas la fréquence des réunions mais la conception du rôle : une Product Owner sans pouvoir de décision ne peut pas ordonner le backlog au rythme des sprints. En Scrum, le PO décide du « quoi » et de la priorité, et l'organisation doit respecter ses décisions. Dans un projet hybride, la gouvernance garde la main grâce à l'enveloppe (périmètre, budget, jalons) validée en revue de phase : à l'intérieur, Fatou décide ; au-delà, le comité arbitre. C'est le principe des seuils de tolérance (tolerances). Un comité hebdomadaire réduirait l'attente sans la supprimer et laisserait les arbitrages loin de l'équipe, alors qu'il valide déjà presque tout sans changement. Le chef de projet, en leader-serviteur, lève l'obstacle en clarifiant les droits de décision. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Un PO doit pouvoir décider de la priorité du backlog ; la gouvernance l'encadre par des seuils, pas par l'approbation de chaque item.",
+      "tags": ["scrum-roles", "gouvernance"]
+    },
+    {
+      "id": "PEO-T03-0004",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Batiroc, une entreprise de génie civil, pour la réhabilitation d'un viaduc ferroviaire. Le plan de management du projet est approuvé et votre équipe réunit des ingénieurs expérimentés et motivés, qui ont déjà mené ensemble plusieurs chantiers similaires. Depuis votre arrivée, vous validez vous-même chaque décision technique et demandez à chacun un compte rendu écrit quotidien. Lors d'une réunion d'équipe, Kwame, ingénieur principal, explique que l'équipe se sent surveillée et que les décisions prennent du retard sur le terrain. Quel style de leadership est le plus approprié dans cette situation ?",
+      "options": [
+        { "id": "a", "text": "Maintenir un style directif, car un projet prédictif exige de contrôler chaque décision pour protéger la référence de base." },
+        { "id": "b", "text": "Adopter un style de coaching, avec un entretien individuel hebdomadaire pour faire progresser chaque ingénieur sur ses décisions." },
+        { "id": "c", "text": "Adopter un style transactionnel, en versant une prime pour chaque décision technique validée dans les délais prévus." },
+        { "id": "d", "text": "Adopter un style délégatif : fixer objectifs et limites de décision, laisser l'équipe trancher et lever les obstacles." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le contrôle d'un projet prédictif repose sur les références de base et la maîtrise des changements ; valider chaque décision technique relève du micro-management.",
+        "b": "Le coaching convient à des membres qui manquent encore de compétences ; ces ingénieurs sont déjà experts et ont surtout besoin d'autonomie.",
+        "c": "Une prime par décision validée ne traite pas la cause, le manque de délégation, et peut pousser à des décisions hâtives."
+      },
+      "explanation": "La bonne réponse est d. Le style de leadership s'adapte à la maturité de l'équipe (leadership situationnel). Des ingénieurs compétents et motivés, qui ont déjà réalisé ensemble des chantiers similaires, ont besoin d'autonomie, pas d'un contrôle permanent. Le chef de projet fixe le cadre (objectifs, contraintes du plan de management, seuils au-delà desquels il doit être consulté), délègue les décisions techniques et se concentre sur le soutien et la levée des obstacles, en leader-serviteur (servant leader). Le micro-management actuel ralentit les décisions et démotive l'équipe. Une approche prédictive n'impose pas de tout valider soi-même : la maîtrise passe par la référence de base (baseline) et la maîtrise intégrée des changements, pas par l'approbation de chaque décision. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Adaptez le style à la maturité de l'équipe : à une équipe experte et motivée, déléguez dans un cadre clair et soutenez-la.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T03-0005",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une chef de projet, Lucía, pilote l'installation d'une nouvelle ligne d'assemblage chez Mécanor, un équipementier automobile. Le projet suit un plan de management approuvé, et la matrice RACI, revue la semaine dernière avec les responsables fonctionnels, ne laisse aucune ambiguïté sur qui fait quoi. Pourtant, l'équipe, issue de trois services, accumule les frictions : certains répondent aux demandes en une heure, d'autres en trois jours ; les retards sont signalés au dernier moment ; les réunions démarrent sans les personnes attendues. Chacun affirme avoir « fait ce qu'on attendait de lui ». Quelle est la MEILLEURE action de Lucía ?",
+      "options": [
+        { "id": "a", "text": "Revoir la matrice RACI avec toute l'équipe pour préciser, livrable par livrable, qui réalise, qui approuve et qui est consulté." },
+        { "id": "b", "text": "Co-construire avec l'équipe une charte d'équipe (team charter) : délais de réponse, alerte des retards, règles de réunion." },
+        { "id": "c", "text": "Diffuser une note fixant les règles de fonctionnement qu'elle juge nécessaires et demander à chacun d'en accuser réception." },
+        { "id": "d", "text": "Signaler les frictions aux responsables fonctionnels des trois services afin qu'ils recadrent les collaborateurs concernés." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Défendable en cas de flou sur les responsabilités, mais la RACI vient d'être revue sans ambiguïté : le problème porte sur les normes de travail, pas sur l'attribution des livrables.",
+        "c": "Des règles imposées par une note unilatérale suscitent peu d'adhésion ; les membres doivent construire eux-mêmes les attentes communes pour s'y engager.",
+        "d": "Escalade prématurée : la chef de projet n'a encore utilisé aucun de ses leviers, et un recadrage hiérarchique dégraderait la confiance au sein de l'équipe."
+      },
+      "explanation": "La bonne réponse est b. Les frictions ne viennent pas des rôles : la matrice RACI vient d'être revue et ne laisse aucune ambiguïté. Elles viennent d'attentes implicites et divergentes sur la façon de travailler ensemble : délais de réponse, alerte en cas de retard, ponctualité. Le bon levier consiste à établir des attentes au niveau de l'équipe en co-construisant une charte d'équipe (team charter) et des règles de base (ground rules), que les membres s'approprient parce qu'ils les ont définies eux-mêmes. Revoir la RACI traiterait un problème déjà réglé. Une note imposée obtiendrait au mieux une conformité de façade, et l'escalade vers les responsables fonctionnels est prématurée tant que la chef de projet n'a pas utilisé ses propres leviers. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Rôles clairs mais frictions de fonctionnement : co-construisez avec l'équipe une charte d'équipe et des règles de base.",
+      "tags": ["leadership"]
+    }
+  ]
+}

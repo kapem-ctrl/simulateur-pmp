@@ -1,0 +1,229 @@
+{
+  "domain": "people",
+  "task": 4,
+  "questions": [
+    {
+      "id": "PEO-T04-0001",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [
+        1
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Boréalis Énergies, qui doit construire un parc de douze éoliennes dans une zone rurale. La charte du projet (project charter) vient d'être approuvée par le sponsor ; elle mentionne l'exploitant du réseau électrique, le fournisseur des turbines et les services de l'État chargés des autorisations. Lors de la réunion de lancement interne, une ingénieure signale que des agriculteurs, une association de protection des oiseaux et deux communes voisines ont déjà exprimé leurs inquiétudes dans la presse locale. Le plan de management du projet n'est pas encore élaboré. Que doit faire le chef de projet en PREMIER ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recenser avec l'équipe toutes les personnes et organisations concernées, y compris ces groupes locaux, et les consigner dans le registre des parties prenantes."
+        },
+        {
+          "id": "b",
+          "text": "Rédiger le plan de management des communications en prévoyant une lettre d'information mensuelle destinée à l'ensemble des habitants de la zone, traduite dans les langues locales et diffusée par voie d'affichage en mairie."
+        },
+        {
+          "id": "c",
+          "text": "Demander au sponsor de confirmer que seules les parties prenantes citées dans la charte seront associées aux décisions du projet, sans élargissement à d'autres acteurs locaux."
+        },
+        {
+          "id": "d",
+          "text": "Organiser immédiatement une réunion publique dans chaque commune pour présenter le projet et répondre aux inquiétudes exprimées."
+        }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "La communication se planifie après l'identification et l'analyse des parties prenantes : sans savoir qui est concerné ni ce qu'il attend, une lettre unique pour tous risque de ne répondre à aucun besoin.",
+        "c": "La liste de la charte n'est qu'un point de départ. Restreindre l'implication aux parties prenantes citées laisserait de côté des groupes déjà mobilisés, capables de retarder les autorisations.",
+        "d": "Une réunion publique peut faire partie de la stratégie d'implication, mais l'organiser avant d'avoir identifié et analysé les parties prenantes revient à agir sans savoir qui inviter ni quels messages porter."
+      },
+      "explanation": "Dès l'approbation de la charte, le chef de projet identifie les parties prenantes : toutes les personnes, groupes ou organisations qui peuvent influencer le projet ou être touchés par lui. Les agriculteurs, l'association et les communes en font clairement partie, même s'ils ne figurent pas dans la charte. Cette identification se fait avec l'équipe et des experts, puis les informations utiles (rôle, attentes, influence, position) sont consignées dans le registre des parties prenantes (stakeholder register). Ce registre alimente ensuite l'analyse, par exemple avec une grille pouvoir/intérêt (power/interest grid), puis le plan d'implication des parties prenantes (stakeholder engagement plan) et le plan des communications. Rédiger un plan, restreindre la liste ou organiser une réunion publique avant cette étape inverse l'ordre logique. L'identification n'est d'ailleurs pas ponctuelle : elle se répète tout au long du projet. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Charte approuvée : identifier toutes les parties prenantes et les inscrire au registre avant d'analyser, de planifier ou de communiquer.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T04-0002",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [
+        6
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe une application de crédit en ligne pour la Banque Orsenne. La directrice de la conformité, Adaeze Nwosu, doit approuver chaque fonctionnalité soumise à la réglementation avant sa mise en production. Elle ne participe pas aux revues de sprint (Sprint Review) et a affirmé en comité de direction que l'équipe « avance sans aucun contrôle ». Après qu'elle a refusé deux fonctionnalités, le Product Owner, Karim, vous confie qu'il préfère désormais l'éviter et attendre la fin du trimestre pour lui présenter un lot complet. Quelle est la MEILLEURE action ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Demander au sponsor d'intervenir auprès de la directrice pour qu'elle cesse de critiquer l'équipe en comité de direction et soutienne le projet."
+        },
+        {
+          "id": "b",
+          "text": "Aider Karim à préparer une rencontre avec la directrice pour comprendre ses attentes, puis l'associer à la rédaction des critères d'acceptation réglementaires."
+        },
+        {
+          "id": "c",
+          "text": "Envoyer à la directrice, à la fin de chaque sprint, un rapport détaillé des fonctionnalités terminées et des résultats des tests automatisés."
+        },
+        {
+          "id": "d",
+          "text": "Proposer aux développeurs d'intégrer dès ce sprint les contrôles de conformité qu'elle avait exigés lors de ses deux refus."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Escalader au sponsor est prématuré : personne n'a encore cherché à comprendre la directrice. Obtenir son soutien par la voie hiérarchique ne crée ni confiance ni adhésion durable.",
+        "c": "Un rapport plus détaillé reste une communication à sens unique. Il ne répond pas aux préoccupations de la directrice et ne rétablit pas sa relation avec le Product Owner.",
+        "d": "Ajouter du travail au sprint sans passer par le Product Owner contourne le cadre Scrum. Cela traite aussi un symptôme, sans comprendre les attentes réelles de la directrice."
+      },
+      "explanation": "La directrice de la conformité a un pouvoir élevé et une attitude critique : l'éviter, comme le prévoit Karim, aggraverait la méfiance et repousserait les refus à la fin du trimestre. La confiance se construit par le dialogue direct et l'implication. En leader-serviteur (servant leader), le Scrum Master aide le Product Owner, interlocuteur principal des parties prenantes pour le produit, à aller vers elle pour comprendre ce qu'elle attend. L'associer ensuite à la rédaction des critères d'acceptation (acceptance criteria), voire de la définition de terminé (Definition of Done), transforme une opposante en contributrice : ses exigences entrent dans le backlog dès l'affinage, au lieu d'être découvertes au moment de la mise en production. L'inviter ensuite aux revues de sprint renforcera la transparence. L'escalade, le rapport à sens unique ou l'ajout de travail au sprint ne traitent pas la relation. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Partie prenante influente et critique : aller vers elle, comprendre ses attentes et l'impliquer ; la confiance se gagne par la collaboration, pas par l'évitement ou l'escalade.",
+      "tags": [
+        "scrum-roles",
+        "conformite"
+      ]
+    },
+    {
+      "id": "PEO-T04-0003",
+      "version": 2,
+      "domain": "people",
+      "task": 4,
+      "enablers": [
+        4
+      ],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une cheffe de projet, Mei Tanaka, pilote pour le groupe hospitalier Saint-Aurèle la création d'un portail patient. Les premières phases, consacrées à l'hébergement des données et au réseau, sans incidence sur les pratiques médicales, suivent un plan prédictif avec revues de phase (phase gates) ; le portail est ensuite développé en itérations de trois semaines. Au lancement, la commission médicale a été classée « pouvoir élevé, intérêt faible » : le plan d'implication prévoit pour elle un rapport mensuel. Dès les premières itérations, la commission demande à deux reprises l'impact du portail sur les consultations ; l'équipe la renvoie au rapport mensuel. À la revue de phase suivante, la commission bloque la mise en service. Qu'aurait dû faire la cheffe de projet pour éviter cette situation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dès le lancement, associer la commission médicale à toutes les revues de phase, y compris celles d'infrastructure, et à chaque démonstration d'itération."
+        },
+        {
+          "id": "b",
+          "text": "Ajouter au rapport mensuel une section détaillée sur l'impact clinique du portail, afin de répondre par écrit aux questions de la commission."
+        },
+        {
+          "id": "c",
+          "text": "Réévaluer la position de la commission dès ses premières questions, actualiser le registre et l'associer aux démonstrations."
+        },
+        {
+          "id": "d",
+          "text": "Prévoir dans le plan de management une procédure d'escalade vers la direction générale en cas de blocage d'une revue de phase."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Au lancement, les phases d'infrastructure n'avaient pas d'incidence clinique : le classement initial était justifié. Mobiliser la commission partout dès le départ aurait consommé son temps sans valeur ; l'erreur a été de ne pas réagir quand son intérêt a augmenté.",
+        "b": "Mieux documenter le rapport reste une communication à sens unique. Une partie prenante au pouvoir élevé dont l'intérêt devient élevé doit être impliquée activement, pas seulement informée par écrit.",
+        "d": "Une procédure d'escalade traite le blocage une fois survenu, sans en supprimer la cause : le manque d'implication d'une partie prenante décisive."
+      },
+      "explanation": "L'analyse des parties prenantes n'est pas figée. Le classement initial était cohérent, car les premières phases n'avaient pas d'effet sur les pratiques médicales. Mais les questions répétées de la commission étaient un signal clair : son intérêt devenait élevé alors que son pouvoir l'était déjà. Dans la grille pouvoir/intérêt (power/interest grid), elle passait de « satisfaire » à « gérer étroitement » (manage closely). En exécutant le plan d'implication, la cheffe de projet doit suivre le niveau d'implication réel, par exemple avec la matrice d'évaluation de l'implication (stakeholder engagement assessment matrix), mettre à jour le registre et adapter la stratégie. Dans ce contexte hybride, associer la commission aux démonstrations d'itération lui aurait permis de voir l'impact clinique et d'influer sur le portail avant la revue de phase. Un rapport plus riche ou une procédure d'escalade ne remplacent pas cette implication active. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Intérêt qui monte chez une partie prenante puissante : réévaluer la grille, mettre à jour le registre et passer à une implication active.",
+      "tags": [
+        "gouvernance"
+      ]
+    },
+    {
+      "id": "PEO-T04-0004",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [
+        2
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Transvalia Logistique pour le déploiement d'un nouveau système de gestion d'entrepôt (WMS) sur trois sites. Le projet modifie l'organisation du travail de 400 préparateurs de commandes. Le plan de management du projet et ses références de base (baselines) sont approuvés. Pour analyser les parties prenantes, vous utilisez l'assistant d'IA autorisé par l'entreprise : il exploite les comptes rendus de réunion et les courriels du projet, puis produit une grille pouvoir/intérêt. Il classe les chefs d'équipe de nuit et les représentants du personnel en « faible pouvoir, faible intérêt ». Or ces groupes assistent rarement aux réunions, utilisent peu la messagerie, et l'avis des représentants est requis avant toute réorganisation. Quelle est la MEILLEURE action ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reporter la grille dans le registre des parties prenantes, puisque l'outil est autorisé, et appliquer à ces groupes une stratégie de simple surveillance."
+        },
+        {
+          "id": "b",
+          "text": "Renoncer à l'outil d'IA et refaire seul l'ensemble de l'analyse à la main, afin d'éliminer tout risque de biais dans le registre."
+        },
+        {
+          "id": "c",
+          "text": "Fournir à l'outil d'autres sources, comme les plannings et les données de production, puis relancer l'analyse pour obtenir une grille complète."
+        },
+        {
+          "id": "d",
+          "text": "Traiter la grille comme une ébauche et vérifier ces classements auprès des groupes concernés et de l'équipe avant de mettre à jour le registre."
+        }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Un outil autorisé n'est pas fiable pour autant sur ce point : ses données ne reflètent que ceux qui écrivent et participent. Reporter ce classement tel quel ferait négliger des groupes décisifs pour l'adoption du changement.",
+        "b": "L'IA reste une aide utile pour traiter un grand volume d'informations. L'abandonner et travailler seul prive l'analyse du regard de l'équipe, sans corriger la méthode.",
+        "c": "Ajouter des données peut améliorer l'outil, mais ne remplace pas la vérification humaine. La grille resterait un calcul indirect, sans contact avec les groupes que l'outil a mal évalués."
+      },
+      "explanation": "Un outil d'IA produit un résultat qui dépend des données qu'il reçoit. Ici, il mesure le pouvoir et l'intérêt à partir de la présence aux réunions et des courriels : les groupes qui écrivent peu paraissent désintéressés. C'est un biais de représentativité, et le scénario donne deux indices qu'il fausse l'analyse : l'avis obligatoire des représentants (pouvoir réel élevé) et l'impact direct de la réorganisation sur les équipes de nuit (intérêt élevé). Le chef de projet reste responsable de l'analyse : il traite la grille comme une ébauche, vérifie les classements par des entretiens ou un atelier avec les personnes concernées et l'équipe, puis corrige le registre des parties prenantes (stakeholder register) et la stratégie d'implication. Dans un projet de conduite du changement (change management), négliger ces groupes compromettrait l'adoption du WMS. Il est utile de consigner cette limite de l'outil dans les retours d'expérience (lessons learned). Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Analyse des parties prenantes produite par une IA : une ébauche à vérifier auprès des personnes concernées, pas une décision à reporter telle quelle.",
+      "tags": [
+        "ia",
+        "changement-org"
+      ]
+    },
+    {
+      "id": "PEO-T04-0005",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [
+        3
+      ],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous êtes coach agile auprès d'une équipe Scrum qui développe, en sprints de deux semaines, la nouvelle plateforme d'apprentissage en ligne de l'université de Valmont. Après chaque sprint, le Product Owner, Tomás, envoie aux 300 enseignants un long compte rendu technique par courriel. Les statistiques montrent que très peu d'entre eux l'ouvrent. Plusieurs enseignants posent pourtant les mêmes questions dans les couloirs, et une rumeur affirme que la plateforme remplacera certains cours en présentiel. Tomás vous demande comment mieux communiquer avec ce groupe. Quelles sont les DEUX meilleures actions à lui proposer ? (Choisissez 2 réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inviter les enseignants au Daily Scrum pour qu'ils posent chaque matin leurs questions directement aux développeurs."
+        },
+        {
+          "id": "b",
+          "text": "Interroger avec Tomás un échantillon d'enseignants sur les informations qui leur sont utiles, ainsi que sur les canaux et la fréquence préférés."
+        },
+        {
+          "id": "c",
+          "text": "Enrichir le compte rendu envoyé par courriel avec le détail de chaque user story terminée et des choix techniques retenus."
+        },
+        {
+          "id": "d",
+          "text": "Demander au doyen de diffuser une note officielle qui dément la rumeur et rappelle les objectifs de la plateforme."
+        },
+        {
+          "id": "e",
+          "text": "Inviter des enseignants volontaires à la revue de sprint (Sprint Review) pour qu'ils voient l'incrément et donnent leur avis."
+        }
+      ],
+      "correct": [
+        "b",
+        "e"
+      ],
+      "distractorRationale": {
+        "a": "Le Daily Scrum est un événement de 15 minutes réservé aux développeurs pour planifier leur journée. Y faire venir des enseignants le détournerait de son objectif.",
+        "c": "Le problème vient du format et du canal, pas d'un manque de détails : un courriel plus long et plus technique serait encore moins lu.",
+        "d": "Une note descendante peut calmer la rumeur un moment, mais elle reste à sens unique et ne répond pas aux besoins d'information des enseignants. Elle ne corrige pas la cause du problème."
+      },
+      "explanation": "Le compte rendu n'est pas lu et les questions se répètent : la communication ne correspond pas aux besoins de ce groupe. Avant de changer d'outil, on analyse ces besoins : quelles informations, par quel canal, à quelle fréquence. Interroger un échantillon d'enseignants avec le Product Owner permet d'adapter le contenu et le format. Ensuite, la revue de sprint est le lieu naturel où les parties prenantes voient l'incrément, posent leurs questions et influencent le backlog produit (product backlog). Y inviter des enseignants volontaires remplace un document technique par un échange direct et transparent, ce qui fait aussi reculer les rumeurs. Le coach agile joue ici son rôle de leader-serviteur (servant leader) : il aide le Product Owner sans prendre sa place. Allonger le courriel, détourner le Daily Scrum ou passer par une note du doyen ne règle pas l'écart entre le message et son public. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Communication qui ne passe pas : analyser d'abord les besoins du public (contenu, canal, fréquence), puis privilégier l'échange direct, comme la revue de sprint.",
+      "tags": [
+        "scrum-roles"
+      ]
+    }
+  ]
+}

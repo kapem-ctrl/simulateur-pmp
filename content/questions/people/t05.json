@@ -1,0 +1,143 @@
+{
+  "domain": "people",
+  "task": 5,
+  "questions": [
+    {
+      "id": "PEO-T05-0001",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la construction d'une médiathèque intercommunale à Bellerive-sur-Ourne. La charte du projet (project charter) vient d'être approuvée et vous avez recensé 26 parties prenantes dans le registre des parties prenantes (stakeholder register) : élus, riverains, association des usagers, services techniques, architecte, entreprises de travaux et futurs bibliothécaires. Le plan de management du projet est en cours d'élaboration. La sponsor, Mme Okonkwo, vous fait remarquer que vous ne pourrez pas consacrer le même temps à chacun et vous demande comment vous comptez organiser l'implication de tous ces acteurs. Quelle est la MEILLEURE action à mener maintenant ?",
+      "options": [
+        { "id": "a", "text": "Classer les parties prenantes (grille pouvoir/intérêt), puis définir une stratégie d'implication adaptée à chaque groupe." },
+        { "id": "b", "text": "Diffuser à l'ensemble des 26 parties prenantes un même rapport d'avancement hebdomadaire détaillé, afin que personne ne se sente tenu à l'écart." },
+        { "id": "c", "text": "Concentrer les échanges sur les élus et la sponsor, qui financent l'ouvrage, et informer les autres acteurs à la réception des travaux." },
+        { "id": "d", "text": "Demander à la sponsor de désigner elle-même les parties prenantes prioritaires, puisqu'elle connaît mieux le contexte politique local." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Un message identique pour tous ignore les différences de pouvoir, d'intérêt et de besoins d'information : il surcharge certains acteurs et ne suffit pas à impliquer ceux qui ont une forte influence.",
+        "c": "Négliger les riverains, les usagers ou les futurs bibliothécaires crée un risque d'opposition et d'attentes insatisfaites ; les informer seulement à la réception est bien trop tardif.",
+        "d": "L'analyse et la catégorisation des parties prenantes relèvent du chef de projet. La sponsor peut apporter son éclairage, mais lui déléguer ce travail est une escalade inutile."
+      },
+      "explanation": "La bonne réponse est a. Une fois les parties prenantes identifiées, le chef de projet les analyse et les classe par catégorie (pouvoir, intérêt, influence, impact) afin de doser l'effort d'implication : gérer étroitement les acteurs puissants et très intéressés, satisfaire les acteurs influents mais peu impliqués, tenir informés ceux qui sont intéressés mais peu influents, et surveiller les autres. Cette catégorisation alimente le plan d'implication des parties prenantes (stakeholder engagement plan) et le plan de management des communications. Elle permet aussi d'anticiper les attentes propres à chaque groupe au lieu de les découvrir trop tard. Les autres options traitent tout le monde de la même façon, écartent une partie des acteurs ou délèguent à la sponsor un travail qui appartient au chef de projet. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Classer les parties prenantes (pouvoir, intérêt, influence) avant de planifier leur implication : l'effort se dose par catégorie.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T05-0002",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet et assumez le rôle de Scrum Master pour une équipe qui développe l'application mobile de la Banque Corvelle. Lors de la revue de sprint (Sprint Review), la directrice de la conformité reproche au Product Owner, Kwame, d'avoir laissé passer deux anomalies découvertes en production : selon elle, il aurait dû « tout tester ». Les développeurs reconnaissent qu'ils comptaient eux aussi sur Kwame pour vérifier chaque cas de test avant la mise en production. Depuis, Kwame passe ses journées à tester manuellement les incréments et n'a plus le temps d'affiner le backlog produit. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Proposer le recrutement d'un testeur QA dédié qui reprendra les vérifications de Kwame et deviendra, face à la conformité, le seul garant de la qualité des incréments, ce qui clarifierait les responsabilités avant la prochaine revue de sprint." },
+        { "id": "b", "text": "Animer une discussion avec Kwame, les développeurs et la directrice : le PO accepte selon les critères d'acceptation, la qualité est portée par l'équipe via la Definition of Done." },
+        { "id": "c", "text": "Aider Kwame à rédiger un plan de test exhaustif pour chaque user story et à le dérouler, afin de rassurer la directrice de la conformité dès le prochain sprint." },
+        { "id": "d", "text": "Escalader la plainte de la directrice au sponsor afin qu'il arbitre la répartition des responsabilités de test entre le métier et l'équipe." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un testeur supplémentaire peut aider, mais en faire le seul garant de la qualité reproduit la même erreur : en Scrum, la qualité est une responsabilité collective, inscrite dans la Definition of Done.",
+        "c": "Cette option conforte l'attente mal placée : le PO n'est pas un testeur QA. Il définit la valeur et les critères d'acceptation ; ce sont les développeurs qui conçoivent et exécutent les tests.",
+        "d": "Le désalignement porte sur la compréhension des rôles Scrum, sujet que le chef de projet peut traiter lui-même en facilitant la discussion. L'escalade au sponsor est prématurée."
+      },
+      "explanation": "La bonne réponse est b. Le problème vient d'attentes mal placées envers le Product Owner : la directrice et les développeurs le traitent comme un testeur QA. En Scrum, le PO maximise la valeur du produit, ordonne le backlog et accepte ou refuse les éléments selon leurs critères d'acceptation (acceptance criteria). La qualité est l'affaire de toute l'équipe : les développeurs conçoivent et exécutent les tests, et un incrément n'est terminé que s'il respecte la définition de terminé (Definition of Done). En tant que Scrum Master, le chef de projet facilite une discussion qui réaligne ces attentes ; l'équipe peut ensuite renforcer sa Definition of Done, par exemple avec des tests automatisés et les contrôles exigés par la conformité. Kwame retrouve ainsi du temps pour son vrai rôle : maximiser la valeur livrée. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Le PO n'est pas un testeur QA : il accepte selon les critères d'acceptation ; la qualité est collective, via la Definition of Done.",
+      "tags": ["scrum-roles", "valeur"]
+    },
+    {
+      "id": "PEO-T05-0003",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une chef de projet, Aïcha Benali, dirige le déploiement d'un dossier patient informatisé au centre hospitalier de Valmont. L'approche est hybride : l'infrastructure et la migration des données suivent un plan prédictif avec des revues de phase (phase gates), tandis que les écrans métier sont développés en itérations de trois semaines. À deux semaines de la première itération, des attentes lui parviennent de manière indirecte, par des courriels relayés et des remarques en réunion : la direction viserait une baisse des coûts administratifs, les médecins voudraient moins de saisie et les cadres infirmiers craindraient la disparition de leurs transmissions papier. La charte du projet ne mentionne que la conformité réglementaire. Que doit faire Aïcha en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Organiser dès cette semaine un atelier commun réunissant direction, médecins et cadres infirmiers afin d'arbitrer les priorités de la première itération." },
+        { "id": "b", "text": "Demander au sponsor de trancher entre ces attentes concurrentes, puisque la charte du projet ne couvre que la conformité réglementaire." },
+        { "id": "c", "text": "Rencontrer chaque groupe en entretiens ou en groupes de discussion (focus groups) pour confirmer ses attentes, puis les consigner dans le registre des parties prenantes." },
+        { "id": "d", "text": "Transformer chacune des attentes relayées en user story et l'ajouter au backlog, afin que les prochaines itérations y répondent progressivement." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Un atelier commun est utile pour aligner les attentes, mais il vient après les avoir identifiées. Arbitrer sur la base d'informations de seconde main risque de figer des malentendus et d'opposer les groupes.",
+        "b": "L'identification des attentes relève de la chef de projet. Saisir le sponsor avant même de savoir ce que veulent réellement les parties prenantes est une escalade prématurée.",
+        "d": "Inscrire au backlog des attentes relayées et non vérifiées revient à agir avant d'analyser : l'équipe risque de développer des fonctionnalités qui ne correspondent pas au besoin réel."
+      },
+      "explanation": "La bonne réponse est c. Les attentes sont connues de seconde main (« viserait », « voudraient », « craindraient ») et la charte n'en reflète aucune : elles ne sont ni confirmées ni documentées. La première étape consiste donc à les faire émerger directement auprès de chaque catégorie de parties prenantes, par des entretiens (interviews) ou des groupes de discussion, en cherchant aussi les attentes implicites, comme la crainte des infirmiers de perdre un outil de travail. Une fois consignées dans le registre des parties prenantes (stakeholder register), ces attentes pourront être confrontées lors d'un atelier facilité, puis traduites en exigences et en éléments de backlog. L'atelier commun (option a) est le distracteur le plus attirant, mais il intervient trop tôt : on n'aligne bien que ce que l'on a d'abord compris. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Attentes rapportées de seconde main : les confirmer auprès de chaque groupe avant de les arbitrer en atelier.",
+      "tags": ["changement-org"]
+    },
+    {
+      "id": "PEO-T05-0004",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [4],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Héliance, un producteur d'énergie renouvelable, pour la construction d'une centrale photovoltaïque. Le plan de management du projet et les références de base (baselines) sont approuvés. Ingrid Solberg, nouvelle chargée des relations avec les communes, promet régulièrement aux maires des aménagements absents du périmètre : chemins d'accès élargis, horaires de chantier réduits. Les premières demandes ont été instruites selon la procédure de maîtrise des changements, mais de nouvelles promesses apparaissent chaque semaine et les maires s'impatientent. Ingrid vous confie qu'elle découvre le secteur et se sent démunie face aux élus. Héliance dispose d'un programme de mentorat interne. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Informer le sponsor qu'Ingrid crée des attentes hors périmètre et lui demander de confier la relation avec les communes à un profil plus expérimenté." },
+        { "id": "b", "text": "Continuer à soumettre chaque nouvelle promesse au comité de contrôle des changements (CCB) avant toute réponse aux maires, pour garder une trace écrite." },
+        { "id": "c", "text": "Adresser aux maires un courrier officiel indiquant que, désormais, seuls les engagements écrits du chef de projet engagent Héliance sur ce chantier." },
+        { "id": "d", "text": "Organiser pour Ingrid un mentorat avec une collègue expérimentée et l'associer aux revues de périmètre, afin qu'elle relaie auprès des maires des attentes cohérentes avec le plan." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Demander le remplacement d'Ingrid, c'est escalader et sanctionner au lieu de développer une collègue qui demande de l'aide. Le chef de projet dispose d'un levier direct : le programme de mentorat.",
+        "b": "La maîtrise des changements reste nécessaire pour toute demande réelle, mais l'appliquer promesse après promesse traite le symptôme : la source du désalignement, le manque d'expérience d'Ingrid, demeure.",
+        "c": "Ce courrier unilatéral discrédite Ingrid auprès des élus, dégrade la confiance et contourne la collaboration avec la personne chargée de la relation. Il ne règle pas la cause."
+      },
+      "explanation": "La bonne réponse est d. Les demandes déjà reçues ont suivi la maîtrise intégrée des changements (integrated change control), ce qui était correct. Mais les promesses se répètent chaque semaine : la cause racine est le manque d'expérience d'Ingrid, qui le reconnaît elle-même. Le chef de projet, en leader-serviteur (servant leader), exploite l'opportunité de mentorat offerte par l'organisation : une collègue expérimentée aide Ingrid à comprendre le périmètre, la procédure de changement et la manière de dire non aux élus sans les braquer. En l'associant aux revues de périmètre, il en fait un relais d'attentes alignées sur les références de base. L'option b est défendable, mais elle traite chaque symptôme sans tarir la source ; les options a et c reposent sur la sanction ou l'action unilatérale. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Désalignement récurrent dû à l'inexpérience d'un relais : traiter la cause par le mentorat, pas seulement chaque demande au CCB.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T05-0005",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet agile pour une plateforme numérique d'orientation développée pour le réseau de lycées Lumen. Trois groupes de parties prenantes ont été rencontrés séparément : les conseillers d'orientation veulent un suivi individuel de chaque élève, les proviseurs attendent des statistiques consolidées pour l'académie, et les délégués des élèves demandent avant tout une application mobile simple. Le Product Owner, Thiago, constate que ces attentes se disputent les premiers sprints et que chaque groupe est persuadé que sa demande sera livrée en priorité. Quelles actions devez-vous mener pour aligner ces attentes ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs d'estimer les trois demandes, puis livrer en premier la moins coûteuse afin de montrer très vite des résultats concrets." },
+        { "id": "b", "text": "Faciliter, avec Thiago, un atelier réunissant les trois groupes pour partager leurs besoins et formuler ensemble un objectif de produit (Product Goal)." },
+        { "id": "c", "text": "Inviter chaque groupe à rédiger ses user stories et à les ajouter lui-même au backlog produit, traité ensuite par ordre d'arrivée." },
+        { "id": "d", "text": "Laisser le proviseur le plus influent trancher seul entre les demandes, puisque son établissement finance la plus grande part de la plateforme." },
+        { "id": "e", "text": "Aider Thiago à mener une priorisation collaborative, par exemple avec MoSCoW, puis à rendre visible la feuille de route (roadmap) qui en découle." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "L'effort n'est qu'un critère parmi d'autres : livrer le plus facile ne maximise pas forcément la valeur et ne dissipe pas le malentendu. Ordonner le backlog revient au Product Owner, pas aux développeurs.",
+        "c": "Cette option contourne le Product Owner, seul responsable de l'ordre du backlog produit, et transforme la priorisation en course de vitesse entre les groupes.",
+        "d": "Confier la décision au plus influent écarte les autres groupes, nourrit la frustration et retire au Product Owner sa responsabilité de maximiser la valeur."
+      },
+      "explanation": "Les bonnes réponses sont b et e. Les attentes ont été recueillies séparément : chaque groupe ignore celles des autres et croit être prioritaire. Le chef de projet facilite donc une discussion commune : en atelier, les groupes découvrent les besoins des autres et construisent un objectif de produit partagé, qui fournit un critère commun pour arbitrer. Il aide ensuite le Product Owner, qui garde la décision finale, à prioriser de manière collaborative et transparente, par exemple avec MoSCoW (Must, Should, Could, Won't), puis à montrer la feuille de route et l'ordre du backlog. Chacun sait alors quand sa demande sera traitée et pourquoi, ce qui aligne les attentes sur la valeur visée. Les autres options remplacent la facilitation par un critère d'effort, par l'ordre d'arrivée ou par le pouvoir d'un seul acteur. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Attentes concurrentes en agile : atelier commun autour d'un objectif de produit, puis priorisation transparente par le PO.",
+      "tags": ["backlog", "valeur"]
+    }
+  ]
+}

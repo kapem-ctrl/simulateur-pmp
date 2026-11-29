@@ -1,0 +1,138 @@
+{
+  "id": "CASE-008",
+  "version": 1,
+  "title": "Plateforme de dons et de bénévolat pour une ONG d'aide alimentaire",
+  "approach": "agile",
+  "scenario": "Tablée Commune, une ONG d'aide alimentaire qui fédère 38 antennes locales, développe une plateforme en ligne de dons et de gestion des bénévoles. L'équipe compte trois développeurs salariés à temps plein et cinq bénévoles, quatre développeurs et une designer, dont la disponibilité varie fortement d'une quinzaine à l'autre : soirées, week-ends, périodes d'examens pour deux étudiants. L'équipe planifie et présente son travail en sprints de deux semaines et pilote son flux sur un tableau Kanban. La Product Owner, Yasmina Haddad, coordonne les antennes ; vous êtes le chef de projet.\n\nLe backlog contient notamment un « mur des donateurs » affichant les logos des entreprises mécènes, demandé par le trésorier, un mode sombre proposé par les bénévoles et l'inscription en ligne des bénévoles aux créneaux de distribution. Les antennes signalent que 30 % des créneaux de distribution restent sans bénévole faute de planning partagé, ce qui allonge l'attente des familles bénéficiaires. Une version simple de l'inscription aux créneaux pourrait être livrée en un sprint.\n\nAu sprint 6, l'équipe a planifié comme si chacun était disponible pendant toute la quinzaine. Plusieurs cartes confiées à des bénévoles finalement absents sont restées bloquées en développement, au-delà de la limite de WIP, et le temps de cycle s'est allongé.\n\nLors des revues de sprint, les bénévoles proposent surtout des fonctions de réseau social (profils, badges, messagerie entre bénévoles). Lors d'entretiens individuels menés le mois dernier, la plupart d'entre eux ont résumé la vision comme « créer une communauté de bénévoles », alors que la vision approuvée est de « réduire le délai entre le besoin d'une antenne et la réponse d'un donateur ou d'un bénévole ». Arrivés après le lancement, ils n'ont jamais participé à l'atelier de vision : on leur a seulement transmis le document de cadrage de 40 pages.\n\nEnfin, le conseil d'administration veut présenter la plateforme complète au gala annuel, dans quatre mois. La Fondation Elmira, principal financeur, verse sa subvention par tranches et attend surtout des indicateurs d'impact mesurables, comme le taux de créneaux pourvus. Les petits donateurs, eux, réclament des reçus fiscaux automatiques. Chaque groupe s'adresse séparément à Yasmina ou à vous.",
+  "exhibits": [
+    {
+      "kind": "table",
+      "title": "Tableau du flux Kanban (fin du sprint 6)",
+      "columns": ["Colonne", "Limite de WIP", "Cartes", "Dont cartes de bénévoles", "Temps de cycle moyen dans la colonne"],
+      "rows": [
+        ["À faire (sprint)", "—", "9", "4", "—"],
+        ["Analyse", "3", "2", "0", "1,5 jour"],
+        ["En développement", "4", "7", "5", "6,8 jours"],
+        ["Revue et tests", "3", "3", "1", "2,1 jours"],
+        ["Terminé (sprint 6)", "—", "4", "0", "—"]
+      ],
+      "note": "Temps de cycle moyen de bout en bout : 11,2 jours au sprint 6, contre 5,9 jours au sprint 3. Quatre des cinq cartes de bénévoles en développement n'ont pas avancé depuis plus de cinq jours."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-008-Q1",
+      "caseId": "CASE-008",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 3,
+      "enablers": [2, 3, 5],
+      "approach": "agile",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Yasmina vous demande de l'aider à ordonner les éléments du backlog en vue du prochain sprint. Quelle approche devez-vous lui recommander ?",
+      "options": [
+        { "id": "a", "text": "Placer en tête le mur des donateurs, car le trésorier y voit un moyen de fidéliser les entreprises qui financent l'association." },
+        { "id": "b", "text": "Placer en tête une version simple de l'inscription aux créneaux, puis mesurer son effet sur le taux de créneaux pourvus." },
+        { "id": "c", "text": "Placer en tête le mode sombre, car il motive les bénévoles, dont l'engagement est indispensable à la poursuite du projet." },
+        { "id": "d", "text": "Traiter les éléments dans leur ordre d'arrivée dans le backlog, afin de ne favoriser aucune partie prenante au détriment des autres." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le mur des donateurs sert la visibilité des mécènes mais n'apporte aucune valeur directe aux familles ; il peut venir après la fonction qui sert la mission.",
+        "c": "La motivation des bénévoles compte, mais le mode sombre n'apporte presque rien aux bénéficiaires ; la priorité suit la valeur, pas les préférences de l'équipe.",
+        "d": "L'ordre d'arrivée n'est pas un critère de valeur : le backlog s'ordonne selon les bénéfices attendus et les retours des parties prenantes."
+      },
+      "explanation": "Une livraison axée sur la valeur priorise ce qui apporte le plus de bénéfices aux bénéficiaires et aux parties prenantes clés. Les antennes signalent que 30 % des créneaux de distribution restent sans bénévole, ce qui allonge l'attente des familles : l'inscription en ligne aux créneaux sert directement la mission de l'ONG et sa vision, réduire le délai entre un besoin et une réponse. Une version simple, livrable en un sprint, crée de la valeur de façon incrémentale, à la manière d'un produit minimum viable (MVP), et le taux de créneaux pourvus permet d'en mesurer le bénéfice. Le chef de projet conseille la Product Owner, qui reste seule décisionnaire de l'ordre du backlog. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Backlog : ordonner par la valeur pour les bénéficiaires, livrer une version simple et mesurer le bénéfice obtenu.",
+      "tags": ["valeur", "backlog"]
+    },
+    {
+      "id": "CASE-008-Q2",
+      "caseId": "CASE-008",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 4,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Au vu du tableau du flux et du déroulement du sprint 6, quelle est la MEILLEURE façon de planifier la capacité de l'équipe pour le prochain sprint ?",
+      "options": [
+        { "id": "a", "text": "Fixer à chaque bénévole un nombre minimal d'heures par sprint, inscrit dans une charte, afin de fiabiliser la capacité de l'équipe de développement." },
+        { "id": "b", "text": "Planifier sur la vélocité moyenne des sprints précédents, qui intègre déjà les absences habituelles des bénévoles de l'équipe." },
+        { "id": "c", "text": "Planifier sur les disponibilités déclarées par chacun pour le sprint et confier aux bénévoles des cartes courtes, dans les limites de WIP." },
+        { "id": "d", "text": "Réattribuer aux trois salariés toutes les cartes bloquées des bénévoles et leur demander des heures supplémentaires jusqu'à la fin du sprint." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Imposer des heures à des bénévoles relève du contrôle et risque de les démobiliser ; leur engagement est volontaire et leur disponibilité, variable par nature.",
+        "b": "Une moyenne lisse des disponibilités très variables (examens, week-ends) et ne prévoit pas les absences du prochain sprint ; elle reproduirait l'erreur du sprint 6.",
+        "d": "Surcharger les salariés traite le symptôme, épuise l'équipe et ignore la cause : une planification qui ne tient pas compte des disponibilités réelles."
+      },
+      "explanation": "Quand la disponibilité varie fortement d'un sprint à l'autre (soirées, week-ends, examens), la capacité doit être établie pour chaque sprint à partir des disponibilités réelles. Le sprint 6 montre l'effet inverse : planifié comme si tous étaient disponibles, il a laissé 7 cartes en développement pour une limite de WIP de 4, dont 5 confiées à des bénévoles, et le temps de cycle (cycle time) de bout en bout a presque doublé. Les développeurs déterminent leur capacité ; le chef de projet les aide à planifier sur les disponibilités déclarées, à confier aux bénévoles des cartes courtes qui ne bloquent pas le flux et à respecter les limites de WIP (WIP limits), pour finir avant de commencer. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Disponibilités variables : planifier sur la capacité déclarée à chaque sprint et respecter les limites de WIP.",
+      "tags": ["kanban", "estimation"]
+    },
+    {
+      "id": "CASE-008-Q3",
+      "caseId": "CASE-008",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 1,
+      "enablers": [1, 2, 4],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Lors de la dernière revue de sprint, vous constatez à nouveau que les propositions des bénévoles s'éloignent de la vision approuvée. Que devez-vous faire en PRIORITÉ ?",
+      "options": [
+        { "id": "a", "text": "Organiser avec Yasmina un atelier court où les bénévoles reformulent la vision, puis l'afficher et l'intégrer à l'accueil des nouveaux bénévoles." },
+        { "id": "b", "text": "Mener des entretiens individuels avec chaque bénévole pour identifier la cause profonde de leur mauvaise compréhension de la vision." },
+        { "id": "c", "text": "Demander à Yasmina de refuser désormais en revue toute proposition qui ne correspond pas à la vision décrite dans le document de cadrage." },
+        { "id": "d", "text": "Envoyer de nouveau le document de cadrage à tous les bénévoles, en leur demandant de le lire avant la prochaine revue de sprint." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Identifier la cause profonde est la bonne démarche quand elle est inconnue ; ici, les entretiens du mois dernier l'ont déjà établie, il faut maintenant agir.",
+        "c": "Refuser les propositions traite le symptôme par le contrôle et risque de démobiliser des bénévoles à qui la vision n'a jamais été présentée de façon adaptée.",
+        "d": "Le document de 40 pages est précisément le support qui n'a pas fonctionné ; le renvoyer ne crée ni compréhension ni adhésion."
+      },
+      "explanation": "La cause profonde est déjà connue : les entretiens du mois dernier montrent que les bénévoles, arrivés après le lancement, n'ont jamais participé à l'atelier de vision et n'ont reçu qu'un document de cadrage de 40 pages. Refaire des entretiens retarderait l'action sans rien apprendre de plus. La meilleure réponse traite cette cause : un atelier court, animé avec la Product Owner, où les bénévoles reformulent eux-mêmes la vision, par exemple avec un tableau de vision produit (product vision board), garantit une compréhension partagée. L'afficher sur le tableau Kanban la promeut au quotidien, et l'intégrer à l'accueil des nouveaux bénévoles évite que le problème se reproduise. En leader-serviteur, le chef de projet recherche l'adhésion plutôt que le contrôle. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Vision mal comprise, cause connue : la reformuler avec l'équipe, la rendre visible et l'intégrer à l'accueil, plutôt que contrôler.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "CASE-008-Q4",
+      "caseId": "CASE-008",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "people",
+      "task": 5,
+      "enablers": [1, 2, 3],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Le conseil d'administration, la Fondation Elmira et les petits donateurs expriment des attentes différentes, chacun de son côté. Quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Promettre au conseil d'administration la plateforme complète pour le gala, afin de conserver son soutien, puis ajuster le contenu après l'événement." },
+        { "id": "b", "text": "Identifier et classer avec Yasmina les attentes de chaque groupe (gala, indicateurs d'impact, reçus fiscaux) et leur influence sur le projet." },
+        { "id": "c", "text": "Demander à la Fondation Elmira, principal financeur, de trancher les désaccords en imposant ses conditions au conseil d'administration." },
+        { "id": "d", "text": "Réunir le conseil, la fondation et des donateurs avec Yasmina pour convenir d'une feuille de route incrémentale et d'indicateurs partagés." },
+        { "id": "e", "text": "Communiquer uniquement avec le conseil d'administration, qui gouverne l'association, et le laisser informer lui-même les donateurs." }
+      ],
+      "correct": ["b", "d"],
+      "distractorRationale": {
+        "a": "Promettre ce que l'équipe ne peut pas garantir crée de fausses attentes et une déception au gala ; c'est contraire à l'honnêteté attendue du chef de projet.",
+        "c": "Laisser un financeur imposer ses vues contourne la gouvernance de l'ONG et crée un conflit au lieu d'aligner les attentes.",
+        "e": "Tenir à l'écart les donateurs, dont la fondation qui finance le projet, prive le projet de leurs attentes et fragilise leur soutien."
+      },
+      "explanation": "Chaque groupe s'adresse séparément à la Product Owner ou au chef de projet : les attentes ne sont ni explicitées ni confrontées. Il faut d'abord identifier et classer les attentes et l'influence de chaque groupe : une présentation au gala pour le conseil d'administration, des indicateurs d'impact mesurables pour la Fondation Elmira, des reçus fiscaux automatiques pour les petits donateurs. Ensuite, le chef de projet facilite une discussion commune avec Yasmina pour aligner ces attentes. Une feuille de route (roadmap) incrémentale permet de montrer au gala une version qui fonctionne déjà, sans promettre la plateforme complète, tout en donnant à la fondation des indicateurs partagés, comme le taux de créneaux pourvus. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Attentes divergentes : les identifier et les classer, puis faciliter une discussion commune pour les aligner.",
+      "tags": ["gouvernance", "valeur"]
+    }
+  ]
+}

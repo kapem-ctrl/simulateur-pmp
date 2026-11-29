@@ -1,0 +1,143 @@
+{
+  "domain": "process",
+  "task": 7,
+  "questions": [
+    {
+      "id": "PRO-T07-0001",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la construction d'une résidence services de 80 logements destinée à des seniors, pilotée selon une approche prédictive. La charte du projet vient d'être approuvée et vous commencez à rédiger le plan de management de la qualité (quality management plan). Lors d'une première réunion, le sponsor réclame « une qualité irréprochable », le futur exploitant insiste sur l'acoustique et l'accessibilité, tandis que l'architecte parle surtout de finitions haut de gamme. Personne n'a encore précisé comment ces attentes seront mesurées ni sur quels critères les livrables seront acceptés. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Recueillir les exigences de qualité auprès des parties prenantes clés et les traduire en critères mesurables et documentés." },
+        { "id": "b", "text": "Sélectionner les listes de contrôle (checklists) et les outils d'inspection qui seront utilisés sur le chantier, ainsi que les gabarits de rapport d'inspection associés." },
+        { "id": "c", "text": "Réutiliser tel quel le plan qualité d'une précédente résidence de l'entreprise afin de gagner du temps." },
+        { "id": "d", "text": "Demander au sponsor de fixer seul le niveau de qualité attendu, puis le communiquer à l'équipe." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Les outils d'inspection servent à vérifier des exigences déjà définies. Les choisir avant de savoir ce qui doit être mesuré inverse l'ordre logique de la planification de la qualité.",
+        "c": "Les actifs organisationnels (OPA) sont une source utile, mais un plan copié sans adaptation ignore les attentes propres à ce projet, comme l'acoustique et l'accessibilité.",
+        "d": "Le sponsor n'est qu'une des parties prenantes. Écarter le futur exploitant et l'architecte laisse des attentes clés non traitées et expose à des refus lors de la réception des livrables."
+      },
+      "explanation": "La planification de la qualité commence par les exigences : on ne peut ni choisir des outils, ni contrôler, ni accepter un livrable tant que l'on ne sait pas ce que « qualité » signifie pour les parties prenantes. Ici, les attentes divergent et restent vagues (« irréprochable », « haut de gamme »). Le chef de projet doit les recueillir auprès du sponsor, du futur exploitant, de l'architecte et des autres parties prenantes clés, les concilier, puis les traduire en métriques qualité (quality metrics) et en critères d'acceptation mesurables, par exemple un niveau d'isolation acoustique en décibels ou la conformité aux normes d'accessibilité. Ces éléments alimentent ensuite le plan de management de la qualité, le choix des outils et les inspections à venir. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Planifier la qualité : d'abord des exigences mesurables recueillies auprès des parties prenantes, ensuite les outils et les contrôles.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T07-0002",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'application de paiement mobile de la Banque Valmora, en sprints de deux semaines. Lors des deux dernières revues de sprint (Sprint Review), des fonctionnalités présentées comme terminées se sont révélées dépourvues de tests automatisés et de contrôle de sécurité ; le sprint suivant a été en partie consacré à corriger des régressions. En échangeant avec les développeurs, vous constatez que chacun a sa propre idée de ce que signifie « terminé ». La Product Owner, elle, accepte les stories dès que leurs critères d'acceptation sont démontrés. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander à la Product Owner de tester elle-même chaque story en profondeur avant de l'accepter, afin de garantir la conformité de chaque livraison." },
+        { "id": "b", "text": "Faciliter avec l'équipe Scrum l'adoption d'une définition de terminé (Definition of Done) commune et explicite." },
+        { "id": "c", "text": "Planifier un sprint de stabilisation avant chaque mise en production pour corriger les régressions accumulées au fil des sprints." },
+        { "id": "d", "text": "Désigner un responsable qualité chargé de valider chaque story avant sa présentation en revue de sprint." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La Product Owner accepte le travail selon les critères d'acceptation ; elle n'est pas testeuse. La qualité est l'affaire de toute l'équipe et se garantit par la Definition of Done.",
+        "c": "Un sprint de stabilisation (hardening sprint) repousse la détection des défauts à la fin, quand ils coûtent le plus cher, et masque l'absence de standard de qualité dans chaque sprint.",
+        "d": "Un validateur extérieur crée un goulot d'étranglement et déresponsabilise des développeurs autogérés, sans corriger la cause : l'absence d'une définition partagée de terminé."
+      },
+      "explanation": "La cause racine est l'absence d'un standard de qualité partagé : chaque développeur décide seul de ce que « terminé » veut dire. Dans Scrum, la définition de terminé (Definition of Done) est un engagement de l'équipe qui s'applique à tout l'incrément, en plus des critères d'acceptation propres à chaque story. En leader-serviteur, le Scrum Master en facilite l'élaboration avec les développeurs et la Product Owner, par exemple en y incluant tests automatisés, revue de code et contrôles de sécurité. Un élément qui ne la respecte pas n'est pas présenté comme terminé et retourne au backlog produit. La qualité est ainsi intégrée à chaque sprint au lieu d'être vérifiée tardivement, ce qui réduit les régressions. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Agile : la qualité appartient à toute l'équipe et se fixe dans la Definition of Done ; la PO accepte selon les critères d'acceptation, elle ne teste pas à la place de l'équipe.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "PRO-T07-0003",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [5],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez, chez le fabricant Thermovane, le lancement d'une nouvelle pompe à chaleur. L'industrialisation suit des phases prédictives avec revues de passage de phase (phase gates), tandis que le logiciel de régulation est développé en itérations de deux semaines. Sur la série pilote, 6 % des unités échouent au test de fin de ligne et sont reprises, et les premiers retours sous garantie s'accumulent. Une analyse de Pareto montre que 70 % des défauts proviennent d'un même joint brasé au poste d'assemblage n° 3. Le contrat avec le distributeur fixe en outre un objectif de réduction de l'empreinte carbone par unité livrée, reprises et retours compris. L'ingénieur qualité propose de doubler les tests en fin de ligne. Quelle est la MEILLEURE approche pour optimiser le coût de la qualité (cost of quality) ?",
+      "options": [
+        { "id": "a", "text": "Approuver le renforcement des tests en fin de ligne afin d'empêcher toute unité défectueuse de quitter l'usine, ce qui garantirait la conformité du produit livré aux clients." },
+        { "id": "b", "text": "Demander au sponsor d'augmenter la provision pour garantie jusqu'à la stabilisation de la production." },
+        { "id": "c", "text": "Proposer un investissement de prévention au poste n° 3, en chiffrant les gains sur les reprises, les retours et le carbone." },
+        { "id": "d", "text": "Faire ajouter au backlog du logiciel de régulation un autodiagnostic qui signale les fuites au client." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Doubler les tests est un coût d'évaluation (appraisal) : cela limite les défaillances externes, mais les reprises et leur empreinte carbone demeurent, car la cause au poste n° 3 n'est pas traitée.",
+        "b": "Augmenter la provision revient à accepter les défaillances externes et leur coût, sans réduire le nombre de défauts ni les émissions liées aux retours.",
+        "d": "Un autodiagnostic détecte la panne chez le client : il s'agit toujours d'une défaillance externe. Il traite le symptôme sans empêcher le défaut de se produire."
+      },
+      "explanation": "Le coût de la qualité (cost of quality) distingue les coûts de conformité (prévention et évaluation) des coûts de non-conformité : défaillances internes, comme les reprises et les rebuts, et défaillances externes, comme les retours sous garantie. La prévention est en général le levier le plus rentable, car la qualité se planifie et se construit ; elle ne s'obtient pas par l'inspection. Ici, l'analyse de Pareto désigne une cause dominante, le joint brasé du poste n° 3 : agir à la source (gabarit, paramètres de brasage, formation des opérateurs) réduit à la fois les défaillances internes et externes. Renforcer les tests en fin de ligne, l'option la plus séduisante, protège le client mais laisse subsister les reprises, leur coût et leur empreinte carbone, que le contrat inclut explicitement. Le chiffrage des gains permet de défendre l'investissement à la prochaine revue de phase. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Coût de la qualité : investir en prévention à la source des défauts coûte moins cher que multiplier les inspections ou payer les défaillances internes et externes.",
+      "tags": ["durabilite"]
+    },
+    {
+      "id": "PRO-T07-0004",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [3, 4],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Laboratoires Orvane pour la mise en service d'une ligne de remplissage stérile, pilotée selon un plan de management de projet et des références de base (baselines) approuvés. Les trois lots de validation ont passé tous les contrôles : stérilité, dosage et étanchéité sont conformes aux spécifications. L'inspection de l'agence sanitaire, prévue dans dix semaines, portera sur le respect des bonnes pratiques de fabrication (BPF), en particulier la maîtrise des procédés et la traçabilité. Une technicienne qualité vous signale que, dans les dossiers de lots qu'elle a consultés, plusieurs réglages de la ligne ont été modifiés sans être enregistrés. Le directeur de production estime que les résultats d'analyse suffisent à démontrer la conformité. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Renforcer l'échantillonnage du contrôle qualité sur les prochains lots pour présenter aux inspecteurs davantage de preuves de conformité." },
+        { "id": "b", "text": "Soumettre au comité de contrôle des changements (CCB) une demande pour intégrer les réglages modifiés aux procédures validées." },
+        { "id": "c", "text": "Informer le sponsor et lui recommander de demander à l'agence sanitaire le report de l'inspection." },
+        { "id": "d", "text": "Faire réaliser un audit qualité (quality audit) des processus de la ligne au regard des BPF et du plan qualité." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le contrôle qualité vérifie les produits, pas la manière dont ils sont fabriqués. Davantage d'échantillons ne prouvera ni la maîtrise des procédés ni la traçabilité, qui sont l'objet de l'inspection.",
+        "b": "La maîtrise des changements viendra, mais elle est prématurée : on ignore encore l'ampleur des écarts et si ces réglages ont été validés. Les intégrer tels quels risquerait d'officialiser une non-conformité.",
+        "c": "L'escalade est prématurée : dix semaines laissent au chef de projet le temps d'établir les faits et de corriger les écarts dans le cadre de son autorité."
+      },
+      "explanation": "Les contrôles qualité (quality control) ont confirmé que les lots respectent les spécifications, mais ils ne disent rien de la façon dont le produit est fabriqué. Or l'inspection portera sur la conformité réglementaire des procédés et sur la traçabilité, et un signal sérieux révèle des réglages modifiés sans enregistrement, dans une ampleur encore inconnue. L'assurance qualité (quality assurance) porte justement sur les processus : un audit qualité vérifie de façon structurée et indépendante que les activités respectent les BPF et le plan de management de la qualité, puis recense l'ensemble des écarts. Ses conclusions permettront ensuite de lancer les actions correctives et, si nécessaire, des demandes de changement soumises au CCB. Établir les faits avant de décider est la démarche attendue. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Le contrôle qualité vérifie le produit, l'audit qualité vérifie le processus : pour démontrer la conformité réglementaire d'un procédé, auditez d'abord.",
+      "tags": ["conformite"]
+    },
+    {
+      "id": "PRO-T07-0005",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [6, 7],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Une chef de projet agile accompagne l'équipe Scrum qui développe le site de commande en ligne de l'enseigne de distribution Lumbra Market. Depuis trois sprints, les défauts échappés (escaped defects), découverts par les clients en production, augmentent, et l'équipe consacre désormais près d'un tiers de sa capacité à corriger des incidents. Les rétrospectives se concentrent sur l'ambiance de l'équipe et n'abordent pas ces défauts. Le responsable des mises en production propose d'ajouter, avant chaque livraison, une semaine de tests manuels confiée à une équipe de recette distincte. Quelles actions la chef de projet doit-elle favoriser pour améliorer la qualité de façon pérenne ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Mettre en place la semaine de tests manuels par une équipe de recette distincte avant chaque livraison." },
+        { "id": "b", "text": "Animer en rétrospective une analyse des causes racines des défauts échappés, fondée sur des données." },
+        { "id": "c", "text": "Suivre le nombre de défauts imputables à chaque développeur et le présenter lors de la revue de sprint." },
+        { "id": "d", "text": "Aider les développeurs à intégrer des tests automatisés et la revue de code à leur travail quotidien." },
+        { "id": "e", "text": "Allonger les sprints à quatre semaines pour laisser davantage de temps aux tests en fin de sprint." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "d"],
+      "distractorRationale": {
+        "a": "Une phase d'inspection séparée en fin de cycle augmente les coûts d'évaluation et retarde le retour d'information, sans traiter la cause des défauts ni responsabiliser l'équipe.",
+        "c": "Chercher des coupables détruit la sécurité psychologique et incite à masquer les défauts, alors que la qualité est une responsabilité collective.",
+        "e": "Allonger les sprints espace le retour d'information et repousse les tests en fin d'itération, alors que le problème vient de pratiques de travail à revoir."
+      },
+      "explanation": "Les défauts échappés sont des défaillances externes : ce sont les plus coûteuses, ici près d'un tiers de la capacité de l'équipe. Deux leviers d'amélioration continue (continuous improvement) s'imposent. D'abord comprendre : la rétrospective doit servir à analyser, données à l'appui, où et pourquoi ces défauts apparaissent (diagramme d'Ishikawa, « 5 pourquoi »), puis à choisir des actions d'amélioration. Ensuite intégrer la qualité au travail quotidien : des tests automatisés exécutés à chaque intégration et une revue de code détectent les erreurs au plus tôt, quand elles coûtent le moins, sans dépendre d'une phase finale. En leader-serviteur, la chef de projet facilite et coache, et les développeurs restent maîtres du comment. Une semaine de recette séparée ou des sprints plus longs ralentiraient le retour d'information sans traiter les causes. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Défauts échappés en agile : analyser les causes racines en rétrospective et intégrer la qualité au quotidien, plutôt qu'ajouter une inspection en fin de chaîne.",
+      "tags": ["metriques-agiles"]
+    }
+  ]
+}

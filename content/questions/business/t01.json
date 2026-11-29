@@ -1,0 +1,116 @@
+{
+  "domain": "business",
+  "task": 1,
+  "questions": [
+    {
+      "id": "BUS-T01-0001",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la construction d'une résidence étudiante de 300 logements pour le promoteur fictif Habitat Lumen. Le plan de management du projet, approuvé par le sponsor, fixe vos seuils de tolérance (tolerances) : vous pouvez décider seul d'un écart allant jusqu'à 3 % du budget et 10 jours ouvrés sur l'échéancier. Au-delà, la décision revient au comité de pilotage (steering committee). Une étude de sol complémentaire révèle que les fondations doivent être réalisées sur pieux profonds. L'ingénieur structure, Kwame Asante, estime le surcoût à 7 % du budget et le retard à quatre semaines. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Documenter l'analyse d'impact et les options de fondation, puis soumettre la décision au comité de pilotage par la voie d'escalade prévue au plan." },
+        { "id": "b", "text": "Autoriser les travaux de pieux pour ne pas arrêter le chantier, puis présenter l'écart au comité de pilotage à sa prochaine réunion ordinaire." },
+        { "id": "c", "text": "Demander à l'entreprise de gros œuvre de compresser les activités suivantes afin de ramener l'écart sous vos seuils de tolérance." },
+        { "id": "d", "text": "Financer les pieux par la réserve de management, puisque ce risque ne figurait pas dans le registre des risques du projet." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Engager les travaux avant la décision revient à exercer une autorité que vous n'avez pas ; informer le comité après coup ne régularise pas le dépassement des tolérances.",
+        "c": "La compression de l'échéancier augmente en général les coûts et ne résorbe pas un surcoût de 7 % ; elle masque l'écart au lieu de le soumettre à l'instance compétente.",
+        "d": "La réserve de management (management reserve) est hors référence de base et contrôlée par la direction : le chef de projet ne peut pas la mobiliser de sa propre initiative."
+      },
+      "explanation": "La bonne réponse est a. Le surcoût (7 %) et le retard (quatre semaines) dépassent les seuils de tolérance que la gouvernance vous a délégués (3 % et 10 jours ouvrés). Le chef de projet ne tranche donc pas seul : il prépare une analyse d'impact chiffrée, accompagnée des options possibles, et la transmet au comité de pilotage par la voie d'escalade (escalation path) définie dans le plan. Cette escalade n'a rien de prématuré, puisque la décision sort de son seuil d'autorité ; c'est précisément le rôle des seuils de gouvernance que de dire qui décide de quoi. Se présenter avec une analyse et des options, plutôt qu'avec un simple problème, permet au comité de décider vite et en connaissance de cause. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Écart au-delà de vos tolérances : analyse d'impact, puis décision de l'instance prévue par la voie d'escalade.",
+      "tags": ["escalade", "gouvernance"]
+    },
+    {
+      "id": "BUS-T01-0002",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez, selon une approche prédictive, le remplacement des équipements d'imagerie du centre hospitalier fictif de Val-d'Orne. Le plan de gouvernance prévoit que le comité de pilotage choisira le fournisseur dans trois semaines, à partir d'une grille d'évaluation. Parmi les actifs organisationnels (organizational process assets, OPA) de l'hôpital figure une charte de déontologie : toute personne exposée à un conflit d'intérêts (conflict of interest) doit le déclarer au président du comité et se retirer du vote concerné. Lors d'un échange informel, vous apprenez que le frère de Leïla Benali, cheffe du service de radiologie et membre votant du comité, dirige les ventes de l'un des trois soumissionnaires. Elle n'a rien déclaré à ce jour. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Écarter ce soumissionnaire de l'appel d'offres afin de supprimer tout risque de favoritisme dans la décision du comité." },
+        { "id": "b", "text": "Rencontrer Mme Benali en privé, lui rappeler la charte et l'inviter à déclarer ce lien au président avant le vote." },
+        { "id": "c", "text": "Signaler la situation au service de conformité en demandant l'ouverture d'une enquête sur la conduite de Mme Benali." },
+        { "id": "d", "text": "Ajouter un critère de transparence à la grille d'évaluation et laisser le comité délibérer comme prévu dans trois semaines." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Exclure un soumissionnaire sans motif lié à son offre est inéquitable et contourne le processus d'achat ; le problème vient de la votante, pas du fournisseur.",
+        "c": "Demander une enquête avant même d'avoir parlé à la personne est une escalade prématurée : aucun manquement n'est avéré et la charte prévoit une simple déclaration.",
+        "d": "Un nouveau critère d'évaluation ne traite pas le conflit d'intérêts ; laisser voter un membre en situation de conflit fragilise la décision et expose l'hôpital."
+      },
+      "explanation": "La bonne réponse est b. La charte de déontologie fait partie des actifs organisationnels sur lesquels repose la gouvernance du projet : la règle existe déjà (déclaration au président, retrait du vote). Le rôle du chef de projet est de la faire appliquer, en commençant par parler directement et en privé à la personne concernée. Aucun manquement n'est encore avéré : le vote n'a pas eu lieu et Mme Benali ignore peut-être que ce lien familial entre dans le champ de la charte. Cette démarche respecte le code de déontologie du PMI (respect, équité, honnêteté) et lui laisse l'occasion de se mettre en règle d'elle-même. Si elle refusait de déclarer ce lien, vous porteriez alors la question au président du comité, conformément à la procédure. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Conflit d'intérêts découvert : appliquer la règle des OPA en parlant d'abord, en privé, à la personne concernée.",
+      "tags": ["ethique", "gouvernance"]
+    },
+    {
+      "id": "BUS-T01-0003",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Verdalis, une enseigne fictive de jardineries, développe une application de fidélité en Scrum, avec des sprints de deux semaines et une mise en production chaque mois dans dix magasins pilotes. Le business case vise une hausse de 15 % des achats répétés en douze mois. Le comité de pilotage, qui finance le projet par tranches trimestrielles, demande à la cheffe de projet, Ana Ribeiro, de définir les métriques de réussite sur lesquelles il fondera, chaque trimestre, sa décision de poursuivre, de réorienter ou d'arrêter l'investissement. Les développeurs suggèrent de suivre leur vélocité ; le directeur marketing préfère attendre la revue des bénéfices prévue douze mois après le lancement. Quelle est la MEILLEURE approche ?",
+      "options": [
+        { "id": "a", "text": "Présenter au comité la vélocité et le nombre de stories terminées par sprint, qui montrent la capacité de livraison de l'équipe." },
+        { "id": "b", "text": "Retenir l'objectif chiffré du business case et le mesurer lors de la revue des bénéfices prévue douze mois après le lancement." },
+        { "id": "c", "text": "Convenir avec le sponsor et le Product Owner d'indicateurs de résultat liés au business case, mesurés après chaque mise en production." },
+        { "id": "d", "text": "Laisser les développeurs choisir les métriques, puisqu'une équipe autogérée est responsable de la mesure de sa propre performance." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La vélocité est un outil de planification propre à l'équipe : elle mesure un volume de travail, pas les bénéfices, et se déforme facilement dès qu'elle devient un objectif.",
+        "b": "Les bénéfices finaux doivent être mesurés, mais un indicateur disponible seulement à douze mois ne permet pas au comité de décider à chaque trimestre.",
+        "d": "Les développeurs décident du comment ; les métriques de réussite du projet se définissent avec le sponsor et le Product Owner, qui portent la valeur attendue."
+      },
+      "explanation": "La bonne réponse est c. Une métrique de réussite doit refléter la valeur attendue, ici la fidélisation décrite dans le business case, et être disponible au rythme où la gouvernance décide. Comme l'application est livrée chaque mois dans des magasins pilotes, des indicateurs de résultat (outcome metrics), par exemple le taux d'achats répétés ou d'adhésion des clients pilotes, peuvent être mesurés après chaque mise en production. Le comité dispose ainsi chaque trimestre de données réelles pour poursuivre, réorienter ou arrêter, et le Product Owner peut ajuster le backlog produit en conséquence. La revue des bénéfices (benefits review) à douze mois reste utile, mais elle arrive trop tard pour fonder les décisions trimestrielles. La vélocité, elle, mesure un rythme de production et non la valeur obtenue. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Métrique de réussite : liée à la valeur du business case et mesurable au rythme des décisions de gouvernance.",
+      "tags": ["gouvernance", "valeur", "metriques-agiles"]
+    },
+    {
+      "id": "BUS-T01-0004",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [1, 3],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Solenne Énergie, un producteur fictif qui construit trois centrales solaires. Les phases de permis et de construction suivent un plan prédictif jalonné de revues de phase (phase gates), tandis que le logiciel de supervision des centrales est développé en sprints avec un Product Owner. Le PMO (project management office) vous fournit son cadre de gouvernance standard, conçu pour des projets prédictifs, que les chefs de projet peuvent adapter en justifiant leurs choix : comité de pilotage mensuel et passage au comité de contrôle des changements (CCB) pour toute modification de périmètre. Vous devez établir la gouvernance du projet. Quelles actions devez-vous mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Adapter le cadre du PMO : revues de phase et CCB pour le chantier, et backlog logiciel priorisé par le Product Owner dans une enveloppe validée." },
+        { "id": "b", "text": "Appliquer le cadre du PMO sans exception, en soumettant au CCB chaque nouvelle story du logiciel avant son entrée dans un sprint." },
+        { "id": "c", "text": "Inscrire dans le plan de gouvernance les seuils de décision de chaque niveau (équipe, chef de projet, comité) et la voie d'escalade au-delà." },
+        { "id": "d", "text": "Remplacer le comité de pilotage par les revues de sprint, auxquelles les parties prenantes assistent déjà pour voir l'incrément." },
+        { "id": "e", "text": "Laisser chaque équipe définir ses propres règles d'escalade pour préserver son autonomie, puis les harmoniser à la fin de la première phase." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Faire passer chaque story au CCB impose une gouvernance prédictive à un travail itératif : les sprints ralentissent et le Product Owner perd la maîtrise des priorités.",
+        "d": "La revue de sprint sert à inspecter l'incrément logiciel ; elle ne remplace pas l'instance qui arbitre le budget, les phases et les risques du chantier.",
+        "e": "Des règles d'escalade définies séparément et harmonisées tardivement laissent des zones floues pendant toute la première phase ; elles doivent être fixées dès le départ pour l'ensemble du projet."
+      },
+      "explanation": "Les bonnes réponses sont a et c. Le cadre du PMO est un actif organisationnel (OPA) précieux, mais le chef de projet doit l'adapter (tailoring) à un projet hybride : la rigueur des revues de phase et du CCB protège les références de base (baselines) du chantier, tandis que le développement itératif a besoin que le Product Owner priorise le backlog dans une enveloppe validée par le comité de pilotage. La gouvernance doit aussi préciser dès le départ qui décide de quoi : des seuils de décision par niveau et une voie d'escalade claire évitent à la fois les blocages et les décisions prises hors de son autorité. Remplacer le comité par les revues de sprint, ou laisser chaque équipe fixer ses propres règles, affaiblirait la gouvernance d'ensemble du projet. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Hybride : adapter le cadre du PMO à chaque partie du projet et fixer dès le départ seuils de décision et voie d'escalade.",
+      "tags": ["gouvernance", "escalade", "tailoring"]
+    }
+  ]
+}

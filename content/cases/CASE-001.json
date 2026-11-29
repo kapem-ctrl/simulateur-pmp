@@ -1,0 +1,149 @@
+{
+  "id": "CASE-001",
+  "version": 1,
+  "title": "Construction du centre hospitalier régional de Valbrenne",
+  "approach": "predictive",
+  "scenario": "Le groupement hospitalier de territoire du Val-de-Brenne, établissement public, construit le futur centre hospitalier régional de Valbrenne : 320 lits, un plateau d'imagerie, des urgences agrandies et une hélistation. Vous êtes chef de projet côté maître d'ouvrage ; la maîtrise d'œuvre (architecte et bureaux d'études) conçoit et suit les travaux. Le projet suit une approche prédictive : programme approuvé, plan de management du projet, références de base (baselines) du périmètre, des coûts et de l'échéancier, et comité de contrôle des changements (CCB) mensuel présidé par la sponsor, Hélène Vasseur, directrice générale. Le budget à terminaison (BAC) est de 84 M€ pour 30 mois. Le plan de gouvernance vous laisse gérer les écarts tant que l'estimation à terminaison reste à moins de 5 % du BAC ; au-delà, le comité de pilotage décide.\n\nAu quinzième mois, le groupement d'entreprises Batiroc-Lemaire achève le gros œuvre. Ses marchés comportent des clauses de révision de prix indexées sur l'acier et le cuivre. Ces indices ont augmenté de 22 % depuis la signature et, selon l'économiste du projet, ils devraient rester à ce niveau pendant au moins dix-huit mois. Le risque correspondant (R-09) s'est produit : la réserve pour aléas (contingency reserve) de 6 M€ est entamée et il en reste 3,2 M€.\n\nBernard Kessler, maire de la commune voisine de Saint-Aurèle et vice-président du conseil départemental, qui cofinance 20 % du projet, était classé « neutre » au registre des parties prenantes. Le plan d'implication prévoit pour les élus une réunion d'information trimestrielle. Depuis que les camions du chantier traversent la rue de l'école de Saint-Aurèle, il critique le projet dans la presse locale, évoque le bruit de la future hélistation et menace de faire voter contre la seconde tranche du financement départemental. Personne de l'équipe ne l'a rencontré depuis le lancement.\n\nLe programme prévoit des panneaux photovoltaïques en toiture. La région accorde une subvention forfaitaire de 1,1 M€ à tout dossier complet de ce type déposé avant le 31 mars, dans sept semaines. Il ne manque que la note de calcul de la charpente, inscrite au planning en mai ; l'ingénieure structure de votre équipe, Mei-Lin Royer, peut la rédiger en deux semaines, ses tâches actuelles ayant de la marge. Une société d'économie mixte propose de monter le dossier à votre place contre la moitié de la subvention. Enfin, le Dr Amara Nwosu, chef du service des urgences, vous écrit qu'une seconde salle de scanner est « indispensable » et vous demande de la faire ajouter directement par l'entreprise, sans « la lourdeur du comité ».",
+  "exhibits": [
+    {
+      "kind": "dashboard",
+      "title": "Tableau de bord de la valeur acquise — fin du mois 15",
+      "tiles": [
+        { "label": "BAC (budget à terminaison)", "value": "84,0 M€", "status": "ok" },
+        { "label": "PV (valeur planifiée)", "value": "42,0 M€" },
+        { "label": "EV (valeur acquise)", "value": "39,9 M€", "status": "warn" },
+        { "label": "AC (coût réel)", "value": "46,4 M€", "status": "bad" },
+        { "label": "CPI (indice de performance des coûts)", "value": "0,86", "status": "bad" },
+        { "label": "SPI (indice de performance des délais)", "value": "0,95", "status": "warn" }
+      ],
+      "note": "Valeurs cumulées au mois 15 d'un projet de 30 mois."
+    },
+    {
+      "kind": "table",
+      "title": "Registre des risques (extrait)",
+      "columns": ["ID", "Risque", "Type", "Probabilité", "Impact", "Réponse prévue", "Propriétaire", "Statut"],
+      "rows": [
+        ["R-04", "Découverte de vestiges archéologiques lors du terrassement du parking", "Menace", "Faible", "Moyen", "Accepter (passif)", "Chef de projet", "Clos (terrassement achevé)"],
+        ["R-09", "Hausse des indices acier et cuivre au-delà de 8 %", "Menace", "Moyenne", "Fort", "Accepter (actif) : réserve pour aléas de 6 M€", "Économiste du projet", "Survenu : inscrit au journal des points à traiter"],
+        ["R-14", "Retard de livraison de l'IRM importée", "Menace", "Moyenne", "Moyen", "Atténuer : commande anticipée de trois mois", "Responsable biomédical", "Ouvert"],
+        ["R-15", "Subvention régionale photovoltaïque de 1,1 M€ si dossier complet avant le 31 mars", "Opportunité", "Moyenne", "Moyen", "À définir", "À désigner", "Ouvert"]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-001-Q1",
+      "caseId": "CASE-001",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 6,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Lors de la revue du mois 15, la directrice financière vous demande ce qu'annonce le tableau de bord de la valeur acquise et ce que vous comptez faire. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Puiser dans la réserve pour aléas restante pour couvrir l'écart de coût et ramener le CPI à 1." },
+        { "id": "b", "text": "Établir une estimation à terminaison selon la tendance actuelle et la présenter au comité de pilotage avec des options de redressement." },
+        { "id": "c", "text": "Demander à Batiroc-Lemaire d'ajouter des équipes pour ramener le SPI à 1, le retard étant l'écart principal." },
+        { "id": "d", "text": "Attendre deux mois de mesures supplémentaires avant d'alerter le comité de pilotage, l'écart de coût pouvant encore se résorber d'ici là." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La réserve restante (3,2 M€) ne couvre qu'une petite partie du dépassement prévu, et la consommer ne modifie pas le CPI, qui mesure l'efficacité de la dépense. L'écart dépasse en outre votre seuil d'autorité.",
+        "c": "Le retard est modéré (SPI 0,95) ; ajouter des équipes (crashing) augmenterait encore les coûts alors que l'écart de coût est le plus grave.",
+        "d": "Un CPI mesuré à mi-parcours est déjà fiable et la cause est durable. Différer l'alerte prive la gouvernance du temps nécessaire pour décider."
+      },
+      "explanation": "Un CPI de 0,86 signifie que chaque euro dépensé ne produit que 0,86 € de valeur acquise ; un SPI de 0,95 indique un léger retard. L'écart de coût (CV = EV − AC = −6,5 M€) est le problème principal. Comme la hausse des indices acier et cuivre doit durer dix-huit mois, la tendance se poursuivra : l'estimation à terminaison (estimate at completion, EAC) se calcule par BAC/CPI, soit environ 97,7 M€, un dépassement d'environ 13,7 M€ (16 % du BAC). Cet écart dépasse largement la tolérance de 5 % que vous accorde la gouvernance et les 3,2 M€ de réserve pour aléas restants. Le chef de projet produit donc une prévision étayée et la porte au comité de pilotage avec des options (optimisation de la conception, financement complémentaire, révision de la référence de base par la maîtrise des changements). Il collabore ainsi avec la gouvernance au lieu de masquer ou de différer l'écart. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "CPI < 1 avec une cause durable : EAC = BAC/CPI, puis escalade à la gouvernance si la prévision sort de la tolérance.",
+      "tags": ["evm", "gouvernance", "escalade"]
+    },
+    {
+      "id": "CASE-001-Q2",
+      "caseId": "CASE-001",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 5,
+      "enablers": [6],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Le registre des risques indique que la réponse à l'opportunité R-15 reste à définir. Compte tenu des informations du scénario, quelle stratégie de réponse convient le MIEUX ?",
+      "options": [
+        { "id": "a", "text": "Partager : confier le dossier à la société d'économie mixte, qui le montera contre la moitié de la subvention." },
+        { "id": "b", "text": "Améliorer : agrandir la surface de panneaux prévue au programme afin d'augmenter le montant de la subvention." },
+        { "id": "c", "text": "Accepter : laisser l'opportunité au registre et déposer le dossier si la note de calcul est prête à temps." },
+        { "id": "d", "text": "Exploiter : affecter Mei-Lin Royer à la note de calcul pour garantir un dossier complet avant le 31 mars." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Partager convient quand un tiers est mieux placé pour saisir l'opportunité. Ici, l'équipe peut la saisir seule en deux semaines : céder la moitié de la subvention détruit de la valeur.",
+        "b": "La subvention est forfaitaire : plus de panneaux n'augmente pas son montant, et cette modification de conception exigerait une demande de changement sans garantir le dépôt.",
+        "c": "L'acceptation passive laisse l'opportunité au hasard ; or la note de calcul n'est planifiée qu'en mai, après l'échéance du 31 mars."
+      },
+      "explanation": "R-15 est une opportunité (risque positif). Le scénario précise que la subvention est accordée à tout dossier complet déposé avant le 31 mars et qu'il ne manque que la note de calcul, que Mei-Lin Royer peut rédiger en deux semaines grâce à la marge de ses tâches. La stratégie « exploiter » (exploit) vise à faire en sorte que l'opportunité se réalise à coup sûr : affecter cette ressource interne garantit un dépôt complet dans les délais et capte les 1,1 M€ en entier. Le chef de projet désigne aussi un propriétaire du risque (risk owner) et met à jour le registre. Partager (share) ne se justifie que si l'organisation ne peut pas saisir seule l'opportunité, ce qui n'est pas le cas ici. Améliorer (enhance) en agrandissant la surface n'augmente pas une subvention forfaitaire. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Opportunité qu'on peut rendre certaine avec ses propres ressources : exploiter ; partager seulement si l'on ne peut pas la saisir seul.",
+      "tags": ["risk-responses", "durabilite"]
+    },
+    {
+      "id": "CASE-001-Q3",
+      "caseId": "CASE-001",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 4,
+      "enablers": [2, 6],
+      "approach": "predictive",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Les critiques publiques de Bernard Kessler commencent à inquiéter la sponsor, qui redoute pour la seconde tranche du financement départemental. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Rencontrer M. Kessler pour comprendre ses préoccupations, puis ajuster le plan d'implication des parties prenantes." },
+        { "id": "b", "text": "Demander à la sponsor d'obtenir du président du département qu'il désavoue publiquement M. Kessler." },
+        { "id": "c", "text": "Adresser à M. Kessler le permis de construire et l'étude d'impact, qui prouvent la conformité du projet à la réglementation." },
+        { "id": "d", "text": "Proposer au CCB de déplacer l'hélistation, cause probable de son opposition, pour obtenir son soutien." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Escalade prématurée et rapport de force : le chef de projet n'a pas encore utilisé ses propres leviers, et un désaveu public durcirait l'opposition.",
+        "c": "La conformité n'est pas en cause. Envoyer des documents techniques sans écouter ne répond pas à ses préoccupations sur l'école et le bruit.",
+        "d": "Cette option propose une solution coûteuse avant d'avoir compris l'opposition, qui semble surtout liée au trafic des camions."
+      },
+      "explanation": "M. Kessler a une forte influence (il pèse sur 20 % du financement) et son attitude est passée de neutre à résistante sans que personne ne l'ait rencontré. Le mindset PMI demande d'abord d'analyser la partie prenante : comprendre en direct ses préoccupations (camions devant l'école, bruit de l'hélistation) et ses intérêts. Cet échange instaure la confiance et permet ensuite d'adapter le plan d'implication des parties prenantes (stakeholder engagement plan), dont la réunion trimestrielle ne suffit plus pour un acteur de ce poids. Des solutions pourront alors être étudiées, certaines dans le périmètre actuel (itinéraire des camions), d'autres par la maîtrise des changements. Escalader, envoyer des documents ou proposer une solution avant d'avoir écouté revient à agir avant de comprendre. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Partie prenante influente et opposée : la rencontrer pour comprendre ses intérêts, puis adapter le plan d'implication.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "CASE-001-Q4",
+      "caseId": "CASE-001",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Le Dr Nwosu insiste pour que la seconde salle de scanner soit ajoutée sans passer par le comité, au nom de l'urgence clinique. Quelles sont les DEUX actions à mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Accepter la demande, puisque le Dr Nwosu est le principal utilisateur du service et que le besoin clinique est avéré." },
+        { "id": "b", "text": "Formaliser une demande de changement et en analyser l'impact sur le coût, le délai, la qualité et les risques avec la maîtrise d'œuvre." },
+        { "id": "c", "text": "Refuser la demande, puisque la référence de base du périmètre a été figée lors de l'approbation du programme." },
+        { "id": "d", "text": "Financer la salle par la réserve pour aléas restante afin d'éviter un passage devant le comité." },
+        { "id": "e", "text": "Soumettre la demande analysée au CCB, puis communiquer sa décision au Dr Nwosu et aux parties concernées." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Le besoin clinique peut être réel, mais le chef de projet n'a pas l'autorité d'accepter seul un changement de périmètre ; c'est le CCB qui décide.",
+        "c": "Une référence de base figée n'interdit pas les changements : elle impose de les analyser et de les faire décider par le CCB. Refuser d'emblée ignore une valeur possible.",
+        "d": "La réserve pour aléas finance les risques identifiés, pas les ajouts de périmètre, et elle est déjà entamée. L'utiliser pour éviter le comité contourne la gouvernance."
+      },
+      "explanation": "En approche prédictive, toute modification du périmètre suit la maîtrise intégrée des changements (integrated change control), quelle que soit la légitimité du demandeur. Le chef de projet formalise d'abord la demande de changement (change request) et en analyse l'impact sur le coût, le délai, la qualité et les risques avec la maîtrise d'œuvre ; c'est d'autant plus nécessaire que le CPI est déjà de 0,86 et que la réserve pour aléas est entamée. Il soumet ensuite la demande analysée au CCB présidé par la sponsor, seule instance habilitée à décider, puis communique la décision au Dr Nwosu et met à jour les documents du projet. Accepter, refuser ou financer la salle sans passer par ce processus serait une décision unilatérale. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Demande de changement en prédictif : formaliser, analyser l'impact, faire décider par le CCB, puis communiquer.",
+      "tags": ["gouvernance"]
+    }
+  ]
+}

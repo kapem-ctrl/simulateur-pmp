@@ -1,0 +1,116 @@
+{
+  "domain": "business",
+  "task": 4,
+  "questions": [
+    {
+      "id": "BUS-T04-0001",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une équipe Scrum développe la nouvelle application de self-care d'Ondalis, un opérateur de télécommunications fictif. À la fin du Daily Scrum, Kenji, l'un des développeurs (Developers), vous signale qu'il ne peut toujours pas accéder à l'environnement de préproduction : sa demande d'habilitation attend depuis quatre jours une validation de l'équipe sécurité du siège. Deux user stories du sprint backlog dépendent de cet accès et l'objectif de sprint (Sprint Goal) est menacé. Kenji précise qu'il a déjà relancé deux fois par courriel, sans obtenir de réponse. Vous êtes le Scrum Master de l'équipe. Quelle est la MEILLEURE action à entreprendre ?",
+      "options": [
+        { "id": "a", "text": "Demander au Product Owner de retirer les deux user stories du sprint en cours pour les reporter au sprint suivant." },
+        { "id": "b", "text": "Prendre contact dès aujourd'hui avec le responsable de l'équipe sécurité pour lever le blocage de l'habilitation." },
+        { "id": "c", "text": "Inscrire le sujet à la prochaine rétrospective (Sprint Retrospective) pour en analyser la cause avec toute l'équipe." },
+        { "id": "d", "text": "Conseiller à Kenji d'escalader lui-même la demande auprès de son responsable hiérarchique pour accélérer les choses." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Réduire le contenu du sprint est prématuré : l'obstacle peut probablement être levé vite, et le Scrum Master doit d'abord agir sur le blocage avant de renégocier le travail avec le Product Owner.",
+        "c": "Attendre la rétrospective laisse l'objectif de sprint se dégrader pendant des jours ; la cause pourra être analysée plus tard, mais l'obstacle doit être traité maintenant.",
+        "d": "Renvoyer l'obstacle au développeur et à la voie hiérarchique ajoute une escalade inutile ; Kenji a déjà épuisé ses relances et c'est au Scrum Master d'intervenir."
+      },
+      "explanation": "Le Scrum Master est un leader-serviteur (servant leader) qui aide l'équipe à éliminer les obstacles (impediments) qu'elle ne parvient pas à lever seule. Ici, le blocage est identifié, son impact est clair (deux stories et l'objectif de sprint menacés) et le développeur a déjà relancé sans succès. La stratégie d'intervention la plus efficace consiste à agir directement auprès de la personne qui peut débloquer l'habilitation, puis à tenir l'équipe informée de l'avancement. Les développeurs restent ainsi concentrés sur leur travail pendant que le Scrum Master traite ce blocage organisationnel. Retirer des stories, attendre la rétrospective ou renvoyer le problème à Kenji revient à subir l'obstacle au lieu de le lever. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Obstacle que l'équipe ne peut pas lever seule : le Scrum Master intervient lui-même, sans attendre la rétrospective.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "BUS-T04-0002",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le portail patient de Clinéa Santé, un groupe hospitalier fictif. En milieu de sprint, trois obstacles (impediments) vous sont remontés le même jour : la bibliothèque de chiffrement imposée par la direction des systèmes d'information provoque des erreurs qui bloquent la story principale de l'objectif de sprint ; la salle de l'équipe est souvent réquisitionnée pour des réunions extérieures au projet ; deux développeurs attendent depuis une semaine des écrans supplémentaires. Plusieurs membres de l'équipe vous pressent de régler « au moins quelque chose » rapidement. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Commander d'abord les écrans, le problème le plus simple à régler, pour montrer à l'équipe que ses demandes sont prises en compte." },
+        { "id": "b", "text": "Demander au Product Owner de classer les trois obstacles par priorité, puisqu'il est responsable de l'ordonnancement du travail." },
+        { "id": "c", "text": "Traiter les obstacles dans l'ordre où ils ont été signalés, afin de rester équitable envers chaque membre de l'équipe." },
+        { "id": "d", "text": "Évaluer avec l'équipe l'impact de chaque obstacle sur l'objectif de sprint, puis les classer sur un tableau visible de tous." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Un gain rapide a de l'intérêt, mais commencer par le plus simple laisse sans traitement l'obstacle qui menace l'objectif de sprint : la priorité se fonde sur l'impact, pas sur la facilité.",
+        "b": "Le Product Owner ordonne le backlog produit, c'est-à-dire le quoi ; l'identification et la priorisation des obstacles relèvent du Scrum Master avec l'équipe. Le PO est informé, il n'est pas chargé du tri.",
+        "c": "L'ordre d'arrivée n'est pas un critère de valeur : un obstacle mineur signalé en premier passerait devant celui qui bloque l'objectif de sprint."
+      },
+      "explanation": "Face à plusieurs obstacles simultanés, le Scrum Master commence par évaluer leur impact avec l'équipe, au regard de ce qui compte le plus dans le sprint : l'objectif de sprint (Sprint Goal). La bibliothèque de chiffrement bloque la story principale ; elle passe donc en tête, devant la salle réquisitionnée et les écrans. Rendre cette priorisation visible, par exemple sur un tableau des obstacles (impediment board), apporte de la transparence, montre à l'équipe que chaque sujet est suivi et permet de réévaluer la liste au fil du sprint. Les gains rapides ne sont pas exclus, mais ils viennent après l'obstacle qui menace la valeur du sprint. Le tri des obstacles n'incombe pas au Product Owner, même s'il doit être informé du risque qui pèse sur l'objectif de sprint. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Plusieurs obstacles : évaluer leur impact sur l'objectif de sprint, les prioriser, puis rendre la liste visible.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "BUS-T04-0003",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la construction d'une centrale photovoltaïque de 40 MW destinée à Solvéa, un producteur d'énergie fictif. Le projet suit une approche prédictive avec des références de base (baselines) approuvées. Le registre des risques (risk register) contient le risque « retard de livraison des onduleurs », dont Lucía est la propriétaire (risk owner), avec un plan de contingence : commander le lot à un fournisseur secondaire déjà qualifié, capable de livrer à temps pour le jalon de raccordement, pour un surcoût estimé à 32 000 €. Le plan de management des risques vous autorise à engager la réserve pour aléas (contingency reserve) jusqu'à 50 000 €. Ce matin, le fournisseur principal confirme un retard de six semaines. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Faire déclencher par Lucía le plan de contingence prévu, puis consigner l'événement au journal des points à traiter (issue log)." },
+        { "id": "b", "text": "Soumettre au comité de contrôle des changements (CCB) une demande de changement pour utiliser la réserve pour aléas avant d'agir." },
+        { "id": "c", "text": "Réunir l'équipe pour concevoir une solution de contournement (workaround) face au retard, puis l'inscrire au journal des points à traiter." },
+        { "id": "d", "text": "Réévaluer avec l'équipe la probabilité et l'impact du risque, puis présenter au sponsor les options de réponse pour qu'il tranche." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "La réserve pour aléas est incluse dans la référence de base des coûts pour couvrir les risques identifiés ; le surcoût reste sous votre seuil d'autorité et le jalon est tenu, donc aucune demande de changement n'est requise pour agir.",
+        "c": "La solution de contournement sert à traiter un risque non identifié ou une réponse qui échoue ; ici, une réponse planifiée existe et doit simplement être mise en œuvre.",
+        "d": "Le risque s'est produit : réévaluer sa probabilité n'a plus de sens, et demander au sponsor une décision qui relève de votre délégation est une escalade prématurée."
+      },
+      "explanation": "Un risque qui se réalise devient un point à traiter (issue). Comme ce risque avait été identifié, analysé et doté d'une réponse planifiée, la démarche attendue est de mettre en œuvre cette réponse : la propriétaire du risque déclenche le plan de contingence (contingency plan) prévu, et l'événement est consigné au journal des points à traiter pour suivre sa résolution, avant la mise à jour du registre des risques. Le détail décisif est la délégation : le surcoût de 32 000 € reste sous le seuil de 50 000 € fixé par le plan de management des risques, et le fournisseur secondaire permet de tenir le jalon. Les références de base ne changent donc pas, et passer par le CCB ne ferait que retarder une réponse déjà approuvée. La solution de contournement est réservée aux risques non identifiés ou aux réponses inefficaces. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Risque identifié qui se réalise : le propriétaire applique la réponse prévue, et l'événement entre au journal des points à traiter.",
+      "tags": ["risk-responses"]
+    },
+    {
+      "id": "BUS-T04-0004",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [4, 6],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous dirigez le déploiement d'un système de gestion d'entrepôt pour Nordal Logistique, un logisticien fictif. Le projet est hybride : l'installation des équipements dans trois entrepôts suit un plan prédictif, avec une revue de phase (phase gate) avant la mise en service, tandis que le paramétrage du logiciel avance par itérations de deux semaines. Un point vient d'être inscrit au journal des points à traiter (issue log) : Amara, responsable des opérations du site pilote, refuse de libérer des préparateurs de commandes pour les tests avec les utilisateurs, car son site entre dans son pic d'activité saisonnier. Sans ces tests, la revue de phase ne pourra pas se tenir. Quelles actions devez-vous mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rencontrer Amara et les parties prenantes concernées pour comprendre ses contraintes et convenir ensemble d'une approche, comme des tests courts en heures creuses." },
+        { "id": "b", "text": "Demander au sponsor d'ordonner à Amara de libérer les préparateurs, puisque la date de la revue de phase est un engagement de la direction." },
+        { "id": "c", "text": "Faire réaliser les tests par l'équipe projet avec des données simulées, afin de présenter des résultats à la revue de phase sans solliciter le site." },
+        { "id": "d", "text": "Reporter la revue de phase de six semaines et mettre à jour l'échéancier de référence pour laisser passer le pic d'activité du site pilote." },
+        { "id": "e", "text": "Attribuer un responsable et une échéance à ce point, puis réexaminer son statut à chaque réunion d'avancement jusqu'à sa résolution complète." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "e"],
+      "distractorRationale": {
+        "b": "Escalader vers le sponsor pour imposer une décision, avant même d'avoir dialogué avec Amara, est prématuré et dégrade la relation avec une partie prenante clé du déploiement.",
+        "c": "Contourner les utilisateurs réels prive la revue de phase d'une validation fiable et manque de transparence envers les opérations, qui devront pourtant utiliser le système.",
+        "d": "Modifier l'échéancier de référence sans analyse d'impact ni demande de changement est une action unilatérale, décidée avant même d'avoir exploré les solutions avec les parties prenantes."
+      },
+      "explanation": "Un point à traiter (issue) qui implique une partie prenante se résout d'abord par la collaboration. Le chef de projet rencontre Amara et les autres parties prenantes concernées pour comprendre la contrainte réelle, le pic saisonnier, et convenir avec elles d'une approche acceptable : sessions courtes en heures creuses, échantillon réduit d'utilisateurs ou autre site pilote. En parallèle, le point est géré dans le journal des points à traiter avec un responsable, une échéance et une réévaluation régulière, ici à chaque réunion d'avancement, jusqu'à sa clôture. Escalader vers le sponsor avant tout dialogue, contourner les utilisateurs avec des données simulées ou modifier l'échéancier de référence hors maîtrise des changements sont des réponses prématurées ou unilatérales. Si aucune solution n'émerge dans les tolérances du projet, une escalade ou une demande de changement pourra alors se justifier. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Point à traiter impliquant une partie prenante : construire la solution avec elle, puis suivre le point au journal jusqu'à sa clôture.",
+      "tags": ["escalade"]
+    }
+  ]
+}

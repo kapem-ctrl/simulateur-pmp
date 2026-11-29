@@ -1,0 +1,116 @@
+{
+  "domain": "business",
+  "task": 7,
+  "questions": [
+    {
+      "id": "BUS-T07-0001",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'un centre régional d'archives numériques, piloté par le conseil départemental de Valmorin. Le plan de management du projet et les références de base (baselines) ont été approuvés il y a quatre mois. La direction générale annonce une réorganisation : dans huit semaines, la direction des systèmes d'information, qui fournit trois ingénieurs clés au projet, sera fusionnée avec celle d'une communauté d'agglomération voisine. Votre sponsor, Thierry Okonkwo, prendra la tête de la nouvelle entité et le circuit de validation des dépenses sera modifié. Plusieurs membres de l'équipe vous demandent ce que cela change pour eux. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Soumettre au comité de contrôle des changements (CCB) une demande de décalage des jalons de deux mois pour anticiper le départ possible des ingénieurs vers d'autres entités du groupe." },
+        { "id": "b", "text": "Analyser l'impact de la réorganisation sur les ressources, la gouvernance et les parties prenantes, puis mettre à jour les registres des risques et des parties prenantes." },
+        { "id": "c", "text": "Demander au comité de direction d'exclure le projet du périmètre de la réorganisation afin de préserver l'équipe et le calendrier approuvés." },
+        { "id": "d", "text": "Attendre la publication du nouvel organigramme officiel avant d'agir, afin de ne pas fonder le plan du projet sur de simples hypothèses." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La demande arrive avant toute analyse d'impact : rien ne prouve encore que les ingénieurs quitteront le projet ni qu'un décalage de deux mois serait la bonne réponse.",
+        "c": "La réorganisation est une décision stratégique de l'organisation. Le chef de projet doit en mesurer les effets et s'y adapter, pas réclamer une exemption sans analyse.",
+        "d": "Attendre prive le projet de huit semaines d'anticipation. Les effets déjà connus (ressources, sponsor, circuit de validation) peuvent être analysés dès maintenant."
+      },
+      "explanation": "La réorganisation est un changement organisationnel dont le chef de projet doit évaluer l'impact avant de choisir les actions. L'analyse porte sur la disponibilité des trois ingénieurs, le nouveau circuit de validation des dépenses, le changement de poste du sponsor et les inquiétudes de l'équipe. Elle se traduit par la mise à jour du registre des risques (risk register) et du registre des parties prenantes (stakeholder register), puis, si les références de base sont touchées, par une demande de changement étayée soumise au CCB. Déposer tout de suite une demande de décalage revient à agir avant d'analyser : on ignore encore si les ingénieurs partiront. Attendre l'organigramme officiel fait perdre un temps d'anticipation précieux. Demander que le projet soit exclu de la réorganisation est une escalade qui conteste une décision stratégique au lieu de s'y adapter. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Réorganisation annoncée : analyser d'abord son impact sur les ressources, la gouvernance et les parties prenantes, puis décider des actions.",
+      "tags": ["changement-org", "gouvernance"]
+    },
+    {
+      "id": "BUS-T07-0002",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [1],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Mutuelle Arbelis, un assureur qui lance son premier projet agile : refondre le parcours de déclaration de sinistre en ligne avec une équipe Scrum de sept personnes. La direction souhaite des sprints de deux semaines et une Product Owner issue du service indemnisation. Lors de vos premiers échanges, vous remarquez que les décisions, même mineures, remontent habituellement au comité de direction, que les erreurs donnent souvent lieu à des rappels à l'ordre et que les équipes métier et informatique travaillent séparément. Avant de définir avec l'équipe ses règles de fonctionnement, quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Appliquer le cadre Scrum dans son intégralité dès le premier sprint, en comptant sur la pratique pour faire évoluer les habitudes de l'entreprise." },
+        { "id": "b", "text": "Demander au directeur général de publier une note de service qui accorde à l'équipe Scrum une autonomie complète sur ses décisions." },
+        { "id": "c", "text": "Évaluer la culture de l'organisation, notamment le mode de décision, le rapport à l'erreur et la collaboration, pour adapter la démarche agile." },
+        { "id": "d", "text": "Reprendre tel quel le fonctionnement d'un projet agile réussi dans une banque partenaire, déjà éprouvé dans un secteur proche." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Plaquer le cadre sans connaître la culture expose l'équipe à des blocages (décisions remontées, peur de l'erreur) qui risquent de discréditer l'agilité dès les premiers sprints.",
+        "b": "L'autonomie ne se décrète pas : une injonction de la direction ne modifie ni les habitudes de décision ni le rapport à l'erreur, et elle fait l'économie de l'évaluation nécessaire.",
+        "d": "Chaque organisation a sa propre culture. Copier un fonctionnement venu d'ailleurs revient à ignorer le contexte de Mutuelle Arbelis au lieu d'adapter la démarche."
+      },
+      "explanation": "Avant d'introduire une nouvelle façon de travailler, le chef de projet évalue la culture organisationnelle : circuits de décision, tolérance au risque et à l'erreur, collaboration entre métiers et informatique, attentes de la direction. Les signaux du scénario (décisions centralisées, erreurs sanctionnées, équipes cloisonnées) sont autant de freins à une équipe autogérée (self-managing). Cette évaluation, menée par des entretiens et des observations, permet d'adapter la démarche (tailoring), de cibler l'accompagnement et d'anticiper les résistances. Appliquer Scrum sans tenir compte du contexte, ou copier le fonctionnement d'une autre entreprise, ignore ces spécificités. Imposer l'autonomie par une note de service contredit la logique même de l'autonomie et ne change pas les comportements. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Avant d'introduire de nouvelles pratiques, évaluer la culture organisationnelle pour adapter l'approche au contexte.",
+      "tags": ["changement-org", "tailoring"]
+    },
+    {
+      "id": "BUS-T07-0003",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Cargolis, un prestataire logistique qui déploie un assistant d'intelligence artificielle proposant l'affectation des quais de chargement. L'équipe agile livre l'outil par sprints de deux semaines et la Product Owner, Ingrid Salvatierra, priorise le backlog produit. Après trois sprints, les chefs d'équipe d'entrepôt, tous formés et à l'aise avec l'interface, rejettent 70 % des propositions et continuent à planifier sur tableur, alors que les tests montrent des propositions fiables. En entretien, plusieurs expliquent craindre que l'outil fasse disparaître leur savoir-faire, voire leur poste. Le directeur des opérations vous demande de rendre l'usage obligatoire. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Organiser une nouvelle série de formations pratiques sur l'outil, fondées sur des cas réels d'entrepôt, pour renforcer la confiance des chefs d'équipe." },
+        { "id": "b", "text": "Relayer la demande du directeur en fixant un taux d'utilisation minimal, suivi chaque semaine dans un tableau de bord partagé avec la direction." },
+        { "id": "c", "text": "Proposer à la Product Owner de prioriser dans le backlog produit les améliorations de précision de l'algorithme afin de réduire les rejets." },
+        { "id": "d", "text": "Associer les chefs d'équipe aux revues de sprint et clarifier avec le directeur leur rôle de validation humaine des propositions de l'outil." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Défendable en général, mais le scénario précise que les chefs d'équipe sont formés et à l'aise avec l'interface : une formation ne répond pas à leur crainte pour leur rôle.",
+        "b": "Imposer un taux d'utilisation relève du contrôle : cela produit une adhésion de façade, renforce la résistance et laisse intacte la cause du rejet.",
+        "c": "Les tests montrent déjà des propositions fiables : améliorer la précision traite un problème qui n'est pas la cause des rejets."
+      },
+      "explanation": "La non-adoption ne vient ni d'un manque de compétence (les chefs d'équipe sont formés et à l'aise avec l'interface) ni d'un défaut de l'outil (les tests montrent des propositions fiables) : elle tient à la crainte de perdre leur savoir-faire et leur poste. Le chef de projet traite cette cause racine. Clarifier avec le directeur que les chefs d'équipe restent décisionnaires et valident les propositions de l'IA (human-in-the-loop) valorise leur expertise et garantit une vérification humaine. Les associer aux revues de sprint (Sprint Review) en fait des contributeurs de l'outil plutôt que des sujets du changement. Une nouvelle formation est une réponse classique aux difficultés d'adoption, mais elle vise ici une cause absente. Rendre l'usage obligatoire obtiendrait une conformité de façade et renforcerait la résistance. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Résistance à un outil d'IA : traiter la cause exprimée (rôle, confiance) en associant les utilisateurs, plutôt que former ou imposer par réflexe.",
+      "tags": ["ia", "changement-org", "leadership"]
+    },
+    {
+      "id": "BUS-T07-0004",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour le déploiement d'un dossier patient informatisé au centre hospitalier de Lormes-Valbreuil. Le projet est hybride : l'infrastructure et la migration des données suivent un plan par phases avec revues de passage de phase (phase gates), tandis que les écrans de soins sont paramétrés en itérations de trois semaines, présentées aux infirmières lors de démonstrations. À deux mois de la bascule du service de cardiologie, la cadre de santé signale que plusieurs infirmières expérimentées refusent d'assister aux démonstrations et affirment que l'outil leur fera perdre du temps auprès des patients. Le plan ne prévoit qu'une journée de formation, la semaine précédant la bascule. Quelles sont les DEUX meilleures actions du chef de projet ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Demander au directeur des soins de rendre la participation aux démonstrations obligatoire et de l'intégrer à l'entretien annuel des infirmières." },
+        { "id": "b", "text": "Rencontrer avec la cadre de santé les infirmières réticentes pour comprendre leurs craintes concrètes et repérer les irritants à traiter dans les itérations." },
+        { "id": "c", "text": "Réserver les démonstrations d'itération aux infirmières volontaires afin de ne pas ralentir le paramétrage par des débats jugés improductifs." },
+        { "id": "d", "text": "Demander au comité de contrôle des changements (CCB) de reporter de trois mois la bascule de la cardiologie pour laisser aux équipes le temps de s'habituer." },
+        { "id": "e", "text": "Faire évoluer, après analyse d'impact, le plan d'accompagnement : formations courtes en situation réelle avant et après la bascule, et appui de soignantes référentes." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "La contrainte et le lien avec l'entretien annuel relèvent de la sanction : ils obtiennent une présence de façade et durcissent la résistance au lieu d'en traiter les causes.",
+        "c": "Écarter les infirmières réticentes revient à ignorer la résistance et à se priver de l'expertise d'utilisatrices expérimentées, dont les objections signalent un vrai risque d'adoption.",
+        "d": "Demander un report sans connaître les causes de la résistance est prématuré : le problème reste entier trois mois plus tard et le coût du délai est engagé sans bénéfice."
+      },
+      "explanation": "Face à une résistance, le chef de projet cherche d'abord à la comprendre : rencontrer les infirmières avec leur cadre de santé permet d'identifier des irritants concrets (nombre de clics, saisie au lit du patient, double saisie) que les prochaines itérations peuvent corriger. Leur crainte de perdre du temps auprès des patients est légitime et doit nourrir le paramétrage. Le chef de projet évalue aussi l'impact du changement sur les soignants : une seule journée de formation, juste avant la bascule, est insuffisante pour un changement aussi profond des pratiques. Renforcer le plan d'accompagnement du changement (change management), avec des formations en situation et un soutien de proximité après la mise en service, en passant par l'analyse d'impact prévue par la gouvernance, favorise une adoption durable. Rendre la participation obligatoire relève de la contrainte, écarter les réticentes prive le projet de leur expertise, et reporter la bascule sans traiter les causes ne fait que décaler le problème. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Résistance des utilisateurs : en comprendre les causes, puis renforcer l'accompagnement (formation, soutien de proximité) plutôt que contraindre ou reporter.",
+      "tags": ["changement-org", "transition"]
+    }
+  ]
+}

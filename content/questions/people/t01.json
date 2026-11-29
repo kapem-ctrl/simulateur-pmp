@@ -1,0 +1,143 @@
+{
+  "domain": "people",
+  "task": 1,
+  "questions": [
+    {
+      "id": "PEO-T01-0001",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la construction d'un immeuble de bureaux de six étages, commandé par le promoteur fictif Halvard Immobilier. La charte du projet vient d'être approuvée. Lors des premiers entretiens, le directeur financier décrit la réussite comme « livrer sous le budget », le futur locataire principal comme « obtenir des plateaux modulables et une certification environnementale », et la mairie comme « limiter les nuisances du chantier pour le quartier ». Chacun pense que les autres partagent sa vision. Vous devez maintenant commencer l'élaboration du plan de management du projet (project management plan). Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Commencer la structure de découpage du projet (WBS) à partir de la charte, puis traiter les divergences par la maîtrise des changements." },
+        { "id": "b", "text": "Demander au sponsor de choisir la priorité qui prévaut et de l'annoncer par note de service à toutes les parties prenantes." },
+        { "id": "c", "text": "Réunir ces parties prenantes clés en atelier pour définir ensemble la vision du projet et ses critères de succès." },
+        { "id": "d", "text": "Consigner les attentes de chacun dans le registre des parties prenantes et prévoir d'en reparler à la première revue de phase." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Planifier sur une base que chaque partie prenante comprend différemment produirait une WBS contestée ; la maîtrise des changements traite les écarts par rapport à une référence, pas l'absence de vision commune.",
+        "b": "Escalade prématurée et décision imposée : le chef de projet peut faciliter lui-même l'alignement, et une note de service n'obtient pas l'adhésion des parties prenantes.",
+        "d": "Documenter les attentes est utile, mais attendre la revue de phase laisse le projet avancer sans vision partagée ; l'alignement doit se faire maintenant, avant la planification."
+      },
+      "explanation": "La bonne réponse est c. Chaque partie prenante clé décrit une réussite différente et croit que les autres partagent sa vision : c'est le signe qu'aucune vision commune n'existe encore. Avant de planifier, le chef de projet facilite un atelier où ces parties prenantes s'accordent sur la finalité du projet, les bénéfices attendus et des critères de succès mesurables, puis il fait valider cette vision par le sponsor. Elle servira de référence pour le plan de management du projet et pour arbitrer plus tard entre coût, exigences environnementales et nuisances du chantier. Planifier d'abord, imposer une priorité par le sponsor ou se contenter de documenter les écarts laisserait le malentendu grandir jusqu'aux premiers conflits. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Visions divergentes au démarrage : faciliter un atelier pour bâtir une vision commune avant de planifier.",
+      "tags": ["leadership", "valeur"]
+    },
+    {
+      "id": "PEO-T01-0002",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet et assurez le rôle de Scrum Master d'une équipe qui refond le site marchand de Verdalis, une enseigne fictive de jardinage. L'objectif de produit (Product Goal), validé par la direction et le Product Owner, est de doubler en un an la part des ventes réalisées sur mobile ; il est affiché dans l'espace d'équipe. Au sixième sprint, vous constatez que les objectifs de sprint (Sprint Goals) se résument à « terminer les stories 41 à 48 ». Pendant un Daily Scrum, deux développeurs débattent longuement d'une optimisation de l'affichage sur ordinateur de bureau, sans jamais évoquer le mobile. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Coacher l'équipe Scrum pour formuler, dès le prochain Sprint Planning, un objectif de sprint qui soit une étape concrète vers l'objectif de produit mobile." },
+        { "id": "b", "text": "Demander au Product Owner d'ajouter le critère d'acceptation « adapté au mobile » à toutes les user stories du backlog produit." },
+        { "id": "c", "text": "Organiser une présentation de l'ambition mobile par le directeur commercial devant l'équipe, puis laisser les développeurs poser leurs questions." },
+        { "id": "d", "text": "Examiner vous-même les choix techniques des développeurs avant chaque sprint pour vérifier qu'ils servent l'objectif mobile." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Ce critère traite un symptôme technique sans redonner du sens au travail : l'équipe continuerait à choisir ses priorités sans les relier à l'objectif de produit.",
+        "c": "Une présentation ponctuelle et descendante rappelle l'ambition sans l'ancrer dans les événements Scrum ; l'objectif est déjà connu et affiché, le problème est qu'il ne guide pas le travail.",
+        "d": "Contrôler soi-même les choix techniques relève du micro-management et empiète sur l'autogestion des développeurs, qui décident du comment."
+      },
+      "explanation": "La bonne réponse est a. L'objectif de produit (Product Goal) est connu et validé, mais il n'oriente plus le travail : les objectifs de sprint sont devenus des listes de stories et les arbitrages techniques s'en éloignent. Selon le Scrum Guide 2020, chaque sprint doit rapprocher le produit de l'objectif de produit, et l'objectif de sprint donne cohérence et focus au travail de l'équipe. En leader-serviteur (servant leader), le chef de projet coache l'équipe Scrum pour qu'elle formule en Sprint Planning un objectif de sprint relié explicitement à l'objectif de produit, puis qu'elle s'y réfère pendant le Daily Scrum pour arbitrer. La vision est ainsi promue en continu dans les routines de l'équipe, et non par un rappel ponctuel ou par du contrôle. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Promouvoir la vision en Scrum : chaque objectif de sprint est une étape vers l'objectif de produit.",
+      "tags": ["leadership", "scrum-roles"]
+    },
+    {
+      "id": "PEO-T01-0003",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [3],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une chef de projet, Ingrid, dirige pour Solvane, distributeur d'électricité fictif, un projet hybride : la pose de capteurs sur le réseau suit des phases prédictives avec revues de phase (phase gates), tandis que la plateforme logicielle d'exploitation est développée en sprints avec un Product Owner. La vision approuvée vise à réduire de 20 % les coupures grâce à la maintenance prédictive. Le régulateur publie un règlement : dans 18 mois, les distributeurs devront permettre aux particuliers équipés de panneaux solaires d'échanger leur surplus avec leurs voisins. La plateforme, jusqu'ici réservée aux techniciens, devra donc aussi servir des particuliers. Le projet doit encore durer deux ans, et les parties prenantes clés n'ont pas discuté de ce que cela change pour le produit. Quelle est la MEILLEURE prochaine étape ?",
+      "options": [
+        { "id": "a", "text": "Préparer une demande de changement avec analyse d'impact pour la phase de déploiement et la soumettre au comité de contrôle des changements (CCB)." },
+        { "id": "b", "text": "Revoir avec le sponsor, le Product Owner et les parties prenantes clés la vision et les bénéfices visés, puis les décliner dans le backlog et les plans." },
+        { "id": "c", "text": "Demander au Product Owner de placer dès maintenant en tête du backlog produit des epics d'échange d'énergie entre voisins." },
+        { "id": "d", "text": "Conserver la vision actuelle pour protéger les références de base et proposer de traiter le règlement dans un projet distinct." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La maîtrise des changements interviendra, mais trop tôt ici : on ne sait pas encore ce que la plateforme doit devenir, et une demande limitée à la phase en cours ignore la partie logicielle.",
+        "c": "Le Product Owner ordonne le backlog, mais y ajouter des epics avant d'avoir aligné les parties prenantes sur la nouvelle vision revient à agir sans direction commune.",
+        "d": "Le projet dure encore deux ans : garder une vision devenue caduque livrerait une plateforme non conforme, et la protection des baselines ne doit pas primer sur la valeur."
+      },
+      "explanation": "La bonne réponse est b. Le règlement ne demande pas seulement une fonction de plus : il change les utilisateurs servis et les bénéfices attendus de la plateforme, donc la vision elle-même. Maintenir la vision à jour consiste à la réviser avec le sponsor, le Product Owner et les parties prenantes clés, en revoyant si besoin l'analyse de rentabilité (business case), puis à décliner la vision révisée : réordonnancement du backlog produit par le Product Owner pour la partie itérative, demandes de changement soumises au comité de contrôle des changements (CCB) pour les phases prédictives. La demande de changement immédiate est le piège : sans vision partagée mise à jour, l'analyse d'impact n'a pas de référence et risque de figer une mauvaise réponse. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Contexte qui change la finalité : réviser d'abord la vision avec les parties prenantes clés, puis la décliner en backlog et en demandes de changement.",
+      "tags": ["valeur", "env-externe"]
+    },
+    {
+      "id": "PEO-T01-0004",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [4],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour l'Office régional de l'habitat, une agence publique fictive qui dématérialise les demandes d'aide au logement. Le projet suit une approche prédictive : la référence de base du périmètre (scope baseline) est approuvée et les premiers livrables ont été acceptés par le comité de pilotage. Lors des tests avec les agents d'accueil, plusieurs chefs de service affirment pourtant que le portail « ne correspond pas à la vision » : les uns attendaient surtout une réduction des délais de traitement, les autres un accès facilité pour les usagers peu à l'aise avec le numérique. La vision a déjà été présentée deux fois en réunion plénière. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Présenter à nouveau la vision aux chefs de service lors d'une troisième réunion plénière, en l'illustrant par des exemples concrets." },
+        { "id": "b", "text": "Soumettre au comité de contrôle des changements une demande de changement pour ajouter des fonctions d'accompagnement des usagers." },
+        { "id": "c", "text": "Informer le sponsor que des livrables acceptés sont remis en cause et lui demander d'arbitrer entre les deux attentes." },
+        { "id": "d", "text": "Examiner avec les chefs de service comment la vision a été formulée, relayée et traduite en exigences, pour comprendre ces écarts." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Répéter un message déjà présenté deux fois traite le symptôme : sans connaître la cause du malentendu, une troisième présentation risque de produire le même résultat.",
+        "b": "C'est agir avant d'analyser : on ignore encore si l'écart vient du périmètre ou de la façon dont la vision a été comprise, et la demande pourrait être inutile.",
+        "c": "Escalade prématurée : comprendre l'origine des divergences relève du chef de projet, qui n'a pas encore épuisé ses leviers avant de solliciter le sponsor."
+      },
+      "explanation": "La bonne réponse est d. La vision a déjà été présentée deux fois, et pourtant les chefs de service l'interprètent de deux façons différentes : le problème ne vient donc pas d'un manque d'information. Le chef de projet doit d'abord identifier la cause profonde (root cause) : formulation trop générale, absence de priorité entre délais de traitement et accessibilité, perte de sens lors de la traduction en exigences, ou parties prenantes tenues à l'écart de l'élaboration. Des entretiens et une technique comme les « 5 pourquoi » permettent de la trouver. Une fois la cause connue, il pourra clarifier la vision avec les bonnes personnes et, si un écart de périmètre apparaît, suivre la maîtrise intégrée des changements. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Vision mal comprise malgré la communication : chercher la cause profonde avant de re-communiquer ou de changer le périmètre.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T01-0005",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Une chef de projet agile accompagne l'équipe Scrum qui développe l'application d'assistance en libre-service de Velinor, un opérateur télécom fictif. L'objectif de produit (Product Goal), rédigé par la Product Owner, Amina, sans associer les directions métier, est de permettre à 70 % des clients de résoudre seuls leurs problèmes de facturation d'ici décembre. Depuis deux sprints, la directrice marketing réclame des bannières promotionnelles et le service client un module de rappel par un conseiller ; Amina accepte chaque demande pour éviter les tensions. En rétrospective, les développeurs disent ne plus comprendre à quoi sert le produit. Quelles sont les DEUX meilleures actions de la chef de projet ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Aider Amina à réunir les parties prenantes clés pour reconfirmer ensemble l'objectif de produit, ses indicateurs de succès et ce qu'il exclut." },
+        { "id": "b", "text": "Retirer elle-même du backlog produit les demandes du marketing qui ne contribuent pas à l'objectif de produit." },
+        { "id": "c", "text": "Coacher Amina pour qu'elle utilise l'objectif de produit comme critère d'ordonnancement en affinage du backlog et en revue de sprint." },
+        { "id": "d", "text": "Demander au sponsor d'interdire aux directions métier toute nouvelle demande en dehors d'un comité trimestriel." },
+        { "id": "e", "text": "Proposer d'allonger les sprints afin de livrer à la fois les demandes du marketing et celles du service client." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Retirer soi-même des éléments du backlog produit contourne la Product Owner, seule responsable de son contenu et de son ordre.",
+        "d": "Cette escalade coupe le dialogue avec les parties prenantes au lieu de les aligner, alors que l'agilité repose sur des retours fréquents des métiers.",
+        "e": "Allonger les sprints n'aligne personne sur l'objectif de produit et retarde les retours : le problème est la direction du produit, pas la capacité de l'équipe."
+      },
+      "explanation": "Les bonnes réponses sont a et c. L'objectif de produit (Product Goal) a été rédigé par la Product Owner seule et n'est pas partagé par les parties prenantes clés : chacune pousse ses demandes, le backlog dérive et les développeurs perdent le sens du produit. En leader-serviteur, la chef de projet aide d'abord Amina à reconfirmer cet objectif avec les directions métier, avec des indicateurs de succès et des exclusions explicites. Elle la coache ensuite pour s'en servir comme critère d'ordonnancement pendant l'affinage du backlog (backlog refinement) et la revue de sprint (Sprint Review) : la vision est promue à chaque décision, et Amina dispose d'un argument factuel pour refuser une demande hors objectif. La décision reste à la Product Owner, responsable de la valeur du backlog. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Product Goal contesté : le reconfirmer avec les parties prenantes clés, puis s'en servir pour ordonner le backlog.",
+      "tags": ["valeur", "backlog", "scrum-roles"]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "domain": "people",
+  "task": 2,
+  "questions": [
+    {
+      "id": "PEO-T02-0001",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour l'installation d'une nouvelle ligne d'assemblage chez Valdoria Mécanique, un équipementier industriel. Le projet suit un plan de management du projet approuvé, avec un échéancier de référence (schedule baseline) détaillé. Depuis trois semaines, Ingrid, ingénieure méthodes, et Kwame, responsable maintenance, s'opposent vivement à chaque réunion de coordination. Plusieurs membres de l'équipe vous confient que « ces deux-là ne se supportent pas » et que le climat se dégrade. Aucune décision n'est encore bloquée, mais les échanges deviennent tendus. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Rencontrer Ingrid et Kwame, séparément puis ensemble, pour identifier l'objet réel de leurs désaccords avant d'envisager toute solution commune." },
+        { "id": "b", "text": "Demander au sponsor d'arbitrer entre les deux responsables, en s'appuyant sur son autorité, pour retrouver un climat serein." },
+        { "id": "c", "text": "Rappeler en réunion que les différends personnels doivent rester en dehors du projet et que chacun est tenu de rester professionnel." },
+        { "id": "d", "text": "Retirer temporairement l'un des deux de la réunion de coordination et lui transmettre ensuite les décisions par écrit." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Escalade prématurée : le conflit relève de l'autorité du chef de projet, aucune décision n'est bloquée et la cause du désaccord n'est même pas connue.",
+        "c": "Ce rappel public suppose un conflit de personnes sans l'avoir vérifié ; il traite le symptôme et risque de braquer les intéressés sans régler la cause.",
+        "d": "C'est de l'évitement (withdraw/avoid) : la tension baisse à court terme, mais la cause reste intacte et la coordination perd un acteur clé."
+      },
+      "explanation": "Avant de choisir une technique, le chef de projet identifie la source du conflit. En projet, les désaccords naissent le plus souvent des échéanciers, des priorités, des ressources ou des avis techniques, par exemple deux responsables qui sollicitent les mêmes techniciens dans le calendrier des ressources (resource calendar) ; les personnalités sont rarement la cause première. L'impression de l'équipe (« ils ne se supportent pas ») n'est donc pas un diagnostic. En leader-serviteur, le chef de projet parle d'abord directement aux personnes concernées, en privé, puis les réunit autour des faits. Une fois la source connue, il pourra appliquer la technique adaptée, en privilégiant la collaboration et la résolution de problème (collaborate/problem solve). Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Conflit : identifier d'abord la source réelle (priorités, ressources, échéancier, technique) en parlant aux personnes, puis choisir la technique.",
+      "tags": ["leadership", "escalade"]
+    },
+    {
+      "id": "PEO-T02-0002",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [6],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'application mobile de la banque coopérative Norvia. Lors du premier sprint, l'équipe a rédigé son accord de travail (working agreement), qui comprend notamment la règle « On critique les idées, pas les personnes ». Pendant les deux dernières séances d'affinage du backlog (backlog refinement), Matthias, développeur senior très respecté, a accueilli les propositions de Leïla, développeuse arrivée récemment, par des remarques ironiques devant toute l'équipe. Depuis, Leïla ne prend plus la parole. Les autres développeurs semblent gênés, mais personne n'a réagi. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Exposer les faits en rétrospective en citant Matthias, afin que l'équipe applique son accord de travail, puis consigner l'engagement." },
+        { "id": "b", "text": "Rencontrer Matthias en privé, décrire les comportements observés, rappeler la règle d'équipe et chercher son engagement." },
+        { "id": "c", "text": "Signaler la situation au responsable hiérarchique de Matthias pour que ce comportement soit pris en compte dans son évaluation annuelle." },
+        { "id": "d", "text": "Rencontrer Leïla pour l'encourager à défendre ses propositions avec plus d'assurance lors des prochaines séances d'affinage." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La rétrospective sert à améliorer le fonctionnement collectif, pas à mettre en cause un individu devant ses pairs ; nommer Matthias publiquement en premier relève du blâme et risque de crisper la situation.",
+        "c": "Escalade prématurée vers la hiérarchie : le Scrum Master n'a pas encore utilisé ses propres leviers, et la sanction remplace le dialogue.",
+        "d": "Soutenir Leïla est utile, mais cette option fait porter l'effort sur la personne qui subit le comportement et laisse la violation de la règle sans réponse."
+      },
+      "explanation": "Une violation répétée d'une règle de base appelle une réaction rapide, mais sans blâme public. En leader-serviteur, le Scrum Master parle d'abord en privé à la personne concernée : il décrit des faits observables et leur effet (Leïla ne participe plus), rappelle la règle que l'équipe, Matthias compris, a elle-même adoptée, et recherche un engagement plutôt qu'une sanction. Cette démarche préserve la dignité de chacun et la sécurité psychologique (psychological safety) de l'équipe, indispensable pour que tous les développeurs contribuent. Si le comportement persiste, l'équipe pourra revoir son accord de travail en rétrospective ; une escalade hiérarchique ne viendrait qu'en dernier recours. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Violation d'une règle de base : en parler d'abord en privé avec la personne, faits et règle commune à l'appui, avant toute escalade.",
+      "tags": ["leadership", "ethique"]
+    },
+    {
+      "id": "PEO-T02-0003",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une cheffe de projet dirige la construction d'un parc éolien pour Solvento Énergies. Les travaux suivent des phases prédictives avec jalons contractuels, tandis que le logiciel de supervision des turbines est développé par itérations de deux semaines. Ce matin, sur site, le chef d'équipe du sous-traitant de levage et la coordinatrice sécurité du client s'opposent violemment : l'anémomètre indique des rafales de 14 m/s, alors que le plan de levage approuvé fixe la limite à 12 m/s. Le chef d'équipe veut poser la dernière pale avant la fermeture de la fenêtre météo, faute de quoi le jalon glissera de cinq jours. Que doit faire la cheffe de projet en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Réunir les deux protagonistes pour rechercher ensemble une solution qui concilie le respect du jalon et les exigences de sécurité." },
+        { "id": "b", "text": "Proposer un compromis : poursuivre le levage avec une charge réduite et un guide supplémentaire au sol pendant les rafales." },
+        { "id": "c", "text": "Faire arrêter le levage comme le prévoit le plan approuvé, puis réunir les deux parties pour replanifier l'opération ensemble." },
+        { "id": "d", "text": "Contacter le sponsor pour qu'il tranche entre le glissement du jalon et la poursuite du levage dans ces conditions." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La collaboration est la technique de référence, mais elle demande du temps ; ouvrir la discussion alors que le levage peut se poursuivre au-delà de la limite laisse un danger imminent sans réponse.",
+        "b": "Un compromis qui négocie une règle de sécurité approuvée revient à accepter un risque non autorisé ; la sécurité des personnes n'est pas un objet de concession.",
+        "d": "La cheffe de projet a l'autorité nécessaire pour faire appliquer le plan approuvé ; solliciter le sponsor fait perdre du temps et laisse entendre que la règle de sécurité serait négociable."
+      },
+      "explanation": "La collaboration et la résolution de problème (collaborate/problem solve) restent la technique privilégiée, mais l'analyse du contexte du conflit détermine ce qu'il faut faire en premier. Ici, trois éléments changent la donne : un danger imminent pour les personnes, une règle déjà approuvée (la limite de 12 m/s du plan de levage) et l'absence de temps pour une discussion. La cheffe de projet fait donc appliquer la règle, ce qui relève de la technique forcer/diriger (force/direct) ; ce n'est pas un abus d'autorité, car la décision de sécurité a été prise et validée lors de la planification. Une fois le risque écarté, elle revient à la collaboration avec le sous-traitant et la coordinatrice pour replanifier le levage, et traite l'éventuel impact sur le jalon par la maîtrise intégrée des changements. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Collaborer d'abord, sauf si le contexte l'interdit : danger imminent et règle approuvée en jeu, on applique la règle, puis on résout ensemble.",
+      "tags": ["leadership", "ethique"]
+    },
+    {
+      "id": "PEO-T02-0004",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le système de gestion d'entrepôt de Transalpa Logistique. À sa création, l'équipe a inscrit dans sa charte d'équipe (team charter) une démarche convenue pour les désaccords techniques : exposer les options et les critères, mener si nécessaire un spike limité dans le temps (timeboxed spike), puis laisser les développeurs décider. Depuis trois jours, Tomás et Aiko s'opposent sur la façon de réaliser un récit utilisateur (user story) du sprint : Tomás veut restructurer le module de calcul des tournées autour d'une nouvelle bibliothèque, Aiko préfère étendre le code existant, qu'elle juge suffisant pour atteindre l'objectif du sprint (Sprint Goal). La story est bloquée. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander au Product Owner de choisir la solution technique, puisque c'est lui qui est responsable de la valeur du produit." },
+        { "id": "b", "text": "Proposer à Tomás et Aiko un compromis : une partie de la restructuration dans ce sprint, le reste au suivant, en révisant la prévision." },
+        { "id": "c", "text": "Trancher vous-même en faveur de l'option la moins risquée afin de débloquer la story et de protéger l'objectif du sprint." },
+        { "id": "d", "text": "Faciliter l'application de la démarche prévue par la charte : options et critères partagés, spike court si besoin, puis décision des développeurs." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le Product Owner décide du « quoi » et des priorités ; le choix d'une solution technique appartient aux développeurs, et lui transférer la décision contourne la démarche convenue.",
+        "b": "Le compromis est proposé avant toute analyse : il risque de produire une solution qui ne satisfait personne et ignore la démarche que l'équipe s'est donnée.",
+        "c": "En décidant à la place des développeurs, le Scrum Master agit de façon directive, contredit l'autogestion de l'équipe et n'applique pas la stratégie convenue."
+      },
+      "explanation": "La charte d'équipe contient une stratégie de résolution que l'équipe a elle-même convenue ; le rôle du Scrum Master est d'en faciliter l'application, pas de s'y substituer. Cette démarche relève de la collaboration et de la résolution de problème (collaborate/problem solve) : les deux développeurs explicitent leurs critères (dette technique, performance, risque pour l'objectif du sprint), vérifient leurs hypothèses par un spike court si besoin, puis les développeurs décident. Le désaccord porte sur la manière de réaliser la story : selon le Scrum Guide 2020, ce « comment » relève des développeurs, au sein d'une équipe autogérée (self-managing). Le Product Owner sera informé si la décision modifie ce qui peut être livré dans le sprint. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Stratégie de résolution convenue dans la charte : le Scrum Master en facilite l'application, et le « comment » reste aux développeurs.",
+      "tags": ["leadership", "scrum-roles"]
+    },
+    {
+      "id": "PEO-T02-0005",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [4, 5],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Fibrelia Télécom pour le déploiement de la fibre optique dans 40 communes rurales. Le plan de management du projet vient d'être approuvé et l'équipe réunit des techniciens de l'opérateur, deux sous-traitants de génie civil et un bureau d'études. Les retours d'expérience (lessons learned) d'un projet similaire signalent des réunions houleuses, des interruptions constantes, des décisions prises en aparté et des sous-traitants qui se rejetaient la faute. Vous préparez la réunion de lancement (kick-off meeting). Quelles actions instaurent le mieux un cadre de travail respectueux et une gestion constructive des désaccords ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rédiger vous-même les règles de base et les faire signer par chaque participant pour qu'elles soient opposables en cas de manquement." },
+        { "id": "b", "text": "Animer l'élaboration des règles de base (ground rules) avec tous les participants, sous-traitants compris, et les consigner dans la charte d'équipe." },
+        { "id": "c", "text": "Ajouter aux contrats des sous-traitants des pénalités financières applicables à tout comportement contraire aux règles de base." },
+        { "id": "d", "text": "Demander au sponsor d'assister à chaque réunion de coordination afin que sa présence dissuade les comportements inappropriés." },
+        { "id": "e", "text": "Présenter à tous les intervenants la démarche prévue en cas de désaccord : échange direct entre les parties, facilitation par le chef de projet, puis voie d'escalade." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Des règles imposées et signées obtiennent une conformité de façade, pas une adhésion ; le chef de projet perd l'occasion d'en faire un engagement collectif.",
+        "c": "Les pénalités contractuelles portent sur les obligations du contrat, pas sur le comportement en réunion ; cette approche punitive installe la méfiance dès le lancement.",
+        "d": "La présence du sponsor ne remplace pas un cadre commun et le détourne de son rôle ; cette forme d'escalade préventive déresponsabilise l'équipe."
+      },
+      "explanation": "Les règles de base sont d'autant mieux respectées qu'elles sont construites et acceptées par ceux qui doivent les appliquer : le chef de projet anime leur élaboration avec tous les intervenants, partenaires externes compris, et les consigne dans la charte d'équipe (team charter) pour pouvoir s'y référer ensuite. Il communique aussi, dès le lancement, les principes de gestion des conflits : traiter d'abord le désaccord entre les parties concernées, avec l'appui du chef de projet, puis recourir à la voie d'escalade prévue par la gouvernance seulement si nécessaire. Les retours d'expérience révèlent un manque de cadre partagé, pas un manque de sanctions : la prévention et l'adhésion priment sur le contrôle. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Règles de base : co-construites avec tous, consignées dans la charte et accompagnées d'une démarche de gestion des désaccords connue de tous.",
+      "tags": ["leadership", "gouvernance"]
+    }
+  ]
+}

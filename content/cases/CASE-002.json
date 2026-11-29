@@ -1,0 +1,152 @@
+{
+  "id": "CASE-002",
+  "version": 1,
+  "title": "Tri des candidatures par IA chez Orbelle Talent",
+  "approach": "agile",
+  "scenario": "Orbelle Talent, startup de 60 personnes, édite une plateforme SaaS de gestion des candidatures utilisée par 140 entreprises. Elle développe le « tri intelligent », une fonction d'intelligence artificielle qui classe les candidatures selon leur correspondance avec la fiche de poste. Une équipe Scrum y travaille en sprints de deux semaines : Nadia Belkacem, Product Owner, cinq développeurs et vous, Scrum Master. Trois clients pilotes (une chaîne de magasins, un groupe hospitalier et une agence d'intérim) ont signé une convention qui exige l'anonymisation des données sensibles et un score explicable pour chaque candidat.\n\nLe PDG, Victor Aubry, veut présenter le tri intelligent aux clients pilotes lors d'un salon RH prévu dans quatre semaines, soit deux sprints. Depuis le sprint 3, la vélocité baisse. Lors du dernier Sprint Planning, Nadia a découpé elle-même les stories en tâches, les a attribuées nominativement à chaque développeur et a annoncé qu'elle testerait chaque story avant la revue « pour garantir la qualité ». Plusieurs développeurs disent ne plus savoir qui décide de quoi.\n\nLes deux développeurs seniors s'opposent sur l'architecture. Kofi Mensah défend un modèle d'apprentissage profond entraîné sur l'historique des recrutements, plus précis selon lui ; Léa Hoffmann veut un modèle plus simple dont chaque score s'explique. Au dernier Daily Scrum, le ton est monté. Depuis, Léa ne relit plus le code de Kofi, alors que la charte d'équipe prévoit une relecture sous 24 heures et un spike (exploration limitée dans le temps) pour trancher les désaccords techniques. Les autres développeurs commencent à prendre parti.\n\nHier, un test interne a montré que le prototype de Kofi, entraîné sur huit ans de décisions du groupe hospitalier, classe en moyenne plus bas les candidates de plus de 45 ans. Vous apprenez aussi qu'un développeur a collé 200 CV réels de ce client, avec noms et coordonnées, dans un outil public d'IA générative pour fabriquer des profils de test. La déléguée à la protection des données (DPO) d'Orbelle n'est pas encore informée. Victor souhaite « corriger discrètement » le modèle avant le salon.",
+  "exhibits": [
+    {
+      "kind": "table",
+      "title": "Vélocité des sprints 1 à 5",
+      "columns": ["Sprint", "Points engagés", "Points terminés", "Fait marquant"],
+      "rows": [
+        ["Sprint 1", 30, 28, "Mise en place du flux de données"],
+        ["Sprint 2", 32, 30, "Premier prototype de score"],
+        ["Sprint 3", 34, 22, "Désaccord sur l'architecture du modèle"],
+        ["Sprint 4", 30, 19, "Relectures de code en attente"],
+        ["Sprint 5", 28, 18, "Tâches attribuées par la PO"]
+      ],
+      "note": "Il reste deux sprints (6 et 7) avant le salon."
+    },
+    {
+      "kind": "table",
+      "title": "Backlog produit (extrait, ordre actuel)",
+      "columns": ["ID", "User story", "Valeur", "Points", "Remarque"],
+      "rows": [
+        ["US-41", "Classer les candidatures par score de correspondance", "Élevée", 13, "Cœur de la fonction"],
+        ["US-42", "Afficher les critères qui expliquent chaque score", "Élevée", 8, "Exigée par la convention pilote"],
+        ["US-43", "Importer automatiquement les CV des sites d'emploi partenaires", "Moyenne", 13, "Demandée par l'agence d'intérim"],
+        ["US-44", "Tableau de bord analytique personnalisable", "Faible", 21, "Souhait du PDG pour le salon"],
+        ["US-45", "Anonymiser les données sensibles avant traitement", "Élevée", 8, "Exigée par la convention pilote"],
+        ["US-46", "Thèmes visuels aux couleurs du client", "Faible", 5, "Demande d'un prospect"],
+        ["US-47", "Auditer les biais du modèle (âge, genre)", "Élevée", 8, "Recommandée par la DPO"]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-002-Q1",
+      "caseId": "CASE-002",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 3,
+      "enablers": [2, 7],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Plusieurs développeurs vous disent qu'ils ne savent plus qui décide de quoi depuis le dernier Sprint Planning. En tant que Scrum Master, quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Reprendre vous-même la répartition des tâches au prochain Sprint Planning, le temps de soulager Nadia et de stabiliser l'équipe." },
+        { "id": "b", "text": "Rendre aux développeurs la répartition des tâches, tout en laissant Nadia tester chaque story terminée avant la revue de sprint." },
+        { "id": "c", "text": "Clarifier les rôles avec Nadia et l'équipe : la PO priorise et accepte, les développeurs s'organisent et assurent la qualité." },
+        { "id": "d", "text": "Signaler la situation au PDG afin qu'il précise par écrit les responsabilités du poste de Nadia." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le Scrum Master n'attribue pas les tâches : cela remplace une dérive de rôle par une autre et empêche l'autogestion des développeurs.",
+        "b": "Rendre la répartition aux développeurs est juste, mais la qualité ne repose pas sur une PO testeuse : elle relève de toute l'équipe via la Definition of Done.",
+        "d": "Escalade prématurée : le Scrum Master peut traiter le sujet par le coaching avant d'impliquer la direction."
+      },
+      "explanation": "Le Scrum Guide 2020 répartit clairement les responsabilités. La Product Owner décide du quoi : elle ordonne le backlog produit, clarifie les items et accepte les incréments selon les critères d'acceptation. Les développeurs (Developers) décident du comment : ils découpent les items en tâches, se répartissent le travail dans le sprint backlog et garantissent la qualité grâce à la définition de terminé (Definition of Done). En attribuant les tâches et en s'improvisant testeuse, Nadia empiète sur l'autogestion (self-management) de l'équipe, ce qui explique la confusion et pèse probablement sur la vélocité. En tant que Scrum Master, vous coachez Nadia et l'équipe sur le cadre, sans prendre les décisions à leur place ni escalader prématurément. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "PO : quoi et priorité ; Developers : comment, répartition et qualité via la DoD ; SM : coache le cadre.",
+      "tags": ["scrum-roles", "leadership"]
+    },
+    {
+      "id": "CASE-002-Q2",
+      "caseId": "CASE-002",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 3,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Nadia doit choisir le contenu du produit minimum viable (MVP) présenté aux clients pilotes lors du salon. D'après la vélocité et le backlog, quel contenu est le PLUS pertinent ?",
+      "options": [
+        { "id": "a", "text": "US-41, US-42, US-45 et US-47, soit 37 points sur les deux sprints restants." },
+        { "id": "b", "text": "US-41, US-43 et US-44, soit 47 points, pour impressionner les visiteurs du salon." },
+        { "id": "c", "text": "US-41, US-42, US-43 et US-46, soit 39 points, qui tiennent dans la capacité." },
+        { "id": "d", "text": "Les sept stories, en demandant aux développeurs de porter leur vélocité à 38 points." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "47 points dépassent la capacité réelle, le tableau de bord (US-44) a une valeur faible et les exigences de la convention pilote sont absentes.",
+        "c": "Ce contenu tient dans la capacité, mais il omet l'anonymisation (US-45) exigée par la convention : les clients pilotes ne pourraient pas l'utiliser.",
+        "d": "Exiger 38 points par sprint, le double de la vélocité récente, nie la capacité de l'équipe et dégraderait la qualité."
+      },
+      "explanation": "La vélocité des trois derniers sprints (22, 19 et 18 points) donne une capacité d'environ 40 points pour les deux sprints restants. Un produit minimum viable (minimum viable product, MVP) doit apporter le plus de valeur possible dans cette capacité et permettre de recueillir le retour des clients pilotes. Les stories US-41, US-42, US-45 et US-47 (37 points) livrent le cœur de la fonction et les conditions posées par la convention pilote, l'anonymisation et le score explicable, ainsi que l'audit de biais. Sans US-45, les clients pilotes ne pourraient pas utiliser la fonction ; le tableau de bord et les thèmes visuels ont une valeur faible. La PO ordonne le backlog selon la valeur, sans pousser les développeurs à doubler leur vélocité. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "MVP : les items de plus forte valeur, exigences obligatoires comprises, dans la capacité démontrée par la vélocité.",
+      "tags": ["valeur", "backlog", "metriques-agiles"]
+    },
+    {
+      "id": "CASE-002-Q3",
+      "caseId": "CASE-002",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 2,
+      "enablers": [3, 6],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Victor vous demande de faire « corriger discrètement » le modèle avant le salon. Compte tenu des deux faits découverts hier, quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander à Nadia de placer l'audit de biais (US-47) en tête du backlog pour le livrer avant le salon." },
+        { "id": "b", "text": "Laisser Kofi ajuster les pondérations pour neutraliser l'écart lié à l'âge, puis poursuivre le pilote avec les clients prévus." },
+        { "id": "c", "text": "Informer les clients pilotes après le salon, une fois le modèle corrigé, pour ne pas inquiéter le marché." },
+        { "id": "d", "text": "Faire cesser l'usage de l'outil public, alerter la DPO sur l'exposition des CV et suspendre le tri sur données réelles de candidats." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Utile pour le biais, mais insuffisant : l'exposition des CV dans un outil public reste sans traitement et la DPO n'est toujours pas alertée.",
+        "b": "Ajuster les pondérations traite un symptôme sans audit ni transparence, et ne règle pas l'exposition des données personnelles.",
+        "c": "Retarder l'information des clients pilotes pour protéger l'image commerciale est contraire à l'honnêteté et peut aggraver les manquements au RGPD."
+      },
+      "explanation": "Deux faits se cumulent : un biais probable du modèle envers les candidates de plus de 45 ans et l'exposition de 200 CV réels dans un outil public d'IA générative. Le second est une violation potentielle de données personnelles au sens du RGPD (GDPR), qui impose de prévenir rapidement le client responsable du traitement et, le cas échéant, l'autorité de contrôle dans des délais courts. Il faut donc faire cesser la pratique, alerter la DPO et suspendre l'usage du modèle sur des données réelles tant que l'audit de biais n'est pas fait. Placer l'audit en tête du backlog est utile, mais ne traite ni l'exposition des données ni l'obligation d'alerte. Corriger « discrètement » ou informer après le salon contreviendrait à l'honnêteté exigée par le code de déontologie du PMI (code of ethics). Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Fuite potentielle de données ou biais d'IA : stopper l'exposition, alerter la DPO, vérifier avant de reprendre, sans rien dissimuler.",
+      "tags": ["ia", "ethique", "conformite"]
+    },
+    {
+      "id": "CASE-002-Q4",
+      "caseId": "CASE-002",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "people",
+      "task": 2,
+      "enablers": [1, 3],
+      "approach": "agile",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Le conflit entre Kofi et Léa freine désormais toute l'équipe. En tant que Scrum Master, quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rencontrer Kofi puis Léa en privé pour comprendre ce qui alimente leur désaccord au-delà de l'architecture." },
+        { "id": "b", "text": "Demander à Nadia, en tant que PO, de choisir l'architecture qui servira le mieux le produit." },
+        { "id": "c", "text": "Imposer le modèle explicable de Léa, puisque la convention pilote exige des scores explicables." },
+        { "id": "d", "text": "Faciliter un spike limité dans le temps où l'équipe compare les deux options selon des critères communs, comme le prévoit la charte." },
+        { "id": "e", "text": "Affecter Léa à un autre produit jusqu'au salon pour apaiser les tensions." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "La PO décide du quoi et de la priorité ; le choix de l'architecture relève des développeurs. Elle peut toutefois inscrire l'exigence d'explicabilité dans les critères d'acceptation.",
+        "c": "Imposer une solution (forcing) retire à l'équipe sa décision technique et laisse le conflit relationnel intact, même si l'argument de conformité est réel.",
+        "e": "Éloigner Léa est un évitement : le conflit reviendra après le salon et l'équipe perd une compétence clé au pire moment."
+      },
+      "explanation": "Le conflit a une source technique (deux architectures), mais il a dégénéré : relectures refusées, prises de parti. Le Scrum Master commence par identifier les sources du conflit en rencontrant chaque personne en privé, car le sujet est devenu sensible. Il facilite ensuite une résolution collaborative (collaborate/problem solve) fondée sur des faits : la charte d'équipe (team charter) prévoit justement un spike pour trancher les désaccords techniques, avec des critères communs comme l'explicabilité exigée par la convention et la précision. Le choix du comment reste à l'équipe autogérée. Imposer une solution, la faire choisir par la PO ou séparer les protagonistes contournerait le problème sans le résoudre. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Conflit d'équipe : écouter chacun en privé, puis faire décider l'équipe sur des critères communs, selon la charte.",
+      "tags": ["leadership"]
+    }
+  ]
+}

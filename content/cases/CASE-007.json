@@ -1,0 +1,141 @@
+{
+  "id": "CASE-007",
+  "version": 1,
+  "title": "Dossier réglementaire et lancement d'un médicament dans un laboratoire pharmaceutique",
+  "approach": "hybrid",
+  "scenario": "Les Laboratoires Halvéa préparent la mise sur le marché européen du HLV-207, un traitement de fond de la migraine. Le projet est hybride : le développement clinique et le dossier d'autorisation de mise sur le marché (AMM) suivent un cycle prédictif, avec une structure de découpage du projet (WBS), des revues de phase (phase gates) et un comité de contrôle des changements (CCB) ; l'application compagnon destinée aux patients est développée en itérations de trois semaines, avec un Product Owner, Lukas Brenner. Vous êtes chef de projet ; la sponsor est la directrice générale déléguée, Anaïs Okafor.\n\nLa phase « Développement clinique » s'achève : le rapport final de l'étude de phase III est signé. Anaïs souhaite déclarer la phase close dès cette semaine pour réaffecter l'équipe clinique à un autre programme. Les critères de clôture approuvés au lancement prévoient pourtant l'archivage complet du dossier permanent de l'essai, la levée des réserves sur les livrables de l'organisation de recherche sous contrat (CRO) et la reprise formelle des données de sécurité par le service de pharmacovigilance, qui en assurera le suivi après la mise sur le marché. Ce service indique n'avoir reçu ni procédure ni formation.\n\nMirela Constantin, l'experte en affaires réglementaires qui a mené tous les échanges avec l'agence européenne, quittera l'entreprise dans six semaines. Elle détient l'historique des réunions préalables au dépôt et des engagements pris oralement avec l'agence ; une grande partie n'est consignée que dans ses notes personnelles. Son successeur ne sera recruté que dans trois mois.\n\nCôté numérique, le directeur du marketing médical a demandé directement à un développeur d'ajouter à l'application un calculateur de dose selon le poids du patient, et le développeur a commencé à le coder pendant l'itération en cours. Les modules du dossier d'AMM, eux, ont été contrôlés par l'assurance qualité, mais la directrice des affaires réglementaires, Sofia Lindqvist, qui doit les accepter selon les critères du dictionnaire de la WBS, ne les a pas encore revus.\n\nEnfin, la revue de conformité du mois 14 a fait apparaître une exigence non couverte : l'identifiant unique et le dispositif d'inviolabilité exigés sur chaque boîte vendue dans l'Union européenne. Le contrat avec le façonnier chargé du conditionnement, signé avant l'extension du projet au marché européen, n'en parle pas, et aucun responsable n'a été désigné.",
+  "exhibits": [
+    {
+      "kind": "table",
+      "title": "Exigences de conformité et statut (revue du mois 14)",
+      "columns": ["Réf.", "Exigence", "Responsable", "Échéance", "Statut"],
+      "rows": [
+        ["C1", "Bonnes pratiques cliniques : rapport final de l'étude de phase III", "Direction des opérations cliniques", "Revue de fin de phase", "Conforme (signé)"],
+        ["C2", "Archivage du dossier permanent de l'essai (TMF)", "Direction des opérations cliniques", "Revue de fin de phase", "En cours (80 %)"],
+        ["C3", "Livrables de la CRO (listings de données, rapport statistique)", "Achats et opérations cliniques", "Revue de fin de phase", "Réserves sur 2 livrables"],
+        ["C4", "Reprise des données de sécurité par la pharmacovigilance", "Pharmacovigilance", "Revue de fin de phase", "Non validée (ni procédure ni formation)"],
+        ["C5", "Modules du dossier d'AMM (format CTD)", "Affaires réglementaires", "Dépôt au mois 16", "Contrôlés par l'assurance qualité ; acceptation en attente"],
+        ["C6", "Qualification réglementaire de l'application compagnon", "Affaires réglementaires", "Lancement", "Validée : hors dispositif médical tant qu'aucune fonction de calcul de dose n'est ajoutée"],
+        ["C7", "Identifiant unique et dispositif d'inviolabilité sur chaque boîte (UE)", "Non désigné", "Premiers lots commerciaux (mois 22)", "Non couverte"],
+        ["C8", "Protection des données personnelles des utilisateurs de l'application", "Délégué à la protection des données", "Lancement", "Conforme"]
+      ],
+      "note": "TMF : dossier permanent de l'essai (trial master file). CTD : format du document technique commun (common technical document)."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-007-Q1",
+      "caseId": "CASE-007",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 2,
+      "enablers": [1, 5, 6],
+      "approach": "hybrid",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Lors de la revue de conformité, vous examinez l'exigence C7 du tableau, que personne ne prend aujourd'hui en charge. Quelle est la MEILLEURE action à mener ?",
+      "options": [
+        { "id": "a", "text": "Exiger du façonnier qu'il s'équipe à ses frais pour l'identifiant unique, en lui rappelant ses obligations contractuelles de conditionnement." },
+        { "id": "b", "text": "Désigner un responsable, analyser les conséquences d'une non-conformité et les mesures avec les affaires réglementaires, puis saisir le CCB." },
+        { "id": "c", "text": "Demander à la sponsor de repousser la date de mise sur le marché jusqu'à ce que l'identifiant unique soit en place sur toutes les lignes." },
+        { "id": "d", "text": "Inscrire l'exigence au registre des risques avec une probabilité faible, car les contrôles des autorités portent rarement sur les premiers lots." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le contrat ne mentionne pas cette exigence : l'imposer au façonnier sans négociation ni avenant est une action unilatérale qui mène au litige.",
+        "c": "Escalade prématurée : il faut d'abord analyser l'écart et les mesures possibles ; l'échéance des premiers lots, au mois 22, laisse du temps pour agir.",
+        "d": "Minimiser une obligation réglementaire est contraire à l'éthique et ignore la vraie conséquence : des boîtes non conformes ne peuvent pas être mises sur le marché."
+      },
+      "explanation": "L'exigence C7 est obligatoire pour toute boîte vendue dans l'Union européenne : sans identifiant unique ni dispositif d'inviolabilité, les lots ne pourraient pas être libérés, ce qui bloquerait la mise sur le marché. Elle n'a pourtant ni responsable ni couverture contractuelle, car le contrat du façonnier est antérieur à l'extension européenne. Le chef de projet doit confirmer l'exigence, désigner un responsable, analyser les conséquences du non-respect et déterminer les mesures (avenant avec le façonnier, équipement des lignes, délais) avec les affaires réglementaires. Comme ces mesures modifient le périmètre, les coûts et peut-être l'échéancier du volet prédictif, elles passent par une demande de changement (change request) soumise au CCB avant d'être intégrées au plan de management de la conformité. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Exigence de conformité non couverte : responsable, analyse des conséquences et des mesures, puis intégration au plan par la maîtrise des changements.",
+      "tags": ["conformite"]
+    },
+    {
+      "id": "CASE-007-Q2",
+      "caseId": "CASE-007",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 10,
+      "enablers": [2, 3, 4],
+      "approach": "hybrid",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Anaïs Okafor vous demande de présenter dès cette semaine la phase « Développement clinique » à la revue de passage pour la déclarer close. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Montrer à la sponsor les critères de clôture non remplis et les faire satisfaire, dont la reprise des données par la pharmacovigilance, avant la revue." },
+        { "id": "b", "text": "Organiser sans tarder le retour d'expérience final avec l'équipe clinique, puis présenter la phase à la revue pour permettre la réaffectation demandée." },
+        { "id": "c", "text": "Déclarer la phase close comme demandé et reporter les éléments restants dans le plan d'actions de la phase suivante, sous votre suivi." },
+        { "id": "d", "text": "Accepter les livrables de la CRO malgré les réserves et régler le solde du contrat pour pouvoir clore les approvisionnements de la phase." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le retour d'expérience fait partie de la clôture, mais il ne remplace pas les critères non remplis, en particulier la reprise des données de sécurité par la pharmacovigilance.",
+        "c": "Reporter ces éléments revient à clore une phase qui ne remplit pas ses critères approuvés et à reporter un risque pour la sécurité des patients.",
+        "d": "Accepter des livrables sous réserve et payer le solde fait perdre le levier contractuel ; les réserves doivent être levées avant de clore le contrat."
+      },
+      "explanation": "Une phase se clôt lorsque les critères de clôture approuvés sont satisfaits. Ici, trois critères ne le sont pas (C2, C3 et C4 du tableau) : l'archivage du dossier permanent de l'essai est à 80 %, deux livrables de la CRO sont sous réserve et, surtout, le service de pharmacovigilance n'a ni procédure ni formation pour reprendre les données de sécurité qu'il suivra après la mise sur le marché. Valider la préparation à la transition (transition readiness) vers ce service opérationnel est une condition de clôture, pas une formalité : un transfert raté exposerait les patients et le laboratoire. Le chef de projet présente donc ces écarts à la sponsor, fait lever les réserves, terminer l'archivage et former la pharmacovigilance, puis mène le retour d'expérience (lessons learned) avant de libérer l'équipe et de présenter la phase à la revue. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Clôture de phase : critères convenus satisfaits et transition validée par l'équipe qui reprend, avant la revue de passage.",
+      "tags": ["transition", "gouvernance"]
+    },
+    {
+      "id": "CASE-007-Q3",
+      "caseId": "CASE-007",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 7,
+      "enablers": [1, 2, 3],
+      "approach": "hybrid",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Vous apprenez le départ prochain de Mirela Constantin, alors que le dépôt du dossier d'AMM est prévu au mois 16. Quelle est la MEILLEURE action à mener ?",
+      "options": [
+        { "id": "a", "text": "Demander aux ressources humaines de proposer une prime à Mirela pour qu'elle reporte son départ après l'obtention de l'autorisation réglementaire." },
+        { "id": "b", "text": "Attendre l'arrivée de son successeur pour organiser une passation directe entre eux, dossier par dossier, sur plusieurs semaines." },
+        { "id": "c", "text": "Demander à Mirela de rédiger seule, avant son départ, un document complet retraçant l'ensemble de ses échanges avec l'agence européenne, à ce jour." },
+        { "id": "d", "text": "Identifier avec Mirela les connaissances critiques, organiser un binôme avec une collègue et consigner ses échanges dans le référentiel." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La décision de partir appartient à Mirela ; une prime ne traite pas le fond du problème, la concentration du savoir sur une seule personne.",
+        "b": "Le successeur arrivera après le départ de Mirela : attendre rend toute passation directe impossible.",
+        "c": "Un document rédigé seul capte mal le savoir tacite et le contexte des échanges ; sans binôme ni relecture, il risque d'être incomplet."
+      },
+      "explanation": "Le successeur n'arrivera que dans trois mois, donc après le départ de Mirela : attendre ferait perdre l'historique des réunions préalables et les engagements pris oralement avec l'agence, essentiels au dépôt du dossier. Le chef de projet organise donc un transfert des connaissances structuré. Il identifie avec Mirela les connaissances critiques, les fait transmettre par un binôme (shadowing) avec une collègue de l'équipe réglementaire, qui pourra ensuite accueillir le successeur, et fait consigner les échanges et engagements dans le référentiel du projet, accessible à tous. Cette combinaison couvre à la fois les connaissances explicites (documents) et tacites (savoir-faire, contexte des échanges avec l'agence). Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Départ d'un expert clé : identifier le savoir critique, organiser un binôme et alimenter un référentiel partagé, sans attendre le successeur.",
+      "tags": []
+    },
+    {
+      "id": "CASE-007-Q4",
+      "caseId": "CASE-007",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "process",
+      "task": 2,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Vous faites le point sur le périmètre des deux volets du projet : le dossier d'AMM et l'application compagnon. Quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Considérer les modules du dossier d'AMM comme validés, puisque l'assurance qualité a terminé ses contrôles de conformité documentaire." },
+        { "id": "b", "text": "Laisser le développeur terminer le calculateur de dose, puisque l'équipe numérique travaille en itérations et accueille le changement." },
+        { "id": "c", "text": "Faire accepter formellement par Sofia Lindqvist les modules contrôlés, selon les critères d'acceptation du dictionnaire de la WBS." },
+        { "id": "d", "text": "Ajouter le calculateur à la référence de base du périmètre (scope baseline) pour que la documentation reflète ce qui est développé." },
+        { "id": "e", "text": "Faire passer la demande de calculateur par Lukas Brenner et le backlog, en analysant son impact réglementaire avant toute décision." }
+      ],
+      "correct": ["c", "e"],
+      "distractorRationale": {
+        "a": "Le contrôle qualité vérifie l'exactitude des livrables ; il ne remplace pas leur acceptation formelle par la directrice des affaires réglementaires.",
+        "b": "L'itératif accueille le changement par le backlog et le Product Owner, pas par une demande directe à un développeur ; ici, la fonction peut même changer la qualification réglementaire.",
+        "d": "Modifier la référence de base sans demande de changement approuvée contourne la maîtrise des changements et entérine un ajout non évalué."
+      },
+      "explanation": "Deux écarts de gestion du périmètre apparaissent. D'abord, le contrôle qualité vérifie que les livrables sont corrects, alors que la validation du périmètre (validate scope) est leur acceptation formelle par la partie prenante désignée : Sofia Lindqvist doit accepter les modules selon les critères du dictionnaire de la WBS. Ensuite, le calculateur de dose a été demandé directement à un développeur, en contournant le Product Owner. Même en itératif, un nouveau besoin entre dans le backlog, où Lukas Brenner le priorise. Or le tableau (C6) indique que l'application n'est hors dispositif médical que tant qu'elle n'a aucune fonction de calcul de dose : l'impact réglementaire doit donc être analysé et, s'il touche le volet prédictif, faire l'objet d'une demande de changement au CCB. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Contrôle qualité = livrable correct ; validation du périmètre = acceptation formelle. Tout nouveau besoin passe par le backlog ou le CCB.",
+      "tags": ["backlog", "tailoring"]
+    }
+  ]
+}

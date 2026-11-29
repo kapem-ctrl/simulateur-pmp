@@ -1,0 +1,18 @@
+{
+  "palier": 150,
+  "comment": "Cibles du palier en cours. bank:validate signale en erreur tout écart hors tolérance. Paliers suivants : 600 puis 1500.",
+  "targets": {
+    "total": 150,
+    "minPerTask": 4,
+    "minCases": 8,
+    "domainShare": { "people": 0.33, "process": 0.41, "business": 0.26 },
+    "domainTolerance": 0.04,
+    "predictiveShare": 0.4,
+    "predictiveTolerance": 0.06,
+    "difficultyShare": { "1": 0.2, "2": 0.5, "3": 0.3 },
+    "difficultyTolerance": 0.08,
+    "answerPositionTolerance": 0.1,
+    "lengthRankMax": 0.4
+  },
+  "renderableExhibitKinds": ["table", "dashboard"]
+}

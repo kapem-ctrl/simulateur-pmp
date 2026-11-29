@@ -1,0 +1,139 @@
+{
+  "id": "CASE-003",
+  "version": 1,
+  "title": "Déploiement d'un ERP dans le groupe Maravène",
+  "approach": "hybrid",
+  "scenario": "Le groupe agroalimentaire Maravène (2 300 salariés) fabrique des produits laitiers, des biscuits et des plats cuisinés sur trois sites : Ploumoren (laiterie), Vire-la-Lande (biscuiterie) et Castelvieux (plats cuisinés). Il remplace ses logiciels de gestion vieillissants par un ERP unique. Vous êtes chef de projet pour le groupe ; la sponsor est Sophie Marchetti, directrice financière. L'intégrateur Daltéris a signé un contrat à prix forfaitaire ferme (FFP) pour la conception générale, la migration des données et la bascule, et un contrat en temps et matériel (T&M) plafonné pour le paramétrage.\n\nLe plan prévoit des phases prédictives avec revues de phase (phase gates) : conception, migration, puis bascule de chaque site à une date fixe. Le paramétrage se fait en sprints de trois semaines, conclus par une démonstration aux utilisateurs clés. La laiterie ne peut basculer que pendant son arrêt technique annuel, la deuxième semaine d'août, et sa traçabilité des lots est contrôlée par les services vétérinaires. Après le premier sprint, les utilisateurs de la laiterie ont rejeté un écran de traçabilité qu'ils avaient pourtant validé dans un cahier de spécifications de 400 pages. Le directeur de projet de Daltéris, Ravi Subramanian, propose de revenir à des spécifications détaillées signées avant tout paramétrage ; un membre du comité de pilotage suggère au contraire de tout passer en agile, bascules comprises.\n\nÀ Vire-la-Lande, les déclarations de production sur papier seront remplacées par une saisie sur tablette au pied des lignes. Les chefs d'équipe, qui travaillent en 3×8 et n'ont pas d'adresse électronique professionnelle, ont appris ce changement par la rumeur. Seuls deux sur neuf ont assisté à la dernière démonstration, organisée un mardi à 10 h. Les délégués du comité social et économique (CSE) craignent une charge de saisie accrue et des suppressions de postes administratifs. Le projet diffuse une lettre d'information mensuelle unique de douze pages par courriel.\n\nEnfin, Daltéris adresse une réclamation (claim) de 180 k€ : la migration a exigé le nettoyage de 40 000 fiches articles. Selon l'article 7.2 du contrat, Maravène devait livrer des données nettoyées le 15 mars ; les fichiers sont arrivés le 2 mai avec 18 % de doublons. Le directeur des achats veut rejeter la réclamation au motif que le contrat est forfaitaire, et Daltéris laisse entendre qu'elle pourrait réduire son équipe.",
+  "exhibits": [
+    {
+      "kind": "table",
+      "title": "Registre des parties prenantes (extrait)",
+      "columns": ["Partie prenante", "Rôle", "Influence", "Intérêt", "Attitude actuelle", "Attitude souhaitée", "Besoins de communication"],
+      "rows": [
+        ["Sophie Marchetti", "Sponsor, directrice financière", "Élevée", "Élevé", "Favorable", "Moteur", "Synthèse mensuelle : jalons, budget, risques"],
+        ["Jean-Baptiste Le Goff", "Directeur de la laiterie de Ploumoren", "Élevée", "Élevé", "Résistant", "Favorable", "Point hebdomadaire court sur la traçabilité et la bascule d'août"],
+        ["Henri Lecomte", "Directeur de la biscuiterie de Vire-la-Lande", "Élevée", "Moyen", "Neutre", "Favorable", "Impacts sur les cadences des lignes"],
+        ["Chefs d'équipe de Vire-la-Lande (9)", "Futurs utilisateurs de la saisie sur tablette", "Moyenne", "Élevé", "Résistant", "Favorable", "Pas de courriel ; briefings de début de poste ; démonstrations sur les lignes"],
+        ["Délégués du CSE", "Représentants du personnel", "Moyenne", "Élevé", "Résistant", "Neutre", "Information formelle et préalable sur l'emploi et la charge de travail"],
+        ["Mariana Costa", "Directrice du site de Castelvieux", "Moyenne", "Moyen", "Favorable", "Favorable", "Interface avec le système de pilotage d'atelier existant"],
+        ["Ravi Subramanian", "Directeur de projet Daltéris", "Élevée", "Élevé", "Favorable", "Favorable", "Comité contractuel mensuel ; journal des réclamations"]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-003-Q1",
+      "caseId": "CASE-003",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 1,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Après le premier sprint de paramétrage, le comité de pilotage vous demande votre avis sur la proposition de Daltéris et sur celle d'un de ses membres. Quelle est la MEILLEURE recommandation ?",
+      "options": [
+        { "id": "a", "text": "Revenir à des spécifications détaillées signées avant tout paramétrage, pour sécuriser la traçabilité contrôlée par les services vétérinaires." },
+        { "id": "b", "text": "Passer tout le projet en agile, bascules comprises, pour livrer chaque site par incréments dès qu'un module est prêt à être utilisé sur le terrain." },
+        { "id": "c", "text": "Laisser chaque site choisir sa propre approche de développement, selon la culture de ses équipes." },
+        { "id": "d", "text": "Garder le prédictif pour la migration et les bascules, et renforcer le paramétrage itératif par des maquettes testées par les utilisateurs." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Option défendable pour la conformité, mais l'écran rejeté avait justement été validé dans 400 pages : des spécifications plus détaillées ne règlent pas la difficulté à exprimer les besoins sur papier.",
+        "b": "Les bascules dépendent d'une fenêtre fixe et d'une migration unique par site : elles ne se livrent pas par incréments.",
+        "c": "Des approches disparates par site compliqueraient la gouvernance, la migration et l'intégration d'un ERP unique."
+      },
+      "explanation": "L'adaptation (tailoring) consiste à choisir, pour chaque partie du travail, l'approche qui convient. Les bascules dépendent d'une fenêtre fixe (l'arrêt technique d'août), d'une migration unique et des contrôles des services vétérinaires : ces éléments demandent des phases prédictives et des revues de phase. À l'inverse, l'échec du premier sprint montre que les utilisateurs valident mal des exigences sur papier : un cahier de 400 pages n'a pas empêché le rejet de l'écran. Revenir à des spécifications signées aggraverait donc le problème au lieu de le résoudre ; mieux vaut intensifier les boucles de retour (maquettes, tests par les utilisateurs de la laiterie) et intégrer les exigences de traçabilité dans les critères d'acceptation. Tout passer en agile ignorerait la contrainte d'une bascule unique par site. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Hybride : prédictif pour ce qui est contraint et irréversible (migration, bascule), itératif pour ce qui demande du retour utilisateur.",
+      "tags": ["tailoring"]
+    },
+    {
+      "id": "CASE-003-Q2",
+      "caseId": "CASE-003",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 8,
+      "enablers": [1, 3],
+      "approach": "hybrid",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Les chefs d'équipe de Vire-la-Lande ont appris le passage à la tablette par la rumeur, tandis que le directeur de la laiterie réclame des informations plus ciblées. D'après le registre des parties prenantes, quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Rendre la lettre d'information hebdomadaire et demander aux directeurs de site de la transférer à leurs équipes après chaque parution." },
+        { "id": "b", "text": "Revoir le plan de communication pour adapter canaux, fréquence et contenu à chaque groupe, avec un moyen de recueillir leurs retours." },
+        { "id": "c", "text": "Publier toute la documentation du projet sur l'intranet du groupe pour que chacun puisse la consulter." },
+        { "id": "d", "text": "Demander à Henri Lecomte d'annoncer officiellement la saisie sur tablette lors d'une réunion du personnel." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "C'est plus de la même chose : les chefs d'équipe n'ont pas de courriel et un transfert par les directeurs ne garantit ni la réception ni l'échange.",
+        "c": "Une communication en mode tiré (pull) ne touche pas des opérateurs postés qui n'ont pas d'accès régulier à un poste informatique.",
+        "d": "Une annonce ponctuelle et descendante ne crée pas de boucle de retour et ne répond pas aux besoins des autres groupes."
+      },
+      "explanation": "Le registre des parties prenantes montre des besoins très différents : synthèse mensuelle pour la sponsor, point hebdomadaire sur la traçabilité pour la laiterie, information formelle pour le CSE, aucun courriel pour les chefs d'équipe en 3×8. Une lettre unique de douze pages envoyée par courriel ne peut pas répondre à tous. Le chef de projet revoit donc le plan de management des communications (communications management plan) : canaux, fréquence et contenu adaptés à chaque groupe, par exemple des briefings de début de poste et des démonstrations sur les lignes à Vire-la-Lande, avec une boucle de retour (feedback loop) pour recueillir les questions. Augmenter la fréquence du même message ou tout publier sur un intranet ne change rien pour des personnes qui n'y ont pas accès. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Un plan de communication s'adapte à chaque groupe du registre : canal, fréquence, contenu et retour d'information.",
+      "tags": []
+    },
+    {
+      "id": "CASE-003-Q3",
+      "caseId": "CASE-003",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "À Vire-la-Lande, la résistance à la saisie sur tablette grandit et les délégués du CSE demandent une réunion. Quelle est la MEILLEURE approche pour le chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Demander à Henri Lecomte de rendre la saisie sur tablette obligatoire dès la bascule, avec un suivi individuel par les chefs d'équipe." },
+        { "id": "b", "text": "Organiser une formation intensive de tous les opérateurs pendant la semaine qui précède la bascule du site." },
+        { "id": "c", "text": "Évaluer avec Henri Lecomte, les chefs d'équipe et le CSE l'impact du changement sur les postes, puis associer des chefs d'équipe aux sprints." },
+        { "id": "d", "text": "Demander à Daltéris de simplifier les écrans de saisie pour réduire le temps passé par les opérateurs." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La contrainte et le suivi individuel renforcent la résistance et ignorent les inquiétudes exprimées par le CSE.",
+        "b": "La formation est nécessaire, mais une session tardive ne traite ni les causes de la résistance ni l'adéquation des écrans aux besoins.",
+        "d": "Modifier les écrans sans les utilisateurs revient à deviner leurs besoins, et ce paramétrage en T&M a un coût."
+      },
+      "explanation": "La résistance de Vire-la-Lande a des causes concrètes : peur d'une charge de saisie accrue, crainte pour les emplois administratifs, démonstrations organisées à un horaire inadapté aux équipes en 3×8. Pour soutenir le changement organisationnel (organizational change management), le chef de projet évalue d'abord la culture du site et l'impact réel du changement sur les postes, avec le directeur, les chefs d'équipe et les représentants du personnel, que le droit du travail impose de consulter sur l'introduction d'une nouvelle technologie. Associer ensuite des chefs d'équipe aux sprints de paramétrage en fait des relais du changement (change agents) et améliore l'adéquation des écrans. Contraindre, former au dernier moment ou modifier les écrans sans les utilisateurs traite le symptôme sans comprendre la cause. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Résistance au changement : comprendre les causes et l'impact sur les postes, puis faire des utilisateurs des acteurs du changement.",
+      "tags": ["changement-org", "transition"]
+    },
+    {
+      "id": "CASE-003-Q4",
+      "caseId": "CASE-003",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "process",
+      "task": 5,
+      "enablers": [6, 8],
+      "approach": "hybrid",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Le directeur des achats veut rejeter la réclamation de Daltéris, qui laisse entendre qu'elle pourrait réduire son équipe. Quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rejeter la réclamation, puisqu'un contrat à prix forfaitaire fait porter tout dépassement de coût par le vendeur." },
+        { "id": "b", "text": "Accepter la réclamation sans discussion pour éviter que Daltéris ne réduise son équipe avant les bascules." },
+        { "id": "c", "text": "Examiner l'article 7.2 et les faits documentés (dates de livraison, taux de doublons) pour évaluer le bien-fondé de la réclamation." },
+        { "id": "d", "text": "Suspendre le paiement des factures en cours de Daltéris jusqu'au retrait de sa réclamation." },
+        { "id": "e", "text": "Négocier un règlement avec Daltéris selon la procédure de réclamation du contrat, en recourant à une médiation si nécessaire." }
+      ],
+      "selectCount": 2,
+      "correct": ["c", "e"],
+      "distractorRationale": {
+        "a": "Le prix forfaitaire ne couvre pas les surcoûts causés par un manquement de l'acheteur à ses propres obligations contractuelles.",
+        "b": "Payer sans analyse crée un précédent et prive Maravène d'une évaluation du montant réellement justifié.",
+        "d": "Retenir des paiements dus pour faire pression peut constituer un manquement contractuel et envenimer le différend."
+      },
+      "explanation": "Une réclamation (claim) est un désaccord contractuel à traiter selon la procédure de gestion des réclamations (claims administration) prévue au contrat. Le chef de projet vérifie d'abord les faits et les obligations : l'article 7.2 confiait à Maravène la livraison de données nettoyées le 15 mars ; elles sont arrivées le 2 mai avec 18 % de doublons. La réclamation a donc un fondement probable. Un contrat à prix forfaitaire ferme (firm fixed price, FFP) fait porter au vendeur ses propres dépassements, pas ceux causés par un manquement de l'acheteur. La voie privilégiée est ensuite la négociation, puis un mode alternatif de règlement des différends (alternative dispute resolution, ADR) comme la médiation, afin de préserver la relation et l'avancement avant les bascules. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Réclamation : vérifier le contrat et les faits, puis négocier ; la médiation avant le contentieux.",
+      "tags": ["contrats"]
+    }
+  ]
+}

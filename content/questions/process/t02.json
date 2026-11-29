@@ -1,0 +1,116 @@
+{
+  "domain": "process",
+  "task": 2,
+  "questions": [
+    {
+      "id": "PRO-T02-0001",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Fromageries du Haut-Vernet, qui remplace une ligne de conditionnement manuelle par une ligne automatisée. Le projet suit une approche prédictive : la charte du projet (project charter) est approuvée et les exigences sont consignées dans une matrice de traçabilité. En réunion de planification, la responsable de production considère que la formation des opérateurs fait partie du projet ; le responsable maintenance, lui, tient pour acquis que le démontage de l'ancienne ligne est inclus. Aucun document ne précise encore ce que le projet couvre et ce qu'il exclut. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Construire la structure de découpage du projet (WBS) afin que chaque responsable visualise les lots qui le concernent." },
+        { "id": "b", "text": "Élaborer l'énoncé du périmètre avec ses livrables, exclusions et critères d'acceptation, puis le faire revoir." },
+        { "id": "c", "text": "Demander au sponsor de décider si la formation des opérateurs et le démontage de l'ancienne ligne sont inclus." },
+        { "id": "d", "text": "Intégrer la formation et le démontage au projet afin d'éviter un désaccord entre les deux responsables." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La WBS se construit à partir de l'énoncé du périmètre : la décomposer avant d'avoir fixé ce qui est inclus ou exclu reporterait les mêmes ambiguïtés dans les lots de travaux.",
+        "c": "Escalade prématurée : le chef de projet peut clarifier le périmètre avec les responsables concernés à partir de la charte et des exigences ; le sponsor n'intervient que si un désaccord persiste.",
+        "d": "Ajouter des livrables pour éviter un désaccord, sans analyse ni accord, gonfle le périmètre hors budget et ouvre la porte à une dérive du périmètre (scope creep)."
+      },
+      "explanation": "En approche prédictive, le processus Définir le périmètre (Define Scope) transforme la charte et les exigences documentées en un énoncé du périmètre du projet (project scope statement) : description du produit, livrables, critères d'acceptation, hypothèses, contraintes et, surtout, exclusions. C'est exactement ce qui manque ici : faute de frontière écrite, chaque responsable projette ses propres attentes. Le chef de projet rédige donc cet énoncé à partir des exigences et le fait revoir par les parties prenantes clés, ce qui révèle et règle les écarts d'interprétation avant toute décomposition du travail. La WBS vient ensuite, puisqu'elle découle de l'énoncé ; solliciter le sponsor serait prématuré tant que le sujet n'a pas été clarifié avec les intéressés ; tout inclure par commodité créerait du périmètre non budgété. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Prédictif : charte et exigences, puis énoncé du périmètre (avec exclusions), puis WBS, jamais l'inverse.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T02-0002",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez, selon une approche prédictive, la construction de l'aile de rééducation du centre hospitalier de Sainte-Albe. Lors de la revue d'acceptation du livrable « salles de kinésithérapie », la directrice des soins, représentante du client, confirme que les salles respectent les critères d'acceptation du dictionnaire de la WBS. Elle demande toutefois d'ajouter dans deux salles des rails de transfert au plafond, absents du périmètre et estimés à 6 000 €. Le plan de management des changements vous autorise à approuver seul les changements de moins de 10 000 € qui ne modifient pas la référence de base du périmètre (scope baseline) ; les autres relèvent du comité de contrôle des changements (CCB), qui se réunit dans trois jours. Les faux plafonds seront fermés la semaine prochaine. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Approuver vous-même l'ajout des rails, leur coût restant sous votre seuil de 10 000 €, puis mettre à jour les plans concernés." },
+        { "id": "b", "text": "Reporter l'acceptation des salles jusqu'à la décision du CCB sur les rails, afin de ne valider qu'un livrable complet." },
+        { "id": "c", "text": "Indiquer que les rails sont hors périmètre et proposer de les étudier dans un projet ultérieur, après la mise en service." },
+        { "id": "d", "text": "Faire accepter formellement les salles conformes, puis soumettre au CCB une demande de changement analysée, en signalant l'échéance des plafonds." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Votre seuil de 10 000 € ne couvre que les changements sans effet sur la référence de base du périmètre. Les rails ajoutent du contenu au livrable : les approuver seul serait une dérive du périmètre (scope creep) hors de votre autorité.",
+        "b": "Les salles respectent leurs critères d'acceptation : subordonner leur acceptation à une demande nouvelle mélange validation et changement, et retarde sans raison la reconnaissance du travail livré.",
+        "c": "Écarter une demande légitime sans l'analyser ignore la valeur pour les patients et le surcoût d'une pose après fermeture des plafonds ; le chef de projet doit l'instruire par le processus de changement."
+      },
+      "explanation": "La revue décrite correspond à la validation du périmètre (Validate Scope) : le client vérifie les livrables par rapport aux critères d'acceptation et, s'ils sont conformes, les accepte formellement. Les salles étant conformes, leur acceptation doit être obtenue et documentée. La demande de rails, elle, ajoute du contenu absent du périmètre : elle modifie la référence de base du périmètre et sort donc de la délégation du chef de projet, quel que soit son coût. Elle suit la maîtrise intégrée des changements (Perform Integrated Change Control) : analyse d'impact (coût, délai, surcoût d'une pose après fermeture des plafonds), demande de changement, décision du CCB, puis mise à jour des plans. Le comité se réunissant avant la fermeture des plafonds, respecter le processus ne fait pas perdre l'occasion d'une installation moins coûteuse. Le piège est l'option fondée sur le seuil financier : il ne vaut que pour les changements sans effet sur le périmètre. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Validation du périmètre : on accepte le livrable conforme ; tout ajout de contenu passe par le CCB, même sous le seuil financier.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "PRO-T02-0003",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet et Scrum Master d'une équipe Scrum qui développe l'application mobile de la Banque Orelia. En tête du backlog produit (product backlog) figure l'élément « Permettre aux clients de piloter leur budget mensuel », que le Product Owner veut voir avancer dès le prochain sprint. Lors de l'affinage du backlog (backlog refinement), les développeurs (Developers) expliquent qu'ils ne peuvent ni l'estimer ni dire à quoi ressemblerait un résultat terminé : l'élément couvre la catégorisation des dépenses, les alertes de dépassement et des graphiques d'évolution. La planification du sprint (Sprint Planning) a lieu dans quatre jours. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs de découper l'élément en tâches techniques (écrans, API, base de données) pour qu'il tienne dans le sprint." },
+        { "id": "b", "text": "Rédiger vous-même les user stories à partir de l'élément, puis les soumettre au Product Owner pour validation avant la planification." },
+        { "id": "c", "text": "Faciliter un atelier où le Product Owner et les développeurs découpent cet epic en user stories de valeur, avec leurs critères d'acceptation." },
+        { "id": "d", "text": "Proposer au Product Owner d'allonger exceptionnellement le prochain sprint pour réaliser l'élément d'un seul tenant." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Un découpage horizontal en couches techniques ne livre aucune valeur utilisable par le client avant la fin de toutes les couches ; les tâches techniques sont créées par les développeurs dans le sprint backlog, après le découpage en stories.",
+        "b": "Écrire les stories à la place du Product Owner, sans les développeurs, contourne les rôles Scrum : le Scrum Master facilite le découpage, il ne le réalise pas.",
+        "d": "La durée du sprint est fixe pour garder un rythme régulier ; l'allonger afin d'absorber un élément trop gros traite le symptôme au lieu de décomposer l'epic."
+      },
+      "explanation": "L'élément décrit est un epic : trop gros et trop flou pour être estimé ou réalisé en un sprint. La réponse agile consiste à le décomposer, pendant l'affinage, en user stories qui apportent chacune une valeur utilisable (par exemple « voir mes dépenses classées par catégorie »), assez petites pour tenir dans un sprint et dotées de critères d'acceptation (acceptance criteria) clairs. Le Product Owner apporte le quoi et la priorité, les développeurs évaluent la faisabilité et la taille : le découpage est donc collaboratif, et le Scrum Master le facilite sans s'y substituer. Un découpage en couches techniques ne produirait aucun incrément exploitable isolément ; ces tâches relèvent du sprint backlog. Allonger le sprint contourne le cadre au lieu de traiter la cause, c'est-à-dire la taille de l'élément. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Élément trop gros pour un sprint : c'est un epic, que le PO et les développeurs découpent en user stories de valeur lors de l'affinage.",
+      "tags": ["backlog", "scrum-roles"]
+    },
+    {
+      "id": "PRO-T02-0004",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [1, 3],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la modernisation de la centrale hydroélectrique de Valcroze. Le projet est hybride : le génie civil et le remplacement des turbines suivent des phases prédictives avec revues de phase (phase gates), tandis que le logiciel de supervision est développé en sprints à partir d'un backlog produit géré par une Product Owner. L'énoncé du périmètre vient d'être approuvé. Sur le chantier précédent de l'entreprise, des sous-traitants s'étaient opposés sur le contenu de certains lots et des travaux non prévus avaient été réalisés sans accord. Vous préparez maintenant la référence de base du périmètre (scope baseline). Quelles sont les deux actions les PLUS appropriées ? (Choisissez 2 réponses.)",
+      "selectCount": 2,
+      "options": [
+        { "id": "a", "text": "Organiser la WBS par services internes (achats, ingénierie, travaux) pour faciliter l'affectation des ressources à chaque lot." },
+        { "id": "b", "text": "Décomposer les livrables du génie civil et des turbines jusqu'aux lots de travaux (work packages), en couvrant 100 % du périmètre." },
+        { "id": "c", "text": "Détailler dès maintenant chaque fonction du logiciel de supervision en lots de travaux, pour que la WBS soit complète d'emblée." },
+        { "id": "d", "text": "Inscrire dans la WBS chaque activité avec sa durée et ses dépendances, afin d'en tirer directement l'échéancier du projet." },
+        { "id": "e", "text": "Rédiger le dictionnaire de la WBS (WBS dictionary) précisant, pour chaque lot, son contenu, son responsable et ses critères d'acceptation." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Un découpage par services décrit qui travaille (organigramme de l'organisation, OBS), pas ce qui doit être livré ; la WBS est orientée livrables.",
+        "c": "Le logiciel est développé de façon itérative : figer aujourd'hui toutes ses fonctions en lots de travaux contredit l'approche retenue ; leur détail émerge progressivement dans le backlog produit.",
+        "d": "Les activités, leurs durées et leurs dépendances relèvent de la planification de l'échéancier, réalisée à partir des lots de travaux ; les inscrire dans la WBS brouille sa vocation orientée livrables."
+      },
+      "explanation": "La référence de base du périmètre réunit l'énoncé du périmètre approuvé, la WBS et son dictionnaire. Pour la partie prédictive, le chef de projet décompose les livrables, et non les activités ni les services, jusqu'aux lots de travaux, en appliquant la règle des 100 % : tout le travail du périmètre figure dans la WBS, et rien d'autre. Le dictionnaire de la WBS précise ensuite le contenu, le responsable, les critères d'acceptation et les jalons de chaque lot : c'est lui qui aurait évité les désaccords entre sous-traitants et la dérive du périmètre (scope creep) constatés sur le chantier précédent. Pour le logiciel, l'approche hybride prévoit une élaboration progressive : la WBS peut le faire figurer comme un livrable de haut niveau, mais son détail vit dans le backlog produit, affiné sprint après sprint par la Product Owner et l'équipe. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Référence de base du périmètre : énoncé du périmètre, WBS orientée livrables (règle des 100 %) et dictionnaire de la WBS.",
+      "tags": ["tailoring"]
+    }
+  ]
+}

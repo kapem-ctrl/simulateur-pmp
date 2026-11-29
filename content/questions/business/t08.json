@@ -1,0 +1,116 @@
+{
+  "domain": "business",
+  "task": 8,
+  "questions": [
+    {
+      "id": "BUS-T08-0001",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour l'extension du service d'imagerie médicale d'un centre hospitalier régional. Le projet suit une approche prédictive : le plan de management du projet et les références de base (baselines) de périmètre, de coût et d'échéancier ont été approuvés, et le gros œuvre doit commencer dans six semaines. En lisant la lettre d'information d'une fédération hospitalière, vous apprenez qu'un nouvel arrêté sur la radioprotection vient d'être publié. Il renforce les exigences d'épaisseur des parois plombées des salles d'examen et entrera en vigueur avant la fin du chantier. Personne dans l'équipe n'en avait connaissance. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Analyser avec le référent en radioprotection l'applicabilité de l'arrêté et son impact sur le périmètre, le coût et l'échéancier." },
+        { "id": "b", "text": "Soumettre une demande de changement au CCB pour renforcer toutes les parois prévues, par mesure de prudence." },
+        { "id": "c", "text": "Demander au bureau d'études de reprendre les plans d'exécution afin d'y intégrer dès maintenant les nouvelles épaisseurs." },
+        { "id": "d", "text": "Poursuivre selon les plans approuvés, puisque le permis de construire a été délivré avant la publication de l'arrêté." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Une demande de changement s'appuie sur une analyse d'impact. La soumettre avant de savoir si l'arrêté s'applique, et à quelles salles, revient à agir avant d'analyser et peut engager des coûts inutiles.",
+        "c": "Faire reprendre les plans directement contourne la maîtrise intégrée des changements : la baseline approuvée serait modifiée sans analyse ni décision de l'instance compétente.",
+        "d": "Présumer que le texte ne s'applique pas, sans le vérifier, revient à ignorer un changement externe. La date du permis ne garantit pas que le projet échappe au nouvel arrêté : seule une analyse peut le confirmer."
+      },
+      "explanation": "La bonne réponse est a. Face à un changement de l'environnement externe, ici une nouvelle réglementation, le chef de projet commence par le passer en revue : le texte s'applique-t-il au projet, à partir de quand, et quel est son impact sur le périmètre, le coût, l'échéancier et la qualité ? Il s'appuie pour cela sur l'expertise adéquate afin de décider sur des faits. Si l'analyse confirme un impact, il prépare une demande de changement (change request) soumise au comité de contrôle des changements, conformément à la maîtrise intégrée des changements (Perform Integrated Change Control), puis met à jour les plans et informe les parties prenantes. Lancer le changement sans analyse (b), modifier les plans hors processus (c) ou présumer que le texte ne s'applique pas (d) expose le projet à des dépenses inutiles ou à une non-conformité. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Nouvelle réglementation : vérifier son applicabilité et son impact avant toute demande de changement.",
+      "tags": ["env-externe", "conformite"]
+    },
+    {
+      "id": "BUS-T08-0002",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet dans une banque en ligne et accompagnez l'équipe Scrum qui développe une application de gestion budgétaire pour les jeunes actifs. Les sprints durent deux semaines et Kofi, le Product Owner, a fixé un objectif de produit (Product Goal) centré sur l'acquisition de nouveaux clients. Lors de votre veille hebdomadaire, vous constatez que deux concurrents viennent de lancer le paiement fractionné intégré à leur application. Une enquête d'un cabinet indépendant indique que cette option est désormais le premier critère de choix des clients ciblés. Le backlog produit (product backlog) ne contient rien de comparable et le sprint en cours se termine dans huit jours. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs d'ajouter le paiement fractionné au sprint en cours pour réduire l'écart avec la concurrence." },
+        { "id": "b", "text": "Faire estimer la fonctionnalité par les développeurs, puis la proposer à Kofi avec un rang de priorité recommandé." },
+        { "id": "c", "text": "Partager l'enquête avec Kofi pour qu'il évalue l'impact sur la valeur du produit et réordonne le backlog produit." },
+        { "id": "d", "text": "Escalader au sponsor pour qu'il décide d'une révision de la feuille de route (roadmap) du produit." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Injecter du travail au milieu du sprint, sans le Product Owner, contourne le cadre Scrum : le PO décide du quoi et les développeurs gèrent le Sprint Backlog. Rien n'indique d'ailleurs que cette fonctionnalité soit la plus prioritaire.",
+        "b": "Faire chiffrer l'élément avant que sa valeur ait été évaluée inverse l'ordre des actions, et recommander un rang de priorité empiète sur le rôle du PO. L'estimation se fera pendant l'affinage, une fois l'élément ajouté au backlog.",
+        "d": "Escalade prématurée : réordonner le backlog en réponse à une évolution du marché relève du PO. Le sponsor n'intervient que si le changement remet en cause l'objectif de produit ou le financement, ce qui n'est pas le cas ici."
+      },
+      "explanation": "La bonne réponse est c. Le chef de projet assure une veille sur l'environnement externe et transmet les signaux pertinents, ici une évolution du marché, à la personne qui décide du contenu et de la priorité : le Product Owner. Celui-ci évalue l'impact sur la valeur et sur l'objectif de produit, crée si besoin de nouveaux éléments et réordonne le backlog produit. Les développeurs estimeront ensuite ces éléments lors de l'affinage du backlog (backlog refinement), et l'équipe pourra les retenir dans un prochain sprint. Le chef de projet facilite la démarche sans s'approprier la décision ni perturber le sprint en cours. Comme la fonctionnalité sert directement l'objectif d'acquisition déjà fixé, il n'y a pas lieu d'escalader au sponsor. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Évolution du marché en agile : informer le PO, qui évalue la valeur et réordonne le backlog.",
+      "tags": ["env-externe", "backlog", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T08-0003",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [3],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Ingrid dirige, chez un équipementier énergétique, le développement d'une borne de recharge rapide pour véhicules électriques. Le matériel suit un cycle prédictif jalonné de revues de phase (phase gates), tandis que le logiciel embarqué est développé en itérations de trois semaines à partir d'un backlog géré par une Product Owner. Au lancement, il y a dix mois, le registre des risques signalait une possible restriction d'exportation sur le module de puissance, acheté dans un pays tiers. Sa probabilité étant jugée faible, le comité de pilotage avait écarté la qualification, coûteuse, d'un second fournisseur. Depuis, la presse a relayé une aggravation des tensions diplomatiques avec ce pays ; la fiche du risque n'a pas changé. Des restrictions viennent d'être annoncées : la revue de pré-industrialisation est compromise et plusieurs éléments du backlog dépendent de ce module. Avec le recul, qu'aurait dû faire Ingrid ?",
+      "options": [
+        { "id": "a", "text": "Qualifier dès le lancement un second fournisseur du module de puissance afin de supprimer la dépendance à un seul pays, quitte à en accepter le surcoût d'acquisition." },
+        { "id": "b", "text": "Négocier avec le fournisseur une clause de force majeure couvrant les restrictions d'exportation pour transférer le risque." },
+        { "id": "c", "text": "Constituer une réserve de management dédiée aux retards que pourrait causer une restriction d'exportation." },
+        { "id": "d", "text": "Réexaminer régulièrement le contexte géopolitique lors des revues de phase et de l'affinage du backlog, et adapter la réponse au risque." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Option tentante, mais le comité de pilotage avait écarté ce second fournisseur sur la base d'une probabilité faible, ce qui était cohérent au lancement. Le manquement porte sur l'absence de réexamen : une veille continue aurait permis de rouvrir cette option dès que les tensions ont augmenté.",
+        "b": "Une clause de force majeure libère surtout le fournisseur de ses obligations en cas d'événement extérieur : elle ne protège ni l'échéancier ni le périmètre du projet et ne transfère donc pas la menace.",
+        "c": "Un risque identifié relève de la réserve pour aléas (contingency reserve), pas de la réserve de management, destinée aux inconnus. Une réserve n'évite pas non plus d'être pris au dépourvu faute de suivi."
+      },
+      "explanation": "La bonne réponse est d. L'environnement externe évolue en permanence : une analyse faite au lancement ne suffit pas. Le chef de projet doit analyser en continu les changements réglementaires, technologiques, géopolitiques ou de marché et vérifier leur impact sur le périmètre et le backlog. En hybride, les revues de phase et l'affinage du backlog sont des moments naturels pour ce réexamen. Ici, la décision initiale du comité de pilotage était raisonnable au vu d'une probabilité faible ; l'erreur est que la fiche du risque n'a jamais été mise à jour alors que les tensions s'aggravaient. Une réévaluation aurait conduit à rouvrir l'option du second fournisseur, à réordonner le backlog avec la Product Owner ou à escalader à temps. Le second fournisseur (a) est une réponse d'atténuation (mitigate) possible, mais c'est la surveillance continue qui aurait permis de la déclencher au bon moment. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Un risque externe se réévalue en continu : une analyse faite au lancement ne suffit pas.",
+      "tags": ["env-externe", "risk-responses", "backlog"]
+    },
+    {
+      "id": "BUS-T08-0004",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'une plateforme de tri automatisée chez un prestataire logistique. Le projet est mené en mode prédictif : les références de base sont approuvées, le contrat avec le fournisseur de convoyeurs est signé et leur installation débute dans six semaines. Un salon professionnel vient de révéler qu'une nouvelle génération de robots mobiles autonomes, deux fois moins chère qu'il y a un an, permet de trier les colis sans convoyeurs fixes. Deux concurrents de votre client annoncent déjà leur adoption. Le directeur des opérations vous demande si le projet doit évoluer. Quelles sont les DEUX actions à mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Suspendre l'installation des convoyeurs jusqu'à ce que la direction ait choisi entre les deux technologies." },
+        { "id": "b", "text": "Évaluer avec l'ingénierie, la finance et les achats l'impact de cette technologie sur l'analyse de rentabilité (business case), le contrat et les baselines." },
+        { "id": "c", "text": "Inscrire l'opportunité au registre des risques et reporter son analyse à la revue trimestrielle, prévue dans quatre mois." },
+        { "id": "d", "text": "Mettre à jour la référence de base du périmètre pour intégrer les robots mobiles, puis en informer le comité de pilotage." },
+        { "id": "e", "text": "Soumettre les options et leurs impacts au comité de contrôle des changements (CCB) au moyen d'une demande de changement." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Suspendre de sa propre initiative des travaux prévus au contrat, sans analyse ni décision, peut entraîner des pénalités et des retards : c'est une action unilatérale prise avant d'analyser.",
+        "c": "Consigner l'opportunité est utile, mais reporter son analyse après le début de l'installation ferme la fenêtre de décision : le PMI attend une évaluation proactive.",
+        "d": "Modifier une référence de base sans demande de changement approuvée contourne la maîtrise intégrée des changements ; informer après coup ne remplace pas la décision du CCB."
+      },
+      "explanation": "Les bonnes réponses sont b et e. Une rupture technologique peut modifier la valeur attendue du projet : le chef de projet l'évalue d'abord avec les experts concernés, en mesurant son impact sur l'analyse de rentabilité, le périmètre, les coûts, l'échéancier et le contrat en cours. En approche prédictive, toute évolution du périmètre passe ensuite par la maîtrise intégrée des changements : une demande de changement (change request) présente les options documentées au comité de contrôle des changements, qui décide. Les plans et les baselines ne sont mis à jour qu'après approbation. Le calendrier compte : l'installation débutant dans six semaines, attendre la revue trimestrielle (c) ferait perdre l'option, tandis que suspendre les travaux (a) ou modifier la baseline (d) sans décision contourne la gouvernance. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Rupture technologique en prédictif : évaluer l'impact sur la valeur et les baselines, puis demande de changement au CCB.",
+      "tags": ["env-externe", "valeur"]
+    }
+  ]
+}

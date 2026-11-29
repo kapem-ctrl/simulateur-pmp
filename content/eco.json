@@ -1,0 +1,361 @@
+{
+  "source": "docs/ECO_2026.pdf — Grandes lignes du contenu de l'examen PMP, mise à jour juillet 2026 (version française). Titres anglais = traduction de travail, à vérifier avec l'ECO anglais.",
+  "exam": {
+    "totalQuestions": 180,
+    "scoredQuestions": 170,
+    "pretestQuestions": 10,
+    "durationMinutes": 240,
+    "breaks": 2,
+    "breakMinutes": 10,
+    "predictiveShare": 0.4
+  },
+  "domains": [
+    {
+      "id": "people",
+      "code": "PEO",
+      "fr": "Humain",
+      "en": "People",
+      "weight": 0.33,
+      "tasks": [
+        {
+          "n": 1,
+          "fr": "Développer une vision commune",
+          "en": "Develop a common vision",
+          "enablers": [
+            "Garantir une vision partagée avec les principales parties prenantes.",
+            "Promouvoir la vision partagée.",
+            "Maintenir la vision à jour.",
+            "Analyser les situations afin d'identifier la cause profonde d'une mauvaise compréhension de la vision."
+          ]
+        },
+        {
+          "n": 2,
+          "fr": "Gérer les conflits",
+          "en": "Manage conflicts",
+          "enablers": [
+            "Identifier les sources de conflit.",
+            "Analyser le contexte du conflit.",
+            "Mettre en oeuvre une stratégie de résolution convenue.",
+            "Communiquer les principes de gestion des conflits à l'équipe et aux parties prenantes externes.",
+            "Établir un environnement qui favorise le respect des règles de base communes.",
+            "Gérer et rectifier les violations des règles de base."
+          ]
+        },
+        {
+          "n": 3,
+          "fr": "Diriger l'équipe de projet",
+          "en": "Lead the project team",
+          "enablers": [
+            "Établir des attentes au niveau de l'équipe.",
+            "Donner plus d'autonomie à l'équipe.",
+            "Résoudre les problèmes.",
+            "Représenter la voix de l'équipe.",
+            "Soutenir les expériences, les compétences et les perspectives variées de l'équipe.",
+            "Déterminer un style de leadership approprié.",
+            "Établir des rôles et des responsabilités clairs au sein de l'équipe."
+          ]
+        },
+        {
+          "n": 4,
+          "fr": "Impliquer les parties prenantes",
+          "en": "Engage stakeholders",
+          "enablers": [
+            "Identifier les parties prenantes.",
+            "Analyser les parties prenantes.",
+            "Analyser et adapter la communication aux besoins des parties prenantes.",
+            "Exécuter le plan d'implication des parties prenantes.",
+            "Optimiser l'alignement entre les besoins des parties prenantes, les attentes et les objectifs du projet.",
+            "Instaurer un climat de confiance et influencer les parties prenantes pour atteindre les objectifs du projet."
+          ]
+        },
+        {
+          "n": 5,
+          "fr": "Aligner les attentes des parties prenantes",
+          "en": "Align stakeholder expectations",
+          "enablers": [
+            "Classer les parties prenantes par catégorie.",
+            "Identifier les attentes des parties prenantes.",
+            "Faciliter les discussions pour aligner les attentes.",
+            "Organiser et exploiter les opportunités de mentorat."
+          ]
+        },
+        {
+          "n": 6,
+          "fr": "Gérer les attentes des parties prenantes",
+          "en": "Manage stakeholder expectations",
+          "enablers": [
+            "Identifier les attentes des client(e)s internes et externes.",
+            "Aligner et maintenir les résultats sur les attentes des client(e)s internes et externes.",
+            "Superviser la satisfaction/les attentes des client(e)s internes et externes et répondre en conséquence."
+          ]
+        },
+        {
+          "n": 7,
+          "fr": "Assurer le transfert des connaissances",
+          "en": "Help ensure knowledge transfer",
+          "enablers": [
+            "Identifier les connaissances essentielles au projet.",
+            "Acquérir des connaissances.",
+            "Favoriser un environnement propice au transfert des connaissances."
+          ]
+        },
+        {
+          "n": 8,
+          "fr": "Planifier et gérer la communication",
+          "en": "Plan and manage communication",
+          "enablers": [
+            "Établir une stratégie de communication.",
+            "Promouvoir la transparence et la collaboration.",
+            "Établir une boucle de retour d'information.",
+            "Comprendre les exigences en matière de rapports.",
+            "Créer des rapports conformes aux attentes des commanditaires et des parties prenantes.",
+            "Soutenir les processus de rapports et de gouvernance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "code": "PRO",
+      "fr": "Processus",
+      "en": "Process",
+      "weight": 0.41,
+      "tasks": [
+        {
+          "n": 1,
+          "fr": "Développer un plan de management du projet intégré et planifier la livraison",
+          "en": "Develop an integrated project management plan and plan delivery",
+          "enablers": [
+            "Évaluer les besoins, la complexité et l'ampleur du projet.",
+            "Recommander une approche de développement (prédictive, adaptative/agile ou hybride).",
+            "Déterminer les exigences en matière d'informations indispensables (par exemple, la durabilité).",
+            "Recommander une stratégie d'exécution du projet.",
+            "Créer un plan de management du projet intégré.",
+            "Estimer l'effort de travail et les besoins en ressources.",
+            "Évaluer les plans de projet consolidés pour identifier les dépendances, les lacunes et la valeur entrepreneuriale continue.",
+            "Maintenir le plan de management de projet intégré.",
+            "Collecter et analyser des données pour prendre des décisions éclairées sur le projet."
+          ]
+        },
+        {
+          "n": 2,
+          "fr": "Développer et gérer le périmètre du projet",
+          "en": "Develop and manage project scope",
+          "enablers": [
+            "Définir le périmètre.",
+            "Obtenir l'accord des parties prenantes sur le périmètre du projet.",
+            "Décomposer le périmètre."
+          ]
+        },
+        {
+          "n": 3,
+          "fr": "Garantir une livraison axée sur la valeur",
+          "en": "Help ensure value-based delivery",
+          "enablers": [
+            "Identifier les composantes de la valeur avec les principales parties prenantes.",
+            "Prioriser le travail en fonction de la valeur et du retour d'information des parties prenantes.",
+            "Évaluer les opportunités de créer de la valeur de manière incrémentielle.",
+            "Examiner la valeur entrepreneuriale tout au long du projet.",
+            "Vérifier qu'un système de mesure est en place pour suivre les bénéfices.",
+            "Évaluer les options de livraison pour démontrer la valeur."
+          ]
+        },
+        {
+          "n": 4,
+          "fr": "Planifier et gérer les ressources",
+          "en": "Plan and manage resources",
+          "enablers": [
+            "Définir et planifier les ressources en fonction des exigences.",
+            "Gérer et optimiser les besoins et la disponibilité des ressources."
+          ]
+        },
+        {
+          "n": 5,
+          "fr": "Planifier et gérer les approvisionnements",
+          "en": "Plan and manage procurement",
+          "enablers": [
+            "Planifier les approvisionnements.",
+            "Exécuter un plan de gestion des approvisionnements.",
+            "Sélectionner les types de contrats préférés.",
+            "Évaluer les performances des fournisseurs.",
+            "Vérifier que les objectifs de l'accord d'approvisionnement sont atteints.",
+            "Participer aux négociations d'accords.",
+            "Déterminer une stratégie de négociation.",
+            "Gérer les fournisseurs et les contrats.",
+            "Planifier et gérer la stratégie d'approvisionnement.",
+            "Développer une solution de livraison."
+          ]
+        },
+        {
+          "n": 6,
+          "fr": "Planifier et gérer les finances",
+          "en": "Plan and manage finance",
+          "enablers": [
+            "Analyser les besoins financiers du projet.",
+            "Quantifier les risques et les contingences financières pour les imprévus.",
+            "Planifier le suivi des dépenses tout au long du cycle de vie du projet.",
+            "Planifier les rapports financiers.",
+            "Anticiper les futurs défis financiers.",
+            "Suivre les déviations financières et collaborer avec le processus de gouvernance.",
+            "Gérer les réserves financières."
+          ]
+        },
+        {
+          "n": 7,
+          "fr": "Planifier et optimiser la qualité des produits/livrables",
+          "en": "Plan and optimize quality of products/deliverables",
+          "enablers": [
+            "Recueillir les exigences de qualité pour les livrables du projet.",
+            "Planifier les processus et les outils de qualité.",
+            "Exécuter un plan de gestion de la qualité.",
+            "Assurer la conformité réglementaire.",
+            "Gérer le coût de la qualité (CoQ) et la durabilité.",
+            "Effectuer des revues de qualité continues.",
+            "Mettre en oeuvre une amélioration continue."
+          ]
+        },
+        {
+          "n": 8,
+          "fr": "Planifier et gérer l'échéancier",
+          "en": "Plan and manage schedule",
+          "enablers": [
+            "Préparer un échéancier basé sur l'approche de développement sélectionnée.",
+            "Assurer la coordination avec d'autres projets et opérations.",
+            "Estimer les tâches du projet (jalons, dépendances, points d'effort).",
+            "Utiliser des points de comparaison et des données historiques.",
+            "Créer un échéancier du projet.",
+            "Établir une référence de base pour l'échéancier du projet.",
+            "Exécuter un plan de gestion de l'échéancier.",
+            "Analyser les déviations de l'échéancier."
+          ]
+        },
+        {
+          "n": 9,
+          "fr": "Évaluer l'état du projet",
+          "en": "Evaluate project status",
+          "enablers": [
+            "Développer les métriques, l'analyse et la réconciliation du projet.",
+            "Identifier et adapter les artefacts nécessaires.",
+            "S'assurer que les artefacts sont créés, examinés, mis à jour et documentés.",
+            "Garantir l'accessibilité des artefacts.",
+            "Évaluer les progrès actuels.",
+            "Mesurer, analyser et mettre à jour les métriques du projet.",
+            "Communiquer l'état du projet.",
+            "Évaluer en permanence l'efficacité de la gestion des artefacts."
+          ]
+        },
+        {
+          "n": 10,
+          "fr": "Gérer la clôture du projet",
+          "en": "Manage project closure",
+          "enablers": [
+            "Obtenir l'approbation des parties prenantes du projet quant à l'achèvement du projet.",
+            "Déterminer les critères pour clore le projet ou la phase avec succès.",
+            "Valider la préparation à la transition (par exemple, vers l'équipe des opérations ou la phase suivante).",
+            "Conclure les activités pour clore le projet ou la phase (retours d'expérience finaux, rétrospectives, approvisionnement, finances, ressources)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "code": "BUS",
+      "fr": "Environnement commercial",
+      "en": "Business Environment",
+      "weight": 0.26,
+      "tasks": [
+        {
+          "n": 1,
+          "fr": "Définir et établir la gouvernance du projet",
+          "en": "Define and establish project governance",
+          "enablers": [
+            "Décrire et établir la structure, les règles, les procédures, les rapports, l'éthique et les politiques par le biais des actifs organisationnels (OPA).",
+            "Définir les métriques de réussite.",
+            "Déterminer les voies d'escalade et les seuils de gouvernance."
+          ]
+        },
+        {
+          "n": 2,
+          "fr": "Planifier et gérer la conformité du projet",
+          "en": "Plan and manage project compliance",
+          "enablers": [
+            "Confirmer les exigences de conformité du projet (sûreté, santé et sécurité, durabilité, conformité réglementaire).",
+            "Classer les catégories de conformité.",
+            "Déterminer les menaces potentielles pour la conformité.",
+            "Utiliser des techniques pour soutenir la conformité.",
+            "Analyser les conséquences du non-respect.",
+            "Déterminer les mesures nécessaires pour répondre aux besoins de conformité.",
+            "Mesurer dans quelle mesure le projet est conforme."
+          ]
+        },
+        {
+          "n": 3,
+          "fr": "Gérer et maîtriser les changements",
+          "en": "Manage and control changes",
+          "enablers": [
+            "Exécuter le processus de maîtrise des changements.",
+            "Communiquer l'état des changements proposés.",
+            "Mettre en oeuvre les changements approuvés pour le projet.",
+            "Mettre à jour la documentation du projet pour refléter les changements."
+          ]
+        },
+        {
+          "n": 4,
+          "fr": "Éliminer les obstacles et gérer les points à traiter",
+          "en": "Remove impediments and manage issues",
+          "enablers": [
+            "Évaluer l'impact des obstacles.",
+            "Prioriser et mettre en évidence les obstacles.",
+            "Déterminer et appliquer une stratégie d'intervention pour éliminer ou réduire les obstacles.",
+            "Réévaluer continuellement les freins, les obstacles et les points de blocage de l'équipe pour veiller à ce qu'ils soient résolus.",
+            "Reconnaître quand un risque devient un point à traiter.",
+            "Collaborer avec les parties prenantes concernées sur l'approche à adopter pour résoudre les points à traiter."
+          ]
+        },
+        {
+          "n": 5,
+          "fr": "Planifier et gérer les risques",
+          "en": "Plan and manage risk",
+          "enablers": [
+            "Identifier les risques.",
+            "Analyser les risques.",
+            "Suivre et maîtriser les risques.",
+            "Élaborer un plan de gestion des risques.",
+            "Tenir un registre des risques (par exemple, mauvaise sécurité informatique).",
+            "Exécuter un plan de gestion des risques (réponse aux risques liés à la sécurité, gestion des risques liés à la durabilité).",
+            "Communiquer le statut de l'impact d'un risque sur le projet."
+          ]
+        },
+        {
+          "n": 6,
+          "fr": "Amélioration continue",
+          "en": "Continuous improvement",
+          "enablers": [
+            "Utiliser les retours d'expérience.",
+            "S'assurer que les processus d'amélioration continue sont mis à jour.",
+            "Mettre à jour les actifs organisationnels (OPA)."
+          ]
+        },
+        {
+          "n": 7,
+          "fr": "Soutenir le changement organisationnel",
+          "en": "Support organizational change",
+          "enablers": [
+            "Évaluer la culture organisationnelle.",
+            "Évaluer l'impact du changement organisationnel sur le projet et déterminer les actions requises."
+          ]
+        },
+        {
+          "n": 8,
+          "fr": "Évaluer les changements dans l'environnement commercial externe",
+          "en": "Evaluate external business environment changes",
+          "enablers": [
+            "Passer en revue les changements de l'environnement commercial externe (réglementations, technologie, géopolitique, marché).",
+            "Évaluer et prioriser l'impact sur le périmètre du projet/backlog en fonction de ces changements.",
+            "Analyser en continu l'environnement commercial externe pour vérifier l'impact sur le périmètre du projet/backlog."
+          ]
+        }
+      ]
+    }
+  ]
+}

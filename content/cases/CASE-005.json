@@ -1,0 +1,138 @@
+{
+  "id": "CASE-005",
+  "version": 1,
+  "title": "Refonte de l'application mobile et assistant IA d'une banque de détail",
+  "approach": "agile",
+  "scenario": "La Banque Coralis, banque de détail régionale qui compte 1,2 million de clients, refond son application mobile et y intègre un assistant conversationnel fondé sur un grand modèle de langage, fourni sous forme d'API par l'éditeur Lumenor. Le projet suit Scrum, avec des sprints de deux semaines. Vous êtes chef de projet et assurez le rôle de Scrum Master d'une équipe de six développeurs (Developers) et d'un testeur QA, Tomasz Wielicki. La Product Owner, Inès Ferhat, vient de la direction du marketing digital. La sponsor, Hélène Marchetti, directrice du numérique et membre du comité de direction, vise un lancement public à la fin du sprint 12.\n\nDepuis le sprint 6, Inès passe l'essentiel de ses journées à exécuter elle-même les scénarios de test de chaque story : « c'est à moi de garantir que rien de défectueux ne sorte », explique-t-elle. Elle refuse des stories en revue de sprint (Sprint Review) pour des anomalies qu'elle a trouvées, et l'affinage du backlog est souvent annulé faute de temps. Plusieurs développeurs estiment que les tests relèvent d'Inès et de Tomasz, qui ne reçoit les stories que le dernier jour du sprint. La définition de terminé (Definition of Done) se limite à « code relu et déployé en recette ».\n\nAu début du sprint 6, la direction du numérique a annoncé que la vélocité servirait désormais à comparer les équipes entre elles. Pour préparer le comité de pilotage, vous utilisez un outil d'IA générative qui rédige une synthèse à partir des données de l'outil de gestion du backlog. Son dernier rapport conclut : « performance en forte hausse, vélocité +38 %, lancement sécurisé ».\n\nDepuis le début du sprint 7, l'équipe n'a plus accès à l'environnement de recette du système bancaire central (core banking), coupé lors d'une réorganisation de la production informatique. Les stories qui en dépendent sont reportées d'un sprint à l'autre. Vous avez ouvert deux tickets, puis rencontré le responsable de la production, Karim Bensaïd : rétablir l'accès exige un arbitrage budgétaire entre sa direction et celle des risques, qui dépasse son autorité comme la vôtre, et aucune date n'est prévue.\n\nEnfin, la semaine dernière, un test d'intrusion mené par l'équipe du RSSI (CISO), Rodrigo Esteves, a montré qu'une question habilement formulée, de type injection d'instructions (prompt injection), amenait l'assistant à afficher les dernières opérations d'un autre client fictif de l'environnement de test. La politique de sécurité de la banque ne tolère aucune exposition de données de comptes ; or la consultation des comptes par l'assistant figure dans la première version prévue.",
+  "exhibits": [
+    {
+      "kind": "dashboard",
+      "title": "Tableau de bord des sprints 5 à 8",
+      "tiles": [
+        { "label": "Vélocité (points terminés)", "value": "S5 : 32 · S6 : 36 · S7 : 40 · S8 : 44", "status": "ok" },
+        { "label": "Stories terminées", "value": "S5 : 10 · S6 : 10 · S7 : 9 · S8 : 8" },
+        { "label": "Défauts échappés (détectés après la fin du sprint)", "value": "S5 : 2 · S6 : 3 · S7 : 7 · S8 : 11", "status": "bad" },
+        { "label": "Éléments non terminés reportés", "value": "S5 : 1 · S6 : 1 · S7 : 4 · S8 : 5", "status": "warn" },
+        { "label": "Obstacles ouverts", "value": "2", "status": "bad", "note": "Dont l'accès à la recette du core banking, ouvert depuis le début du sprint 7." },
+        { "label": "Lancement public prévu", "value": "Fin du sprint 12", "status": "ok" }
+      ],
+      "note": "Données extraites de l'outil de gestion du backlog à la fin du sprint 8 ; statuts attribués automatiquement par l'outil."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-005-Q1",
+      "caseId": "CASE-005",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 3,
+      "enablers": [7, 1],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Inès vous demande comment elle pourrait dégager du temps pour tester encore plus de scénarios lors des prochains sprints. En tant que Scrum Master, quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Confier à Tomasz la validation de chaque story avant sa présentation à Inès, afin qu'il devienne le contrôle qualité final de l'équipe projet." },
+        { "id": "b", "text": "Proposer à Inès l'appui d'un second testeur pour exécuter les scénarios, afin qu'elle garde la maîtrise de la qualité de chaque story." },
+        { "id": "c", "text": "Animer un atelier avec Inès, Tomasz et les développeurs pour clarifier les rôles et enrichir la Definition of Done avec les tests." },
+        { "id": "d", "text": "Signaler à Hélène Marchetti qu'Inès manque de disponibilité et lui demander de nommer une Product Owner plus présente auprès de l'équipe." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Faire de Tomasz une porte de contrôle en fin de chaîne maintient la qualité comme une phase séparée ; elle doit être intégrée par toute l'équipe via la Definition of Done.",
+        "b": "Conforter Inès dans un rôle de testeuse aggrave la confusion des rôles et l'éloigne encore de l'affinage du backlog, qui relève de sa responsabilité.",
+        "d": "Escalade prématurée : le problème vient d'une mauvaise compréhension des rôles, que le Scrum Master peut traiter lui-même par le coaching."
+      },
+      "explanation": "La meilleure action est d'animer un atelier pour clarifier les rôles. La Product Owner (PO) maximise la valeur : elle ordonne le backlog et accepte les stories au regard des critères d'acceptation (acceptance criteria) ; elle n'est pas le testeur QA de l'équipe. La qualité est l'affaire de toute l'équipe Scrum et se construit pendant le sprint grâce à une Definition of Done exigeante (tests automatisés, tests d'acceptation réussis, revue de code). Ici, la DoD se limite à « code relu et déployé en recette », Tomasz reçoit les stories le dernier jour et l'affinage est sacrifié : c'est cette répartition des rôles qui alimente la hausse des défauts échappés. En leader-serviteur, le Scrum Master coache la PO et les développeurs, et l'équipe autogérée renforce elle-même sa DoD. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "PO = acceptation selon les critères d'acceptation ; la qualité est l'affaire de toute l'équipe, via la Definition of Done.",
+      "tags": ["scrum-roles", "leadership"]
+    },
+    {
+      "id": "CASE-005-Q2",
+      "caseId": "CASE-005",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 9,
+      "enablers": [6, 7],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Avant le comité de pilotage, vous comparez la synthèse produite par l'outil d'IA avec le tableau de bord des sprints 5 à 8. Quelle est la MEILLEURE interprétation à communiquer ?",
+      "options": [
+        { "id": "a", "text": "La synthèse est fiable : la vélocité progresse à chaque sprint, ce qui permet de confirmer au comité le lancement à la fin du sprint 12." },
+        { "id": "b", "text": "La hausse de vélocité reflète surtout des estimations gonflées : il faut corriger la synthèse en présentant aussi les défauts et les reports." },
+        { "id": "c", "text": "La synthèse peut être diffusée telle quelle, à condition de préciser au comité qu'elle a été rédigée par un outil d'IA générative." },
+        { "id": "d", "text": "Il faut demander à l'équipe de réestimer les stories des sprints 6 à 8 pour que sa vélocité redevienne comparable à celle des autres équipes." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Elle reprend la conclusion de l'IA sans vérification : la baisse des stories terminées et la hausse des défauts et des reports contredisent un lancement « sécurisé ».",
+        "c": "Indiquer l'origine du rapport ne corrige pas son contenu trompeur ; le chef de projet reste responsable de l'exactitude de ce qu'il communique.",
+        "d": "Réestimer le passé est un gaspillage et entérine l'usage de la vélocité pour comparer les équipes, qui est précisément la cause du gonflement."
+      },
+      "explanation": "Le tableau de bord contredit la synthèse de l'IA. La vélocité passe de 32 à 44 points alors que le nombre de stories terminées baisse de 10 à 8 : la taille moyenne d'une story a presque doublé (de 3,2 à 5,5 points) depuis que la direction compare les équipes par leur vélocité. Dans le même temps, les défauts échappés passent de 2 à 11 et les éléments reportés de 1 à 5. La vélocité est un outil de planification propre à l'équipe ; utilisée comme indicateur de performance, elle se gonfle sans créer de valeur. Le chef de projet doit vérifier tout contenu produit par une IA avant de le diffuser (vérification humaine, human in the loop), corriger la synthèse et communiquer un état honnête fondé sur la valeur livrée et la qualité, puis analyser les causes avec l'équipe en rétrospective. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Vélocité en hausse avec moins de stories terminées et plus de défauts : estimations gonflées. Toute synthèse d'IA se vérifie avant diffusion.",
+      "tags": ["ia", "metriques-agiles"]
+    },
+    {
+      "id": "CASE-005-Q3",
+      "caseId": "CASE-005",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 4,
+      "enablers": [1, 3, 6],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Au début du sprint 9, l'accès à l'environnement de recette du système bancaire central n'est toujours pas rétabli. Que devez-vous faire MAINTENANT pour traiter cet obstacle ?",
+      "options": [
+        { "id": "a", "text": "Inscrire l'obstacle au journal des points à traiter (issue log), le rendre visible sur le tableau de bord et suivre son évolution à chaque Daily Scrum." },
+        { "id": "b", "text": "Réunir vous-même les responsables des deux directions concernées pour négocier la répartition du budget nécessaire au rétablissement de l'accès." },
+        { "id": "c", "text": "Laisser les développeurs, en tant qu'équipe autogérée, trouver par eux-mêmes un moyen de contourner le blocage d'ici la fin du sprint." },
+        { "id": "d", "text": "Présenter à Hélène Marchetti l'impact mesuré du blocage sur les reports et le lancement, et lui demander de trancher." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Rendre l'obstacle visible est utile mais ne le résout pas ; après deux sprints de blocage et des leviers épuisés, se contenter de le suivre revient à attendre.",
+        "b": "Arbitrer un budget entre deux directions dépasse l'autorité du chef de projet ; c'est à la sponsor de porter cette décision au bon niveau de gouvernance.",
+        "c": "L'obstacle est organisationnel et hors de portée de l'équipe ; l'autogestion ne dispense pas le Scrum Master de lever les obstacles qui la dépassent."
+      },
+      "explanation": "Le Scrum Master lève les obstacles que l'équipe ne peut pas lever seule. Ici, il a déjà utilisé ses leviers : deux tickets, puis une rencontre directe avec Karim Bensaïd. Celui-ci a établi que la solution passe par un arbitrage budgétaire entre deux directions, qui dépasse votre autorité comme la sienne. L'obstacle bloque l'équipe depuis deux sprints, alimente la hausse des éléments reportés et menace le lancement prévu à la fin du sprint 12. Il faut donc escalader par la voie de gouvernance prévue : la sponsor, membre du comité de direction, en lui apportant une évaluation chiffrée de l'impact (reports, date de lancement) pour éclairer sa décision. L'escalade est justifiée parce que les leviers du chef de projet sont épuisés et que la décision sort de son seuil d'autorité. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Obstacle hors de votre autorité et leviers épuisés : escalader au sponsor avec l'impact mesuré.",
+      "tags": ["escalade", "gouvernance"]
+    },
+    {
+      "id": "CASE-005-Q4",
+      "caseId": "CASE-005",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "business",
+      "task": 5,
+      "enablers": [5, 6],
+      "approach": "agile",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Rodrigo Esteves vous présente les résultats du test d'intrusion de l'assistant conversationnel. Quelles sont les DEUX réponses les plus adaptées à ce risque ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Proposer à Inès de retirer la consultation des comptes de la première version tant que les contrôles de sécurité n'ont pas été validés." },
+        { "id": "b", "text": "Souscrire une cyber-assurance couvrant les fuites de données et maintenir le périmètre et la date de lancement prévus." },
+        { "id": "c", "text": "Accepter le risque, puisque la faille a été observée en environnement de test et qu'aucune donnée réelle de client n'a été exposée." },
+        { "id": "d", "text": "Inscrire la menace au registre des risques avec un propriétaire et faire prioriser au backlog des contrôles de l'assistant, puis un nouveau test d'intrusion." },
+        { "id": "e", "text": "Demander aux développeurs de suspendre le sprint en cours pour corriger la faille dès aujourd'hui, sans passer par la Product Owner." }
+      ],
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "L'assurance indemnise une partie des pertes financières mais ne réduit ni la probabilité ni l'atteinte à la confiance des clients ; elle ne respecte pas la tolérance nulle de la banque.",
+        "c": "Une faille démontrée en test se reproduira en production ; l'acceptation passive est incompatible avec la politique de sécurité de la banque.",
+        "e": "Suspendre le sprint en contournant la Product Owner est une action unilatérale ; les correctifs passent par le backlog produit, avec la PO."
+      },
+      "explanation": "La politique de la banque ne tolère aucune exposition de données de comptes : la menace doit être traitée activement avant le lancement. Deux réponses se complètent. L'évitement (avoid) : proposer à la Product Owner, qui décide du contenu de la version, de retirer la consultation des comptes de la première version supprime l'exposition tant que les contrôles ne sont pas validés ; l'assistant peut rester limité aux questions générales. L'atténuation (mitigate) : inscrire la menace au registre des risques (risk register) avec un propriétaire du risque (risk owner), puis faire prioriser au backlog produit des contrôles (filtrage des requêtes, vérification de la session du client) et un nouveau test d'intrusion, pour réintroduire la fonctionnalité en toute sécurité. Le transfert par assurance ne réduit ni la probabilité ni l'atteinte à la réputation, et l'acceptation est incompatible avec une tolérance nulle. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Menace de sécurité et tolérance nulle : éviter (retirer la fonction) ou atténuer (contrôles), pas accepter ni seulement assurer.",
+      "tags": ["securite-it", "risk-responses", "ia"]
+    }
+  ]
+}

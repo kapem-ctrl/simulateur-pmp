@@ -1,0 +1,142 @@
+{
+  "id": "CASE-004",
+  "version": 1,
+  "title": "Modernisation de l'usine d'eau potable de La Roche-Aubert",
+  "approach": "predictive",
+  "scenario": "La communauté d'agglomération du Pays de Lurmont a confié à l'entreprise Seralto Environnement la modernisation de l'usine d'eau potable de La Roche-Aubert, qui alimente 70 000 habitants. Vous êtes chef de projet chez Seralto. Le marché, à prix forfaitaire, prévoit le remplacement des filtres à sable par une ultrafiltration membranaire, une nouvelle unité d'ozonation, des panneaux photovoltaïques et une baisse de 25 % de la consommation d'énergie de l'usine. Le projet est géré de façon prédictive : plan de management, références de base et procédure de changement contractuelle. L'usine reste en service pendant les travaux, et la mise en service doit intervenir à la fin de la semaine 26, avant le pic de consommation estival, sous peine de pénalités.\n\nEn semaine 7, le terrassement du bâtiment membranes (activité C) rencontre une couche rocheuse imprévue : C durera deux semaines de plus. Le conducteur de travaux propose trois leviers : renforcer l'équipe de montage des modules (E) pour gagner deux semaines, pour 48 k€ ; faire livrer les modules d'ultrafiltration (D) trois semaines plus tôt par transport express, pour 35 k€ ; ou doubler l'équipe photovoltaïque (G) pour gagner deux semaines, pour 20 k€.\n\nLe contrôleur qualité vient de relever des porosités sur 9 des 30 soudures inox contrôlées sur la tuyauterie de l'unité d'ozonation (activité F), réalisée par le sous-traitant Inoxa. Le chef de chantier propose de les accepter, l'essai de pression étant bon, « pour ne pas perdre de temps ». Le plan de management de la qualité exige des soudures conformes à la norme citée au cahier des charges, car l'eau qui circule dans ces tuyauteries est destinée à la consommation humaine.\n\nHier, la préfecture a publié un arrêté qui abaisse les seuils de matières en suspension et d'aluminium autorisés dans les rejets d'eaux de lavage vers la rivière ; il s'appliquera le 1er janvier prochain, six mois après la mise en service. La conception actuelle rejette ces eaux après simple décantation. Par ailleurs, Fatou Ndiaye-Morel, vice-présidente de l'agglomération chargée de l'eau, a promis en réunion publique une facture d'eau en baisse de 10 % et une usine « zéro carbone ». Le directeur technique de l'agglomération, Lucas Brémond, se plaint de découvrir les problèmes du chantier par la presse ; l'enquête de satisfaction trimestrielle le classe « insatisfait ».",
+  "exhibits": [
+    {
+      "kind": "table",
+      "title": "Activités du projet (référence de base)",
+      "columns": ["ID", "Activité", "Durée (semaines)", "Prédécesseurs", "Marge totale (semaines)"],
+      "rows": [
+        ["A", "Installation de chantier et dérivation provisoire", 2, "—", 0],
+        ["B", "Démolition des anciens filtres à sable", 4, "A", 0],
+        ["C", "Génie civil du bâtiment membranes", 8, "B", 0],
+        ["D", "Fabrication et livraison des modules d'ultrafiltration", 10, "A", 2],
+        ["E", "Montage des modules et des tuyauteries", 5, "C, D", 0],
+        ["F", "Remplacement de l'unité d'ozonation", 6, "A", 11],
+        ["G", "Pose des panneaux photovoltaïques", 3, "C", 6],
+        ["H", "Automatisme et supervision", 4, "E, F", 0],
+        ["I", "Essais, mise en service et contrôle sanitaire", 3, "G, H", 0]
+      ],
+      "note": "Durée totale de la référence de base : 26 semaines. Marges calculées avant le retard de l'activité C."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-004-Q1",
+      "caseId": "CASE-004",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 8,
+      "enablers": [7, 8],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Le conducteur de travaux vous présente ses trois leviers pour tenir la mise en service de la semaine 26 malgré le retard de l'activité C. D'après le tableau des activités, quelle est la MEILLEURE décision ?",
+      "options": [
+        { "id": "a", "text": "Renforcer l'équipe de montage des modules (E) pour gagner deux semaines, pour 48 k€." },
+        { "id": "b", "text": "Doubler l'équipe photovoltaïque (G), le levier le moins coûteux pour gagner deux semaines." },
+        { "id": "c", "text": "Faire livrer les modules (D) trois semaines plus tôt, le levier qui procure le gain le plus important." },
+        { "id": "d", "text": "Demander à l'agglomération de reporter la mise en service de deux semaines par une demande de changement." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "G a six semaines de marge : l'accélérer coûte 20 k€ sans raccourcir le chemin critique.",
+        "c": "D n'est pas critique (sa marge passe à 4 semaines après le retard de C) : recevoir les modules plus tôt ne fait pas démarrer le montage avant la fin de C.",
+        "d": "Une compression sur le chemin critique suffit ; reporter la mise en service exposerait la collectivité au pic estival et ne doit pas être le premier recours."
+      },
+      "explanation": "Le chemin critique de la référence de base est A-B-C-E-H-I (26 semaines, marge nulle). Le retard de deux semaines sur C le porte à 28 semaines. Pour compresser l'échéancier (schedule compression), seul le raccourcissement d'une activité critique réduit la durée du projet. Renforcer le montage E, activité critique, par compression des délais (crashing) ramène le projet à 26 semaines, et les autres chemins restent plus courts : A-D-E-H-I et A-B-C-G-I passent tous deux à 22 semaines. Les modules D (marge de 2 semaines, portée à 4 par le retard de C) et les panneaux G (marge de 6 semaines) ne sont pas critiques : les accélérer coûte de l'argent sans avancer la mise en service. Reporter la date ferait subir le pic estival à la collectivité et ne se justifie pas quand une compression ciblée suffit. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Pour gagner du temps, on ne compresse que des activités du chemin critique, au moindre coût.",
+      "tags": []
+    },
+    {
+      "id": "CASE-004-Q2",
+      "caseId": "CASE-004",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 7,
+      "enablers": [3, 6],
+      "approach": "predictive",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Le chef de chantier insiste pour accepter les soudures de l'unité d'ozonation afin de « ne pas perdre de temps ». D'après le scénario et le tableau des activités, quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Accepter les soudures, l'essai de pression réussi montrant que la tuyauterie remplit sa fonction." },
+        { "id": "b", "text": "Résilier le contrat d'Inoxa et confier la reprise de toutes ses soudures sur le site à un autre sous-traitant qualifié." },
+        { "id": "c", "text": "Enregistrer la non-conformité, faire reprendre les soudures non conformes et analyser la cause racine avec Inoxa." },
+        { "id": "d", "text": "Arrêter tout le chantier jusqu'à ce qu'un laboratoire externe ait contrôlé chaque soudure déjà réalisée sur le site par Inoxa." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "L'essai de pression ne prouve pas la conformité au cahier des charges ; accepter un défaut sur une installation d'eau potable crée un risque sanitaire et un coût de non-qualité.",
+        "b": "Résilier sans analyser la cause est disproportionné et retarderait le chantier ; le sous-traitant doit d'abord reprendre ses défauts.",
+        "d": "Arrêter tout le chantier, chemin critique compris, est disproportionné pour un défaut localisé sur une activité qui dispose d'une large marge."
+      },
+      "explanation": "Une soudure poreuse est une non-conformité au regard du plan de management de la qualité, même si l'essai de pression est réussi : cet essai vérifie l'étanchéité, pas la qualité exigée pour une tuyauterie d'eau destinée à la consommation humaine. Le chef de projet fait donc enregistrer la non-conformité, reprendre les soudures défectueuses, puis analyse la cause racine (root cause analysis) avec Inoxa (procédé, qualification des soudeurs, contrôle) pour éviter la récidive et décider s'il faut étendre le contrôle. L'argument du temps ne tient pas : le tableau montre une marge de 11 semaines sur l'unité d'ozonation (F), qui absorbe la reprise. Accepter le défaut reporterait sur l'exploitation un coût de non-qualité (cost of poor quality) bien plus élevé. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Non-conformité : l'enregistrer, faire reprendre, analyser la cause racine ; un essai réussi ne remplace pas la spécification.",
+      "tags": ["conformite"]
+    },
+    {
+      "id": "CASE-004-Q3",
+      "caseId": "CASE-004",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 8,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "L'arrêté préfectoral publié hier modifie les seuils applicables aux rejets d'eaux de lavage de l'usine. Quelle est la MEILLEURE action du chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Inscrire l'arrêté au registre des risques avec une réponse d'acceptation passive, puisqu'il ne s'appliquera qu'après la mise en service." },
+        { "id": "b", "text": "Évaluer avec le bureau d'études l'impact du seuil sur la conception, le coût et le planning, puis soumettre une demande de changement." },
+        { "id": "c", "text": "Ajouter dès maintenant une unité de traitement des eaux de lavage au périmètre, pour livrer une usine conforme dès la mise en service." },
+        { "id": "d", "text": "Considérer que la conformité des rejets futurs relève de l'exploitant et laisser l'agglomération traiter le sujet après la réception finale." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un arrêté publié n'est plus une incertitude : l'accepter passivement laisserait l'usine bientôt non conforme sans que le client puisse décider.",
+        "c": "Ajouter du périmètre sans analyse ni accord du client contourne la procédure de changement d'un marché à prix forfaitaire.",
+        "d": "Défendable sur le plan contractuel, mais le chef de projet doit analyser l'impact et éclairer le client ; attendre la réception rendrait la mise en conformité plus coûteuse."
+      },
+      "explanation": "L'arrêté est publié : ce n'est plus un risque incertain mais un changement avéré de l'environnement externe. La conception actuelle, qui rejette les eaux de lavage après simple décantation, risque de rendre l'usine non conforme six mois après sa mise en service, ce qui détruirait une partie de la valeur attendue par la collectivité. Le chef de projet évalue donc avec le bureau d'études l'impact du nouveau seuil sur la conception, le coût et l'échéancier, puis le présente à l'agglomération par une demande de changement (change request) selon la procédure du marché ; c'est elle qui décide de financer ou non la modification. Rester dans le périmètre initial est défendable sur le plan contractuel, mais le PMI attend une analyse proactive des changements externes et une information transparente du client, pas une attente passive. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Changement réglementaire avéré : analyser l'impact sur le périmètre, puis demande de changement au client.",
+      "tags": ["env-externe", "conformite", "durabilite"]
+    },
+    {
+      "id": "CASE-004-Q4",
+      "caseId": "CASE-004",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "people",
+      "task": 6,
+      "enablers": [1, 3],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Les attentes exprimées par la vice-présidente et par le directeur technique de l'agglomération s'écartent de ce que prévoit le marché. Quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Ajouter au prochain rapport un engagement de baisse de 10 % de la facture pour préserver la relation avec l'élue." },
+        { "id": "b", "text": "Rencontrer Mme Ndiaye-Morel et M. Brémond pour confronter leurs attentes aux objectifs du marché et s'accorder sur ce que le projet livrera." },
+        { "id": "c", "text": "Publier un communiqué rectifiant les promesses de la vice-présidente, afin de protéger la réputation de Seralto." },
+        { "id": "d", "text": "Mettre en place avec M. Brémond un point régulier sur l'avancement, les écarts et les indicateurs d'énergie, puis suivre sa satisfaction." },
+        { "id": "e", "text": "Laisser l'agglomération gérer seule la communication de l'élue, qui ne relève pas du périmètre du projet." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "d"],
+      "distractorRationale": {
+        "a": "Promettre une baisse de facture que le marché ne prévoit pas et que Seralto ne maîtrise pas crée une attente impossible à satisfaire.",
+        "c": "Contredire publiquement une élue de la collectivité cliente détruit la confiance ; un écart d'attentes se traite en direct, pas par voie de presse.",
+        "e": "Les attentes du client conditionnent sa satisfaction et la réception : les ignorer laisse grandir un écart qui finira par toucher le projet."
+      },
+      "explanation": "Les attentes de la collectivité divergent du marché : la vice-présidente a promis une baisse de 10 % de la facture et une usine « zéro carbone », alors que le contrat vise une baisse de 25 % de la consommation d'énergie ; le directeur technique se plaint de manquer de visibilité. Le chef de projet identifie ces attentes et les confronte aux objectifs du marché lors d'une rencontre, pour s'accorder sur ce que le projet livrera réellement et sur des bénéfices mesurables. Il met ensuite en place un suivi régulier avec M. Brémond (avancement, écarts, indicateurs d'énergie et de durabilité) et surveille la satisfaction du client (customer satisfaction), que l'enquête trimestrielle signale comme insuffisante. Promettre ce que le marché ne prévoit pas, contredire publiquement l'élue ou ignorer le sujet dégraderait la relation et la confiance. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Attentes du client hors contrat : les clarifier en direct, s'accorder sur les livrables, puis suivre la satisfaction.",
+      "tags": ["durabilite", "valeur"]
+    }
+  ]
+}

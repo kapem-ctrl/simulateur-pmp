@@ -1,0 +1,143 @@
+{
+  "domain": "process",
+  "task": 8,
+  "questions": [
+    {
+      "id": "PRO-T08-0001",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [8],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'une médiathèque municipale. L'échéancier de référence (schedule baseline) est approuvé et la réception du bâtiment constitue un jalon contractuel. Au point hebdomadaire, le conducteur de travaux annonce que la pose des menuiseries extérieures prendra 9 jours de retard, à cause d'une livraison de vitrages non conforme. Cette activité n'est pas sur le chemin critique (critical path) et dispose d'une marge totale (total float) de 6 jours. Aucune autre activité n'a dérivé. Quelle est la MEILLEURE réponse du chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Considérer que le jalon de réception n'est pas menacé, puisque l'activité n'est pas sur le chemin critique, et poursuivre le suivi habituel." },
+        { "id": "b", "text": "Soumettre au comité de contrôle des changements (CCB) une demande de changement décalant de 9 jours la date de réception du bâtiment." },
+        { "id": "c", "text": "Mettre à jour l'échéancier pour mesurer l'effet réel sur le jalon, soit environ 3 jours, puis étudier les options de rattrapage." },
+        { "id": "d", "text": "Exiger de l'entreprise de menuiserie qu'elle travaille le week-end pour rattraper les 9 jours, à ses frais puisque la livraison était non conforme." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Une activité non critique devient critique dès que son retard dépasse sa marge totale. Avec 9 jours de retard pour 6 jours de marge, le jalon est menacé : se contenter du suivi habituel ignore l'écart.",
+        "b": "Demande prématurée et mal chiffrée : l'impact réel sur le jalon est d'environ 3 jours, pas de 9, et les options de rattrapage n'ont pas encore été étudiées.",
+        "d": "Action unilatérale qui vise 9 jours alors que seuls 3 jours menacent le jalon. Elle ne traite pas la cause (vitrages non conformes) et tranche la question des surcoûts sans analyse du contrat."
+      },
+      "explanation": "La bonne réponse consiste à analyser l'écart avant d'agir. La marge totale (total float) indique de combien une activité peut glisser sans retarder la fin du projet ou un jalon. Ici, le retard de 9 jours dépasse la marge de 6 jours : le chemin des menuiseries devient critique, avec une marge négative de 3 jours, et la réception est menacée d'environ 3 jours. Le chef de projet met à jour l'échéancier, mesure cet écart (analyse des écarts, variance analysis), puis étudie avec l'équipe les options de rattrapage sur le nouveau chemin critique : exécution accélérée (fast tracking) d'activités successives ou compression des délais (crashing) ciblée. Une demande de changement sur l'échéancier de référence ne se justifie que si ces leviers échouent ; elle porte alors sur l'écart réel, pas sur le retard brut. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Retard sur une activité non critique : seul le dépassement de la marge totale (retard moins marge) menace la fin ; analyser, puis rattraper, avant de toucher la baseline.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T08-0002",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une chef de projet planifie la construction d'un parc solaire au sol pour un producteur d'électricité. Le gestionnaire du réseau a fixé une date de raccordement ferme : si elle est manquée, le créneau suivant n'est disponible qu'un an plus tard. Le projet d'échéancier, qui n'a pas encore été soumis comme référence de base, se termine 3 semaines après cette date. Le budget est plafonné par le comité d'investissement, sans marge pour des ressources supplémentaires. L'analyse du réseau montre que l'installation des structures et le câblage, deux activités critiques prévues en séquence, peuvent se chevaucher sur 4 semaines, avec un risque modéré de reprises que l'équipe juge maîtrisable. Quelle est la MEILLEURE façon de construire l'échéancier ?",
+      "options": [
+        { "id": "a", "text": "Faire se chevaucher l'installation des structures et le câblage (exécution accélérée), et inscrire le risque de reprises au registre des risques." },
+        { "id": "b", "text": "Ajouter une seconde équipe de câblage pour raccourcir cette activité critique de 3 semaines (compression des délais), sans le risque de reprises du chevauchement." },
+        { "id": "c", "text": "Raccourcir le raccordement administratif et l'aménagement paysager, plus faciles à compresser car ces activités disposent d'une marge importante et peuvent être confiées à des ressources déjà disponibles." },
+        { "id": "d", "text": "Présenter l'échéancier tel quel au comité d'investissement, avec une fin 3 semaines après la date imposée, et lui demander de renégocier le créneau." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "La compression des délais est une technique valable, mais elle ajoute du coût alors que le budget est plafonné sans marge pour des ressources supplémentaires. Elle supposerait un financement que le comité n'a pas accordé.",
+        "c": "Compresser des activités qui disposent de marge ne raccourcit pas le projet : seule la réduction du chemin critique avance la date de fin.",
+        "d": "Le créneau est ferme et sa perte coûterait un an. La chef de projet doit d'abord exploiter les options de compression à sa portée avant de remonter le problème."
+      },
+      "explanation": "Les deux techniques de compression de l'échéancier (schedule compression) raccourcissent le chemin critique sans réduire le périmètre. La compression des délais (crashing) ajoute des ressources : elle augmente le coût. L'exécution accélérée (fast tracking) fait se chevaucher des activités prévues en séquence : elle coûte peu mais augmente le risque de reprises. Le détail décisif est le budget plafonné, sans marge pour des ressources supplémentaires : le crashing est exclu tant que le financement n'évolue pas. Le chevauchement porte sur des activités critiques, offre 4 semaines pour 3 nécessaires et présente un risque jugé maîtrisable, à condition de l'inscrire au registre des risques (risk register) avec un propriétaire et une réponse. L'échéancier ainsi construit peut ensuite être soumis pour devenir la référence de base. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Date imposée : fast tracking si le budget est contraint (plus de risque), crashing si des fonds existent (plus de coût), et uniquement sur le chemin critique.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T08-0003",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'application de fidélité d'une chaîne de magasins de sport. Lors de l'affinage du backlog (backlog refinement), le Product Owner veut connaître la taille de six nouvelles user stories pour préparer la prochaine release. Pour gagner du temps, il propose que le développeur le plus expérimenté chiffre seul chaque story en heures. Plusieurs développeurs restent silencieux ; l'un d'eux vous confie ensuite qu'il ne se sent pas engagé par des estimations faites par un autre. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Accepter la proposition, car le Product Owner est responsable du backlog produit et de la préparation de la release." },
+        { "id": "b", "text": "Estimer vous-même les six stories à partir des estimations des sprints précédents, pour ne pas mobiliser les développeurs." },
+        { "id": "c", "text": "Laisser le développeur expérimenté chiffrer les stories en heures, puis faire valider ses chiffres par le reste de l'équipe au prochain Daily Scrum." },
+        { "id": "d", "text": "Faciliter une estimation relative en points d'effort par tous les développeurs, par exemple en planning poker." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le Product Owner décide du quoi et de la priorité, pas de la manière d'estimer. Une estimation faite par une seule personne ne crée pas d'engagement de l'équipe.",
+        "b": "Le Scrum Master n'estime pas à la place des développeurs : il facilite. Réutiliser des chiffres passés sans l'équipe la prive de la discussion qui donne sa valeur à l'estimation.",
+        "c": "Le problème reste entier : l'estimation est individuelle et en heures. Le Daily Scrum sert à inspecter la progression vers l'objectif du sprint, pas à valider des estimations."
+      },
+      "explanation": "Les estimations appartiennent à ceux qui réalisent le travail : les développeurs (Developers). L'estimation relative en points d'effort (story points) compare la taille, la complexité et l'incertitude des stories entre elles, à partir d'une story de référence, au lieu de prédire des heures. Une technique collective comme le planning poker fait émerger les écarts de compréhension, partage la connaissance et renforce l'engagement de l'équipe. Le Scrum Master facilite et coache ; le Product Owner clarifie les stories et répond aux questions, mais il ne choisit ni qui estime ni comment. Les points obtenus serviront ensuite, avec la vélocité observée, à planifier la release. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "En agile, ce sont les développeurs qui estiment, ensemble et en relatif (points d'effort), et non un expert seul en heures.",
+      "tags": ["estimation", "scrum-roles"]
+    },
+    {
+      "id": "PRO-T08-0004",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [4],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une chef de projet accompagne l'équipe chargée des évolutions du portail client d'un opérateur télécom. L'équipe travaille en Kanban, avec des limites de travail en cours (WIP), sans sprints. Le directeur marketing demande quand les 45 demandes du lot « offres fibre » seront terminées, afin de fixer la date d'une campagne publicitaire. Ces éléments sont de taille comparable à ceux déjà traités. Depuis 12 semaines, l'équipe termine entre 7 et 11 éléments par semaine et son temps de cycle (cycle time) est stable. Quelle est la MEILLEURE façon de répondre à cette demande ?",
+      "options": [
+        { "id": "a", "text": "Demander à chaque membre de l'équipe d'estimer en heures les 45 demandes, puis additionner les résultats pour annoncer une date précise au marketing." },
+        { "id": "b", "text": "Utiliser le débit des 12 dernières semaines pour annoncer une fourchette d'environ 4 à 7 semaines, avec un niveau de confiance, actualisée chaque semaine." },
+        { "id": "c", "text": "Annoncer une date ferme dans 5 semaines, calculée sur le débit moyen de 9 éléments par semaine, et demander à l'équipe de s'y engager." },
+        { "id": "d", "text": "Proposer à l'équipe de passer en sprints de deux semaines afin de mesurer une vélocité avant de communiquer une date au marketing." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Estimer 45 éléments en heures coûte du temps à l'équipe et donne souvent une prévision moins fiable que les données réelles du flux, déjà disponibles et stables.",
+        "c": "S'appuyer sur l'historique est pertinent, mais une date ferme fondée sur la moyenne masque la variabilité du débit et transforme une prévision en engagement imposé à l'équipe.",
+        "d": "Changer de cadre de travail n'est pas nécessaire : le débit observé en Kanban joue déjà, pour la prévision, le rôle que la vélocité joue en Scrum."
+      },
+      "explanation": "En Kanban, la prévision s'appuie sur les données historiques du flux : débit (throughput), temps de cycle (cycle time), diagramme de flux cumulé (CFD). Avec des éléments de taille comparable et un débit observé de 7 à 11 éléments par semaine, 45 demandes représentent environ 4 à 7 semaines (45/11 et 45/7). Présenter une fourchette assortie d'un niveau de confiance reflète honnêtement la variabilité, et l'actualiser chaque semaine permet au marketing d'ajuster son lancement à mesure que les données arrivent. Une date unique fondée sur la moyenne a une probabilité importante d'être dépassée, et la transformer en engagement crée une pression inutile sur l'équipe. Re-estimer en heures ou changer de cadre de travail coûterait du temps sans améliorer la prévision. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Prévision en Kanban : partir du débit historique et donner une fourchette avec un niveau de confiance, mise à jour régulièrement.",
+      "tags": ["kanban", "estimation", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T08-0005",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [2, 1],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Une banque mène un projet hybride de refonte de son application de crédit immobilier. L'infrastructure suit un plan prédictif avec une référence de base (baseline) ; le logiciel est développé en sprints de deux semaines. La mise en production doit se faire pendant une fenêtre de bascule partagée avec un autre projet du portefeuille, la migration du système comptable, prévue dans 6 sprints. Sur les 8 derniers sprints, la vélocité de l'équipe a varié de 26 à 32 points ; il reste 220 points dans le périmètre prévu pour cette release. Vous êtes le chef de projet. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "selectCount": 2,
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs de s'engager sur 37 points par sprint, le minimum nécessaire pour livrer les 220 points avant la fenêtre." },
+        { "id": "b", "text": "Présenter au Product Owner la prévision fondée sur la vélocité, pour qu'il priorise le backlog et fixe ce qui sera livré dans la fenêtre, le reste allant à une release ultérieure." },
+        { "id": "c", "text": "Intégrer deux développeurs supplémentaires dès le prochain sprint afin d'augmenter la vélocité d'environ 30 % et de tenir le périmètre complet." },
+        { "id": "d", "text": "Décaler la mise en production de deux sprints, après la fenêtre partagée, et prévenir l'équipe de la migration comptable une fois le nouveau plan publié." },
+        { "id": "e", "text": "Rencontrer le chef de projet de la migration comptable et le bureau des projets (PMO) pour confirmer les contraintes de la fenêtre et partager la prévision." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "La vélocité mesure une capacité observée, ce n'est pas un objectif à imposer. Exiger 37 points pousse à gonfler les estimations ou à sacrifier la qualité.",
+        "c": "Ajouter des personnes en cours de route réduit souvent la vélocité à court terme (intégration, montée en compétence) ; le gain de 30 % est une hypothèse non fondée et coûteuse.",
+        "d": "La fenêtre est partagée avec un autre projet : la quitter seul et prévenir après coup contourne la coordination du portefeuille et la maîtrise des changements sur la partie prédictive."
+      },
+      "explanation": "Avec une vélocité observée de 26 à 32 points, 6 sprints permettent de livrer environ 156 à 192 points, et non 220 : le périmètre prévu ne tient pas dans la fenêtre. Le chef de projet rend cette prévision visible et laisse le Product Owner, responsable de la valeur, prioriser le backlog pour livrer le plus important dans la fenêtre et reporter le reste : c'est la planification de la release (release planning) fondée sur des données historiques. Comme la fenêtre de bascule est partagée avec un autre projet du portefeuille, il se coordonne aussi tôt avec ce projet et le PMO : confirmer les contraintes, partager la prévision et traiter les dépendances ensemble, plutôt que de découvrir le conflit au dernier moment. Imposer une vélocité, renforcer l'équipe en cours de route ou décaler seul la mise en production ne règlent pas le problème de façon collaborative. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Release planning : capacité = vélocité observée × sprints restants ; si le périmètre dépasse, prioriser avec le PO et se coordonner avec les projets qui partagent la contrainte.",
+      "tags": ["estimation", "backlog"]
+    }
+  ]
+}

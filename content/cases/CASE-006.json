@@ -1,0 +1,139 @@
+{
+  "id": "CASE-006",
+  "version": 1,
+  "title": "Parc solaire avec stockage par batteries pour une coopérative énergétique",
+  "approach": "predictive",
+  "scenario": "La coopérative Énergies du Val d'Orme, qui réunit 4 200 sociétaires, construit un parc solaire de 18 MWc associé à un système de stockage par batteries. Le projet est mené en mode prédictif : plan de management approuvé, références de base (baselines) de périmètre, de coûts et d'échéancier, et comité de contrôle des changements (CCB) présidé par le directeur général et sponsor du projet, Bastien Kerloc'h. Vous êtes chef de projet. Le budget à l'achèvement (BAC) s'élève à 21 M€ et la mise en service est prévue dans neuf mois.\n\nSur le compte de contrôle Génie civil, l'entreprise de terrassement a découvert en juin un banc rocheux que les sondages n'avaient pas détecté, sur une zone de deux hectares. Son évacuation a coûté 420 k€ de plus que prévu et a décalé les travaux. Le banc est aujourd'hui entièrement évacué, la productivité de l'entreprise est revenue au niveau prévu depuis juillet, et l'étude géotechnique complémentaire confirme les hypothèses initiales pour toutes les zones restantes. Le responsable du compte propose pourtant de prévoir le reste à faire en appliquant le CPI actuel, « par prudence ».\n\nLe lot de fourniture et d'installation des batteries n'est pas encore attribué. Le gestionnaire de réseau ne publiera ses règles pour les services d'équilibrage que dans quatre mois : selon ces règles, la capacité nécessaire variera de 10 à 14 MWh et le système de pilotage devra être adapté. Pour tenir la mise en service, la coopérative veut que le fournisseur démarre l'ingénierie sans attendre, tout en restant incité à maîtriser ses coûts. Lors d'une consultation exploratoire, les offres à prix ferme comportaient des provisions pour aléas d'environ 25 %.\n\nLa région vient par ailleurs d'ouvrir une aide couvrant 25 % du coût des systèmes de stockage des projets citoyens. L'aide est accordée, sans mise en concurrence, à tout dossier éligible et complet déposé avant le 31 mars, et le projet est éligible. Le dossier exige une note technique que le bureau d'études habituel, saturé, ne peut livrer qu'en mai. Un second bureau d'études qualifié peut la produire en trois semaines pour 18 k€.\n\nEnfin, à la suite d'une prescription de l'autorité environnementale, le CCB a approuvé hier la demande de changement n° 14 : remplacement des clôtures prévues par une clôture perméable à la petite faune et plantation d'une haie de 1,2 km. L'analyse d'impact présentée au comité chiffre le changement à 240 k€ et trois semaines supplémentaires sur le compte Raccordement, clôtures et aménagements, sans effet sur la date de mise en service. L'entreprise de travaux attend vos instructions.",
+  "exhibits": [
+    {
+      "kind": "table",
+      "title": "Rapport de valeur acquise par compte de contrôle (fin du mois 9, en k€)",
+      "columns": ["Compte de contrôle", "BAC", "PV", "EV", "AC", "CPI", "SPI", "Commentaire"],
+      "rows": [
+        ["CC1 Études, permis et ingénierie", "1 200", "1 200", "1 200", "1 150", "1,04", "1,00", "Terminé"],
+        ["CC2 Génie civil", "3 000", "2 400", "2 100", "2 520", "0,83", "0,88", "Banc rocheux évacué en juin"],
+        ["CC3 Structures et modules photovoltaïques", "9 600", "3 800", "3 610", "3 720", "0,97", "0,95", "Montage conforme au plan"],
+        ["CC4 Batteries et système de pilotage", "5 400", "400", "400", "380", "1,05", "1,00", "Ingénierie préliminaire ; lot de fourniture non attribué"],
+        ["CC5 Raccordement, clôtures et aménagements", "1 800", "300", "270", "280", "0,96", "0,90", "Demande de changement n° 14 approuvée, pas encore intégrée"],
+        ["Total projet", "21 000", "8 100", "7 580", "8 050", "0,94", "0,94", "—"]
+      ],
+      "note": "PV : valeur planifiée (planned value) ; EV : valeur acquise (earned value) ; AC : coût réel (actual cost). CPI = EV / AC ; SPI = EV / PV."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-006-Q1",
+      "caseId": "CASE-006",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 6,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Le CCB vous demande une estimation à terminaison (EAC) réaliste pour le compte Génie civil. D'après le scénario et le rapport de valeur acquise, quelle prévision devez-vous présenter ?",
+      "options": [
+        { "id": "a", "text": "EAC = AC + (BAC − EV), soit 3 420 k€ : l'écart est ponctuel et le reste du travail devrait être réalisé au coût budgété." },
+        { "id": "b", "text": "EAC = BAC / CPI, soit environ 3 600 k€ : la performance de coût observée devrait se maintenir jusqu'à la fin du compte de contrôle." },
+        { "id": "c", "text": "EAC = AC + (BAC − EV) / (CPI × SPI), soit environ 3 750 k€ : le compte est à la fois en dépassement de coût et en retard sur l'échéancier." },
+        { "id": "d", "text": "EAC = AC + ETC ascendante, après une réestimation complète du reste à faire par l'entreprise de terrassement." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "BAC / CPI suppose que la cause de l'écart persiste ; ici, l'écart est atypique et la productivité est revenue au niveau prévu, la prévision serait donc trop pessimiste.",
+        "c": "Cette formule convient quand le retard pèse aussi sur le coût du reste à faire, par exemple une accélération coûteuse ; rien de tel n'est indiqué dans le scénario.",
+        "d": "Une réestimation ascendante se justifie quand les estimations initiales ne sont plus valables ; or l'étude géotechnique les confirme pour les zones restantes."
+      },
+      "explanation": "Le choix de la formule d'estimation à terminaison (EAC, estimate at completion) dépend de la cause de l'écart. Sur le compte Génie civil, CPI = 2 100 / 2 520 ≈ 0,83 : le dépassement de 420 k€ (CV = EV − AC) provient entièrement du banc rocheux, un événement ponctuel désormais traité. La productivité est revenue au niveau prévu et l'étude géotechnique confirme les hypothèses pour les zones restantes : le reste à faire (BAC − EV = 900 k€) devrait donc coûter ce qui était budgété. D'où EAC = AC + (BAC − EV) = 2 520 + 900 = 3 420 k€, soit un écart à terminaison (VAC, variance at completion) de −420 k€ à signaler à la gouvernance. La formule BAC / CPI, proposée « par prudence », extrapolerait une sous-performance qui ne se reproduira pas et fausserait la prévision présentée au comité. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Écart ponctuel : EAC = AC + (BAC − EV) ; tendance durable : BAC / CPI ; estimations invalides : AC + ETC ascendante.",
+      "tags": ["evm"]
+    },
+    {
+      "id": "CASE-006-Q2",
+      "caseId": "CASE-006",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 5,
+      "enablers": [1, 3],
+      "approach": "predictive",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Vous préparez la stratégie d'approvisionnement du lot de fourniture et d'installation des batteries. Quel type de contrat est le PLUS adapté à ce lot ?",
+      "options": [
+        { "id": "a", "text": "Un prix forfaitaire ferme (FFP), afin que le fournisseur porte l'essentiel du risque de coût sur un lot de cette importance." },
+        { "id": "b", "text": "Un contrat en temps et matériel (T&M), facturé selon les heures et le matériel réellement fournis, avec un plafond global." },
+        { "id": "c", "text": "Un prix forfaitaire avec ajustement économique (FP-EPA), indexé sur l'évolution du prix des cellules de batterie." },
+        { "id": "d", "text": "Un coût remboursable avec intéressement (CPIF), qui partage entre les parties les écarts par rapport à un coût cible." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Sur un périmètre aussi incertain, le prix ferme se paie par des provisions élevées (environ 25 % ici), puis par des avenants dès la publication des règles du réseau.",
+        "b": "Le T&M convient à des prestations courtes ou à un renfort de personnel ; pour un lot de 5,4 M€, il incite peu le fournisseur à maîtriser ses coûts.",
+        "c": "L'ajustement économique protège contre la volatilité des prix, pas contre l'incertitude des exigences, qui est ici le vrai problème."
+      },
+      "explanation": "Les exigences du lot sont incertaines : la capacité variera de 10 à 14 MWh et le système de pilotage dépendra de règles que le gestionnaire de réseau ne publiera que dans quatre mois. Or la coopérative veut démarrer l'ingénierie sans attendre et garder le fournisseur incité à maîtriser ses coûts. Un contrat à coût remboursable avec intéressement (CPIF, cost plus incentive fee) répond à ces deux besoins : l'acheteur supporte le risque lié à l'incertitude du périmètre, mais l'intéressement partage les économies et les dépassements par rapport au coût cible. Un prix ferme obligerait le fournisseur à chiffrer un périmètre inconnu, d'où les provisions d'environ 25 % observées et de nombreuses demandes de changement à venir. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Exigences incertaines et besoin d'incitation : coût remboursable avec intéressement (CPIF) ; périmètre stable : prix forfaitaire.",
+      "tags": ["contrats"]
+    },
+    {
+      "id": "CASE-006-Q3",
+      "caseId": "CASE-006",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 5,
+      "enablers": [2, 6],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Bastien Kerloc'h vous demande comment traiter l'aide régionale aux systèmes de stockage qui vient d'être annoncée. Quelle réponse à cette opportunité devez-vous mettre en œuvre ?",
+      "options": [
+        { "id": "a", "text": "Améliorer l'opportunité en renforçant la qualité technique du dossier pour augmenter ses chances d'être retenu face aux autres candidats." },
+        { "id": "b", "text": "Partager l'opportunité en déposant un dossier commun avec une coopérative voisine, qui recevrait une part de l'aide en échange de son appui." },
+        { "id": "c", "text": "Exploiter l'opportunité en confiant la note technique au second bureau d'études, afin de garantir le dépôt du dossier avant le 31 mars." },
+        { "id": "d", "text": "Accepter l'opportunité et déposer le dossier en mai, dès que le bureau d'études habituel aura livré la note technique demandée." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Il n'y a pas d'autres candidats : l'aide est accordée sans mise en concurrence. Améliorer la qualité du dossier ne traite pas le vrai obstacle, le délai.",
+        "b": "Le partage cède une part du gain à un tiers alors que la coopérative peut obtenir l'aide seule ; il ne résout pas non plus le problème de délai.",
+        "d": "Un dépôt en mai est hors délai : l'aide serait perdue. Ce n'est pas une acceptation de l'opportunité, c'est y renoncer."
+      },
+      "explanation": "L'aide est accordée sans mise en concurrence à tout dossier éligible et complet déposé avant le 31 mars, et le projet est éligible : la seule incertitude est de pouvoir déposer à temps. Exploiter (exploit) une opportunité consiste à supprimer cette incertitude pour qu'elle se réalise à coup sûr. Confier la note technique au second bureau d'études, qui la livre en trois semaines pour 18 k€, garantit un gain d'environ 1,35 M€ (25 % du lot Batteries de 5,4 M€). Améliorer (enhance) viserait à augmenter une probabilité, ce qui aurait du sens dans un appel à projets concurrentiel, ce qui n'est pas le cas. Partager (share) convient quand un tiers est mieux placé pour saisir l'opportunité ; ici, la coopérative peut la saisir seule. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Opportunité qu'on peut rendre certaine : exploiter ; augmenter sa probabilité ou son impact : améliorer ; tiers mieux placé : partager.",
+      "tags": ["risk-responses", "env-externe"]
+    },
+    {
+      "id": "CASE-006-Q4",
+      "caseId": "CASE-006",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "process",
+      "task": 1,
+      "enablers": [8, 7],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Le CCB a approuvé hier la demande de changement n° 14 et l'entreprise de travaux attend vos instructions. Quelles sont les DEUX actions à mener ENSUITE ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Réaliser l'analyse d'impact de la demande n° 14 sur le coût, le délai, la qualité et les risques du projet." },
+        { "id": "b", "text": "Mettre à jour les références de base de périmètre, de coûts et d'échéancier, ainsi que les plans et documents touchés, dont le registre des risques." },
+        { "id": "c", "text": "Conserver les références de base actuelles pour continuer à mesurer la performance par rapport au plan d'origine approuvé." },
+        { "id": "d", "text": "Faire confirmer la décision du CCB par le conseil d'administration de la coopérative avant d'engager la moindre mise à jour." },
+        { "id": "e", "text": "Communiquer la décision et ses impacts aux parties prenantes concernées, dont l'entreprise de travaux, et mettre à jour le journal des changements." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "L'analyse d'impact précède la décision : elle a déjà été présentée au CCB pour approuver la demande. La refaire retarderait la mise en œuvre.",
+        "c": "Un changement approuvé doit être intégré aux références de base ; sinon, la valeur acquise du compte serait comparée à un plan qui n'a plus cours.",
+        "d": "Le CCB décide dans le cadre de l'autorité que lui confère le plan de management ; une validation supplémentaire est inutile et retarde la mise en œuvre."
+      },
+      "explanation": "Dans la maîtrise intégrée des changements (integrated change control), l'analyse d'impact et la décision sont déjà faites : le CCB a approuvé la demande n° 14 sur la base d'un impact chiffré (240 k€ et trois semaines sur le compte Raccordement, clôtures et aménagements). L'étape suivante consiste à intégrer le changement au plan de management du projet : mettre à jour les références de base de périmètre, de coûts et d'échéancier, puis les plans et documents touchés (registre des risques, plan des approvisionnements, avenant avec l'entreprise de travaux). Il faut aussi communiquer la décision et ses impacts aux parties prenantes et la consigner au journal des changements (change log) avant la mise en œuvre. Le rapport de valeur acquise le confirme : tant que le changement n'est pas intégré, la performance du compte CC5 est mesurée par rapport à un plan obsolète. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Changement approuvé par le CCB : mettre à jour références de base et plans, puis communiquer et consigner au journal des changements.",
+      "tags": ["gouvernance", "durabilite"]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "domain": "business",
+  "task": 6,
+  "questions": [
+    {
+      "id": "BUS-T06-0001",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la construction d'une résidence de trois immeubles, livrés l'un après l'autre selon un plan de management du projet approuvé et un échéancier de référence (schedule baseline). Les fondations du premier immeuble viennent d'être achevées avec trois semaines de retard : les résultats de l'étude de sol sont arrivés tard et la livraison du béton a été mal coordonnée avec le sous-traitant de terrassement. Les fondations du deuxième immeuble commencent dans un mois, avec les mêmes intervenants. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Animer sans attendre une séance de retours d'expérience avec l'équipe et les sous-traitants, puis intégrer les enseignements à la planification du deuxième immeuble." },
+        { "id": "b", "text": "Noter les difficultés rencontrées pour les présenter dans le rapport final de retours d'expérience, au moment de la clôture du projet." },
+        { "id": "c", "text": "Demander au service achats d'appliquer au sous-traitant de terrassement les pénalités de retard prévues au contrat, avant toute autre démarche, afin de rappeler au titulaire ses engagements contractuels." },
+        { "id": "d", "text": "Soumettre une demande de changement pour décaler de trois semaines, par précaution, le début des fondations du deuxième immeuble." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Attendre la clôture prive le deuxième immeuble, qui démarre dans un mois avec les mêmes intervenants, d'enseignements immédiatement utiles.",
+        "c": "Chercher d'abord à sanctionner ne traite pas les causes du retard et dégrade la collaboration avec un sous-traitant qui reste indispensable.",
+        "d": "Décaler le planning suppose que le problème se répétera : il traite le symptôme au lieu d'analyser les causes pour les éviter."
+      },
+      "explanation": "La bonne réponse est a. Les retours d'expérience (lessons learned) se recueillent et s'exploitent tout au long du projet, pas seulement à la clôture. Le premier immeuble vient de révéler deux causes de retard, l'étude de sol tardive et la mauvaise coordination de la livraison du béton, qui menacent directement le deuxième, réalisé avec les mêmes intervenants. Le chef de projet réunit donc les personnes concernées pour analyser ces causes, consigne les enseignements dans le registre des retours d'expérience (lessons learned register) et les traduit en actions concrètes dans la planification à venir, par exemple une commande anticipée de l'étude de sol et une réunion de coordination avant chaque coulage. La démarche est collaborative et proactive : elle vise l'amélioration, pas la recherche d'un coupable. Si l'analyse montre qu'une modification de l'échéancier de référence reste nécessaire, elle passera ensuite par la maîtrise intégrée des changements. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Retours d'expérience : on les recueille et on les applique pendant le projet, pas seulement à la clôture.",
+      "tags": []
+    },
+    {
+      "id": "BUS-T06-0002",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet agile et accompagnez l'équipe qui fait évoluer le site marchand d'une enseigne de distribution. L'équipe travaille avec un tableau Kanban à quatre colonnes : À faire, Développement, Test, Terminé. Depuis deux mois, le délai de traversée (lead time) moyen est passé de 6 à 11 jours. Le diagramme de flux cumulé (CFD) montre une bande « Test » qui s'élargit régulièrement, et les développeurs démarrent une nouvelle carte dès qu'ils ont fini de coder. Aucune limite de travail en cours (WIP) n'est définie. Le directeur commercial propose de renforcer l'équipe avec deux développeurs supplémentaires. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Appuyer la demande de renfort de deux développeurs, puisque le volume de demandes augmente et que l'équipe semble manquer de capacité." },
+        { "id": "b", "text": "Analyser le goulot du CFD avec l'équipe, l'aider à fixer des limites de WIP au développement et au test, puis suivre le temps de cycle des cartes." },
+        { "id": "c", "text": "Fixer à chaque développeur un nombre minimal de cartes à terminer par semaine et afficher les résultats de chacun à côté du tableau." },
+        { "id": "d", "text": "Ajouter au tableau une colonne « En attente de test » pour rendre visibles les cartes bloquées et en parler chaque jour au point d'équipe." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le problème est un goulot au test, pas un manque de capacité de développement : des développeurs en plus augmenteraient le travail en cours en amont du goulot et allongeraient encore le délai.",
+        "c": "Des objectifs individuels de production relèvent du contrôle et poussent à démarrer encore plus de cartes : ils dégradent le flux et la collaboration.",
+        "d": "Rendre l'attente visible est utile, mais le CFD la montre déjà : sans limite de WIP, les cartes continueront de s'accumuler devant le test."
+      },
+      "explanation": "La bonne réponse est b. Le diagramme de flux cumulé (cumulative flow diagram) montre une bande « Test » qui s'élargit : le travail s'accumule à cette étape, et l'absence de limite de travail en cours (WIP limit) pousse les développeurs à commencer de nouvelles cartes au lieu d'aider à terminer celles qui attendent. Plus il y a de travail en cours, plus le délai de traversée s'allonge. En leader-serviteur, le chef de projet facilite l'analyse du goulot avec l'équipe, qui choisit elle-même ses limites de WIP, puis il suit l'effet de cette expérience sur le temps de cycle (cycle time) pour l'ajuster si besoin : c'est l'amélioration continue du flux, par petits changements mesurés. Ajouter des développeurs gonflerait le travail en amont du goulot, et une colonne supplémentaire rend l'attente visible sans la réduire. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Kanban : un délai qui s'allonge se traite en analysant le goulot et en limitant le WIP avec l'équipe, pas en ajoutant des ressources.",
+      "tags": ["kanban", "metriques-agiles"]
+    },
+    {
+      "id": "BUS-T06-0003",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous dirigez un projet hybride de modernisation d'une ligne d'assemblage chez un équipementier automobile. L'installation des machines suit un plan prédictif avec des revues de fin de phase (phase gates), tandis que le logiciel de supervision est développé en itérations de deux semaines. Après quatre itérations, les rétrospectives de l'équipe logicielle signalent chaque fois que les essais avec les automates de la ligne sont repoussés. De leur côté, les techniciens d'installation ne découvrent les défauts du logiciel qu'aux revues de phase. Le sponsor vous demande comment faire pour que ces enseignements profitent au reste du projet. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "selectCount": 2,
+      "options": [
+        { "id": "a", "text": "Consigner les constats dans les comptes rendus de rétrospective et les présenter de façon consolidée à la prochaine revue de fin de phase." },
+        { "id": "b", "text": "Inviter des techniciens d'installation aux rétrospectives d'itération et tenir un registre des retours d'expérience commun aux deux volets." },
+        { "id": "c", "text": "Demander au responsable logiciel d'identifier les développeurs qui repoussent les essais et de les signaler à leur hiérarchie." },
+        { "id": "d", "text": "Confier au bureau des méthodes une refonte complète du processus d'intégration, appliquée en une seule fois dès la phase suivante." },
+        { "id": "e", "text": "Tester avec les deux équipes de petites améliorations successives (Kaizen), comme un créneau d'essai commun à chaque itération, et en mesurer l'effet." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Attendre la revue de fin de phase laisse le problème se répéter pendant plusieurs itérations : les enseignements doivent être exploités au fil du projet.",
+        "c": "Chercher des coupables crée un climat défensif et ne traite pas la cause, qui tient à l'organisation des essais entre les deux volets, pas à des individus.",
+        "d": "Une refonte d'un bloc, conçue sans les équipes et appliquée plus tard, retarde l'amélioration et va à l'encontre du Kaizen, fondé sur de petits changements testés par ceux qui font le travail."
+      },
+      "explanation": "Les bonnes réponses sont b et e. Les rétrospectives révèlent un problème qui se répète d'une itération à l'autre et qui se situe à l'interface entre les deux volets : l'apprentissage doit donc circuler entre l'équipe logicielle et l'équipe d'installation pendant le projet, sans attendre les revues de fin de phase. Associer les techniciens aux rétrospectives et tenir un registre des retours d'expérience (lessons learned register) partagé rend les enseignements visibles et exploitables à chaque itération. Le Kaizen, amélioration continue par petits pas, consiste ensuite à tester avec les personnes qui font le travail un changement ciblé, ici un créneau d'essai commun avec les automates, à en mesurer l'effet, puis à l'ajuster ou à le généraliser. Une refonte imposée d'un bloc et la recherche de coupables vont à l'encontre de cette démarche collaborative et progressive. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Hybride : les retours d'expérience circulent entre les volets à chaque itération, et l'on améliore par petits pas mesurés (Kaizen).",
+      "tags": []
+    },
+    {
+      "id": "BUS-T06-0004",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la construction d'un parc éolien terrestre, mené selon une approche prédictive. Votre plan de management des risques s'appuie sur la liste de contrôle des risques (risk checklist) standard du PMO. Celle-ci ne mentionne pas le délai d'instruction de la demande de raccordement au réseau électrique, qui vient de retarder le projet de six semaines. Vous avez traité le point à traiter et consigné l'enseignement dans le registre des retours d'expérience. La procédure de l'entreprise prévoit que le PMO valide toute modification de ses modèles. Deux autres projets éoliens commenceront leur planification des risques le mois prochain avec cette liste. Que devez-vous faire ensuite ?",
+      "options": [
+        { "id": "a", "text": "Ajouter dès aujourd'hui le risque de raccordement à la liste de contrôle du PMO, puisque vous disposez des droits de modification du référentiel." },
+        { "id": "b", "text": "Conserver l'enseignement dans le registre du projet et le remettre au PMO avec le rapport final de retours d'expérience, à la clôture." },
+        { "id": "c", "text": "Soumettre au PMO, sans attendre la clôture, l'enseignement et une proposition de mise à jour de la liste de contrôle, pour validation." },
+        { "id": "d", "text": "Prévenir par courriel les chefs des deux futurs projets éoliens de ce risque, afin qu'ils l'ajoutent à leur propre registre des risques." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Disposer des droits techniques ne donne pas l'autorité : la procédure exige la validation du PMO, et modifier seul un actif organisationnel contourne la gouvernance.",
+        "b": "Attendre la clôture prive les deux projets du mois prochain de cet enseignement : la mise à jour des OPA se fait au fil du projet.",
+        "d": "Le courriel aide ponctuellement deux projets, mais laisse le modèle du PMO incomplet : la faille de l'actif organisationnel n'est pas corrigée pour les projets suivants."
+      },
+      "explanation": "La bonne réponse est c. Mettre à jour les actifs organisationnels (organizational process assets, OPA) fait partie de l'amélioration continue et n'attend pas la clôture, d'autant que deux projets utiliseront la même liste de contrôle le mois prochain. Le point à traiter est réglé et l'enseignement figure dans le registre des retours d'expérience (lessons learned register) : l'étape suivante consiste à faire corriger l'actif lui-même en le soumettant à son propriétaire, le PMO, selon la procédure qui exige sa validation. Modifier soi-même le modèle serait rapide, mais contournerait cette gouvernance, même avec des droits d'écriture. Prévenir les deux chefs de projet par courriel les aide ponctuellement, mais laisse la liste de contrôle incomplète pour tous les projets futurs : la cause, une faille du modèle, demeure. Le détail décisif est la procédure de validation par le PMO, qui fait de la proposition formelle la voie à suivre. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Un enseignement qui révèle une faille d'un modèle de l'organisation est transmis au propriétaire de l'OPA pendant le projet, selon sa procédure.",
+      "tags": ["gouvernance"]
+    }
+  ]
+}

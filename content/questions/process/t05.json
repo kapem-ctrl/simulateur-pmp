@@ -1,0 +1,143 @@
+{
+  "domain": "process",
+  "task": 5,
+  "questions": [
+    {
+      "id": "PRO-T05-0001",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour le syndicat intercommunal des eaux d'une agglomération, qui doit remplacer 12 km de canalisations. Le projet suit une approche prédictive : le plan de management des approvisionnements (procurement management plan) prévoit un appel d'offres ouvert, et le cahier des charges (statement of work) est complet, avec tracés validés, plans d'exécution signés, quantités métrées et normes de matériaux figées. Le directeur financier rappelle que l'enveloppe votée par le conseil ne peut pas être dépassée et que le syndicat n'a pas les moyens de contrôler au quotidien les heures et les justificatifs de coûts d'un prestataire. Quel type de contrat le chef de projet doit-il recommander ?",
+      "options": [
+        { "id": "a", "text": "Un contrat en temps et matériel (time and materials, T&M) avec des taux horaires négociés par catégorie de personnel." },
+        { "id": "b", "text": "Un contrat à prix forfaitaire ferme (firm fixed price, FFP) fondé sur le cahier des charges détaillé." },
+        { "id": "c", "text": "Un contrat à coûts remboursables plus honoraires fixes (cost plus fixed fee, CPFF) pour garantir la marge du titulaire." },
+        { "id": "d", "text": "Un contrat à coûts remboursables plus intéressement (cost plus incentive fee, CPIF) avec partage des économies." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le contrat en temps et matériel laisse à l'acheteur le risque sur les quantités et la durée, et il exige justement le suivi des heures que le syndicat ne peut pas assurer. Il convient surtout quand le périmètre est difficile à définir.",
+        "c": "Le CPFF fait porter le risque de coût à l'acheteur, qui rembourse tous les coûts admissibles et doit les auditer. Il se justifie quand le périmètre est incertain, ce qui n'est pas le cas ici.",
+        "d": "Le CPIF incite le vendeur à réduire ses coûts, mais l'acheteur reste exposé aux dépassements et doit vérifier les coûts réels. Ce contrat ne répond ni au plafond budgétaire ni au manque de moyens de contrôle."
+      },
+      "explanation": "Le prix forfaitaire ferme (FFP) est le meilleur choix. Le périmètre est entièrement défini (plans signés, quantités métrées, normes figées) : le vendeur peut chiffrer un prix ferme et assumer le risque de coût, ce qui protège l'enveloppe votée. L'acheteur paie le prix convenu contre des livrables conformes : il n'a pas à auditer les heures ni les coûts réels, ce qui correspond à ses moyens limités. Les contrats à coûts remboursables (CPFF, CPIF) et en temps et matériel (T&M) laissent une part importante du risque de coût à l'acheteur et demandent un contrôle serré des dépenses ; ils conviennent quand le périmètre est flou ou évolutif. Le choix du type de contrat découle donc de la clarté du périmètre et de la répartition du risque recherchée entre acheteur et vendeur. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Périmètre complet et stable, budget à ne pas dépasser : prix forfaitaire ferme (FFP), le risque de coût passe au vendeur.",
+      "tags": ["contrats"]
+    },
+    {
+      "id": "PRO-T05-0002",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [8],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Ingrid Sørensen, chef de projet, dirige selon une approche prédictive l'installation d'une ligne de conditionnement stérile pour un laboratoire pharmaceutique. L'intégrateur travaille sous contrat à prix forfaitaire ferme. Il adresse une réclamation (claim) de 140 000 € : d'après lui, l'équipe qualité du laboratoire a exigé par courriel des essais de qualification supplémentaires. L'équipe qualité affirme que ces essais figuraient déjà dans la spécification contractuelle, et le journal des changements ne contient aucune demande approuvée. L'article 14 du contrat prévoit, en cas de désaccord, une analyse conjointe par les responsables du contrat sous 15 jours, puis une médiation, puis un arbitrage. Quelle est la MEILLEURE action de la chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Rejeter la réclamation par écrit, puisque le prix forfaitaire ferme fait porter au vendeur tout dépassement de coût." },
+        { "id": "b", "text": "Enregistrer la réclamation comme demande de changement et la soumettre au comité de contrôle des changements (CCB)." },
+        { "id": "c", "text": "Avec l'acheteur, documenter les faits et engager l'analyse conjointe prévue à l'article 14 du contrat pour négocier un règlement." },
+        { "id": "d", "text": "Proposer à l'intégrateur un avenant de 140 000 € afin de ne pas retarder la qualification de la ligne." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le prix forfaitaire n'interdit pas les réclamations : si le client a réellement demandé un travail hors contrat, le vendeur peut avoir droit à une compensation. Un rejet sans analyse durcit le différend et pousse vers l'arbitrage.",
+        "b": "Les parties ne s'accordent même pas sur l'existence d'un changement : c'est un changement contesté, qui relève de la procédure prévue au contrat et non d'une décision interne du CCB. Une demande de changement viendra seulement si la négociation conclut à un changement réel.",
+        "d": "Payer sans analyser les faits revient à reconnaître une réclamation peut-être infondée et à modifier le contrat hors procédure. Ce n'est ni responsable vis-à-vis du budget ni conforme à l'article 14."
+      },
+      "explanation": "La meilleure action est d'appliquer la procédure de réclamation du contrat. Quand l'acheteur et le vendeur ne s'accordent pas sur l'existence d'un changement ou sur sa compensation, il s'agit d'un changement contesté, donc d'une réclamation. Elle se documente et se traite selon les termes du contrat ; la négociation directe est le mode de règlement privilégié, avant les modes alternatifs de règlement des différends (alternative dispute resolution, ADR) comme la médiation, puis l'arbitrage. La chef de projet agit avec l'acheteur, qui détient la délégation contractuelle, et s'appuie sur des faits : courriels, spécification, journal des changements. Le CCB n'intervient que si la négociation conclut à un changement réel, pour valider l'avenant et mettre à jour les références de base (baselines). Rejeter, céder ou passer directement en comité sont des réponses prématurées. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Réclamation contestée : documenter et négocier selon la clause du contrat ; médiation (ADR) puis arbitrage seulement en cas d'échec.",
+      "tags": ["contrats"]
+    },
+    {
+      "id": "PRO-T05-0003",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [7],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet dans une banque en ligne qui confie à un studio externe le développement d'une fonctionnalité de gestion des cartes bancaires. Le travail sera mené en sprints de deux semaines avec un Product Owner de la banque, et le backlog produit (product backlog) devrait évoluer après chaque test auprès des clients. Le service achats veut appliquer son modèle habituel : un prix forfaitaire ferme sur une spécification complète. Le studio propose au contraire une régie en temps et matériel (time and materials) sans plafond. Vous préparez avec l'acheteur la stratégie de négociation. Quelle position est la MEILLEURE ?",
+      "options": [
+        { "id": "a", "text": "Proposer un contrat-cadre à prix fixe par sprint, périmètre priorisé par le Product Owner et résiliation anticipée possible." },
+        { "id": "b", "text": "Défendre le prix forfaitaire ferme sur tout le backlog initial, afin de transférer au studio le risque lié aux évolutions et de garantir la maîtrise du budget total." },
+        { "id": "c", "text": "Accepter la régie sans plafond proposée par le studio, puisqu'une démarche agile suppose une flexibilité budgétaire totale." },
+        { "id": "d", "text": "Rémunérer le studio au point d'effort (story point) livré, afin de ne payer que le travail réellement produit par l'équipe." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Un forfait sur un périmètre appelé à changer pousse le studio à inclure une forte marge de risque, puis à facturer chaque évolution par avenant. La flexibilité dont le Product Owner a besoin disparaît et la relation devient conflictuelle.",
+        "c": "Une régie sans plafond laisse tout le risque de coût à la banque, sans limite ni incitation. L'agilité n'oblige pas à renoncer à la maîtrise du budget : on peut fixer le coût par itération et faire varier le périmètre.",
+        "d": "Les points d'effort sont des estimations relatives fixées par l'équipe elle-même : les payer incite à les gonfler. Ils mesurent un volume de travail, pas la valeur livrée aux clients."
+      },
+      "explanation": "La meilleure position est un contrat adapté à l'agilité. Un contrat-cadre (master services agreement) fixe les conditions générales, puis chaque sprint ou lot est acheté à coût et durée fixes, tandis que le périmètre reste variable et priorisé par le Product Owner. L'option de résiliation anticipée (early termination) permet à la banque de s'arrêter dès que la valeur attendue est atteinte. Le risque est ainsi partagé : le studio est assuré d'être payé pour sa capacité, la banque maîtrise son budget et garde la main sur les priorités. Préparer la stratégie de négociation consiste à défendre cette structure gagnant-gagnant, plutôt que d'imposer le modèle habituel des achats ou de céder à la proposition du vendeur. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Contrat agile : coût et durée fixés par itération, périmètre variable priorisé par le PO, sortie anticipée possible.",
+      "tags": ["contrats", "valeur"]
+    },
+    {
+      "id": "PRO-T05-0004",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [4],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Une enseigne de magasins de bricolage a confié la refonte de son site de vente en ligne à une équipe Scrum d'un prestataire externe. Le contrat prévoit un bon de commande renouvelable chaque trimestre, sous réserve d'une revue de performance du fournisseur. Le chef de projet côté client, Mateus Oliveira, prépare cette revue avec la Product Owner de l'enseigne. Le prestataire met en avant une vélocité en hausse de 30 % et un nombre élevé de user stories démarrées. Quelles informations le chef de projet doit-il privilégier pour évaluer la performance du fournisseur ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "La vélocité du prestataire comparée à celle des équipes Scrum internes de l'enseigne." },
+        { "id": "b", "text": "La part des incréments acceptés en revue de sprint selon les critères d'acceptation et la définition de terminé (Definition of Done)." },
+        { "id": "c", "text": "Le nombre de user stories démarrées pendant le trimestre, signe de la réactivité de l'équipe." },
+        { "id": "d", "text": "Le nombre d'heures travaillées par chaque développeur du prestataire, pour vérifier son taux d'occupation." },
+        { "id": "e", "text": "Les résultats obtenus en production sur les fonctionnalités livrées, comme le taux de conversion et les défauts signalés." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "La vélocité est propre à chaque équipe et à son échelle d'estimation : la comparer d'une équipe à l'autre n'a pas de sens et pousse à gonfler les estimations.",
+        "c": "Des stories démarrées mais non terminées n'apportent aucune valeur ; un travail en cours élevé signale plutôt un problème de flux.",
+        "d": "Le taux d'occupation des développeurs mesure l'effort, pas le résultat. Ce contrôle individuel relève du micro-management et ne dit rien de la valeur livrée."
+      },
+      "explanation": "En agile, la performance d'un fournisseur s'évalue sur ce qu'il livre réellement et sur la valeur obtenue, et non sur des indicateurs d'activité. La part des incréments acceptés par la Product Owner, au regard des critères d'acceptation (acceptance criteria) et de la Definition of Done, montre si l'équipe livre un produit utilisable et de qualité. Les résultats en production (conversion, défauts) indiquent si les objectifs métier de l'accord sont atteints. La vélocité, le nombre de stories commencées ou les heures par personne sont des mesures d'activité : elles peuvent progresser sans aucune valeur ajoutée, et la vélocité n'est pas comparable d'une équipe à l'autre. Le chef de projet prépare donc la revue avec des faits orientés résultats, puis en discute avec le fournisseur avant de décider du renouvellement. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Performance d'un fournisseur agile : incréments acceptés et valeur obtenue, pas vélocité ni heures facturées.",
+      "tags": ["contrats", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T05-0005",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [5],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez un projet hybride de modernisation d'une centrale hydroélectrique. Le remplacement des turbines suit un plan prédictif avec revues de phase (phase gates) ; le logiciel de supervision est développé en itérations par une équipe interne, qui dépend des données d'interface fournies par le turbinier. Les turbines sont achetées sous contrat à prix fixe avec intéressement (fixed price incentive fee, FPIF) : coût cible 8 M€, honoraires cibles 0,8 M€, partage 70/30 acheteur/vendeur, prix plafond 9,5 M€. La réserve pour aléas (contingency reserve) couvre déjà un paiement jusqu'au prix plafond. Le turbinier annonce désormais un coût final prévisionnel de 9,6 M€. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Maintenir le suivi habituel, puisque le prix plafond protège l'acheteur et que le dépassement relève désormais du seul turbinier." },
+        { "id": "b", "text": "Demander au sponsor d'augmenter le budget du projet pour couvrir le coût final annoncé par le turbinier." },
+        { "id": "c", "text": "Proposer de convertir le contrat en coûts remboursables plus honoraires fixes (CPFF) pour préserver la marge du turbinier." },
+        { "id": "d", "text": "Analyser avec le turbinier les causes du dépassement et renforcer le suivi de la qualité, des délais et des interfaces." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "L'acheteur est protégé financièrement, mais un vendeur qui travaille à perte est tenté de réduire la qualité, de ralentir ou de multiplier les réclamations. Ignorer ce risque contredit la gestion proactive attendue du chef de projet.",
+        "b": "Avec un FPIF, l'acheteur ne paie pas plus que le prix plafond, hors changements approuvés, et la réserve pour aléas couvre déjà ce montant. Solliciter le sponsor est inutile et traduit une mauvaise lecture du contrat.",
+        "c": "Passer en coûts remboursables transférerait le risque de coût à l'acheteur, alors que le contrat actuel le protège. Ce serait une concession majeure sans contrepartie, contraire aux intérêts du projet."
+      },
+      "explanation": "La meilleure action est de renforcer la surveillance du contrat avec le fournisseur. Le prix cible vaut 8,8 M€ (8 + 0,8) et le point de prise en charge totale (point of total assumption, PTA) se situe à 9,0 M€, soit 8 + (9,5 − 8,8) / 0,7. Au-delà, le vendeur supporte seul chaque euro de dépassement : à 9,6 M€ de coût, il est payé 9,5 M€ et perd donc 0,1 M€. Le risque financier de l'acheteur est maîtrisé, mais un nouveau risque apparaît : un fournisseur en perte peut rogner sur la qualité, prendre du retard, négliger des livrables peu visibles comme les données d'interface attendues par l'équipe logicielle, ou chercher à se rattraper par des réclamations. Le chef de projet analyse donc les causes avec lui, intensifie les inspections et le suivi, et met à jour le registre des risques. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "FPIF au-delà du PTA : le plafond protège l'acheteur, mais un vendeur en perte impose un suivi renforcé de la qualité et des réclamations.",
+      "tags": ["contrats"]
+    }
+  ]
+}

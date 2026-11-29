@@ -1,0 +1,143 @@
+{
+  "domain": "process",
+  "task": 6,
+  "questions": [
+    {
+      "id": "PRO-T06-0001",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'un centre aquatique intercommunal, géré selon une approche prédictive avec une référence de base des coûts (cost baseline) de 5 M€. Le plan de management des coûts prévoit que tout indice de performance des coûts (CPI) inférieur à 0,90 soit présenté au comité de pilotage. Au dernier rapport mensuel, le CPI est de 0,80, l'indice de performance des délais (SPI) de 1,00 et l'indice de performance à réaliser (TCPI) calculé sur le budget à l'achèvement (BAC) atteint 1,20. Le sponsor vous demande d'« obtenir de l'équipe qu'elle termine dans le budget initial ». Quelle est votre MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Fixer à chaque responsable de lot un objectif de CPI de 1,20 sur le travail restant et en contrôler le respect chaque semaine." },
+        { "id": "b", "text": "Combler l'écart constaté en puisant dans la réserve de management, afin de présenter de nouveau un projet dans le budget." },
+        { "id": "c", "text": "Analyser les causes de l'écart, puis présenter au comité une EAC réaliste et des options de décision, un TCPI de 1,20 étant peu atteignable." },
+        { "id": "d", "text": "Attendre le prochain jalon avant d'alerter quiconque, puisque le SPI de 1,00 montre que le projet reste sous contrôle." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Un objectif de CPI de 1,20 exige une efficacité supérieure de 50 % à la performance actuelle, sans traiter la cause de l'écart : c'est du contrôle, pas une action corrective réaliste.",
+        "b": "La réserve de management est hors de la référence de base et relève de la gouvernance : la mobiliser sans le comité contourne le processus, et masquer l'écart n'en traite pas la cause.",
+        "d": "Un SPI de 1,00 ne compense pas un CPI de 0,80 : attendre laisse l'écart se creuser et retarde l'information du comité, alors que le seuil de 0,90 est déjà franchi."
+      },
+      "explanation": "Un CPI de 0,80 signifie que chaque euro dépensé ne produit que 0,80 € de valeur acquise ; le SPI de 1,00 montre que le délai, lui, est tenu. Le TCPI (to-complete performance index) de 1,20 indique que le travail restant devrait être réalisé 20 % plus efficacement que prévu, soit un saut de 50 % par rapport à la performance actuelle (1,20 / 0,80 = 1,5) : sans cause identifiée et corrigée, c'est irréaliste. Le chef de projet ne promet donc pas l'impossible au sponsor. Il analyse la cause racine de l'écart, établit une estimation à l'achèvement (EAC, estimate at completion) crédible et, puisque le CPI est sous le seuil de 0,90 fixé par le plan de management des coûts, il présente au comité de pilotage la situation et des options : actions correctives, demande de changement sur le budget ou sur le périmètre. La décision appartient à la gouvernance. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "TCPI nettement supérieur au CPI : objectif irréaliste ; analyser la cause, prévoir une EAC et soumettre des options à la gouvernance.",
+      "tags": ["evm", "gouvernance"]
+    },
+    {
+      "id": "PRO-T06-0002",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une chef de projet dirige la construction d'un parc éolien terrestre selon un plan de management de projet prédictif. Le budget à l'achèvement (BAC) est de 20 M€. À mi-parcours, la valeur acquise (EV, earned value) est de 10 M€ et le coût réel (AC, actual cost) de 11,5 M€. L'analyse de cause racine attribue tout l'écart à une pénalité douanière unique de 1,5 M€ liée à l'importation des nacelles ; un nouveau contrat de transport à prix ferme écarte toute récidive, et l'équipe confirme que les estimations initiales du travail restant restent valables. Le comité de pilotage attend une prévision du coût final pour décider d'un éventuel financement complémentaire. Que doit présenter la chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Une estimation à l'achèvement (EAC) de 21,5 M€, obtenue par AC + (BAC − EV), en documentant l'hypothèse d'un écart ponctuel." },
+        { "id": "b", "text": "Une EAC de 23 M€, obtenue par BAC / CPI, car le CPI cumulé est l'indicateur le plus fiable de la performance future, et que l'écart observé risque de se reproduire." },
+        { "id": "c", "text": "Une EAC fondée sur une nouvelle estimation ascendante de tout le travail restant, à mener avec l'équipe avant toute réponse." },
+        { "id": "d", "text": "Une prévision égale au BAC de 20 M€, puisque l'écart est exceptionnel et que sa cause est désormais maîtrisée." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "BAC / CPI suppose que l'efficacité constatée se maintiendra sur le travail restant ; or l'analyse montre un écart ponctuel non récurrent, et cette formule surestime le besoin de 1,5 M€.",
+        "c": "Une réestimation ascendante (AC + ETC) se justifie quand les estimations initiales ne sont plus valables ; l'équipe vient de les confirmer, et ce travail retarderait la décision sans gain de précision.",
+        "d": "Les 1,5 M€ sont déjà dépensés et figurent dans le coût réel : annoncer 20 M€ masquerait un dépassement certain et priverait le comité d'une information honnête."
+      },
+      "explanation": "Le choix de la formule d'EAC dépend de la cause de l'écart. Ici, le CPI de 0,87 (10 / 11,5) ne traduit pas une tendance : l'écart vient d'un événement unique, sa récidive est écartée et les estimations du travail restant sont confirmées. On retient donc que le reste du travail sera réalisé au coût budgété : EAC = AC + (BAC − EV) = 11,5 + (20 − 10) = 21,5 M€, soit un écart à l'achèvement (VAC, variance at completion) de −1,5 M€. La formule BAC / CPI (20 / 0,87, soit 23 M€) suppose que la sous-performance se poursuit, ce que l'analyse contredit ; une réestimation ascendante n'est utile que si les estimations initiales sont devenues invalides. En documentant l'hypothèse retenue, la chef de projet donne au comité une base de décision fiable, honnête et traçable pour évaluer le besoin de financement. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Écart ponctuel et estimations toujours valables : EAC = AC + (BAC − EV) ; écart durable : EAC = BAC / CPI.",
+      "tags": ["evm", "estimation"]
+    },
+    {
+      "id": "PRO-T06-0003",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [3, 4],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une jeune entreprise de technologie financière développe une application de microcrédit en Scrum, avec des sprints de deux semaines et une équipe stable de sept personnes dont le coût est d'environ 45 000 € par sprint. Les investisseurs ont accordé 540 000 € pour atteindre l'objectif de produit (Product Goal) et demandent un suivi financier lisible à chaque revue de sprint (Sprint Review). Le Product Owner vous demande, en tant que chef de projet, comment organiser ce suivi des dépenses. Quelle est la MEILLEURE approche ?",
+      "options": [
+        { "id": "a", "text": "Établir dès maintenant un budget détaillé par activité pour l'ensemble du produit, puis contrôler chaque écart par rapport à cette référence." },
+        { "id": "b", "text": "Suivre le coût par sprint et un graphique d'avancement (burnup) comparant budget consommé et valeur livrée, mis à jour à chaque revue." },
+        { "id": "c", "text": "Demander aux développeurs de saisir chaque jour leurs heures par user story afin de calculer le coût réel de chaque fonctionnalité." },
+        { "id": "d", "text": "Présenter la vélocité de l'équipe à chaque revue, ce qui suffit puisque le coût de l'équipe est fixe d'un sprint à l'autre." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un budget détaillé par activité pour tout le produit suppose un périmètre figé ; en agile, le périmètre émerge et ce niveau de détail initial serait vite obsolète.",
+        "c": "La saisie quotidienne des heures par user story est du micro-management coûteux ; avec une équipe stable, le coût par sprint suffit à piloter les dépenses.",
+        "d": "La vélocité mesure le rythme de livraison, pas la consommation du financement : seule, elle ne montre ni le budget restant ni le rapport entre dépenses et valeur livrée."
+      },
+      "explanation": "Avec une équipe stable, le coût par sprint (45 000 €) est quasi fixe : le financement de 540 000 € correspond donc à environ 12 sprints. Le suivi le plus simple et le plus transparent consiste à suivre ce coût par sprint et à afficher un graphique d'avancement budgétaire (burnup chart) qui compare le budget consommé à la valeur réellement livrée, c'est-à-dire les éléments conformes à la définition de terminé (Definition of Done). À chaque revue de sprint, le Product Owner et les investisseurs voient combien de sprints restent finançables et quelle part de l'objectif de produit est atteinte, ce qui permet d'arbitrer le backlog selon la valeur. Ce suivi léger respecte l'autogestion de l'équipe et rend l'information visible sans bureaucratie. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Agile avec équipe stable : coût par sprint × sprints restants, et burnup du budget consommé face à la valeur livrée.",
+      "tags": ["metriques-agiles", "valeur"]
+    },
+    {
+      "id": "PRO-T06-0004",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [7],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez le projet de dossier patient informatisé d'un centre hospitalier selon une approche hybride : l'infrastructure suit des phases prédictives avec jalons, et les modules logiciels sont développés en itérations. La référence de base des coûts inclut une réserve pour aléas (contingency reserve) calculée à partir des risques du registre des risques (risk register) ; une réserve de management (management reserve) est détenue par le comité de direction. Un nouveau décret impose un chiffrement renforcé des données de santé, événement que personne n'avait identifié. La mise en conformité est estimée à 180 000 €, et il reste 250 000 € dans la réserve pour aléas. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Utiliser la réserve pour aléas, suffisante pour absorber les 180 000 €, puis informer le comité de direction au prochain rapport, en précisant l'usage fait de la réserve." },
+        { "id": "b", "text": "Reporter l'exigence de chiffrement à la fin du projet afin de préserver le budget et les jalons de la phase en cours." },
+        { "id": "c", "text": "Demander à l'équipe logicielle d'intégrer le chiffrement dans l'itération en cours, en compensant par des heures supplémentaires." },
+        { "id": "d", "text": "Analyser l'impact, puis soumettre une demande de changement visant à mobiliser la réserve de management auprès du comité de direction." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La réserve pour aléas a été calculée pour les risques identifiés du registre ; l'utiliser pour un événement imprévu laisserait ces risques sans couverture et contournerait la gouvernance.",
+        "b": "Une obligation réglementaire ne se reporte pas pour protéger le budget : ce report exposerait l'hôpital à une non-conformité et ne règle pas le besoin de financement.",
+        "c": "Imposer ce travail en cours d'itération contourne la priorisation du backlog et l'autogestion de l'équipe, et ne traite pas la question de son financement."
+      },
+      "explanation": "La réserve pour aléas fait partie de la référence de base des coûts et couvre les risques identifiés (inconnus connus) du registre ; le chef de projet la gère dans le cadre de son autorité. La réserve de management couvre les événements non identifiés (inconnus inconnus) : elle est hors de la référence de base, et sa mobilisation relève de la gouvernance. Le décret n'avait pas été identifié : puiser dans la réserve pour aléas laisserait sans couverture les risques pour lesquels elle a été calculée. Le chef de projet analyse donc l'impact sur le coût, le délai et les modules concernés, puis soumet une demande de changement au comité de direction pour débloquer la réserve de management. Une fois la demande approuvée, la référence de base des coûts est mise à jour et la décision est communiquée aux parties prenantes. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Risque identifié : réserve pour aléas (dans la baseline, gérée par le PM) ; événement non identifié : réserve de management (hors baseline, accord de la gouvernance).",
+      "tags": ["risk-responses", "conformite", "gouvernance"]
+    },
+    {
+      "id": "PRO-T06-0005",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [5],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Une enseigne de jardinerie refond sa boutique en ligne avec une équipe Scrum. La release prévoit 12 sprints pour un budget de 600 000 €, soit 50 000 € par sprint, et un backlog de release de 400 points. Après 6 sprints, 300 000 € ont été dépensés, mais seuls 160 points répondent à la définition de terminé (Definition of Done). Le chef de projet applique la valeur acquise adaptée à l'agile (AgileEVM) et obtient un CPI de 0,80 et un SPI de 0,80. La vélocité est stable depuis le sprint 3. Quelles sont les DEUX meilleures actions du chef de projet ? (Choisissez 2 réponses.)",
+      "selectCount": 2,
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs d'augmenter leur engagement de points par sprint afin de ramener le CPI à 1,00 d'ici la fin de la release." },
+        { "id": "b", "text": "Partager avec le Product Owner et le sponsor une prévision transparente : au rythme actuel, tout le backlog coûterait environ 750 000 €." },
+        { "id": "c", "text": "Attendre la fin de la release pour recalculer les indicateurs, car une vélocité stable devrait suffire à combler l'écart." },
+        { "id": "d", "text": "Demander au sponsor un complément de 150 000 € afin de livrer l'intégralité du backlog initial, sans revoir les priorités." },
+        { "id": "e", "text": "Aider le Product Owner à réordonner le backlog pour livrer d'abord les éléments à plus forte valeur dans le budget restant." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Exiger plus de points par sprint est une pression qui pousse à gonfler les estimations ou à sacrifier la qualité ; ce sont les développeurs qui déterminent leur capacité.",
+        "c": "Une vélocité stable signifie justement que l'écart va se maintenir : attendre la fin de la release priverait le Product Owner et le sponsor du temps nécessaire pour arbitrer.",
+        "d": "Réclamer d'emblée un financement pour tout le backlog initial traite le périmètre comme figé et court-circuite l'arbitrage de valeur du Product Owner ; le sponsor doit décider sur la base de la prévision et des options."
+      },
+      "explanation": "En AgileEVM, la valeur acquise correspond à la part du backlog de release terminée : 160 / 400 points, soit 40 % de 600 000 € = 240 000 €. Avec 300 000 € dépensés (AC) et 300 000 € prévus à mi-release (PV), le CPI et le SPI valent 0,80. Comme la vélocité est stable, cette tendance est fiable : EAC = BAC / CPI = 750 000 €, soit environ 15 sprints au lieu de 12. Le chef de projet anticipe ce défi financier : il rend la prévision visible au Product Owner et au sponsor, sans l'enjoliver, puis aide le Product Owner, responsable de la valeur et de l'ordre du backlog, à placer les éléments les plus précieux dans les 300 000 € restants. Le sponsor peut ensuite décider en connaissance de cause d'un éventuel financement complémentaire. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "AgileEVM : EV = part du backlog terminée × BAC ; CPI inférieur à 1 et vélocité stable : rendre la prévision visible et prioriser la valeur avec le PO.",
+      "tags": ["evm", "metriques-agiles", "backlog"]
+    }
+  ]
+}

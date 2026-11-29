@@ -1,0 +1,143 @@
+{
+  "domain": "people",
+  "task": 7,
+  "questions": [
+    {
+      "id": "PEO-T07-0001",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la rénovation du système de contrôle-commande d'une centrale hydroélectrique. Le projet suit un plan de management prédictif approuvé et entre en phase d'exécution. Ingrid, ingénieure senior, est la seule à connaître en détail les automates d'origine, leurs anomalies récurrentes et les réglages accumulés en trente ans d'exploitation. Elle vous annonce qu'elle part à la retraite dans deux mois, avant la bascule vers le nouveau système. En dehors des schémas d'origine, presque rien de ce qu'elle sait n'est documenté. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Recenser avec Ingrid les connaissances critiques pour la bascule et désigner nommément les personnes qui les reprendront d'ici son départ." },
+        { "id": "b", "text": "Demander au sponsor de négocier le report du départ en retraite d'Ingrid jusqu'à la fin du projet." },
+        { "id": "c", "text": "Demander à Ingrid de rédiger avant son départ un manuel complet des automates, avec procédures de maintenance et paramètres de réglage." },
+        { "id": "d", "text": "Consigner ce départ dans le registre des leçons apprises afin de l'analyser lors de la clôture du projet." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Escalade prématurée : le chef de projet dispose de leviers pour organiser le transfert, et un report éventuel ne ferait que repousser le problème.",
+        "c": "Un manuel exhaustif demandé sans priorité arrive trop tôt dans la démarche : il faut d'abord savoir quelles connaissances sont critiques, et une grande part du savoir-faire d'Ingrid s'écrit mal.",
+        "d": "Attendre la clôture revient à laisser partir la connaissance : la situation exige une action proactive pendant l'exécution, pas une simple trace."
+      },
+      "explanation": "La première étape consiste à identifier les connaissances essentielles au projet : ce qu'Ingrid sait et qui sera indispensable à la bascule (anomalies, réglages, historique des incidents). Ce recensement, mené avec elle, permet ensuite de choisir les moyens de transfert adaptés (travail en binôme, démonstrations sur site, documentation ciblée) et de désigner des successeurs qui disposeront de temps pour apprendre. C'est le cœur de la gestion des connaissances du projet (Manage Project Knowledge) : rendre explicite ce qui peut l'être et organiser de personne à personne la transmission du savoir tacite. Exiger un manuel complet avant d'avoir priorisé disperse l'effort, escalader au sponsor est prématuré, et attendre la clôture fait perdre la connaissance. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Départ d'un expert clé : identifier d'abord avec lui les connaissances critiques, puis organiser leur transfert vers des successeurs désignés.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T07-0002",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe Scrum qui développe l'application mobile d'une banque en ligne. Rafael, développeur, est le seul à maîtriser le module de rapprochement des paiements. Pendant ses trois jours d'absence, deux user stories du sprint sont restées bloquées. Les autres développeurs reconnaissent qu'ils n'osent pas modifier son code, et Rafael explique qu'il n'a pas le temps de leur montrer, car il enchaîne les stories urgentes. Le Product Owner s'inquiète pour la prochaine livraison. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander au Product Owner d'ajouter au sprint en cours une story pour que Rafael documente tout le module." },
+        { "id": "b", "text": "Faciliter avec les développeurs le choix de pratiques de partage, comme le travail en binôme sur ce module." },
+        { "id": "c", "text": "Répartir vous-même les prochaines stories du module entre les autres développeurs pour les faire monter en compétence." },
+        { "id": "d", "text": "Signaler la dépendance au responsable hiérarchique de Rafael pour qu'il lui fixe un objectif de transmission." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Ajouter du travail au sprint en cours contourne les développeurs, qui gèrent le sprint backlog ; de plus, une documentation rédigée seul par Rafael, déjà surchargé, ne transmet pas son savoir-faire.",
+        "c": "Attribuer soi-même les stories est une action unilatérale contraire à l'autogestion de l'équipe, et sans accompagnement elle risquerait de ralentir encore la livraison.",
+        "d": "Escalade prématurée vers la hiérarchie : le sujet relève de la façon de travailler de l'équipe, que le Scrum Master peut faciliter directement."
+      },
+      "explanation": "Le savoir de Rafael est en grande partie tacite : il se transmet mieux en travaillant ensemble qu'en lisant un document. Le rôle du Scrum Master est de rendre la dépendance visible et de créer un environnement où le partage devient naturel, sans l'imposer. En faisant choisir à l'équipe autogérée (self-managing) des pratiques comme le travail en binôme (pair programming) ou en groupe (mob programming) sur les stories du module, Rafael transmet son savoir tout en livrant les stories urgentes, ce qui lève son objection de manque de temps. La rétrospective (Sprint Retrospective) est un bon moment pour ancrer ces pratiques. Ajouter une story en cours de sprint, distribuer le travail soi-même ou escalader vers la hiérarchie contournent tous l'équipe. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Silo de connaissances en agile : le Scrum Master facilite des pratiques de partage choisies par l'équipe (binôme, mob), il n'impose ni n'escalade.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "PEO-T07-0003",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une chef de projet dirige la mise en service d'une ligne de conditionnement dans un laboratoire pharmaceutique. L'ingénierie et la qualification suivent un plan prédictif avec des revues de phase (phase gates), tandis que le logiciel de supervision est développé en itérations de deux semaines. Pour capitaliser, l'équipe veut enregistrer les réunions techniques et confier à un assistant d'IA générative la rédaction des fiches de la base de connaissances destinée aux futurs opérateurs. Le service informatique a homologué un assistant hébergé en interne. La politique qualité exige que tout document utilisé en production soit approuvé par une personne qualifiée, et certaines réunions abordent les formules confidentielles d'un client. Quelle est la MEILLEURE approche ?",
+      "options": [
+        { "id": "a", "text": "Renoncer à l'assistant et confier les fiches à un rédacteur technique après la dernière revue de phase." },
+        { "id": "b", "text": "Utiliser l'assistant interne et publier ses fiches telles quelles, puisque l'informatique l'a homologué." },
+        { "id": "c", "text": "Utiliser l'assistant interne en écartant les formules du client, et faire approuver chaque fiche par un expert qualifié avant publication." },
+        { "id": "d", "text": "Utiliser plutôt un assistant public plus performant, et faire approuver chaque fiche par un expert avant publication." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Renoncer à l'IA prive le projet d'un gain réel, et attendre la dernière revue de phase laisse se perdre une partie des connaissances produites pendant les itérations.",
+        "b": "L'homologation garantit la sécurité de l'outil, pas l'exactitude de ses textes : publier sans approbation enfreint la politique qualité et expose les opérateurs à des erreurs.",
+        "d": "La relecture humaine ne répare pas une fuite : saisir les formules d'un client dans un outil public non homologué viole l'obligation de confidentialité."
+      },
+      "explanation": "L'IA générative peut accélérer l'acquisition et la formalisation des connaissances, à condition de maîtriser deux risques : la confidentialité des données fournies à l'outil et la fiabilité des contenus produits. Seule l'option c traite les deux. Elle utilise l'outil homologué, exclut les formules du client et maintient une vérification humaine (human-in-the-loop) par un expert qualifié, comme l'exige la politique qualité. Les fiches deviennent alors fiables pour les opérateurs qui les recevront. L'option d est le piège : la relecture est présente, mais envoyer des données confidentielles à un service public non approuvé est une faute que rien ne rattrape. L'option b confond sécurité de l'outil et exactitude du contenu. L'option a abandonne la valeur de l'outil et repousse la capitalisation. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Base de connaissances alimentée par IA : outil approuvé, données confidentielles exclues et validation humaine avant publication.",
+      "tags": ["ia", "conformite"]
+    },
+    {
+      "id": "PEO-T07-0004",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la construction d'un centre de tri automatisé destiné à un groupe logistique. Dans le plan de management du projet approuvé, le plan de transition (transition plan) prévoit deux jours de formation en salle pour l'équipe des opérations, la semaine précédant la mise en service. À trois mois de la réception, Kwame, responsable des opérations, vous alerte : ses techniciens n'ont jamais vu fonctionner les convoyeurs, alors que le diagnostic des pannes repose sur un savoir-faire que les techniciens de l'intégrateur acquièrent pendant les essais. Le contrat de l'intégrateur couvre sa présence sur site jusqu'à la réception, et les essais débutent le mois prochain. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander au sponsor de financer six mois d'assistance de l'intégrateur après la réception du centre." },
+        { "id": "b", "text": "Exiger de l'intégrateur des fiches de diagnostic détaillées, validées par Kwame, à remettre à la réception." },
+        { "id": "c", "text": "Porter la formation en salle à une semaine juste avant la mise en service, en accord avec Kwame." },
+        { "id": "d", "text": "Organiser avec Kwame la participation de ses techniciens aux essais, en binôme avec l'intégrateur." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Escalade prématurée qui ajoute un coût, alors que le chef de projet dispose d'un levier sans surcoût pendant les essais ; elle repousse le transfert au lieu de l'organiser.",
+        "b": "Utile en complément, mais un document remis le jour de la réception ne transmet que la part explicite du savoir-faire, pas le geste de diagnostic acquis en pratiquant.",
+        "c": "Une formation en salle plus longue reste théorique et tardive : elle ne donne pas aux techniciens l'occasion de diagnostiquer de vraies pannes avec ceux qui les connaissent."
+      },
+      "explanation": "Le diagnostic des pannes est une connaissance tacite (tacit knowledge) : il s'acquiert en observant et en pratiquant aux côtés de ceux qui le maîtrisent. La meilleure action est donc de faire travailler les techniciens d'exploitation avec ceux de l'intégrateur pendant les essais, tant que ces derniers sont sur site et que leur présence est déjà couverte par le contrat. Ce transfert progressif s'intègre au plan de transition sans toucher aux références de base (baselines) de coût ni de délai. Les fiches de diagnostic sont un bon complément, mais remises à la réception elles ne transmettent que la part explicite du savoir. Allonger la formation en salle la laisse au mauvais moment et sans pratique réelle. Demander au sponsor une assistance payante est une escalade prématurée. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Transfert vers les opérations : le savoir tacite se transmet en pratiquant avec les experts avant leur départ, pas par un document remis à la réception.",
+      "tags": ["transition"]
+    },
+    {
+      "id": "PEO-T07-0005",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Une ONG humanitaire développe, en sprints de deux semaines, une application mobile d'enregistrement des bénéficiaires pour ses distributions alimentaires. Lors de la dernière revue de sprint (Sprint Review), les coordinateurs de terrain ont rejeté plusieurs fonctionnalités : elles respectaient le manuel de procédures, mais pas la façon dont les distributions se déroulent réellement (files d'attente, familles sans pièce d'identité, coupures de réseau). Ces savoir-faire ne figurent dans aucun document. Vous accompagnez l'équipe en tant que chef de projet agile. Quelles actions aideront le mieux l'équipe à acquérir ces connaissances ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Organiser l'immersion de développeurs et du Product Owner lors de distributions réelles, aux côtés des coordinateurs." },
+        { "id": "b", "text": "Demander aux coordinateurs de rédiger, avant le prochain sprint, un document décrivant toutes leurs pratiques." },
+        { "id": "c", "text": "Faire résumer le manuel de procédures par un outil d'IA afin de générer plus vite les user stories." },
+        { "id": "d", "text": "Associer, avec le Product Owner, des coordinateurs à l'affinage du backlog (backlog refinement) pour co-écrire les critères d'acceptation." },
+        { "id": "e", "text": "Demander au directeur des programmes d'imposer le manuel de procédures sur le terrain pour l'aligner sur l'application." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "Le savoir tacite s'exprime mal par écrit : un document rédigé dans l'urgence restera incomplet et alourdit la charge de coordinateurs déjà mobilisés sur le terrain.",
+        "c": "Le manuel est justement en décalage avec la réalité : l'IA ne ferait que reproduire plus vite une connaissance explicite incomplète, sans capter le savoir de terrain.",
+        "e": "Imposer le manuel revient à contraindre les utilisateurs au lieu de comprendre leur réalité ; la valeur de l'application dépend de son adéquation au terrain."
+      },
+      "explanation": "Le savoir des coordinateurs est tacite (tacit knowledge) : il vient de l'expérience et se formule mal par écrit. Il se transmet d'abord par l'observation et l'échange direct. L'immersion des développeurs et du Product Owner lors de vraies distributions leur fait voir les contraintes concrètes. Associer ensuite les coordinateurs à l'affinage du backlog transforme ce savoir en récits et en critères d'acceptation, c'est-à-dire en connaissance explicite (explicit knowledge) partagée par toute l'équipe, le Product Owner gardant la décision sur les priorités. Un document exhaustif ou un résumé du manuel par une IA ne captent que ce qui est déjà écrit ou facile à écrire, alors que le manuel est précisément en décalage avec le terrain. Imposer le manuel revient à contrôler les utilisateurs au lieu de livrer de la valeur. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Connaissance tacite : on la capte par l'immersion et la collaboration directe, puis on la rend explicite dans le backlog.",
+      "tags": ["backlog"]
+    }
+  ]
+}

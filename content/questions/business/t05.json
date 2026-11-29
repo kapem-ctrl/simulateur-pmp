@@ -1,0 +1,143 @@
+{
+  "domain": "business",
+  "task": 5,
+  "questions": [
+    {
+      "id": "BUS-T05-0001",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la migration du système de gestion des prêts de Crédit Solvane, une banque régionale. Le projet suit un plan de management de projet approuvé et des références de base (baselines). Lors de la mise à jour du registre des risques (risk register), l'équipe signale une menace : la recette prévoit d'utiliser une copie des données clients réelles dans un environnement de test moins protégé que la production. Une fuite exposerait la banque à des sanctions et à une perte de confiance. L'architecte indique que l'outil d'anonymisation déjà acheté par la banque peut produire en deux jours un jeu de données fictif équivalent, sans effet sur les références de base. Quelle stratégie de réponse est la MEILLEURE ?",
+      "options": [
+        { "id": "a", "text": "Éviter la menace : intégrer le jeu de données anonymisé au plan de recette à la place des données réelles." },
+        { "id": "b", "text": "Atténuer la menace : renforcer les contrôles d'accès et la journalisation de l'environnement de test." },
+        { "id": "c", "text": "Transférer la menace : souscrire une assurance cyber couvrant les coûts d'une éventuelle fuite de données et de ses suites juridiques." },
+        { "id": "d", "text": "Accepter activement la menace : constituer une réserve pour aléas destinée aux éventuelles sanctions." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Renforcer les accès réduit la probabilité d'une fuite, mais des données réelles resteraient exposées. L'atténuation est moins bonne quand la menace peut être supprimée à faible coût.",
+        "c": "L'assurance ne couvre qu'une partie des conséquences financières : la fuite, l'atteinte à la réputation et la responsabilité réglementaire de la banque resteraient entières.",
+        "d": "Accepter une menace grave que deux jours de travail suffisent à éliminer n'est pas proportionné : la réserve paierait les conséquences sans rien empêcher."
+      },
+      "explanation": "La bonne réponse est d'éviter la menace. Éviter consiste à modifier le plan pour supprimer la menace ou en protéger totalement le projet. Ici, la cause du risque est l'emploi de données réelles dans un environnement moins sécurisé : avec un jeu anonymisé, il n'y a plus aucune donnée client à divulguer, donc plus de fuite possible. Cette réponse coûte peu (l'outil est déjà acheté) et ne touche pas les références de base (baselines), ce qui la rend nettement préférable à une simple réduction de probabilité. Le chef de projet met ensuite à jour le registre des risques (risk register) et le plan de recette selon le processus prévu, et le propriétaire du risque (risk owner) vérifie la mise en œuvre. Quand une menace de sécurité informatique peut être supprimée à la source pour un coût faible, on l'évite plutôt que de la contenir ou de l'assurer. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Menace éliminable à la source pour un faible coût : on l'évite plutôt que de l'atténuer, la transférer ou l'accepter.",
+      "tags": ["risk-responses", "securite-it"]
+    },
+    {
+      "id": "BUS-T05-0002",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Lumio, une jeune entreprise qui développe en Scrum une plateforme d'apprentissage pour les collèges. Le rectorat annonce que les plateformes proposant un mode hors ligne avant la rentrée de septembre seront référencées dans son catalogue, ouvert à 300 établissements. Les stories du mode hors ligne figurent déjà dans le backlog produit, mais en bas de liste. L'analyse qualitative classe cette opportunité en impact très élevé, et les développeurs estiment pouvoir livrer la fonctionnalité en deux sprints si elle est priorisée. Le Product Owner veut que l'entreprise soit certaine de figurer au catalogue. Quelle réponse à cette opportunité est la plus appropriée ?",
+      "options": [
+        { "id": "a", "text": "Accepter l'opportunité : l'inscrire au registre et en profiter si le mode hors ligne est prêt à temps." },
+        { "id": "b", "text": "Exploiter l'opportunité : le Product Owner place les stories du mode hors ligne en tête du backlog produit." },
+        { "id": "c", "text": "Partager l'opportunité : confier le mode hors ligne à un éditeur partenaire contre une part des licences." },
+        { "id": "d", "text": "Escalader l'opportunité : la transmettre à la direction générale, qui décidera dans les meilleurs délais si elle concerne le projet." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Accepter est une réponse passive : l'opportunité dépendrait du hasard, alors que l'équipe peut la garantir en repriorisant le backlog.",
+        "c": "Partager se justifie quand un tiers est mieux placé pour saisir l'opportunité. Ici, l'équipe peut livrer seule : on céderait des revenus sans nécessité.",
+        "d": "L'escalade vise une opportunité hors du périmètre ou de l'autorité du projet. Le mode hors ligne est déjà dans le backlog et sa priorité relève du Product Owner."
+      },
+      "explanation": "Exploiter une opportunité, c'est agir pour qu'elle se réalise à coup sûr, en portant sa probabilité à 100 %. Ici, le gain est très élevé, l'équipe a la capacité de livrer en deux sprints et le Product Owner, qui décide de l'ordre du backlog produit (product backlog), peut garantir la livraison avant septembre en remontant les stories du mode hors ligne. C'est la réponse la plus directe et la plus créatrice de valeur. Accepter laisserait le hasard décider, partager céderait une partie du bénéfice sans nécessité, et escalader n'a pas de sens pour une opportunité qui relève du produit. Le chef de projet facilite la décision du Product Owner, puis fait inscrire la réponse retenue et son propriétaire au registre des risques (risk register). Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Opportunité à saisir avec certitude, et l'équipe en a les moyens : exploiter (en agile, le PO repriorise le backlog).",
+      "tags": ["risk-responses", "backlog"]
+    },
+    {
+      "id": "BUS-T05-0003",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [6],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez la construction d'un immeuble de bureaux pour Vertalis, une foncière engagée publiquement sur des objectifs ESG. Les travaux suivent des phases prédictives avec revues de phase (phase gates), tandis que l'application de gestion technique du bâtiment est développée par itérations. Le prêt vert qui finance l'opération exige un label bas carbone. Le fournisseur unique de ciment bas carbone annonce un possible arrêt de son four au printemps, pendant les coulages des fondations : il faudrait alors du béton classique et le label serait perdu. Un cimentier régional, non encore référencé, produit un ciment équivalent. La responsable des achats propose d'ajouter au contrat actuel des pénalités couvrant le surcoût du prêt. Que doit faire le chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Retenir la proposition des achats, afin que le fournisseur supporte l'impact financier si l'arrêt survient." },
+        { "id": "b", "text": "Augmenter la réserve pour aléas (contingency reserve) pour financer le recours au béton classique si nécessaire." },
+        { "id": "c", "text": "Faire qualifier dès maintenant le cimentier régional et sécuriser un stock de ciment pour les fondations." },
+        { "id": "d", "text": "Soumettre la menace au sponsor, car la perte du prêt vert relève de la stratégie financière de l'entreprise." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "C'est un transfert : il compense une partie du coût, mais ne protège ni le label ni l'engagement ESG, qui ne se transfèrent pas au fournisseur.",
+        "b": "C'est une acceptation active qui finance justement le scénario à éviter : le recours au béton classique ferait perdre le label.",
+        "d": "La menace se traite au niveau du projet, par les achats et la planification. L'escalade au sponsor serait prématurée alors que le chef de projet dispose de leviers."
+      },
+      "explanation": "La meilleure réponse est d'atténuer la menace : qualifier un second fournisseur réduit la probabilité de manquer de ciment bas carbone, et le stock réduit l'impact sur les coulages des fondations. L'impact principal n'est pas financier : c'est la perte du label bas carbone, donc du prêt vert et de la crédibilité des engagements ESG de Vertalis. Le transfert par pénalités contractuelles déplace seulement une partie de la conséquence financière vers le fournisseur ; il n'empêche ni l'arrêt du four ni le dépassement du seuil carbone. Un risque lié à la durabilité se traite donc en agissant sur sa cause, pas seulement sur la facture. La décision reste dans l'autorité du projet (achats et planification), sans besoin d'escalade. Le chef de projet met à jour le registre des risques (risk register) et désigne un propriétaire pour cette réponse. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Risque de durabilité à impact non financier : l'atténuer à la source ; un transfert contractuel ne déplace que l'argent.",
+      "tags": ["risk-responses", "durabilite"]
+    },
+    {
+      "id": "BUS-T05-0004",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Nordiwave, un opérateur télécom, et vous accompagnez une équipe Scrum qui développe l'application client. Pendant l'affinage du backlog (backlog refinement), un développeur signale que la plateforme d'authentification unique du groupe, gérée par la direction de la sécurité et utilisée par toutes les applications, repose sur une bibliothèque dont le support s'arrête dans quatre mois. Sans mise à niveau, toutes les applications seraient exposées à des failles non corrigées. L'équipe n'a aucun droit sur cette plateforme et la mise à niveau dépasse le budget du produit. Le Product Owner propose d'ajouter au backlog une story pour développer une authentification propre à l'application. Que doit faire le chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Appuyer la proposition du Product Owner pour protéger l'application sans dépendre de la direction de la sécurité." },
+        { "id": "b", "text": "Inscrire la menace au registre des risques comme acceptée, la plateforme ne relevant pas de l'équipe." },
+        { "id": "c", "text": "Demander aux développeurs d'intégrer au prochain sprint une mise à niveau de la bibliothèque partagée." },
+        { "id": "d", "text": "Escalader la menace au responsable de la plateforme, puis la noter comme escaladée au registre des risques." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Cette atténuation locale ne protège qu'une application, duplique un composant d'entreprise et ajoute une surface d'attaque ; la cause reste entière pour tout le groupe.",
+        "b": "Accepter passivement une faille annoncée qui touche tout le groupe revient à ignorer le problème. Ne pas posséder la plateforme impose d'alerter son responsable, pas de se taire.",
+        "c": "Imposer une tâche aux développeurs contourne l'autogestion de l'équipe, qui n'a de surcroît aucun droit sur la plateforme partagée : c'est une action unilatérale."
+      },
+      "explanation": "La menace porte sur une plateforme partagée par tout le groupe et gérée par la direction de la sécurité : sa cause et sa solution sont hors du périmètre et de l'autorité de l'équipe. La stratégie adaptée est donc l'escalade vers la personne qui a l'autorité pour traiter le risque, ici le responsable de la plateforme. Le chef de projet lui communique la menace, s'assure qu'elle est prise en charge, puis la note comme escaladée au registre des risques (risk register) : le projet n'en assure plus la gestion, mais reste informé de son traitement. Développer une authentification propre à l'application paraît proactif, mais ne protégerait qu'un produit, dupliquerait un composant d'entreprise et créerait une nouvelle surface d'attaque, sans traiter la cause. Le Product Owner décide du quoi dans le backlog, pas de la réponse à un risque qui dépasse le produit. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Menace hors du périmètre ou de l'autorité du projet : l'escalader à qui peut la traiter, puis la noter comme escaladée.",
+      "tags": ["risk-responses", "securite-it", "escalade"]
+    },
+    {
+      "id": "BUS-T05-0005",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'une ligne de remplissage stérile chez Pharmavel, un laboratoire pharmaceutique. Le projet suit une approche prédictive avec un plan de management approuvé. Lors d'un atelier d'identification des risques, la responsable qualification signale qu'un laboratoire universitaire voisin maîtrise une méthode de validation de la stérilisation qui pourrait réduire de six semaines la phase de qualification. Votre équipe ne possède pas cette expertise. Le laboratoire propose un partenariat : il appliquerait sa méthode en échange d'une part des économies réalisées. La responsable qualification connaît bien la méthode et supervise déjà la phase concernée. Quelles sont les deux MEILLEURES actions ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Exploiter l'opportunité en demandant à l'équipe interne de mettre au point seule une méthode équivalente." },
+        { "id": "b", "text": "Partager l'opportunité en formalisant un partenariat avec le laboratoire universitaire." },
+        { "id": "c", "text": "Réduire dès maintenant de six semaines la référence de base de l'échéancier (schedule baseline)." },
+        { "id": "d", "text": "Désigner le sponsor comme propriétaire de ce risque, compte tenu de la valeur en jeu." },
+        { "id": "e", "text": "Désigner la responsable qualification comme propriétaire du risque (risk owner) dans le registre." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Exploiter suppose de pouvoir garantir l'opportunité avec ses propres moyens. Sans l'expertise, l'équipe risquerait de perdre du temps au lieu d'en gagner.",
+        "c": "Le gain de six semaines n'est pas encore acquis ; modifier la baseline sans demande de changement contourne la maîtrise intégrée des changements.",
+        "d": "Le propriétaire du risque est la personne la mieux placée pour gérer la réponse, pas la plus haute dans la hiérarchie. Le sponsor n'a ni la proximité ni l'expertise technique."
+      },
+      "explanation": "Partager une opportunité consiste à confier tout ou partie de sa réalisation à un tiers mieux placé pour la saisir, en échange d'une part des bénéfices : c'est exactement le partenariat proposé par le laboratoire universitaire, puisque l'équipe ne possède pas l'expertise nécessaire. Il faut aussi désigner un propriétaire du risque (risk owner), c'est-à-dire la personne la mieux placée pour piloter la réponse : ici, la responsable qualification, qui connaît la méthode et supervise la phase concernée. Elle est inscrite au registre des risques (risk register) avec la réponse retenue. Réduire tout de suite la référence de base de l'échéancier (schedule baseline) serait prématuré : le gain n'est pas acquis et toute modification de baseline passe par la maîtrise intégrée des changements. Le sponsor n'est pas un propriétaire par défaut : on choisit la compétence et la proximité, pas le rang. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Opportunité qu'un tiers est mieux placé pour saisir : partager. Propriétaire du risque : le mieux placé, pas le plus gradé.",
+      "tags": ["risk-responses"]
+    }
+  ]
+}

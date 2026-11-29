@@ -1,0 +1,116 @@
+{
+  "domain": "business",
+  "task": 2,
+  "questions": [
+    {
+      "id": "BUS-T02-0001",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Habitat Nordelle, un promoteur qui construit une résidence étudiante de six étages en ossature bois. Le projet suit une approche prédictive : vous finalisez le plan de management du projet avant l'approbation des références de base (baselines). Le permis de construire impose un seuil d'émissions carbone, le chantier est soumis aux règles de santé et sécurité au travail, et le client exige une certification environnementale. Pour gagner du temps, Tomasz, le conducteur de travaux, propose de reprendre telle quelle la liste des exigences réglementaires d'un chantier comparable livré il y a quatre ans. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Reprendre la liste proposée par Tomasz, déjà validée sur un chantier similaire, et l'ajuster au fil des inspections du chantier et des remarques du maître d'ouvrage." },
+        { "id": "b", "text": "Confirmer avec les experts les exigences applicables et les consigner dans la documentation des exigences." },
+        { "id": "c", "text": "Confier la conformité aux sous-traitants en ajoutant à chaque contrat une clause de pénalités en cas de manquement." },
+        { "id": "d", "text": "Faire approuver les références de base maintenant et traiter les exigences de conformité par des demandes de changement." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Une liste vieille de quatre ans peut être incomplète ou périmée : la réglementation, le permis et les exigences du client sont propres à ce projet. La corriger au fil des inspections revient à découvrir les écarts trop tard.",
+        "c": "Les clauses contractuelles aident à maîtriser la conformité des fournisseurs, mais elles ne remplacent pas l'identification des exigences, et le chef de projet reste responsable de la conformité globale du projet.",
+        "d": "Approuver les baselines sans avoir confirmé les exigences de conformité expose à des reprises coûteuses : ces exigences doivent entrer dans le périmètre dès la planification, et non être ajoutées ensuite par des changements."
+      },
+      "explanation": "La bonne réponse est b. Les exigences de conformité (sûreté, santé et sécurité, durabilité, réglementation) dépendent du contexte précis du projet : lieu, date, permis de construire et engagements pris envers le client. Avant l'approbation des références de base, le chef de projet les confirme avec les experts compétents (service juridique, préventeur sécurité, bureau de contrôle, référent environnement), puis les consigne dans la documentation des exigences et la matrice de traçabilité des exigences (requirements traceability matrix). Elles peuvent ainsi être intégrées au périmètre, au budget et à l'échéancier. La liste d'un ancien chantier est un actif organisationnel (OPA) utile comme point de départ, mais elle ne dispense pas de vérifier ce qui s'applique aujourd'hui à ce projet. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Conformité : confirmer avec les experts les exigences applicables à CE projet avant d'approuver les baselines.",
+      "tags": ["conformite", "durabilite"]
+    },
+    {
+      "id": "BUS-T02-0002",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [3, 6],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet et accompagnez une équipe Scrum qui développe une application de prise de rendez-vous pour le réseau de cliniques Orvane. Au Daily Scrum, Kenji, un développeur, explique qu'il copie des extraits de dossiers de patients réels dans un assistant d'IA générative grand public afin de produire plus vite des jeux de données de test. Il précise avoir retiré « la plupart » des noms. L'organisation n'a pas validé cet outil, et sa politique de sécurité de l'information interdit d'y saisir des données personnelles. Le Product Owner souligne que cette astuce est précieuse pour atteindre l'objectif de sprint (Sprint Goal). Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Laisser les développeurs choisir leur méthode de travail, comme le prévoit Scrum, et inscrire le sujet à l'ordre du jour de la prochaine rétrospective de l'équipe." },
+        { "id": "b", "text": "Signaler la pratique de Kenji au service des ressources humaines, afin qu'un rappel formel de la politique de sécurité lui soit adressé." },
+        { "id": "c", "text": "Faire suspendre l'envoi de données de patients dans l'outil, alerter le délégué à la protection des données et définir avec l'équipe une méthode conforme." },
+        { "id": "d", "text": "Demander à Kenji d'anonymiser complètement les extraits avant de les saisir dans l'outil, afin de préserver la vitesse de l'équipe pendant le sprint." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "L'autogestion porte sur la façon de réaliser le travail, pas sur le respect des obligations légales. Attendre la rétrospective laisse l'exposition des données se poursuivre pendant tout le sprint.",
+        "b": "Sanctionner d'abord ne protège ni les patients ni le projet : les données continuent de sortir et la cause (absence d'outil et de méthode approuvés) n'est pas traitée. Le blâme nuit aussi à la transparence de l'équipe.",
+        "d": "C'est l'option la plus tentante, mais elle conserve un outil non approuvé, repose sur une anonymisation difficile à garantir et ignore les données déjà transmises, qui doivent être évaluées par le délégué à la protection des données."
+      },
+      "explanation": "La bonne réponse est c. Saisir des données de santé identifiables dans un outil d'IA grand public non approuvé est une menace directe pour la conformité : les données sortent du périmètre de l'organisation et l'envoi peut constituer une violation de données personnelles. Le chef de projet traite à la fois l'exposition et sa cause : il fait cesser la pratique, informe le délégué à la protection des données (Data Protection Officer, DPO), qui évaluera l'incident et les éventuelles notifications obligatoires, puis aide l'équipe à définir une mesure durable, par exemple des données synthétiques produites dans un environnement approuvé et un critère ajouté à la définition de terminé (Definition of Done). Il agit en leader-serviteur : il protège les patients, l'organisation et l'équipe, sans chercher de coupable, et rappelle que la vitesse du sprint ne passe pas avant la conformité. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Données personnelles dans un outil d'IA non approuvé : stopper l'exposition, alerter le DPO, puis bâtir une méthode conforme avec l'équipe.",
+      "tags": ["conformite", "ia", "securite-it"]
+    },
+    {
+      "id": "BUS-T02-0003",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [4, 7],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la Coopérative laitière de Brennac, qui installe une nouvelle ligne de conditionnement de yaourts. Le projet est hybride : l'installation et la qualification suivent des phases prédictives avec revues de phase (phase gates), tandis que le logiciel de traçabilité est développé en itérations. Un tableau de bord généré par un outil d'IA à partir des listes de contrôle des équipes affiche 96 % de conformité aux exigences d'hygiène alimentaire et de rejets environnementaux. Or l'audit interne de 20 éléments tirés au hasard en a trouvé 5 cochés « conformes » sans aucune preuve. La revue de phase a lieu dans trois semaines et l'équipe qualité interne, indépendante du projet, est disponible. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Présenter le taux de 96 % comme prévu, en précisant dans le compte rendu que l'audit a relevé quelques écarts documentaires mineurs." },
+        { "id": "b", "text": "Demander aux responsables de lots de rassembler les preuves manquantes des 5 éléments, puis présenter le taux affiché par l'outil au comité de revue de phase." },
+        { "id": "c", "text": "Demander au sponsor de reporter la revue de phase et commander à un cabinet externe un audit exhaustif de toutes les exigences." },
+        { "id": "d", "text": "Faire vérifier sur preuves un échantillon élargi par l'équipe qualité, recalculer le taux et le présenter avec un plan de mise en conformité." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Présenter un chiffre que l'on sait peu fiable, en reléguant les écarts dans un compte rendu, manque de transparence envers la gouvernance et contrevient à l'honnêteté attendue par le code de déontologie du PMI.",
+        "b": "Elle ne traite que les 5 éléments audités et suppose qu'ils sont conformes. Avec un quart de l'échantillon sans preuve, c'est la méthode de mesure qui est en cause, et le taux affiché reste trompeur pour le comité.",
+        "c": "Défendable, mais disproportionnée à ce stade : trois semaines et une équipe qualité indépendante suffisent pour établir le niveau réel de conformité. Un éventuel report relève ensuite de la gouvernance, une fois les faits connus."
+      },
+      "explanation": "La bonne réponse est d. L'audit montre que l'indicateur compte des cases cochées au lieu de mesurer une conformité démontrée : avec 5 éléments sur 20 sans preuve, le taux de 96 % n'est pas fiable. Le chef de projet utilise donc une technique adaptée, un audit par échantillonnage sur preuves mené par une équipe indépendante, pour mesurer le niveau réel de conformité, puis il fournit à la revue de phase (phase gate) une information exacte accompagnée d'un plan de mise en conformité. C'est le comité qui décide du passage de phase, à partir de faits vérifiés. Le détail décisif figure dans le scénario : le délai de trois semaines et la disponibilité de l'équipe qualité permettent d'agir dans le cadre existant, sans report ni audit externe exhaustif. Enfin, un tableau de bord généré par l'IA exige une vérification humaine de ses données sources. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Mesurer la conformité, c'est vérifier des preuves, pas compter des cases cochées : on présente à la gouvernance le taux réel.",
+      "tags": ["conformite", "ia", "gouvernance"]
+    },
+    {
+      "id": "BUS-T02-0004",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [5],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet au sein de la néobanque Pivoine, où une équipe agile développe une fonctionnalité d'octroi de microcrédits fondée sur un modèle de notation par IA. Priya, responsable de la conformité, signale qu'une réglementation entrée en vigueur ce trimestre impose, pour ce type de système, une supervision humaine des refus et une explication compréhensible remise au client. Aucune de ces exigences ne figure dans le backlog produit (product backlog). Lucas, le Product Owner, veut lancer le produit minimum viable (MVP) à la fin du prochain sprint, comme annoncé aux investisseurs, et traiter ces points « dans un second temps ». Quelles sont les DEUX meilleures actions du chef de projet ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Analyser avec Priya les conséquences d'un lancement non conforme (sanctions, suspension du service, préjudice client, réputation) et les présenter à Lucas." },
+        { "id": "b", "text": "Retirer vous-même la fonctionnalité du prochain sprint afin d'écarter tout risque juridique tant que la réglementation n'est pas couverte." },
+        { "id": "c", "text": "Inscrire la non-conformité au registre des risques comme risque accepté, puis la traiter après le lancement comme une dette technique." },
+        { "id": "d", "text": "Escalader au comité de direction pour qu'il tranche entre le calendrier du Product Owner et l'avis de la responsable de la conformité." },
+        { "id": "e", "text": "Proposer au Product Owner d'intégrer les exigences réglementaires au backlog et à la définition de terminé de la fonctionnalité." }
+      ],
+      "correct": ["a", "e"],
+      "distractorRationale": {
+        "b": "Le chef de projet ne retire pas seul un élément du sprint : le contenu et les priorités relèvent du Product Owner. Cette action unilatérale contourne le cadre agile sans répondre au besoin de conformité.",
+        "c": "La réglementation est déjà en vigueur : ce n'est pas un risque incertain que l'on peut accepter, mais une obligation. Lancer sciemment un produit non conforme expose la banque et ses clients, et n'est pas une option éthique.",
+        "d": "L'escalade est prématurée : le chef de projet n'a pas encore éclairé la décision du Product Owner par l'analyse des conséquences. Elle ne se justifierait que si le désaccord persistait au-delà de son autorité."
+      },
+      "explanation": "Les bonnes réponses sont a et e. Le Product Owner décide des priorités, mais il doit le faire en connaissant les conséquences du non-respect : amendes, suspension du service par le régulateur, décisions de crédit injustes pour les clients, perte de confiance et coûts de reprise. Le chef de projet analyse ces conséquences avec la responsable de la conformité et les présente de façon factuelle, ce qui permet de comparer l'impact d'un léger décalage du MVP à celui d'un lancement non conforme. Il propose ensuite d'intégrer les exigences (supervision humaine, explicabilité) au backlog produit et à la définition de terminé (Definition of Done), pour que la conformité devienne une condition de livraison et non une option reportable. Il respecte ainsi le rôle du Product Owner, sans action unilatérale ni escalade prématurée. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Non-conformité : analyser ses conséquences pour éclairer le PO, puis intégrer l'exigence au backlog et à la Definition of Done.",
+      "tags": ["conformite", "ia", "backlog"]
+    }
+  ]
+}

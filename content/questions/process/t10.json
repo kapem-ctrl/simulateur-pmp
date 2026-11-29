@@ -1,0 +1,116 @@
+{
+  "domain": "process",
+  "task": 10,
+  "questions": [
+    {
+      "id": "PRO-T10-0001",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la construction d'un centre aquatique intercommunal, piloté selon un plan de management du projet et des références de base (baselines) approuvées. Les travaux sont achevés, les essais de filtration et de chauffage sont concluants et votre équipe qualité a vérifié chaque livrable par rapport aux spécifications. Le président de la communauté de communes, maître d'ouvrage et destinataire de l'équipement, n'a pas encore signé le procès-verbal de réception. Votre conducteur de travaux propose de libérer dès demain les équipes des sous-traitants et d'archiver le dossier, puisque « tout est conforme ». Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Organiser la réception de l'ouvrage avec le maître d'ouvrage afin d'obtenir son acceptation formelle des livrables, consignée dans un procès-verbal signé." },
+        { "id": "b", "text": "Libérer les équipes des sous-traitants comme proposé, puisque le contrôle qualité a déjà confirmé la conformité de tous les livrables." },
+        { "id": "c", "text": "Rédiger le rapport final du projet et le transmettre au sponsor afin de clore administrativement le projet dans les délais prévus." },
+        { "id": "d", "text": "Animer l'atelier final de retours d'expérience (lessons learned) avec l'équipe avant le départ des sous-traitants, puis archiver le dossier." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Des livrables vérifiés par le contrôle qualité ne sont pas encore des livrables acceptés. Libérer les ressources avant la réception prive le projet de la capacité de lever d'éventuelles réserves du maître d'ouvrage.",
+        "c": "Le rapport final doit s'appuyer sur l'acceptation du client. Le rédiger et clore administrativement avant la réception revient à sauter l'étape qui atteste l'achèvement.",
+        "d": "Les retours d'expérience sont utiles, mais ils ne remplacent pas l'acceptation formelle. Archiver le dossier sans procès-verbal signé laisse le projet sans preuve d'achèvement."
+      },
+      "explanation": "La bonne réponse est a. Le contrôle qualité produit des livrables vérifiés (verified deliverables) : ils sont conformes aux spécifications. Seule la validation par le client, ici le maître d'ouvrage, en fait des livrables acceptés (accepted deliverables). En prédictif, cette acceptation formelle (formal acceptance) est le préalable à toute clôture : elle se matérialise par un document signé, le procès-verbal de réception, et permet de traiter les éventuelles réserves pendant que les équipes sont encore mobilisées. Ce n'est qu'ensuite que le chef de projet libère les ressources de façon planifiée, finalise les retours d'expérience, rédige le rapport final et archive le dossier dans les actifs organisationnels (OPA). Libérer les sous-traitants avant la réception exposerait le projet à des réserves qu'il ne pourrait plus lever. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Vérifié n'est pas accepté : pas de clôture sans acceptation formelle signée par le client.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T10-0002",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une chef de projet, Leïla Haddad, dirige pour un laboratoire pharmaceutique la mise en place d'une ligne automatisée de contrôle des lots. Le projet est hybride : des phases prédictives séparées par des revues de phase (phase gates), et un logiciel de pilotage développé en itérations de deux semaines. La revue qui doit clore la phase de conception a lieu dans trois semaines, mais aucun critère de sortie n'a été formalisé. Les développeurs jugent la phase terminée quand le backlog prévu est livré, la directrice de l'assurance qualité exige l'approbation des protocoles de qualification, et le sponsor veut surtout connaître le coût restant. Quelle est la MEILLEURE action pour Leïla ?",
+      "options": [
+        { "id": "a", "text": "Adopter les critères de la directrice de l'assurance qualité, car les exigences réglementaires priment sur toute autre considération dans ce secteur." },
+        { "id": "b", "text": "Réunir le sponsor, l'assurance qualité et l'équipe pour définir des critères de sortie mesurables couvrant ces attentes et les faire approuver." },
+        { "id": "c", "text": "Demander au sponsor de choisir lui-même la définition de l'achèvement de la phase, puisqu'il présidera la revue de phase, dont l'autorité en la matière est reconnue dans l'organisation." },
+        { "id": "d", "text": "Retenir la définition de terminé (Definition of Done) de l'équipe comme critère de sortie, car elle est déjà connue et appliquée à chaque itération." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La conformité réglementaire est indispensable, mais elle ne constitue qu'une partie des critères. Retenir une seule voix ignore les attentes du sponsor et de l'équipe, et fragilise la décision de la revue.",
+        "c": "Le sponsor approuve les critères, mais lui demander de les définir seul est une escalade prématurée : il revient au chef de projet de faciliter leur élaboration avec les parties prenantes.",
+        "d": "La Definition of Done garantit la qualité de chaque incrément logiciel ; elle ne couvre ni la qualification réglementaire de la ligne ni la situation financière. Ce n'est pas un critère de sortie de phase."
+      },
+      "explanation": "La bonne réponse est b. Les critères de clôture d'un projet ou d'une phase (exit criteria) doivent être définis à l'avance, mesurables et partagés par les parties prenantes clés, puis approuvés par la gouvernance qui présidera la revue. Ici, trois visions de l'achèvement coexistent : livraison du backlog, approbation des protocoles de qualification et visibilité sur le coût restant. En leader-serviteur, la chef de projet facilite leur convergence vers une liste unique de critères vérifiables, par exemple des incréments conformes à la Definition of Done et acceptés, des protocoles de qualification signés et une estimation à terminaison mise à jour, puis la fait approuver avant la revue. Elle évite ainsi une revue de phase où chacun jugerait l'achèvement selon ses propres attentes. En hybride, la Definition of Done des itérations reste utile, mais elle ne suffit pas à clore une phase de gouvernance. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Critères de sortie de phase : définis tôt, mesurables, partagés par les parties prenantes et approuvés avant la revue.",
+      "tags": ["gouvernance", "tailoring"]
+    },
+    {
+      "id": "PRO-T10-0003",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet, dans un rôle de leader-serviteur, auprès d'une équipe Scrum qui développe depuis neuf sprints un portail en libre-service pour les clients d'un opérateur de télécommunications. À la fin du prochain sprint, le dernier prévu, le produit doit être transféré à l'équipe d'exploitation, qui en assurera le support. Lors de l'affinage du backlog (backlog refinement), deux jours avant la planification de ce sprint, le responsable de l'exploitation vous signale que son équipe n'a jamais manipulé le portail, ne dispose d'aucune procédure d'exploitation (runbook) et qu'aucune alerte de supervision n'est configurée. Le Product Owner, qui ignorait ces besoins, prévoit de consacrer tout le sprint aux dernières fonctionnalités. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander au sponsor de reporter le transfert d'un sprint afin que l'équipe d'exploitation dispose du temps nécessaire pour se préparer à la prise en charge du produit." },
+        { "id": "b", "text": "Planifier avec les développeurs des sessions de formation de l'équipe d'exploitation pendant le sprint, en plus des fonctionnalités prévues, avec un support documentaire dédié." },
+        { "id": "c", "text": "Laisser l'équipe d'exploitation rédiger ses procédures après la mise en service, à partir de la documentation existante du produit." },
+        { "id": "d", "text": "Réunir le Product Owner et le responsable de l'exploitation pour intégrer ces besoins au backlog produit, avec des critères définis par l'exploitation." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Reporter le transfert sera peut-être nécessaire, mais saisir le sponsor avant même que le Product Owner connaisse les besoins est une escalade prématurée. Le PO peut encore arbitrer lors de la planification du sprint.",
+        "b": "La formation est utile, mais l'ajouter au travail prévu contourne le Product Owner, qui décide des priorités, et les développeurs, qui décident de leur capacité. Elle ne couvre ni les procédures ni la supervision.",
+        "c": "Transférer un produit que l'exploitation ne sait pas faire fonctionner revient à ignorer la préparation à la transition : la valeur du portail serait menacée dès les premiers incidents."
+      },
+      "explanation": "La bonne réponse est d. Valider la préparation à la transition (transition readiness) consiste à vérifier que l'organisation qui reçoit le produit peut l'exploiter : connaissances, procédures, supervision, support. En agile, ce travail fait partie de la valeur à livrer et doit donc être visible dans le backlog produit (product backlog). Le chef de projet, en leader-serviteur, ne décide pas à la place du Product Owner : il lui apporte l'information qui lui manquait et met en relation le responsable de l'exploitation, qui définit ses critères de préparation, avec celui qui priorise. La planification du sprint ayant lieu dans deux jours, le PO peut encore arbitrer entre les fonctionnalités restantes et les éléments de transition, puis les développeurs dimensionneront le sprint selon leur capacité. Les sessions de formation ajoutées d'autorité (option b) semblent proactives, mais elles contournent les rôles Scrum, surchargent l'équipe et laissent de côté procédures et supervision. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Transition vers les opérations en agile : rendre les besoins d'exploitation visibles dans le backlog produit, et le PO priorise.",
+      "tags": ["transition", "scrum-roles", "backlog"]
+    },
+    {
+      "id": "PRO-T10-0004",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [4],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez un fournisseur d'énergie pour la mise en service d'une unité pilote de production d'hydrogène, pilotée selon un plan de management du projet approuvé. La suppression d'une subvention publique rend l'analyse de rentabilité (business case) caduque, et le comité de pilotage décide d'arrêter le projet avant son terme. L'électrolyseur est commandé mais non livré, un bureau d'études intervient sous contrat en temps et matériel (T&M) et neuf personnes sont affectées au projet. Le sponsor vous demande de conduire la clôture. Quelles sont les deux actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Suspendre les activités de clôture quelques semaines, au cas où une nouvelle subvention permettrait de relancer le projet." },
+        { "id": "b", "text": "Confier les résiliations et la clôture des comptes aux services juridique et financier, la décision d'arrêt mettant fin à votre rôle." },
+        { "id": "c", "text": "Clore chaque contrat selon ses clauses de résiliation, en réglant les prestations réalisées et en traitant les éventuelles réclamations." },
+        { "id": "d", "text": "Libérer dès cette semaine toute l'équipe pour limiter les coûts, et mener seul les activités de clôture restantes." },
+        { "id": "e", "text": "Documenter l'avancement à la date d'arrêt, les raisons de l'arrêt et les retours d'expérience (lessons learned), puis les archiver." }
+      ],
+      "selectCount": 2,
+      "correct": ["c", "e"],
+      "distractorRationale": {
+        "a": "Attendre une hypothétique relance laisse les contrats courir et les coûts s'accumuler. La décision d'arrêt est prise : elle doit être exécutée, quitte à documenter ce qui faciliterait une reprise.",
+        "b": "Le juridique et la finance apportent leur expertise, mais la clôture reste sous la responsabilité du chef de projet, y compris lorsque le projet est arrêté avant terme.",
+        "d": "Libérer les ressources fait partie de la clôture, mais le faire avant d'avoir documenté l'avancement et recueilli les retours d'expérience fait perdre des connaissances. La libération doit être planifiée."
+      },
+      "explanation": "Les bonnes réponses sont c et e. Un projet arrêté avant terme se clôt avec la même rigueur qu'un projet achevé, et le chef de projet reste responsable de cette clôture. Côté approvisionnement, il clôt chaque contrat selon ses conditions, ici des clauses de résiliation pour convenance (termination for convenience) : règlement de ce qui a été réalisé, traitement des réclamations et confirmation écrite de la fin des engagements, avec l'appui des achats et du juridique. Côté connaissance, il documente ce qui a été accompli, pourquoi le projet s'arrête et ce que l'organisation doit retenir, puis archive ces éléments dans les actifs organisationnels (OPA) ; ils serviront à évaluer de futurs projets dépendant d'aides publiques. La libération planifiée des ressources, la clôture financière et le rapport final complètent ensuite la clôture. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Projet arrêté avant terme : même clôture qu'un projet achevé, contrats résiliés selon leurs clauses et retours d'expérience archivés.",
+      "tags": ["contrats", "env-externe"]
+    }
+  ]
+}

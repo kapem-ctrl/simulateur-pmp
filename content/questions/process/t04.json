@@ -1,0 +1,116 @@
+{
+  "domain": "process",
+  "task": 4,
+  "questions": [
+    {
+      "id": "PRO-T04-0001",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'un poste de transformation électrique chez Volterra Énergies, un projet mené selon une approche prédictive. Vous finalisez l'échéancier avant de le soumettre au sponsor pour validation comme référence de base (schedule baseline). L'histogramme des ressources (resource histogram) montre que Mehdi, le seul ingénieur habilité à réaliser les essais de protection, est affecté à 200 % pendant quatre jours en semaine 14 : les essais du transformateur, situés sur le chemin critique, chevauchent les essais de l'éclairage extérieur, qui disposent de neuf jours de marge totale (total float). La date de mise en service est contractuelle. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Niveler les ressources (resource leveling) en reportant les essais du transformateur après ceux de l'éclairage, puis présenter la nouvelle date de fin au sponsor." },
+        { "id": "b", "text": "Préparer une demande de recrutement d'un second ingénieur habilité afin de couvrir le pic de charge prévu en semaine 14." },
+        { "id": "c", "text": "Décaler les essais de l'éclairage extérieur dans leur marge pour supprimer le chevauchement sans toucher au chemin critique." },
+        { "id": "d", "text": "Conserver l'échéancier tel quel et demander à Mehdi de mener les deux séries d'essais en parallèle grâce à des heures supplémentaires." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le nivellement décale ici une activité critique et repousse une date de fin contractuelle, alors que la marge de l'autre activité suffit à résoudre le conflit.",
+        "b": "Recruter ajoute un coût et un délai d'intégration pour un pic de quatre jours que la marge disponible permet d'absorber sans ressource supplémentaire.",
+        "d": "La surcharge demeure : un seul ingénieur ne peut pas conduire deux séries d'essais à la fois, et les heures supplémentaires augmentent le risque d'erreur sur des essais de sécurité."
+      },
+      "explanation": "La bonne réponse est c. La surcharge touche une compétence rare, mais l'une des deux activités dispose de neuf jours de marge totale alors que le chevauchement ne dure que quatre jours. Le lissage des ressources (resource smoothing) consiste précisément à déplacer des activités à l'intérieur de leur marge pour équilibrer la demande, sans modifier le chemin critique ni la date de fin. Le nivellement des ressources ajuste au contraire les dates en fonction des contraintes de ressources et allonge souvent le chemin critique : il compromettrait ici une date contractuelle sans nécessité. Le chef de projet exploite d'abord les leviers de l'échéancier avant d'ajouter des ressources ou de faire porter la charge à une seule personne. Comme l'échéancier n'est pas encore validé comme référence de base, l'ajustement se fait avant sa soumission au sponsor. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Surcharge avec marge disponible : lisser (rester dans la marge) avant de niveler (qui peut décaler la date de fin).",
+      "tags": ["estimation"]
+    },
+    {
+      "id": "PRO-T04-0002",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [1],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Maisonia, une chaîne de magasins de bricolage, développe sa plateforme de vente en ligne avec trois équipes Scrum qui travaillent ensemble depuis un an et dont la vélocité est connue. La direction veut ajouter un service de retrait en magasin. Le responsable du portefeuille propose de constituer une équipe temporaire en empruntant deux développeurs à chacune des trois équipes pendant quatre mois, puis de les renvoyer dans leur équipe d'origine. Vous êtes chef de projet et êtes chargé de planifier les ressources de cette initiative. Que devez-vous recommander ?",
+      "options": [
+        { "id": "a", "text": "Confier le travail à l'une des équipes existantes : son Product Owner l'ordonne dans le backlog produit, et la vélocité observée sert à prévoir le calendrier." },
+        { "id": "b", "text": "Former l'équipe temporaire proposée et lui fixer comme objectif d'atteindre dès le premier sprint la vélocité moyenne des équipes d'origine." },
+        { "id": "c", "text": "Affecter chaque développeur à 50 % sur son équipe et à 50 % sur la nouvelle initiative, avec un relevé hebdomadaire des heures passées." },
+        { "id": "d", "text": "Recruter des prestataires pour constituer une quatrième équipe dédiée au retrait en magasin, avant même d'avoir estimé le travail." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Une équipe nouvellement formée doit traverser les phases de constitution ; sa vélocité est inconnue, et l'exiger d'emblée repose sur une hypothèse irréaliste.",
+        "c": "Le partage à 50 % multiplie les changements de contexte, réduit la capacité réelle des deux équipes et rend leur vélocité imprévisible.",
+        "d": "Recruter une équipe entière avant toute estimation engage des coûts sans savoir si la capacité des équipes existantes suffit."
+      },
+      "explanation": "La bonne réponse est a. En agilité, on privilégie des équipes stables et l'on amène le travail aux équipes plutôt que de reconstituer une équipe autour de chaque initiative. Une équipe qui travaille ensemble depuis longtemps a une vélocité (velocity) connue : c'est une base d'estimation fiable de sa capacité, et elle a dépassé les phases de constitution (forming, storming) du modèle de Tuckman. Le Product Owner ordonne le nouveau travail dans le backlog produit (product backlog) en fonction de la valeur, ce qui rend visibles les arbitrages avec les autres priorités. Disperser les développeurs entre plusieurs équipes ou créer une équipe éphémère détruit cette capacité prévisible et multiplie les changements de contexte. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "En agile, on amène le travail à des équipes stables, et leur vélocité observée sert à planifier la capacité.",
+      "tags": ["estimation", "backlog"]
+    },
+    {
+      "id": "PRO-T04-0003",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez le déploiement d'un dossier patient informatisé au centre hospitalier de Valbrune. L'approche est hybride : l'infrastructure et la mise en service suivent des phases et des jalons prédictifs, le paramétrage avance par itérations de deux semaines. Le plan de management des ressources (resource management plan) affecte deux analystes du service d'exploitation à 60 % au projet et prévoit que tout conflit de ressources avec l'exploitation de plus de deux semaines soit arbitré par le comité de pilotage. Hier, le responsable de l'exploitation vous a expliqué qu'il doit mobiliser ses deux analystes à temps plein pendant cinq semaines pour un audit de certification. Même en réordonnant le travail des itérations, votre analyse prévoit trois semaines de retard sur le jalon de mise en service, alors que votre tolérance est d'une semaine. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Rencontrer de nouveau le responsable de l'exploitation pour obtenir qu'au moins un analyste reste affecté au projet pendant l'audit." },
+        { "id": "b", "text": "Engager un prestataire externe sur le budget du projet pour remplacer les deux analystes pendant les cinq semaines de l'audit." },
+        { "id": "c", "text": "Demander au Product Owner de réordonner le backlog des itérations pour avancer sur les éléments qui ne nécessitent pas les analystes." },
+        { "id": "d", "text": "Soumettre le conflit au comité de pilotage avec l'analyse d'impact sur le jalon et des options chiffrées, comme le prévoit le plan." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La discussion a déjà eu lieu et le besoin de l'audit est ferme ; insister retarde une décision que le plan réserve au comité de pilotage.",
+        "b": "Ce renfort engage un coût non prévu et tranche seul un arbitrage entre projet et exploitation que le plan confie au comité ; un prestataire devrait en outre découvrir les systèmes de l'hôpital.",
+        "c": "Réordonner le travail est utile mais déjà intégré à l'analyse : le jalon reste en retard de trois semaines, au-delà de la tolérance du chef de projet."
+      },
+      "explanation": "La bonne réponse est d. Le chef de projet a déjà utilisé ses leviers : il a parlé au responsable de l'exploitation, dont le besoin est légitime et ferme, et il a vérifié qu'un réordonnancement du travail itératif ne suffit pas. Le conflit dure plus de deux semaines et l'impact dépasse sa tolérance de délai : le plan de management des ressources prévoit alors l'arbitrage du comité de pilotage (steering committee). Escalader n'est pas prématuré ici, c'est respecter la gouvernance. Le chef de projet ne se contente pas de signaler le problème : il apporte une analyse d'impact et des options, par exemple un renfort externe, un décalage du jalon ou une autre répartition des analystes, pour permettre une décision éclairée sur des ressources partagées entre le projet et les opérations. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Ressource partagée avec les opérations : négocier d'abord ; au-delà du seuil prévu par le plan, escalader avec analyse d'impact et options.",
+      "tags": ["escalade", "gouvernance"]
+    },
+    {
+      "id": "PRO-T04-0004",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Une agence publique pour l'emploi modernise ses services en ligne avec trois équipes Scrum. Une grande partie des user stories du trimestre touche au moteur de calcul des droits, un ancien système que seule Aïcha, développeuse de l'équipe 2, maîtrise. Lors de la dernière revue de sprint (Sprint Review), plusieurs stories des équipes 1 et 3 n'étaient pas terminées faute de disponibilité d'Aïcha, qui enchaîne les sollicitations et dont le départ à la retraite est prévu dans dix-huit mois. Vous êtes chef de projet et accompagnez les trois équipes. Quelles actions devez-vous favoriser ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Affecter Aïcha à plein temps à l'équipe dont le backlog porte les stories de plus forte valeur, les deux autres équipes attendant leur tour." },
+        { "id": "b", "text": "Rendre visibles les stories qui dépendent d'Aïcha lors d'une planification commune, afin de séquencer ses interventions selon les priorités des Product Owners." },
+        { "id": "c", "text": "Demander à Aïcha d'allonger ses journées pendant deux sprints afin de résorber la file d'attente des stories bloquées." },
+        { "id": "d", "text": "Inviter chaque équipe à relever ses limites de travail en cours (WIP limits) pour démarrer d'autres stories en attendant Aïcha." },
+        { "id": "e", "text": "Organiser du travail en binôme (pair programming) entre Aïcha et des développeurs des trois équipes pour diffuser la connaissance du moteur." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Concentrer Aïcha sur une seule équipe laisse les deux autres bloquées et ne réduit en rien la dépendance à une seule personne.",
+        "c": "Allonger ses journées contredit le rythme soutenable de l'agilité, épuise la ressource la plus critique et ne traite pas la cause du goulot.",
+        "d": "Augmenter le travail en cours allonge les temps de cycle et multiplie les stories inachevées, sans lever la contrainte de compétence."
+      },
+      "explanation": "Les bonnes réponses sont b et e. Une compétence rare détenue par une seule personne est à la fois un goulot d'étranglement (bottleneck) et un risque de dépendance à une personne clé. À court terme, le chef de projet facilite une planification commune qui rend visibles les dépendances et permet de séquencer les interventions d'Aïcha selon les priorités fixées par les Product Owners, au lieu de la laisser arbitrer seule entre les sollicitations. À moyen terme, le travail en binôme diffuse la connaissance et développe des profils en T (T-shaped), ce qui augmente la capacité des équipes et prépare le départ à la retraite. Le chef de projet agit en leader-serviteur (servant leader) : il optimise la disponibilité de la ressource sans l'épuiser et traite la cause plutôt que le symptôme. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Compétence rare : rendre la dépendance visible pour planifier ses interventions, et la diffuser (binômes, profils en T) pour réduire le goulot.",
+      "tags": ["leadership"]
+    }
+  ]
+}

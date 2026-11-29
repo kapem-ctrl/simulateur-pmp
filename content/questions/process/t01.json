@@ -1,0 +1,143 @@
+{
+  "domain": "process",
+  "task": 1,
+  "questions": [
+    {
+      "id": "PRO-T01-0001",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Batirhône, entreprise générale chargée de construire un centre aquatique pour une communauté de communes. La charte du projet (project charter) est approuvée et vous élaborez le plan de management du projet selon une approche prédictive. Lors d'un atelier, la directrice environnement du client, Mme Okafor, rappelle que la collectivité doit publier chaque année l'empreinte carbone de ses équipements et que la subvention régionale dépend du respect d'un plafond d'émissions pendant le chantier. Aucune exigence de ce type ne figure dans les documents de planification en cours de rédaction. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Définir avec le client les données carbone à recueillir (indicateurs, sources, fréquence, destinataires) et les intégrer aux plans concernés du projet." },
+        { "id": "b", "text": "Attendre le démarrage du chantier pour mesurer les émissions réelles, puis choisir les indicateurs à suivre selon les premiers résultats." },
+        { "id": "c", "text": "Confier cette exigence au sous-traitant de gros œuvre en lui demandant de remettre un bilan carbone à la réception des travaux." },
+        { "id": "d", "text": "Demander au comité de pilotage de confirmer que cette exigence relève du projet avant de l'aborder dans la planification." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Mesurer sans avoir défini les indicateurs ni le plafond à respecter revient à découvrir les écarts trop tard : la subvention peut être perdue avant toute action corrective.",
+        "c": "La responsabilité de l'exigence reste au projet. Un bilan remis à la fin des travaux ne permet ni de piloter les émissions ni de respecter le plafond pendant le chantier.",
+        "d": "Escalade inutile : l'exigence est exprimée par le client et conditionne le financement. Le chef de projet peut la clarifier avec la partie prenante et l'intégrer lui-même à la planification."
+      },
+      "explanation": "La bonne réponse est a. Planifier la livraison suppose de déterminer les exigences en matière d'informations indispensables, dont celles qui touchent à la durabilité. Ici, la publication annuelle de l'empreinte carbone et le plafond d'émissions conditionnent la subvention : ce sont de véritables exigences du projet. Le chef de projet les clarifie dès la planification avec la partie prenante qui les porte, précise quelles données collecter, comment, à quelle fréquence et pour qui, puis les intègre au plan de management du projet (project management plan) : exigences, qualité, communications et approvisionnements. Il peut ainsi mesurer et maîtriser les émissions pendant tout le chantier, au lieu de les constater à la fin, quand il n'est plus possible d'agir. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Exigences de durabilité : les identifier et les intégrer au plan dès la planification, pas les constater en fin de projet.",
+      "tags": ["durabilite"]
+    },
+    {
+      "id": "PRO-T01-0002",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [6, 9],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet agile et accompagnez une équipe Scrum de la banque Valmonde qui développe une application de gestion de budget pour les particuliers. La Product Owner, Ingrid, doit annoncer à la direction marketing quand sera disponible la version qui regroupe les 180 points restants du backlog produit (product backlog). Sur les six derniers sprints de deux semaines, la vélocité (velocity) de l'équipe a varié entre 28 et 41 points, pour une moyenne de 34. Le directeur marketing réclame une date ferme pour lancer sa campagne publicitaire. Ingrid vous demande conseil. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Calculer la date à partir de la vélocité moyenne de 34 points et la présenter au marketing comme un engagement ferme de l'équipe devant la direction générale." },
+        { "id": "b", "text": "Aider Ingrid à présenter une prévision en fourchette, de 5 à 7 sprints, fondée sur la vélocité observée et révisée à chaque sprint." },
+        { "id": "c", "text": "Demander aux développeurs de réestimer toutes les user stories en heures afin d'obtenir une date de livraison plus précise." },
+        { "id": "d", "text": "Expliquer au marketing qu'en agile, une date de livraison ne peut pas être prévue tant que le backlog produit n'est pas entièrement terminé." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La moyenne masque une forte variabilité (de 28 à 41 points). Présenter cette date comme un engagement ferme crée une fausse certitude et expose l'équipe à un échec prévisible.",
+        "c": "Réestimer en heures consomme du temps sans réduire l'incertitude réelle. Les données empiriques de vélocité fournissent déjà une base plus fiable que de nouvelles estimations détaillées.",
+        "d": "Position dogmatique et inexacte : l'agilité permet de prévoir une livraison à partir des données de l'équipe. Refuser toute prévision empêche le marketing de préparer sa campagne."
+      },
+      "explanation": "La bonne réponse est b. Une décision de planification doit reposer sur des données collectées et analysées, et non sur un souhait ou une moyenne isolée. Avec 180 points restants et une vélocité observée entre 28 et 41 points, la livraison se situe entre 5 et 7 sprints. Présenter cette fourchette rend l'incertitude visible et permet au marketing de préparer sa campagne en connaissance de cause. La planification de la version (release planning) est ensuite affinée à chaque sprint, à mesure que la vélocité se stabilise et que le backlog évolue. Le chef de projet agit en leader-serviteur : il outille la Product Owner, qui reste l'interlocutrice des parties prenantes sur le contenu et les priorités, sans prendre de décision à sa place. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Prévision de livraison agile : une fourchette fondée sur la vélocité observée et révisée à chaque sprint, plutôt qu'une date unique tirée d'une moyenne.",
+      "tags": ["estimation", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T01-0003",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une chef de projet, Leïla Haddad, prépare aux Laboratoires Orvane le projet d'une nouvelle ligne de conditionnement intégrant la sérialisation des boîtes, imposée par une réglementation qui entre en vigueur dans quatorze mois. Les équipements doivent être commandés tôt et qualifiés selon un protocole de validation figé. En revanche, les écrans destinés aux opérateurs restent mal définis : les utilisateurs veulent tester des maquettes avant de se prononcer. La méthodologie du PMO prévoit une approche prédictive, mais autorise l'adaptation (tailoring) si elle est justifiée et validée par le PMO. Le sponsor attend une recommandation d'approche la semaine prochaine. Que doit faire Leïla ?",
+      "options": [
+        { "id": "a", "text": "Appliquer la méthodologie prédictive du PMO à tout le projet, car l'échéance réglementaire impose une référence de base stable dès le départ." },
+        { "id": "b", "text": "Lancer dès maintenant des itérations sur les écrans opérateurs, puis formaliser l'approche hybride auprès du PMO après les premiers retours." },
+        { "id": "c", "text": "Analyser chaque composant (stabilité des exigences, contraintes de validation), puis recommander une approche hybride argumentée et la faire valider par le PMO." },
+        { "id": "d", "text": "Recommander une approche agile pour l'ensemble du projet afin d'absorber l'incertitude sur les écrans et de livrer de la valeur plus tôt, sans risque de dérive du calendrier réglementaire." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Défendable pour les équipements, mais inadapté aux écrans dont les exigences sont instables. La méthodologie autorise justement l'adaptation : appliquer le modèle standard sans analyse revient à ignorer le contexte.",
+        "b": "L'approche hybride est pertinente, mais la lancer avant toute validation contourne la gouvernance du PMO. La recommandation doit être argumentée et approuvée avant l'exécution.",
+        "d": "Les équipements à long délai de commande et le protocole de validation figé exigent une planification prédictive. Une approche entièrement agile ne tient pas compte de ces contraintes."
+      },
+      "explanation": "La bonne réponse est c. Pour recommander une approche de développement, le chef de projet évalue d'abord les besoins, la complexité et l'ampleur du projet, composant par composant. Ici, les équipements et leur qualification présentent des exigences stables, des délais d'approvisionnement longs et une échéance réglementaire : ils relèvent d'une planification prédictive avec jalons et revues de phase (phase gates). Les écrans opérateurs, aux exigences incertaines, gagnent à être développés par itérations, avec les retours des utilisateurs. Une approche hybride s'impose donc, mais la méthodologie du PMO exige que toute adaptation soit justifiée et validée : Leïla documente son analyse et la soumet avant d'agir. L'option a est la plus tentante, car elle respecte la règle par défaut, mais elle néglige la latitude d'adaptation que le PMO prévoit précisément pour ce type de situation. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Choisir l'approche composant par composant, puis faire valider l'adaptation (tailoring) par la gouvernance avant de l'appliquer.",
+      "tags": ["tailoring", "conformite"]
+    },
+    {
+      "id": "PRO-T01-0004",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [7],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet d'un programme agile chez l'opérateur télécom Ondalis : trois équipes Scrum développent un nouvel espace client en ligne, chacune avec son Product Owner. En consolidant leurs feuilles de route (roadmaps) avant la revue trimestrielle, vous constatez que la fonction de paiement fractionné, prévue par l'équipe Facturation dans deux sprints, dépend d'une interface de programmation (API) que l'équipe Comptes a placée en bas de son backlog. Vous remarquez aussi que cette fonction était justifiée par une offre commerciale que la direction a abandonnée le mois dernier. Les deux Product Owners ne sont pas encore informés de ces constats. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs de l'équipe Comptes d'intégrer l'API à leur prochain sprint pour débloquer l'équipe Facturation." },
+        { "id": "b", "text": "Signaler l'écart au sponsor du programme et lui demander d'arbitrer les priorités entre les deux équipes concernées." },
+        { "id": "c", "text": "Retirer vous-même la fonction de paiement fractionné de la feuille de route, puisque l'offre qui la justifiait est abandonnée." },
+        { "id": "d", "text": "Partager ces constats avec les deux Product Owners afin qu'ils réévaluent ensemble la valeur et l'ordre de leurs backlogs." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le chef de projet n'impose pas le contenu d'un sprint : l'ordre du backlog relève du Product Owner. De plus, accélérer l'API pourrait servir une fonction qui n'a peut-être plus de valeur.",
+        "b": "Escalade prématurée : les Product Owners, qui ont autorité sur les priorités, n'ont pas encore été informés. Le sponsor n'intervient que s'ils ne parviennent pas à s'accorder.",
+        "c": "Le constat est pertinent, mais décider du contenu du produit revient au Product Owner. Le chef de projet apporte l'information et facilite la décision sans la prendre à sa place."
+      },
+      "explanation": "La bonne réponse est d. Évaluer les plans consolidés sert à repérer les dépendances, les lacunes et la valeur métier continue (continued business value) de ce qui est prévu. Les deux constats sont réels : une dépendance mal ordonnancée entre équipes et une fonction dont la justification commerciale a disparu. En agile, le Product Owner décide du quoi et de la priorité dans son backlog produit ; le chef de projet, en leader-serviteur, rend l'information visible et réunit les personnes concernées. Les deux Product Owners réévaluent ensemble la valeur de la fonction et l'ordre des éléments : ils peuvent la retirer, ou remonter l'API si la fonction reste utile. La feuille de route est ensuite mise à jour. Le sponsor n'est sollicité que si les Product Owners ne trouvent pas d'accord. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Dépendance ou perte de valeur dans une feuille de route agile : informer les Product Owners, qui réordonnent leurs backlogs ; escalader seulement en cas de désaccord.",
+      "tags": ["backlog", "valeur", "scrum-roles"]
+    },
+    {
+      "id": "PRO-T01-0005",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [8],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Hydrelia, producteur d'électricité, pour la rénovation des turbines d'une centrale hydroélectrique. Le plan de management du projet et ses références de base (baselines) ont été approuvés il y a quatre mois. Le comité de contrôle des changements (CCB) vient d'approuver une demande de changement : l'ajout d'un système de surveillance des vibrations, exigé par l'assureur, qui allonge la phase de montage de trois semaines, augmente le budget et nécessite deux techniciens spécialisés supplémentaires. Quelles sont les DEUX actions à mener maintenant ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Demander à l'équipe de montage de compresser ses activités (crashing) pour absorber les trois semaines sans modifier l'échéancier." },
+        { "id": "b", "text": "Mettre à jour les références de base et les plans subsidiaires concernés (ressources, risques, approvisionnements) en vérifiant leur cohérence." },
+        { "id": "c", "text": "Soumettre une nouvelle demande de changement au CCB afin de faire approuver la mise à jour des plans touchés par ce changement." },
+        { "id": "d", "text": "Communiquer le plan mis à jour aux parties prenantes concernées, conformément au plan de management des communications." },
+        { "id": "e", "text": "Conserver les références de base initiales et suivre le changement à part pour mesurer les écarts par rapport au plan d'origine." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "d"],
+      "distractorRationale": {
+        "a": "Le CCB a approuvé le changement avec son impact sur le délai. Compresser le montage ajouterait des coûts et des risques qui n'ont été ni analysés ni approuvés.",
+        "c": "La demande de changement approuvée autorise déjà la mise à jour des plans et des références de base. Une nouvelle demande alourdirait le processus sans rien apporter.",
+        "e": "Un changement approuvé est intégré aux références de base. Mesurer la performance par rapport à l'ancien plan fausserait les écarts et les indicateurs de suivi."
+      },
+      "explanation": "Les bonnes réponses sont b et d. Une fois la demande de changement approuvée dans le cadre de la maîtrise intégrée des changements (Perform Integrated Change Control), le chef de projet maintient le plan de management du projet intégré. Il met à jour les références de base de l'échéancier, des coûts et du périmètre, ainsi que les plans subsidiaires touchés : ressources pour les deux techniciens, risques, approvisionnements pour le système de surveillance. Il vérifie que ces plans restent cohérents entre eux, car un changement isolé dans un seul document crée des contradictions. Le plan n'est utile que si chacun travaille sur la même version : il communique donc les mises à jour aux parties prenantes concernées selon le plan de management des communications. Le suivi de la performance se fait ensuite par rapport aux nouvelles références de base. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Changement approuvé : mettre à jour baselines et plans subsidiaires de façon cohérente, puis communiquer la nouvelle version.",
+      "tags": ["gouvernance"]
+    }
+  ]
+}

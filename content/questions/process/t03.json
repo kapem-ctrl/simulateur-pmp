@@ -1,0 +1,143 @@
+{
+  "domain": "process",
+  "task": 3,
+  "questions": [
+    {
+      "id": "PRO-T03-0001",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour une communauté d'agglomération qui construit un centre de tri des déchets ménagers selon une approche prédictive. Le dossier d'affaires (business case) approuvé promet une baisse de 25 % des tonnages enfouis dans les trois ans qui suivront la mise en service. Le plan de management du projet et les références de base (baselines) viennent d'être validés. En préparant la revue de fin de planification, vous constatez que le plan de gestion des bénéfices (benefits management plan) reprend cet objectif, mais ne précise ni l'indicateur suivi, ni la valeur de départ, ni qui mesurera le résultat une fois le projet clôturé. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Définir avec le sponsor et le futur exploitant l'indicateur, la valeur de départ, le responsable et le calendrier de mesure, puis les inscrire au registre des bénéfices." },
+        { "id": "b", "text": "Prévoir une mesure des tonnages enfouis dans le rapport de clôture du projet afin de prouver au sponsor que l'objectif du dossier d'affaires est atteint." },
+        { "id": "c", "text": "Demander à l'entreprise de construction d'ajouter au marché un tableau de bord de suivi des tonnages, livré et paramétré en même temps que le bâtiment." },
+        { "id": "d", "text": "Informer le comité de pilotage que le dossier d'affaires est incomplet et suspendre la revue de fin de planification jusqu'à sa révision complète." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le bénéfice se concrétise dans les trois ans suivant la mise en service : une mesure à la clôture arrive trop tôt et, sans valeur de départ, elle ne prouverait rien.",
+        "c": "Modifier le marché sans demande de changement contourne la maîtrise intégrée des changements, et un outil sans indicateur défini ni responsable ne garantit aucun suivi.",
+        "d": "L'escalade est prématurée : le chef de projet peut combler lui-même cette lacune avec le sponsor, et suspendre la revue retarderait le projet sans nécessité."
+      },
+      "explanation": "Le bénéfice promis ne se réalisera qu'après la clôture du projet. Pour qu'il puisse être suivi, le chef de projet vérifie qu'un système de mesure est en place : un indicateur précis (les tonnages enfouis), une valeur de départ, un responsable du bénéfice (benefit owner) chez le futur exploitant et un calendrier de mesure. Ces éléments figurent dans le plan de gestion des bénéfices et dans le registre des bénéfices (benefits register), qui sera remis à l'organisation à la clôture pour que la mesure se poursuive. Le chef de projet agit de façon proactive et collaborative avec le sponsor, qui reste responsable du dossier d'affaires, sans escalade inutile ni modification unilatérale du marché. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Bénéfices : indicateur, valeur de départ, responsable et calendrier de mesure, inscrits au registre des bénéfices dès la planification.",
+      "tags": ["valeur"]
+    },
+    {
+      "id": "PRO-T03-0002",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [1],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui démarre une plateforme de tutorat en ligne pour un réseau de lycées. Le Product Owner, nommé la semaine dernière, a dressé seul une liste d'idées de fonctionnalités et veut l'ordonner demain, avant le premier Sprint Planning. Les proviseurs, les enseignants et la région, qui finance le produit, n'ont pas encore été consultés. Lors d'échanges informels, la région a évoqué la réduction du décrochage scolaire, tandis que les enseignants attendent surtout un gain de temps dans le suivi des élèves. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Laisser le Product Owner ordonner sa liste demain, puis corriger le backlog après la première revue de sprint selon les réactions obtenues." },
+        { "id": "b", "text": "Aider le Product Owner à réunir les principales parties prenantes pour définir ensemble ce qui fera la valeur du produit et comment la mesurer concrètement." },
+        { "id": "c", "text": "Demander à la région, en tant que financeur, de fixer elle-même l'ordre des fonctionnalités afin d'éviter des débats entre les parties prenantes." },
+        { "id": "d", "text": "Faire estimer toutes les idées par les développeurs en points d'effort afin de commencer par les fonctionnalités les plus rapides à réaliser." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Inspecter et adapter après la revue est utile, mais ordonner le backlog sans connaître les attentes des parties prenantes risque de gaspiller les premiers sprints.",
+        "c": "L'ordre du backlog produit relève du Product Owner, et s'en remettre au seul financeur ignore les attentes des enseignants et des proviseurs.",
+        "d": "L'effort est une donnée utile, mais trier par facilité de réalisation ne dit rien de la valeur apportée aux utilisateurs et au financeur."
+      },
+      "explanation": "Avant de prioriser, il faut savoir ce que « valeur » signifie pour ce produit. Les parties prenantes clés en expriment déjà des composantes différentes : réduction du décrochage pour la région, gain de temps pour les enseignants. Le Scrum Master, en leader-serviteur (servant leader), aide le Product Owner à organiser un atelier avec elles pour expliciter ces composantes, les rendre mesurables et les relier à l'objectif de produit (Product Goal). Le Product Owner pourra ensuite ordonner le backlog produit (product backlog) sur des bases partagées. Il garde la décision finale sur l'ordre, mais il la fonde sur la valeur comprise avec les parties prenantes, et non sur sa seule intuition ni sur l'effort. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Avant de prioriser, identifier avec les parties prenantes clés ce qui constitue la valeur et comment la mesurer.",
+      "tags": ["valeur", "backlog", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T03-0003",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [3, 6],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Un centre hospitalier régional remplace son outil de gestion des lits. La gouvernance impose des jalons de phase (phase gates) pour l'infrastructure et la conformité réglementaire, tandis que l'équipe logicielle développe en itérations de deux semaines. Le plan approuvé prévoit une mise en service unique de tous les modules dans quatorze mois. Lors d'une démonstration, la directrice des soins explique que la saturation des urgences entraîne chaque semaine des transferts de patients vers d'autres établissements, et que le module d'affectation des lits, déjà bien avancé, réglerait l'essentiel du problème. Quelles sont les DEUX actions les plus appropriées pour le chef de projet ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Demander à l'équipe logicielle de passer à des itérations d'une semaine pour livrer l'ensemble des modules avant la date prévue." },
+        { "id": "b", "text": "Définir avec la directrice des soins et l'équipe le produit minimum viable (MVP) du module d'affectation des lits, utilisable par un service pilote." },
+        { "id": "c", "text": "Conserver la mise en service unique, car une livraison partielle obligerait le personnel à jongler entre l'ancien et le nouvel outil." },
+        { "id": "d", "text": "Mettre en production dès la fin de l'itération en cours le module d'affectation des lits dans tous les services de l'hôpital." },
+        { "id": "e", "text": "Soumettre au comité de gouvernance une demande de changement pour un déploiement incrémental, en commençant par le service des urgences." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Imposer un rythme à l'équipe ne crée pas de valeur plus tôt : tous les modules resteraient livrés ensemble, et la capacité relève des développeurs.",
+        "c": "La cohabitation de deux outils est un risque réel, mais il se traite par un pilote et un plan de transition ; renoncer à un bénéfice hebdomadaire important n'est pas justifié.",
+        "d": "Déployer partout sans passer par la gouvernance contourne les jalons de conformité et expose les soins à un risque non maîtrisé."
+      },
+      "explanation": "La valeur du module d'affectation des lits est forte et immédiate, alors que le plan la retarde de plus d'un an. Le chef de projet évalue donc l'opportunité de créer de la valeur de manière incrémentielle : il définit avec la directrice des soins et l'équipe un produit minimum viable (minimum viable product) utilisable dans un service pilote. Comme le plan approuvé prévoit une livraison unique, il soumet ensuite une demande de changement à la gouvernance pour adopter un déploiement incrémental. Cette approche hybride respecte les jalons de conformité, démontre la valeur plus tôt et apporte des retours réels des utilisateurs pour la suite du développement. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Valeur forte disponible tôt : définir un MVP avec les utilisateurs et faire approuver une livraison incrémentale par la gouvernance.",
+      "tags": ["valeur", "gouvernance"]
+    },
+    {
+      "id": "PRO-T03-0004",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'application mobile d'une banque en ligne. Le Product Owner doit ordonner trois éléments du backlog produit, et l'équipe ne peut en traiter qu'un à la fois. Il a estimé avec les parties prenantes le coût du retard (cost of delay) de chacun, c'est-à-dire la valeur perdue par semaine d'attente, et les développeurs ont estimé les durées : virement instantané, 30 k€ par semaine et 6 semaines ; mise en conformité avec une nouvelle règle de lutte contre la fraude, 20 k€ par semaine et 2 semaines ; refonte du tableau de bord, 8 k€ par semaine et 1 semaine. Le directeur commercial réclame le virement instantané en premier. Que devez-vous conseiller au Product Owner ?",
+      "options": [
+        { "id": "a", "text": "Placer le virement instantané en tête, car c'est l'élément dont chaque semaine d'attente coûte le plus cher à la banque." },
+        { "id": "b", "text": "Commencer par la refonte du tableau de bord, la plus courte, puis traiter la mise en conformité et enfin le virement instantané." },
+        { "id": "c", "text": "Traiter d'abord la mise en conformité, puis la refonte du tableau de bord, et terminer par le virement instantané." },
+        { "id": "d", "text": "Commencer par la mise en conformité, obligation réglementaire, puis enchaîner sur le virement instantané et la refonte du tableau de bord." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le coût du retard le plus élevé ne suffit pas : en mobilisant l'équipe six semaines, cet ordre fait attendre les deux autres éléments et coûte au moins 412 k€, contre 334 k€ pour l'ordre recommandé.",
+        "b": "Commencer par le plus court est une bonne intuition, mais elle néglige le coût du retard : la conformité, plus coûteuse à attendre, passe après, pour un total de 338 k€.",
+        "d": "Placer la conformité en tête est judicieux, mais faire attendre huit semaines le tableau de bord, qui ne demande qu'une semaine, porte le total à 352 k€."
+      },
+      "explanation": "Quand une équipe ne traite qu'un élément à la fois, l'ordre qui minimise la valeur perdue classe les éléments selon leur coût du retard divisé par leur durée : c'est le principe du WSJF (Weighted Shortest Job First). Ici, conformité 20/2 = 10, tableau de bord 8/1 = 8, virement 30/6 = 5. Le coût cumulé de l'attente est alors de 334 k€ (2 × 20 + 3 × 8 + 9 × 30), le plus faible de toutes les options. Le Scrum Master ne décide pas à la place du Product Owner : il l'aide à fonder son choix sur des données partagées, ce qui permet aussi d'expliquer au directeur commercial pourquoi son élément, bien que précieux, passe en dernier. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Coût du retard : traiter d'abord les éléments dont le coût du retard rapporté à la durée (WSJF) est le plus élevé.",
+      "tags": ["valeur", "backlog", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T03-0005",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [4],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez, selon une approche prédictive, la construction d'une unité de production d'hydrogène pour un groupe chimique. Le dossier d'affaires reposait sur un prix élevé du gaz naturel, que l'hydrogène produit sur place devait permettre de remplacer à moindre coût. À mi-parcours, le projet tient ses références de base : l'indice de performance des coûts (CPI) est de 1,02 et celui des délais (SPI) de 0,98. La direction financière vous informe toutefois que la baisse durable du prix du gaz réduit de moitié le retour sur investissement attendu. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Poursuivre l'exécution selon les références de base, puisque les indicateurs de coût et de délai du projet restent conformes au plan." },
+        { "id": "b", "text": "Réduire le périmètre de l'unité afin de diminuer le coût final et de préserver la rentabilité, puis informer le sponsor des économies obtenues et les compromis acceptés." },
+        { "id": "c", "text": "Recommander immédiatement au comité de pilotage l'arrêt du projet, puisque le retour sur investissement n'est plus celui qui a été approuvé." },
+        { "id": "d", "text": "Réévaluer avec le sponsor et la direction financière le dossier d'affaires et les bénéfices attendus, puis soumettre les options à la gouvernance." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Un projet peut respecter son coût et son délai tout en perdant sa raison d'être : ignorer la baisse de valeur revient à optimiser le triangle plutôt que les bénéfices.",
+        "b": "Modifier le périmètre sans analyse d'impact ni demande de changement est une action unilatérale, et rien ne prouve qu'une unité réduite restaurerait la rentabilité.",
+        "c": "Conclure à l'arrêt sans analyse est prématuré : le projet peut rester rentable ou s'adapter, et la décision revient à la gouvernance après examen des options."
+      },
+      "explanation": "La valeur entrepreneuriale se réexamine tout au long du projet, pas seulement à son lancement. Un CPI et un SPI proches de 1 montrent que le projet est bien exécuté, mais pas qu'il reste utile : un changement de l'environnement externe peut remettre en cause le dossier d'affaires (business case). Le chef de projet met donc à jour l'analyse avec le sponsor et la direction financière (rentabilité révisée, bénéfices encore atteignables, scénarios de poursuite, d'adaptation ou d'arrêt), puis présente ces options au comité de pilotage. Toute modification retenue suivra ensuite la maîtrise intégrée des changements (integrated change control). Le chef de projet éclaire la décision, il ne la prend pas seul. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Un projet dans les temps et le budget peut perdre sa valeur : réexaminer le dossier d'affaires avec le sponsor dès qu'une hypothèse clé change.",
+      "tags": ["valeur", "env-externe", "gouvernance"]
+    }
+  ]
+}

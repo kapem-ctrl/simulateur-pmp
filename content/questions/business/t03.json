@@ -1,0 +1,116 @@
+{
+  "domain": "business",
+  "task": 3,
+  "questions": [
+    {
+      "id": "BUS-T03-0001",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Agrimeca, fabricant de matériel agricole, pour la modernisation d'une ligne d'assemblage. Le projet suit une approche prédictive, avec un plan de management du projet et des références de base (baselines) approuvés. Le fournisseur du robot de soudage prévu a annoncé l'arrêt de ce modèle. Sur la base de votre analyse d'impact, le comité de contrôle des changements (CCB) vient d'approuver votre demande de changement : un modèle plus récent, un budget en hausse de 4 % et un jalon de mise en service décalé de dix jours. Le chef d'atelier, Kwame Mensah, vous demande quand l'installation pourra commencer. Que devez-vous faire ensuite ?",
+      "options": [
+        { "id": "a", "text": "Mettre à jour le plan de management et les références de base de coût et d'échéancier, communiquer la décision, puis diriger la mise en œuvre." },
+        { "id": "b", "text": "Laisser le chef d'atelier lancer l'installation dès la livraison du robot et ajuster le plan une fois la mise en service réussie." },
+        { "id": "c", "text": "Soumettre la décision du CCB au sponsor pour une seconde validation avant toute mise en œuvre sur le terrain, malgré l'urgence." },
+        { "id": "d", "text": "Refaire une analyse d'impact détaillée avec le fournisseur pour confirmer que la décision du CCB reste pertinente." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Travailler sans plan à jour crée un écart entre le réalisé et les références de base : la performance serait mesurée contre un plan périmé et les parties prenantes resteraient mal informées.",
+        "c": "Le CCB est l'instance désignée par la gouvernance pour décider ; demander une seconde validation au sponsor est une escalade inutile qui retarde le projet.",
+        "d": "L'analyse d'impact a déjà été faite et a fondé la décision ; la refaire sans élément nouveau fait perdre du temps et remet en cause la gouvernance."
+      },
+      "explanation": "La décision du CCB clôt l'examen de la demande ; il reste à mettre en œuvre le changement approuvé de façon maîtrisée. Le chef de projet intègre le nouveau budget et le nouveau jalon dans les références de base de coût et d'échéancier et dans le plan de management, enregistre la décision dans le journal des changements (change log), informe l'équipe et les parties prenantes concernées, puis dirige l'exécution du travail modifié. L'équipe travaille ainsi sur un plan à jour, et les écarts futurs seront mesurés par rapport à la bonne référence. Lancer les travaux avant cette mise à jour, ou rouvrir une décision déjà prise par l'instance compétente, affaiblit la maîtrise des changements. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Changement approuvé par le CCB : mettre à jour plan et références de base, communiquer, puis mettre en œuvre.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "BUS-T03-0002",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet dans une banque en ligne et vous accompagnez une équipe Scrum qui développe une application mobile de gestion de budget. Depuis deux mois, les conseillers des agences envoient leurs demandes d'évolution par courriel au Product Owner (PO), Lucía Ferreira. En réunion, plusieurs responsables d'agence se plaignent : ils ignorent si leurs demandes ont été retenues, refusées ou planifiées. Certains commencent même à solliciter directement les développeurs pour obtenir des modifications. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Rappeler par écrit aux responsables d'agence qu'il est interdit de solliciter les développeurs et que tout écart sera signalé à leur direction." },
+        { "id": "b", "text": "Proposer la création d'un comité de contrôle des changements (CCB) chargé d'examiner chaque demande avant qu'elle ne parvienne au PO." },
+        { "id": "c", "text": "Aider le PO à rendre visibles le backlog produit et le statut de chaque demande, et à inviter les responsables d'agence aux revues de sprint." },
+        { "id": "d", "text": "Envoyer chaque semaine aux responsables d'agence un rapport sur l'état de leurs demandes, rédigé par vous à partir des courriels reçus par le PO." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La menace et la sanction relèvent du contrôle ; elles ne règlent pas le manque de visibilité qui pousse les responsables d'agence à contourner le PO.",
+        "b": "Un CCB ajoute une couche de gouvernance prédictive inadaptée : en Scrum, c'est le PO qui arbitre les demandes au moyen du backlog produit.",
+        "d": "Un rapport parallèle rédigé par le chef de projet double le canal du PO, risque de diverger du backlog réel et ne montre pas l'ordre des priorités."
+      },
+      "explanation": "En agile, une demande de changement entre dans le backlog produit (product backlog), que le PO ordonne : il l'accepte, la planifie ou l'écarte. Pour communiquer l'état des changements proposés, le levier le plus efficace est la transparence : un backlog visible où chaque demande porte son statut, et la revue de sprint (Sprint Review), où les parties prenantes inspectent l'incrément et discutent des prochaines priorités avec le PO. En leader-serviteur, le chef de projet aide le PO à installer ce mécanisme : il traite la cause du contournement, le manque de visibilité, sans se substituer au PO ni ajouter une bureaucratie inutile. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "En agile, l'état des changements se communique par un backlog produit transparent géré par le PO et par la revue de sprint.",
+      "tags": ["backlog", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T03-0003",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez, pour un groupe hospitalier, un projet hybride de plateforme de téléconsultation. Le plan de management prévoit des phases prédictives, dont un jalon contractuel de certification de l'hébergement des données de santé, et un développement en itérations de deux semaines piloté par un Product Owner (PO). Le plan de gouvernance précise que tout changement qui décale un jalon de phase ou modifie le budget relève du comité de pilotage, qui fait office de comité de contrôle des changements (CCB). La Dre Anaïs Okafor, cheffe de la cardiologie, demande une interface avec des tensiomètres connectés. Le PO la juge prioritaire, mais l'équipe estime qu'elle décalerait le jalon de trois semaines, car le backlog restant avant ce jalon ne contient que des exigences obligatoires. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Laisser le PO placer la fonctionnalité en tête du backlog produit, l'ordre des priorités relevant de sa seule responsabilité." },
+        { "id": "b", "text": "Demander au PO de retirer du backlog des éléments de taille équivalente pour intégrer la fonctionnalité sans décaler le jalon." },
+        { "id": "c", "text": "Refuser la demande et expliquer à la Dre Okafor que le périmètre reste figé jusqu'à l'obtention de la certification." },
+        { "id": "d", "text": "Analyser l'impact sur le jalon, le coût et les risques, puis soumettre une demande de changement au CCB." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "L'ordre du backlog relève bien du PO, mais ce changement décale un jalon de phase : il dépasse le seuil fixé par le plan de gouvernance et doit passer par le CCB.",
+        "b": "Échanger des éléments de taille équivalente est une bonne pratique agile, mais le backlog restant ne contient que des exigences obligatoires : rien ne peut en être retiré sans compromettre la certification.",
+        "c": "Le chef de projet n'a pas l'autorité pour refuser seul une demande qui relève du CCB, et un refus d'emblée ignore la valeur potentielle de la fonctionnalité."
+      },
+      "explanation": "Dans un projet hybride, le PO arbitre librement le backlog tant que les changements restent dans les limites fixées par la gouvernance. Ici, le détail décisif est double : la fonctionnalité décale un jalon de phase contractuel, ce que le plan de gouvernance réserve au CCB, et aucun élément ne peut être retiré pour compenser, puisque tous sont obligatoires pour la certification. Le chef de projet applique donc la maîtrise intégrée des changements (integrated change control) : analyse d'impact sur le délai, le coût et les risques, demande de changement au comité de pilotage, puis, selon la décision, mise à jour de la référence de base de l'échéancier et du backlog. Le PO garde son rôle : si le changement est approuvé, c'est lui qui ordonnera l'élément dans le backlog. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "En hybride, le PO arbitre le backlog dans les seuils de gouvernance ; au-delà (jalon, budget), demande de changement au CCB.",
+      "tags": ["gouvernance", "backlog", "tailoring"]
+    },
+    {
+      "id": "BUS-T03-0004",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [4],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez un opérateur de télécommunications pour le déploiement de la fibre optique dans 30 communes rurales. Le projet suit une approche prédictive. Après analyse d'impact, le comité de contrôle des changements (CCB) a approuvé l'ajout de quatre communes, avec une hausse du budget et un report de six semaines de la date de fin. Lors d'une revue, Mei Lin, du bureau des projets (PMO), constate que les équipes de terrain travaillent déjà sur les nouvelles communes, mais que les documents du projet décrivent toujours le périmètre initial. Quelles actions devez-vous mener pour que la documentation reflète ce changement ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Mettre à jour l'ensemble des documents à la clôture du projet, en même temps que les retours d'expérience (lessons learned)." },
+        { "id": "b", "text": "Mettre à jour les références de base du périmètre, de l'échéancier et des coûts pour intégrer les quatre communes approuvées." },
+        { "id": "c", "text": "Garder les références de base initiales inchangées et décrire le changement dans une note séparée, pour mesurer les écarts par rapport au plan d'origine." },
+        { "id": "d", "text": "Remplacer les documents existants par leur nouvelle version et supprimer les versions précédentes pour éviter toute confusion." },
+        { "id": "e", "text": "Inscrire la décision du CCB dans le journal des changements (change log) et mettre à jour les documents touchés, comme les registres des risques et des parties prenantes." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Attendre la clôture laisse l'équipe et les parties prenantes travailler pendant des mois avec des documents faux ; la mise à jour suit la décision du CCB.",
+        "c": "Une fois le changement approuvé, la référence de base doit être modifiée : mesurer la performance contre un plan obsolète produirait des écarts trompeurs. Les versions antérieures restent consultables grâce à la gestion de configuration.",
+        "d": "Supprimer les versions précédentes détruit la traçabilité attendue par la gestion de configuration et par les audits : on versionne, on n'efface pas."
+      },
+      "explanation": "La maîtrise intégrée des changements ne s'arrête pas à la décision du CCB. Le chef de projet met à jour les références de base concernées (périmètre, échéancier, coûts), afin que la performance soit mesurée par rapport au plan approuvé en vigueur, et il consigne la décision dans le journal des changements (change log), qui garde la trace et le statut de chaque demande. Il met aussi à jour les documents touchés : registre des risques (nouveaux risques liés aux communes ajoutées), registre des parties prenantes (nouvelles municipalités), exigences. La gestion de configuration (configuration management) conserve les versions antérieures, ce qui assure la traçabilité sans figer le projet sur un plan dépassé. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Changement approuvé : références de base et documents mis à jour, décision tracée dans le journal des changements, versions conservées.",
+      "tags": ["gouvernance"]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "domain": "process",
+  "task": 9,
+  "questions": [
+    {
+      "id": "PRO-T09-0001",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'un centre aquatique municipal, piloté avec un plan de management du projet et des références de base (baselines) approuvées. À la fin du septième mois, l'analyse de la valeur acquise (earned value analysis) donne les résultats suivants : valeur planifiée (PV) 4,2 M€, valeur acquise (EV) 3,6 M€ et coût réel (AC) 3,3 M€. Le conducteur de travaux se félicite des économies réalisées et propose d'afficher un indicateur global « au vert » dans le rapport d'avancement destiné au comité de pilotage, qui se réunit la semaine prochaine. Quelle est la MEILLEURE action du chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Afficher un indicateur « au vert », puisque le CPI supérieur à 1 compense largement le léger retard constaté et que l'écart de planning sera rattrapé en fin de projet." },
+        { "id": "b", "text": "Affecter dès maintenant l'économie de 0,3 M€ à des heures supplémentaires sur les lots en retard du projet, sans analyse préalable." },
+        { "id": "c", "text": "Signaler un retard malgré un coût maîtrisé, analyser sa cause et proposer des actions correctives." },
+        { "id": "d", "text": "Faire approuver une nouvelle référence de base de l'échéancier, alignée sur le rythme réel, pour ramener le SPI à 1." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Un CPI d'environ 1,09 ne compense pas un SPI d'environ 0,86 : un indicateur « au vert » donnerait une image trompeuse et priverait le comité d'une décision éclairée.",
+        "b": "Dépenser l'économie avant d'avoir analysé la cause du retard traite le symptôme : les heures supplémentaires peuvent être inutiles si le retard ne touche pas le chemin critique.",
+        "d": "Refaire la référence de base pour effacer l'écart masque la performance réelle ; une nouvelle baseline découle d'un changement approuvé, pas du besoin de rétablir un indicateur."
+      },
+      "explanation": "Réponse c. Les deux indices se lisent séparément. Indice de performance des coûts (CPI) = EV/AC = 3,6/3,3 ≈ 1,09 : chaque euro dépensé produit environ 1,09 € de valeur, la performance de coût est favorable (CV = +0,3 M€). Indice de performance des délais (SPI) = EV/PV = 3,6/4,2 ≈ 0,86 : seulement 86 % du travail prévu à cette date est réalisé (SV = −0,6 M€), ce qui est défavorable. Un bon CPI ne compense pas un retard, et rattraper le délai pourrait d'ailleurs consommer l'économie. Le chef de projet communique un état honnête et exact, puis cherche la cause racine de l'écart de délai (activités du chemin critique concernées, ressources, approvisionnements) avant de proposer des actions correctives au comité, via une demande de changement si une référence de base doit évoluer. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "CPI et SPI se lisent séparément : un CPI > 1 ne compense pas un SPI < 1 ; on analyse la cause du retard et on le signale.",
+      "tags": ["evm"]
+    },
+    {
+      "id": "PRO-T09-0002",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [7],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez, en approche prédictive, la construction d'un parc éolien terrestre dont le budget à l'achèvement (BAC) est de 12 M€. Au jalon de mi-parcours, l'avancement est conforme au planning (PV = EV = 6 M€), mais le coût réel (AC) atteint 7,5 M€. L'analyse des causes montre que l'écart de 1,5 M€ provient entièrement d'un événement unique : la remise en état d'une piste d'accès emportée par une crue exceptionnelle, un risque qui n'avait pas été identifié. La piste est réparée et les estimations des travaux restants, revues avec les responsables de lots, restent valides. Le sponsor vous demande l'estimation à terminaison (EAC) à présenter au comité de pilotage. Que devez-vous lui transmettre ?",
+      "options": [
+        { "id": "a", "text": "13,5 M€, soit AC + (BAC − EV), en précisant l'hypothèse d'un écart ponctuel, vérifiée à chaque rapport." },
+        { "id": "b", "text": "15 M€, soit BAC/CPI, l'estimation la plus prudente, puisque le CPI de 0,8 reflète la performance observée à ce jour." },
+        { "id": "c", "text": "12 M€, car la cause du dépassement a été éliminée et le budget initial reste donc atteignable à l'achèvement du projet." },
+        { "id": "d", "text": "Une EAC ascendante, après avoir fait réestimer l'ensemble des travaux restants par les responsables de lots concernés." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "BAC/CPI suppose que la performance de 0,8 se poursuivra sur le travail restant, ce que contredit l'analyse des causes : l'EAC serait surestimée de 1,5 M€ et fausserait les décisions du comité.",
+        "c": "Les 1,5 M€ déjà dépensés ne se récupèrent pas : même si la cause est éliminée, l'EAC dépasse le BAC (VAC = −1,5 M€). Annoncer 12 M€ serait inexact.",
+        "d": "Une EAC ascendante (AC + ETC réestimé) se justifie quand les estimations initiales ne sont plus valables ; elles viennent d'être confirmées, et la réestimation retarderait l'information sans l'améliorer."
+      },
+      "explanation": "Réponse a. CPI = EV/AC = 6/7,5 = 0,8 et SPI = EV/PV = 1 : le projet est à l'heure mais en dépassement (CV = −1,5 M€). Le choix de la formule d'EAC dépend de la cause de l'écart. Ici, l'analyse a démontré un écart ponctuel (atypical variance) dont la cause est éliminée, et les estimations restantes sont confirmées : le travail restant coûtera ce qui était prévu. EAC = AC + (BAC − EV) = 7,5 + (12 − 6) = 13,5 M€, soit un écart à terminaison (VAC) de −1,5 M€, dont le financement peut relever de la réserve de management (management reserve), sur décision du sponsor, puisque le risque n'était pas identifié. La formule BAC/CPI (15 M€) supposerait que la performance de 0,8 se prolonge, ce que l'analyse contredit. Le chef de projet énonce clairement son hypothèse et surveille le CPI des prochains rapports : s'il continue de baisser, il révise la prévision. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Écart ponctuel dont la cause est éliminée : EAC = AC + (BAC − EV) ; écart appelé à durer : EAC = BAC/CPI.",
+      "tags": ["evm"]
+    },
+    {
+      "id": "PRO-T09-0003",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe la nouvelle application mobile d'une banque coopérative, en sprints de deux semaines. Au sixième jour du sprint, le graphique d'avancement du sprint (sprint burndown chart) est resté parfaitement plat depuis la planification. Pourtant, lors du Daily Scrum, les développeurs annoncent plusieurs tâches terminées et jugent l'objectif de sprint (Sprint Goal) en bonne voie. Vous constatez que le tableau des tâches de l'outil en ligne, d'où le graphique est tiré, n'a pas été mis à jour depuis le premier jour. Inquiet, le Product Owner envisage d'alerter la direction. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Mettre vous-même le tableau à jour chaque soir, à partir de ce que les développeurs annoncent au Daily Scrum." },
+        { "id": "b", "text": "Rassurer le Product Owner : le burndown n'est qu'une indication, et seule la Sprint Review permet de juger l'avancement." },
+        { "id": "c", "text": "Laisser le Product Owner alerter la direction, afin que l'équipe mesure l'importance de tenir ses indicateurs à jour." },
+        { "id": "d", "text": "Rappeler aux développeurs que le sprint backlog leur appartient et les aider à le tenir à jour au fil du sprint." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le Scrum Master prendrait en charge un artefact qui appartient aux développeurs : la solution n'est pas durable et n'aide pas l'équipe à s'approprier la transparence de son travail.",
+        "b": "La transparence des artefacts est un pilier de Scrum : un burndown faux empêche l'équipe et le PO d'inspecter et d'adapter pendant le sprint. Il faut corriger la cause, pas minimiser le problème.",
+        "c": "Escalader un problème que l'équipe peut corriger elle-même, pour lui donner une leçon, relève de la sanction et non du coaching ; la direction n'a pas à intervenir."
+      },
+      "explanation": "Réponse d. Le burndown plat ne traduit pas un blocage mais un défaut de transparence : l'artefact qui l'alimente n'est pas mis à jour. Dans Scrum, le sprint backlog appartient aux développeurs (Developers), qui le mettent à jour au fil du sprint pour rendre visible leur avancement vers l'objectif de sprint. En leader-serviteur (servant leader), le Scrum Master coache l'équipe sur cette pratique, par exemple une mise à jour du tableau pendant ou juste après le Daily Scrum, plutôt que de faire le travail à sa place. Une fois l'artefact fiable, le burndown redevient un radiateur d'information (information radiator) utile à l'équipe et au Product Owner, et l'inquiétude de ce dernier se dissipe sur la base de données réelles, sans escalade. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Burndown plat alors que le travail avance : problème de transparence ; les développeurs tiennent leur sprint backlog à jour, le Scrum Master les coache.",
+      "tags": ["metriques-agiles", "scrum-roles"]
+    },
+    {
+      "id": "PRO-T09-0004",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [6],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes coach agile d'une équipe Scrum qui développe une plateforme d'apprentissage en ligne pour un réseau d'écoles de formation professionnelle. Sur les cinq derniers sprints, la vélocité est stable : 31, 29, 32, 30 et 31 points. Pourtant, le graphique d'avancement de la release (release burndown chart) montre que le travail restant n'est passé que de 260 à 230 points. Plusieurs stories ajoutées entre-temps proviennent de retours d'enseignants pilotes, que le Product Owner juge prioritaires. Le directeur marketing en conclut que l'équipe est trop lente et exige une vélocité de 40 points pour tenir la date de lancement annoncée. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Organiser un atelier avec les développeurs pour trouver comment porter la vélocité à 40 points dès le prochain sprint, en proposant des heures supplémentaires." },
+        { "id": "b", "text": "Montrer au PO et au directeur un graphique burnup séparant travail livré et périmètre ajouté, pour que le PO arbitre entre contenu et date." },
+        { "id": "c", "text": "Recommander au Product Owner de geler le backlog de la release afin que le burndown reflète enfin la vélocité réelle de l'équipe." },
+        { "id": "d", "text": "Faire réestimer toutes les user stories restantes avec une échelle plus fine afin de fiabiliser la date de lancement." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Imposer un objectif de vélocité ne traite pas la cause, qui est la croissance du périmètre, et pousse à gonfler les estimations ou à rogner sur la qualité.",
+        "c": "Geler le backlog bloquerait des stories à forte valeur que le PO juge prioritaires ; c'est à lui d'arbitrer entre contenu et date, une fois les données rendues visibles.",
+        "d": "Les estimations ne sont pas en cause : la vélocité est stable et prévisible. Réestimer consommerait du temps sans expliquer l'écart, dû aux ajouts de périmètre."
+      },
+      "explanation": "Réponse b. Les métriques racontent une autre histoire que celle du directeur : l'équipe a livré 153 points en cinq sprints, soit environ 30 par sprint ; si le travail restant n'a baissé que de 30 points, c'est qu'environ 123 points ont été ajoutés au périmètre. Le problème n'est pas la vitesse de l'équipe mais la croissance du périmètre, qu'un burndown simple rend invisible. La première chose à faire est donc de rendre la situation transparente avec un graphique d'avancement cumulé (burnup chart) qui distingue la ligne du périmètre total et celle du travail terminé. Le Product Owner, qui décide du quoi et des priorités, peut alors arbitrer en connaissance de cause : réduire le contenu de la release, décaler la date ou livrer par incréments. La vélocité est un outil de prévision pour l'équipe, pas un objectif de performance à imposer. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Vélocité stable mais burndown qui stagne : chercher la croissance du périmètre, la rendre visible (burnup) et laisser le PO arbitrer.",
+      "tags": ["metriques-agiles", "backlog"]
+    },
+    {
+      "id": "PRO-T09-0005",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [1],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Une cheffe de projet pilote le déploiement d'un dossier patient informatisé dans un groupe hospitalier, selon une approche hybride : l'infrastructure et la qualification réglementaire suivent des phases prédictives avec jalons, tandis que les modules logiciels sont développés en sprints. Le bureau des projets (PMO) met à sa disposition un assistant d'IA qui génère chaque semaine le tableau de bord d'avancement à partir de l'échéancier, de l'outil de suivi des sprints et des données comptables. La veille du comité de pilotage, elle remarque que l'avancement affiché pour les modules (92 %) inclut des user stories encore en test et que le coût réel (actual cost) omet deux factures d'équipements déjà reçues. Quelles actions doit-elle mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Diffuser le tableau de bord tel quel en précisant qu'il a été généré automatiquement par l'assistant d'IA du PMO." },
+        { "id": "b", "text": "Rapprocher chaque indicateur de sa source (échéancier, outil de suivi des sprints, comptabilité) et corriger les écarts avant la diffusion." },
+        { "id": "c", "text": "Renoncer à l'assistant d'IA et confier désormais à un membre de l'équipe la production manuelle de tous les rapports." },
+        { "id": "d", "text": "Demander au comité de reporter la revue jusqu'à ce que l'éditeur de l'outil d'IA ait corrigé ses algorithmes." },
+        { "id": "e", "text": "Revoir avec le PMO les règles de calcul de l'outil (stories conformes à la Definition of Done, factures reçues) et les documenter." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Une mention « généré par IA » ne remplace pas la vérification : la cheffe de projet diffuserait sciemment des chiffres faux, ce qui contredit le devoir d'honnêteté.",
+        "c": "Abandonner l'outil est une réaction excessive : le problème vient de règles de calcul corrigeables, et un rapport manuel n'est pas à l'abri des mêmes erreurs.",
+        "d": "Reporter la gouvernance est inutile : la cheffe de projet peut corriger les chiffres elle-même avant le comité, et les règles de calcul relèvent du paramétrage, pas de l'éditeur."
+      },
+      "explanation": "Réponses b et e. Un tableau de bord généré par une IA reste sous la responsabilité du chef de projet, qui doit vérifier l'information avant de la communiquer : la supervision humaine est indispensable. Deux défauts sont repérés : l'avancement compte des stories qui ne respectent pas encore la définition de terminé (Definition of Done), et le coût réel est sous-évalué. La première action est la réconciliation des données : rapprocher chaque indicateur de sa source et corriger avant la diffusion, pour présenter au comité un état exact. La seconde traite la cause racine : revoir avec le PMO les règles de calcul de l'outil et les documenter, afin que les prochains tableaux de bord soient fiables. La cheffe de projet améliore ainsi en continu la gestion de ses artefacts, plutôt que de rejeter l'outil ou de retarder la gouvernance. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Tableau de bord généré par IA : vérifier et réconcilier avec les sources avant diffusion, puis corriger les règles à la racine.",
+      "tags": ["ia"]
+    }
+  ]
+}
