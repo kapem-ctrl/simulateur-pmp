@@ -90,6 +90,16 @@ describe('tirage de l\'examen complet', () => {
   })
 })
 
+describe('disposition en sections égales', () => {
+  it('garde des sections de 60 même avec beaucoup de questions de cas', () => {
+    for (let seed = 1; seed <= 100; seed++) {
+      const r = drawExam({ pool, cases, blueprint: { ...FULL_EXAM, layout: 'even', casesTarget: 36 }, seed })
+      if (!r.ok) throw new Error(r.reason)
+      expect([0, 1, 2].map((s) => r.items.filter((i) => i.section === s).length)).toEqual([60, 60, 60])
+    }
+  })
+})
+
 describe('tirage du mini-examen', () => {
   it('donne 60 questions en 2 sections, sans pretest', () => {
     for (let seed = 1; seed <= 200; seed++) {

@@ -2,6 +2,7 @@ import type { ExamMode, Layout } from './blueprint'
 import type { DomainId } from './eco'
 import type { ExamState } from './examEngine'
 import type { Approach, CaseStudy, Question, QuestionType, Response } from './schema'
+import type { LeitnerCard } from './leitner'
 import type { BandThresholds, ExamHistoryEntry, ExamScore } from './scoring'
 
 export interface BankSummary {
@@ -75,6 +76,53 @@ export const DEFAULT_SETTINGS: AppSettings = {
   showTimer: true
 }
 
+export interface ReviewSummary {
+  /** Questions à revoir maintenant. */
+  due: number
+  /** Questions dans la file (hors acquises). */
+  inQueue: number
+  mastered: number
+  /** Nombre de questions par boîte 1 à 5. */
+  byBox: number[]
+  nextDueAt?: string
+}
+
+export interface Tally {
+  total: number
+  correct: number
+}
+
+export interface DashboardData {
+  exams: { id: string; mode: ExamMode; pct: number; finishedAt: string }[]
+  /** Dernière tentative de chaque question vue, par tâche « domaine-n ». */
+  byTask: Record<string, Tally>
+  byApproach: Record<string, Tally>
+  byType: Record<string, Tally>
+  seen: number
+  total: number
+  attempts: number
+  streak: number
+  studySeconds: number
+  studyDays: number
+  review: ReviewSummary
+}
+
+export interface BackupInfo {
+  file: string
+  path: string
+  date: string
+  size: number
+}
+
+export interface ImportPreview {
+  ok: boolean
+  message: string
+  exportedAt?: string
+  exams?: number
+  attempts?: number
+  path?: string
+}
+
 export interface AppInfo {
   version: string
   userData: string
@@ -113,6 +161,29 @@ export interface PmpApi {
     add(questionId: string, comment: string): Promise<void>
     list(): Promise<QuestionFlag[]>
     exportJson(): Promise<string | null>
+  }
+  review: {
+    summary(): Promise<ReviewSummary>
+    next(exclude: string[]): Promise<Question | null>
+    record(questionId: string, response: Response, correct: boolean, timeMs: number): Promise<LeitnerCard | null>
+  }
+  stats: {
+    dashboard(): Promise<DashboardData>
+  }
+  journal: {
+    /** Journal d'erreurs en Markdown ; sinceDays = null pour tout l'historique. */
+    markdown(sinceDays: number | null): Promise<{ markdown: string; count: number }>
+    save(sinceDays: number | null): Promise<string | null>
+  }
+  data: {
+    backups(): Promise<BackupInfo[]>
+    backupNow(): Promise<BackupInfo>
+    openBackupFolder(): Promise<void>
+    exportJson(): Promise<string | null>
+    /** Choisit un fichier d'export et le vérifie, sans rien modifier. */
+    pickImport(): Promise<ImportPreview | null>
+    /** Remplace les données par celles du fichier (une sauvegarde est faite avant). */
+    applyImport(path: string): Promise<void>
   }
   settings: {
     get(): Promise<AppSettings>

@@ -20,7 +20,7 @@ npm run dev
 | Commande | Rôle |
 |---|---|
 | `npm run dev` | Lance l'application en développement |
-| `npm test` | Tests Vitest (tirage, chrono, pauses, score) |
+| `npm test` | Tests Vitest (tirage, chrono, pauses, score, révision espacée, journal, base de données) |
 | `npm run test:e2e` | Tests Playwright de bout en bout (examen complet accéléré, reprise après fermeture) |
 | `npm run typecheck` | Vérification TypeScript |
 | `npm run dist` | Construit l'installeur Windows dans `release/` |
@@ -51,8 +51,11 @@ Les questions signalées depuis l'application s'exportent dans **Réglages → E
 ## Sauvegarde et restauration
 
 - Toutes les données (examens, tentatives, réglages, signalements) sont dans `%APPDATA%\Simulateur PMP\pmp.db`. Le dossier exact s'affiche dans **Réglages → À propos**.
-- Pour sauvegarder ou changer de PC à ce stade : fermer l'application, puis copier `pmp.db` (et les fichiers `pmp.db-wal` et `pmp.db-shm` s'ils existent) dans le même dossier sur l'autre PC.
-- La copie de sécurité quotidienne automatique (7 conservées) et l'export ou l'import JSON arrivent au lot 2.
+- Une copie de sécurité est faite automatiquement chaque jour au démarrage dans le sous-dossier `backups`. La plus récente de chacun des 7 derniers jours est conservée. **Réglages → Données et sauvegardes** permet aussi d'en faire une à la demande et d'ouvrir le dossier.
+- **Changer de PC :**
+  1. Sur l'ancien PC : **Réglages → Exporter mes données (JSON)**.
+  2. Sur le nouveau PC : **Réglages → Importer des données…**. Un aperçu s'affiche, puis une confirmation, et une copie de sécurité est faite juste avant le remplacement.
+- **Restaurer une copie :** fermer l'application, remplacer `pmp.db` par le fichier `backups/pmp-AAAA-MM-JJ-….db` voulu (renommé en `pmp.db`), puis supprimer `pmp.db-wal` et `pmp.db-shm` s'ils existent.
 
 ## Ce qui est estimé
 

@@ -2,7 +2,7 @@
 
 Fichier de reprise : ce qui est fait, ce qui reste, les décisions prises. Le cahier des charges d'origine est dans `docs/Prompt_ClaudeCode_Simulateur_PMP.md`, et le plan validé est résumé ci-dessous.
 
-## État au 29/11/2026 : lot 1 terminé
+## État au 29/11/2026 : lots 1 et 2 terminés
 
 ### Fait (lot 1 — moteur d'examen + 152 questions)
 
@@ -37,6 +37,37 @@ Fichier de reprise : ce qui est fait, ce qui reste, les décisions prises. Le ca
   - test sur la vraie banque.
 - `npm run dist` → `release/Simulateur-PMP-Setup-0.1.0.exe` (NSIS, raccourcis Bureau et menu Démarrer). La version empaquetée a été testée : démarrage hors ligne, banque chargée.
 
+### Fait (lot 2 — sauvegarde et statistiques)
+
+- **Révision des erreurs (Leitner, 5 boîtes : 1, 2, 4, 8, 16 jours)** — `src/shared/leitner.ts` :
+  - toute question ratée (examen, y compris pretest et sans réponse ; entraînement ; révision) entre en boîte 1, à revoir tout de suite ;
+  - une bonne réponse en révision la fait monter d'une boîte ; elle est acquise après 3 réussites d'affilée ; une erreur la renvoie en boîte 1 ;
+  - écran « Révision des erreurs » avec état vide (« Aucune erreur à réviser »).
+- **Tableau de bord** :
+  - courbe des scores avec la ligne d'objectif à 75 % (SVG maison, survol et clavier, vue tableau) ;
+  - carte de chaleur des 26 tâches, cliquable vers l'entraînement filtré ;
+  - % par approche et par type ;
+  - questions vues et restantes, série de jours, temps d'étude cumulé, erreurs à réviser, indicateur Prêt.
+  Les statistiques portent sur la dernière tentative de chaque question.
+- **Export du journal d'erreurs en Markdown**, aux colonnes exactes (#, Date, Domaine/Thème, Question (résumé), Mon erreur, Bonne réponse & règle à retenir), sur 7 jours, 30 jours ou tout l'historique, en copie ou en fichier .md.
+- **Sauvegardes** :
+  - copie quotidienne automatique au démarrage, en gardant la plus récente de chacun des 7 derniers jours ;
+  - bouton « Sauvegarder maintenant » ;
+  - export JSON de toutes les données personnelles ;
+  - import avec aperçu, confirmation et copie de sécurité automatique juste avant.
+- **Accessibilité** :
+  - analyse a11y-enforcer : 0 erreur, tous les contrastes AA (clair et sombre) ;
+  - options regroupées en fieldset et legend, filtres en boutons à bascule (sans rôles ARIA erronés) ;
+  - focus déplacé sur le titre à chaque changement d'écran ;
+  - états de chargement annoncés.
+- **Revue d'interface (ui-design-review)** : bouton « Suivant » retiré de l'écran de révision de section ; message d'indisponibilité de l'examen complet simplifié. Chiffres au format français (16,5 %).
+- **Remarques de relecture du lot 1 corrigées** :
+  - réglages chargés en retard ;
+  - sections déséquilibrées en disposition 3 × 60.
+- **Tests** :
+  - 40 tests Vitest, dont un test d'intégration du store sur une vraie base SQLite (Leitner, journal, tableau de bord, aller-retour export et import) ;
+  - 4 tests Playwright, dont le parcours erreurs → révision → tableau de bord → sauvegardes.
+
 ### Banque après le lot 1
 
 - 152 questions validées (0 erreur, 0 alerte), dont 8 études de cas (32 questions).
@@ -66,21 +97,18 @@ Fichier de reprise : ce qui est fait, ce qui reste, les décisions prises. Le ca
 - **Examen complet :** il faut au moins 162 questions indépendantes et 10 pretest disponibles par domaine selon les quotas. Avec 152 questions, il est désactivé et l'interface l'explique. Il devient disponible quand la banque grandit (lot 3, puis lot 4).
 - **Signalement :** une question signalée sort du tirage d'examen tant que le signalement est ouvert.
 - **Titres anglais des tâches** dans `eco.json` : traduction de travail, puisque le PDF fourni est en français. À vérifier avec l'ECO anglais.
+- **Leitner :** une bonne réponse hors révision ne fait pas progresser une question ; seule la révision espacée compte.
+- **Statistiques :** calculées sur la dernière tentative de chaque question (niveau actuel), pas sur la moyenne historique.
 - **Raccourcis clavier :** A à E et 1 à 6 pour répondre (F est réservé au marquage), ← et → pour naviguer, R pour la révision, H pour surligner.
 
 ## Reste à faire
 
-- **Lot 2 — sauvegarde et statistiques :**
-  - copie de sécurité quotidienne (7 conservées), export et import JSON ;
-  - tableau de bord (courbe des scores avec la ligne à 75 %, carte de chaleur des 26 tâches, % par approche et par type, vues et restantes, série de jours, temps d'étude, Prêt) ;
-  - révision des erreurs en Leitner (table `leitner` déjà créée) ;
-  - export du journal d'erreurs en Markdown.
 - **Lot 3 — tous les types de questions :**
   - graphiques (burndown, burnup, CFD, courbe en S, matrice P×I, Gantt, Kanban), appariement, appariement amélioré, hotspot, liste déroulante, avec alternatives au clavier ;
   - environ 100 questions de ces types (ce qui ouvre l'examen complet) ;
   - séries EVM, mode Scrum/agile.
 - **Lot 4 — extension de la banque :** paliers 600 puis 1 500, au moins 40 questions par tâche, au moins 60 cas. Durcir la difficulté.
-- **Passes d'interface :** `/review` et `/polish` (ui-design-review) et a11y-enforcer sur chaque écran, pas encore faites au lot 1.
+- **Passes d'interface :** à refaire sur les nouveaux écrans des lots 3 et 4. Idée notée : n'afficher le bouton « barrer » d'une option qu'au survol ou au focus, pour alléger l'écran.
 - **Journal d'erreurs :** `docs/Journal_erreurs_PMP.md` est absent. Le déposer pour affiner la surpondération des points faibles.
 - **Bascule FR/EN :** le champ `en` est prévu dans le schéma, mais pas encore de contenu.
 

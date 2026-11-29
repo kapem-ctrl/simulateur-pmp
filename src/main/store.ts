@@ -1,6 +1,18 @@
 import { createHash, randomUUID } from 'node:crypto'
 import type { DatabaseSync } from 'node:sqlite'
-import { DEFAULT_SETTINGS, type AppSettings, type BankSummary, type CreateExamResult, type ExamListItem, type ExamRecord, type PracticeFilter, type QuestionFlag } from '../shared/api'
+import {
+  DEFAULT_SETTINGS,
+  type AppSettings,
+  type BankSummary,
+  type CreateExamResult,
+  type DashboardData,
+  type ExamListItem,
+  type ExamRecord,
+  type ImportPreview,
+  type PracticeFilter,
+  type QuestionFlag,
+  type ReviewSummary
+} from '../shared/api'
 import { blueprintFor, FULL_EXAM, MINI_EXAM, type ExamMode } from '../shared/blueprint'
 import { loadBank } from '../shared/bankLoader'
 import { drawExam, type CaseMeta } from '../shared/draw'
@@ -9,6 +21,9 @@ import { createExamState, type ExamItem, type ExamState } from '../shared/examEn
 import { makeRng, randomSeed, shuffle } from '../shared/rng'
 import { type CaseStudy, type Question, type QuestionMeta, type Response } from '../shared/schema'
 import { scoreExam, type ExamHistoryEntry, type ExamScore } from '../shared/scoring'
+import { journalMarkdown, type JournalEntry } from '../shared/journal'
+import { isDue, LEITNER_INTERVALS_DAYS, MASTERED_BOX, nextCard, type AttemptMode, type LeitnerCard } from '../shared/leitner'
+import { localDay, studyStreak } from '../shared/stats'
 import { tx } from './db'
 
 const now = () => new Date().toISOString()
@@ -212,6 +227,7 @@ export class Store {
       score.items.forEach((r) => {
         const st = state.states[r.index]
         ins.run(r.qid, state.sessionId, `exam_${mode}`, st.response ? JSON.stringify(st.response) : null, r.correct ? 1 : 0, Math.round(r.timeMs), st.flagged ? 1 : 0, r.pretest ? 1 : 0, ts)
+        this.applyLeitner(r.qid, r.correct, 'exam')
       })
       this.db
         .prepare(`UPDATE exam_sessions SET status = 'finished', state = ?, score = ?, score_pct = ?, finished_at = ?, updated_at = ? WHERE id = ?`)
@@ -296,11 +312,12 @@ export class Store {
     this.db
       .prepare('INSERT INTO attempts (question_id, session_id, mode, response, correct, time_ms, flagged, pretest, created_at) VALUES (?, NULL, ?, ?, ?, ?, 0, 0, ?)')
       .run(questionId, 'practice', JSON.stringify(response), correct ? 1 : 0, Math.round(timeMs), now())
+    this.applyLeitner(questionId, correct, 'practice')
     this.addStudy(Math.round(timeMs / 1000), 1)
   }
 
   private addStudy(seconds: number, questions: number) {
-    const day = new Date().toISOString().slice(0, 10)
+    const day = localDay(new Date())
     this.db
       .prepare('INSERT INTO study_days (day, seconds, questions) VALUES (?, ?, ?) ON CONFLICT(day) DO UPDATE SET seconds = seconds + excluded.seconds, questions = questions + excluded.questions')
       .run(day, seconds, questions)
@@ -337,5 +354,195 @@ export class Store {
     const next = { ...this.getSettings(), ...patch }
     this.db.prepare(`INSERT INTO settings (key, value) VALUES ('app', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value`).run(JSON.stringify(next))
     return next
+  }
+
+  /* -------------------------------------------------------------- */
+  /* Révision des erreurs (Leitner)                                 */
+  /* -------------------------------------------------------------- */
+
+  private getCard(questionId: string): LeitnerCard | null {
+    const r = this.db.prepare('SELECT question_id, box, streak, due_at FROM leitner WHERE question_id = ?').get(questionId) as
+      | { question_id: string; box: number; streak: number; due_at: string }
+      | undefined
+    return r ? { questionId: r.question_id, box: Number(r.box), streak: Number(r.streak), dueAt: r.due_at } : null
+  }
+
+  private applyLeitner(questionId: string, correct: boolean, mode: AttemptMode): LeitnerCard | null {
+    const before = this.getCard(questionId)
+    const after = nextCard(before, questionId, correct, mode, new Date())
+    if (after && after !== before) {
+      this.db
+        .prepare(
+          `INSERT INTO leitner (question_id, box, streak, due_at, updated_at) VALUES (?, ?, ?, ?, ?)
+           ON CONFLICT(question_id) DO UPDATE SET box = excluded.box, streak = excluded.streak, due_at = excluded.due_at, updated_at = excluded.updated_at`
+        )
+        .run(after.questionId, after.box, after.streak, after.dueAt, now())
+    }
+    return after
+  }
+
+  private leitnerCards(): LeitnerCard[] {
+    return (
+      this.db
+        .prepare('SELECT l.question_id, l.box, l.streak, l.due_at FROM leitner l JOIN questions q ON q.id = l.question_id WHERE q.active = 1')
+        .all() as { question_id: string; box: number; streak: number; due_at: string }[]
+    ).map((r) => ({ questionId: r.question_id, box: Number(r.box), streak: Number(r.streak), dueAt: r.due_at }))
+  }
+
+  reviewSummary(): ReviewSummary {
+    const nowD = new Date()
+    const cards = this.leitnerCards()
+    const byBox = LEITNER_INTERVALS_DAYS.map((_, i) => cards.filter((c) => c.box === i + 1).length)
+    const pending = cards.filter((c) => c.box < MASTERED_BOX)
+    const nextDue = pending
+      .filter((c) => !isDue(c, nowD))
+      .map((c) => c.dueAt)
+      .sort()[0]
+    return {
+      due: pending.filter((c) => isDue(c, nowD)).length,
+      inQueue: pending.length,
+      mastered: cards.filter((c) => c.box >= MASTERED_BOX).length,
+      byBox,
+      nextDueAt: nextDue
+    }
+  }
+
+  reviewNext(exclude: string[]): Question | null {
+    const nowD = new Date()
+    const due = this.leitnerCards()
+      .filter((c) => isDue(c, nowD) && !exclude.includes(c.questionId))
+      .sort((a, b) => a.box - b.box || a.dueAt.localeCompare(b.dueAt))
+    return due.length ? (this.getQuestions([due[0].questionId])[0] ?? null) : null
+  }
+
+  recordReview(questionId: string, response: Response, correct: boolean, timeMs: number): LeitnerCard | null {
+    this.db
+      .prepare('INSERT INTO attempts (question_id, session_id, mode, response, correct, time_ms, flagged, pretest, created_at) VALUES (?, NULL, ?, ?, ?, ?, 0, 0, ?)')
+      .run(questionId, 'review', JSON.stringify(response), correct ? 1 : 0, Math.round(timeMs), now())
+    this.addStudy(Math.round(timeMs / 1000), 1)
+    return this.applyLeitner(questionId, correct, 'review')
+  }
+
+  /* -------------------------------------------------------------- */
+  /* Tableau de bord                                                */
+  /* -------------------------------------------------------------- */
+
+  dashboard(): DashboardData {
+    const exams = (
+      this.db.prepare(`SELECT id, mode, score_pct, finished_at FROM exam_sessions WHERE status = 'finished' ORDER BY finished_at`).all() as {
+        id: string
+        mode: ExamMode
+        score_pct: number
+        finished_at: string
+      }[]
+    ).map((r) => ({ id: r.id, mode: r.mode, pct: Number(r.score_pct), finishedAt: r.finished_at }))
+
+    // Dernière tentative de chaque question : niveau de maîtrise actuel
+    const latest = this.db
+      .prepare(
+        `SELECT q.domain, q.task, q.approach, q.type, a.correct FROM attempts a
+         JOIN questions q ON q.id = a.question_id
+         WHERE q.active = 1 AND a.id = (SELECT a2.id FROM attempts a2 WHERE a2.question_id = a.question_id ORDER BY a2.created_at DESC, a2.id DESC LIMIT 1)`
+      )
+      .all() as { domain: string; task: number; approach: string; type: string; correct: number }[]
+    const tally = (key: (r: (typeof latest)[number]) => string) => {
+      const out: Record<string, { total: number; correct: number }> = {}
+      for (const r of latest) {
+        const k = key(r)
+        out[k] ??= { total: 0, correct: 0 }
+        out[k].total++
+        if (Number(r.correct)) out[k].correct++
+      }
+      return out
+    }
+    const total = Number((this.db.prepare('SELECT COUNT(*) AS n FROM questions WHERE active = 1').get() as { n: number }).n)
+    const days = this.db.prepare('SELECT day, seconds FROM study_days ORDER BY day').all() as { day: string; seconds: number }[]
+    const attempts = Number((this.db.prepare('SELECT COUNT(*) AS n FROM attempts').get() as { n: number }).n)
+    return {
+      exams,
+      byTask: tally((r) => `${r.domain}-${r.task}`),
+      byApproach: tally((r) => r.approach),
+      byType: tally((r) => r.type),
+      seen: latest.length,
+      total,
+      attempts,
+      streak: studyStreak(
+        days.map((d) => d.day),
+        new Date()
+      ),
+      studySeconds: days.reduce((acc, d) => acc + Number(d.seconds), 0),
+      studyDays: days.length,
+      review: this.reviewSummary()
+    }
+  }
+
+  /* -------------------------------------------------------------- */
+  /* Journal d'erreurs                                              */
+  /* -------------------------------------------------------------- */
+
+  /** Dernière erreur de chaque question, de la plus ancienne à la plus récente. */
+  journal(sinceDays: number | null): { markdown: string; count: number } {
+    const since = sinceDays ? new Date(Date.now() - sinceDays * 86_400_000).toISOString() : '0000'
+    const rows = this.db
+      .prepare(
+        `SELECT a.question_id, a.response, a.created_at FROM attempts a
+         WHERE a.correct = 0 AND a.created_at >= ?
+           AND a.id = (SELECT a2.id FROM attempts a2 WHERE a2.question_id = a.question_id AND a2.correct = 0 ORDER BY a2.created_at DESC, a2.id DESC LIMIT 1)
+         ORDER BY a.created_at, a.id`
+      )
+      .all(since) as { question_id: string; response: string | null; created_at: string }[]
+    const qs = new Map(this.getQuestions(rows.map((r) => r.question_id)).map((q) => [q.id, q]))
+    const entries: JournalEntry[] = rows
+      .filter((r) => qs.has(r.question_id))
+      .map((r) => ({ question: qs.get(r.question_id)!, response: r.response ? JSON.parse(r.response) : null, date: r.created_at }))
+    return { markdown: journalMarkdown(entries), count: entries.length }
+  }
+
+  /* -------------------------------------------------------------- */
+  /* Export et import des données personnelles                      */
+  /* -------------------------------------------------------------- */
+
+  static readonly USER_TABLES = ['exam_sessions', 'attempts', 'question_flags', 'leitner', 'settings', 'study_days'] as const
+
+  exportData(appVersion: string): string {
+    const tables = Object.fromEntries(Store.USER_TABLES.map((t) => [t, this.db.prepare(`SELECT * FROM ${t}`).all()]))
+    return JSON.stringify({ format: 'simulateur-pmp-export', version: 1, exportedAt: now(), appVersion, tables }, null, 1)
+  }
+
+  previewImport(json: string): ImportPreview {
+    let data: { format?: string; version?: number; exportedAt?: string; tables?: Record<string, unknown[]> }
+    try {
+      data = JSON.parse(json)
+    } catch {
+      return { ok: false, message: "Fichier illisible : ce n'est pas un JSON valide." }
+    }
+    if (data.format !== 'simulateur-pmp-export' || data.version !== 1 || !data.tables) {
+      return { ok: false, message: "Ce fichier n'est pas un export du Simulateur PMP." }
+    }
+    for (const t of Store.USER_TABLES) {
+      if (!Array.isArray(data.tables[t])) return { ok: false, message: `Table « ${t} » absente ou invalide dans l'export.` }
+    }
+    const exams = (data.tables.exam_sessions as { status?: string }[]).filter((e) => e.status === 'finished').length
+    return { ok: true, message: '', exportedAt: data.exportedAt, exams, attempts: data.tables.attempts.length }
+  }
+
+  /** Remplace toutes les données personnelles par celles de l'export (la banque de questions n'est pas touchée). */
+  importData(json: string): void {
+    const preview = this.previewImport(json)
+    if (!preview.ok) throw new Error(preview.message)
+    const tables = (JSON.parse(json) as { tables: Record<string, Record<string, unknown>[]> }).tables
+    tx(this.db, () => {
+      for (const t of Store.USER_TABLES) {
+        this.db.exec(`DELETE FROM ${t}`)
+        const cols = (this.db.prepare(`PRAGMA table_info(${t})`).all() as { name: string }[]).map((c) => c.name)
+        for (const row of tables[t]) {
+          const keys = Object.keys(row).filter((k) => cols.includes(k))
+          if (!keys.length) continue
+          this.db
+            .prepare(`INSERT INTO ${t} (${keys.join(', ')}) VALUES (${keys.map(() => '?').join(', ')})`)
+            .run(...keys.map((k) => row[k] as string | number | null))
+        }
+      }
+    })
   }
 }

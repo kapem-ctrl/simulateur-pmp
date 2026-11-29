@@ -41,6 +41,7 @@ test('examen blanc complet de bout en bout (mode accéléré)', async () => {
   }
   await answerSection()
   await expect(page.getByText('Marquées (1)')).toBeVisible()
+  if (process.env.PMP_SHOTS_DIR) await page.screenshot({ path: `${process.env.PMP_SHOTS_DIR}/review-screen.png` })
 
   // Fin de section avec pause : avertissement de verrouillage
   await page.getByRole('button', { name: 'Terminer la section' }).click()
@@ -70,6 +71,11 @@ test('examen blanc complet de bout en bout (mode accéléré)', async () => {
   await expect(page.getByRole('heading', { name: 'Examen terminé' })).toBeVisible()
   await page.getByRole('button', { name: 'Voir mes résultats' }).click()
   await expect(page.getByRole('heading', { name: 'Performance par domaine' })).toBeVisible()
+  if (process.env.PMP_SHOTS_DIR) {
+    await page.evaluate(() => (document.documentElement.dataset.theme = 'dark'))
+    await page.screenshot({ path: `${process.env.PMP_SHOTS_DIR}/report-dark.png` })
+    await page.evaluate(() => (document.documentElement.dataset.theme = 'light'))
+  }
   for (const d of ['Humain (People)', 'Processus (Process)', 'Environnement commercial (Business Environment)']) {
     await expect(page.getByRole('heading', { name: d })).toBeVisible()
   }
@@ -77,8 +83,14 @@ test('examen blanc complet de bout en bout (mode accéléré)', async () => {
   await expect(page.getByText(/sur 170/)).toBeVisible()
 
   // Mode correction
-  await page.getByRole('tab', { name: 'Correction détaillée' }).click()
+  await page.getByRole('button', { name: 'Correction détaillée' }).click()
   await expect(page.getByText('À retenir :').first()).toBeVisible()
+
+  // La courbe du tableau de bord montre l'examen terminé
+  await page.getByRole('button', { name: 'Accueil' }).click()
+  await page.getByRole('button', { name: 'Tableau de bord' }).first().click()
+  await expect(page.locator('.chart .point')).toHaveCount(1)
+  if (process.env.PMP_SHOTS_DIR) await page.locator('.card', { hasText: 'Scores aux examens blancs' }).screenshot({ path: `${process.env.PMP_SHOTS_DIR}/chart.png` })
 
   await app.close()
 })

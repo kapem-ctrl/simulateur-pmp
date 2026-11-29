@@ -33,6 +33,24 @@ const api: PmpApi = {
     list: call('flags:list') as PmpApi['flags']['list'],
     exportJson: call('flags:exportJson') as PmpApi['flags']['exportJson']
   },
+  review: {
+    summary: call('review:summary') as PmpApi['review']['summary'],
+    next: call('review:next') as PmpApi['review']['next'],
+    record: call('review:record') as PmpApi['review']['record']
+  },
+  stats: { dashboard: call('stats:dashboard') as PmpApi['stats']['dashboard'] },
+  journal: {
+    markdown: call('journal:markdown') as PmpApi['journal']['markdown'],
+    save: call('journal:save') as PmpApi['journal']['save']
+  },
+  data: {
+    backups: call('data:backups') as PmpApi['data']['backups'],
+    backupNow: call('data:backupNow') as PmpApi['data']['backupNow'],
+    openBackupFolder: call('data:openBackupFolder') as PmpApi['data']['openBackupFolder'],
+    exportJson: call('data:exportJson') as PmpApi['data']['exportJson'],
+    pickImport: call('data:pickImport') as PmpApi['data']['pickImport'],
+    applyImport: call('data:applyImport') as PmpApi['data']['applyImport']
+  },
   settings: {
     get: call('settings:get') as PmpApi['settings']['get'],
     set: call('settings:set') as PmpApi['settings']['set']

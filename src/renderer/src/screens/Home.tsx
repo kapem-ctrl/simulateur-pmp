@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react'
-import type { BankSummary } from '@shared/api'
+import type { BankSummary, ReviewSummary } from '@shared/api'
 import type { ExamMode } from '@shared/blueprint'
 import { DOMAINS, DOMAIN_IDS } from '@shared/eco'
 import { remainingMs, type ExamState } from '@shared/examEngine'
 import { readiness, type ExamHistoryEntry } from '@shared/scoring'
 import { useApp } from '../App'
-import { api, formatDuration } from '../api'
+import { api, formatDuration, pct } from '../api'
 import { Dialog } from '../components/Dialog'
 
 export function Home() {
@@ -13,14 +13,16 @@ export function Home() {
   const [summary, setSummary] = useState<BankSummary | null>(null)
   const [active, setActive] = useState<ExamState | null>(null)
   const [history, setHistory] = useState<ExamHistoryEntry[]>([])
+  const [review, setReview] = useState<ReviewSummary | null>(null)
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
   const [confirmMode, setConfirmMode] = useState<ExamMode | null>(null)
   const [confirmAbandon, setConfirmAbandon] = useState(false)
 
   const load = () =>
-    Promise.all([api.bank.summary(), api.exam.active(), api.exam.history()])
-      .then(([s, a, h]) => {
+    Promise.all([api.bank.summary(), api.exam.active(), api.exam.history(), api.review.summary()])
+      .then(([s, a, h, r]) => {
+        setReview(r)
         setSummary(s)
         setActive(a)
         setHistory(h)
@@ -49,7 +51,7 @@ export function Home() {
   const ready = readiness(history)
 
   if (error && !summary) return <p className="state-error">Erreur au chargement : {error}</p>
-  if (!summary) return <p className="state-loading">Chargement…</p>
+  if (!summary) return <p className="state-loading" role="status">Chargement…</p>
 
   return (
     <main className="page">
@@ -62,6 +64,9 @@ export function Home() {
           </p>
         </div>
         <div className="row">
+          <button type="button" className="btn" onClick={() => navigate({ name: 'dashboard' })}>
+            Tableau de bord
+          </button>
           <button type="button" className="btn" onClick={() => navigate({ name: 'history' })}>
             Historique
           </button>
@@ -102,10 +107,20 @@ export function Home() {
           <h2>Examen blanc complet</h2>
           <p className="muted">180 questions (170 notées + 10 pretest), 240 minutes, 3 sections et 2 pauses de 10 minutes. Format de l'ECO 2026.</p>
           {!summary.full.ok && (
-            <p className="banner banner-warn small">
-              Banque encore trop petite pour un examen complet sans répétition : {summary.full.shortages.join(' ; ')}. Disponible avec l'extension de la banque
-              (lot 3).
-            </p>
+            <div className="banner banner-warn small">
+              <p style={{ margin: 0 }}>
+                Pas encore disponible : la banque compte {summary.total} questions, il en faut assez dans chaque domaine pour tirer 180 questions sans
+                répétition. Il s'activera avec l'extension de la banque.
+              </p>
+              <details>
+                <summary>Détail par domaine</summary>
+                <ul style={{ margin: '0.25rem 0 0', paddingLeft: '1.2rem' }}>
+                  {summary.full.shortages.map((s) => (
+                    <li key={s}>{s}</li>
+                  ))}
+                </ul>
+              </details>
+            </div>
           )}
           <button type="button" className="btn btn-primary" disabled={!summary.full.ok || busy} onClick={() => onStart('full')}>
             Commencer l'examen complet
@@ -130,15 +145,36 @@ export function Home() {
         </section>
 
         <section className="card home-card">
+          <h2>Révision des erreurs</h2>
+          <p className="muted">
+            {!review
+              ? '…'
+              : review.due > 0
+                ? `${review.due} question${review.due > 1 ? 's' : ''} ratée${review.due > 1 ? 's' : ''} à revoir maintenant (répétition espacée).`
+                : review.inQueue > 0
+                  ? 'Aucune erreur à réviser maintenant. Les prochaines reviendront à leur date.'
+                  : 'Aucune erreur à réviser. Les questions ratées apparaîtront ici.'}
+          </p>
+          <button type="button" className={`btn ${review?.due ? 'btn-primary' : ''}`} onClick={() => navigate({ name: 'review' })}>
+            Réviser mes erreurs
+          </button>
+        </section>
+
+        <section className="card home-card">
           <h2>Résultats</h2>
           <p className="muted">
             {history.length === 0
               ? 'Aucun examen terminé pour le moment.'
-              : `${history.length} examen${history.length > 1 ? 's' : ''} terminé${history.length > 1 ? 's' : ''}, dernier score : ${history[history.length - 1].pct} %.`}
+              : `${history.length} examen${history.length > 1 ? 's' : ''} terminé${history.length > 1 ? 's' : ''}, dernier score : ${pct(history[history.length - 1].pct)}.`}
           </p>
-          <button type="button" className="btn" onClick={() => navigate({ name: 'history' })}>
-            Voir l'historique
-          </button>
+          <div className="row">
+            <button type="button" className="btn" onClick={() => navigate({ name: 'dashboard' })}>
+              Tableau de bord
+            </button>
+            <button type="button" className="btn" onClick={() => navigate({ name: 'history' })}>
+              Historique
+            </button>
+          </div>
         </section>
       </div>
 

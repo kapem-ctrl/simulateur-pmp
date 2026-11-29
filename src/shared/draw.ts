@@ -214,7 +214,14 @@ export function drawExam(input: DrawInput): DrawResult {
   } else {
     const sizes = splitEven(bp.totalQuestions, bp.sectionCount)
     const perSection: DrawnItem[][] = sizes.map(() => [])
-    caseBlocks.forEach((block, i) => perSection[i % bp.sectionCount].push(...block))
+    // Chaque étude de cas va dans la section qui a le plus de place restante
+    for (const block of caseBlocks) {
+      let target = 0
+      sizes.forEach((size, s) => {
+        if (size - perSection[s].length > sizes[target] - perSection[target].length) target = s
+      })
+      perSection[target].push(...block)
+    }
     let k = 0
     sizes.forEach((size, s) => {
       while (perSection[s].length < size && k < indepItems.length) perSection[s].push(indepItems[k++])

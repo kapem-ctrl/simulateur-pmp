@@ -156,7 +156,7 @@ export function ReviewScreen({ state, onGoto, onReview, onEnd }: { state: ExamSt
           {sum.answered} répondue{sum.answered > 1 ? 's' : ''} · <strong>{sum.unanswered} non répondue{sum.unanswered > 1 ? 's' : ''}</strong> ·{' '}
           {sum.flagged} marquée{sum.flagged > 1 ? 's' : ''} · {formatDuration(remainingMs(state))} restantes
         </p>
-        <div className="row" role="radiogroup" aria-label="Filtrer les questions" style={{ marginBottom: '1rem' }}>
+        <div className="row" role="group" aria-label="Filtrer les questions" style={{ marginBottom: '1rem' }}>
           {(
             [
               ['all', `Toutes (${sum.total})`],
@@ -164,7 +164,7 @@ export function ReviewScreen({ state, onGoto, onReview, onEnd }: { state: ExamSt
               ['flagged', `Marquées (${sum.flagged})`]
             ] as const
           ).map(([f, label]) => (
-            <button key={f} type="button" role="radio" aria-checked={filter === f} className="btn btn-sm" aria-pressed={filter === f} onClick={() => setFilter(f)}>
+            <button key={f} type="button" className="btn btn-sm" aria-pressed={filter === f} onClick={() => setFilter(f)}>
               {label}
             </button>
           ))}

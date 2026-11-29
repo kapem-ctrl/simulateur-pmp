@@ -175,7 +175,8 @@ a {
   padding: 0.25rem 0.6rem;
   font-size: 0.875rem;
 }
-.btn[aria-pressed='true'] {
+.btn[aria-pressed='true'],
+.btn[aria-selected='true'] {
   background: var(--accent-soft);
   border-color: var(--accent);
 }
@@ -317,6 +318,7 @@ table.data th {
 table.data td.num,
 table.data th.num {
   text-align: right;
+  white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
 
@@ -435,6 +437,15 @@ table.data th.num {
   margin-bottom: 0.75rem;
 }
 
+.options-group {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.options-group legend {
+  padding: 0;
+}
 .options {
   display: flex;
   flex-direction: column;
@@ -736,4 +747,174 @@ table.data th.num {
 .home-card .btn {
   align-self: flex-start;
   margin-top: auto;
+}
+
+/* ------------------------------------------------------------------ */
+/* Graphiques (palette validée : séparation CVD ΔE ≥ 24, clair et sombre) */
+/* ------------------------------------------------------------------ */
+:root,
+:root[data-theme='light'] {
+  --series-1: #1f56b3;
+  --series-2: #c2410c;
+  --grid: #e2e6eb;
+  --axis: #8a94a3;
+  --seq-1: #dbe7fb;
+  --seq-2: #b3cdf5;
+  --seq-3: #7fa9e8;
+  --seq-4: #4a80dc;
+  --seq-5: #1f56b3;
+  --seq-text-1: #1b2330;
+  --seq-text-2: #1b2330;
+  --seq-text-3: #1b2330;
+  --seq-text-4: #0b1424;
+  --seq-text-5: #ffffff;
+}
+:root[data-theme='dark'] {
+  --series-1: #4a80dc;
+  --series-2: #cc6a2c;
+  --grid: #2c3642;
+  --axis: #6b7788;
+  --seq-1: #1e2b40;
+  --seq-2: #22406e;
+  --seq-3: #2f5ea3;
+  --seq-4: #4a80dc;
+  --seq-5: #8db6f2;
+  --seq-text-1: #e8ecf1;
+  --seq-text-2: #e8ecf1;
+  --seq-text-3: #ffffff;
+  --seq-text-4: #0b1424;
+  --seq-text-5: #0b1424;
+}
+
+.chart {
+  position: relative;
+}
+.chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.chart text {
+  fill: var(--text-muted);
+  font-size: 12px;
+}
+.chart .value-label {
+  fill: var(--text);
+  font-weight: 700;
+}
+.chart .point:focus-visible {
+  outline: none;
+}
+.chart .point:focus-visible circle,
+.chart .point:hover circle {
+  r: 7;
+}
+.legend {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+.legend .swatch {
+  display: inline-block;
+  width: 14px;
+  height: 4px;
+  border-radius: 2px;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+}
+.legend .swatch.dashed {
+  background: repeating-linear-gradient(90deg, var(--text-muted) 0 4px, transparent 4px 7px);
+}
+.legend .swatch.box {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.85rem;
+  box-shadow: var(--shadow);
+  white-space: nowrap;
+  transform: translate(-50%, calc(-100% - 10px));
+  z-index: 5;
+}
+
+.heatmap {
+  display: grid;
+  gap: 0.5rem;
+}
+.heatmap-row {
+  display: grid;
+  grid-template-columns: 11rem repeat(10, minmax(0, 1fr));
+  gap: 4px;
+  align-items: stretch;
+}
+.heatmap-row .domain {
+  font-weight: 700;
+  font-size: 0.9rem;
+  align-self: center;
+}
+.heat-cell {
+  border: 0;
+  border-radius: 4px;
+  min-height: 3.4rem;
+  padding: 0.25rem;
+  font: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.15;
+}
+.heat-cell .t {
+  font-size: 0.75rem;
+  opacity: 0.9;
+}
+.heat-cell .p {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.heat-cell.nodata {
+  background: var(--surface-2);
+  color: var(--text-muted);
+  outline: 1px dashed var(--border-strong);
+  outline-offset: -1px;
+}
+.heat-cell:hover {
+  box-shadow: 0 0 0 2px var(--text);
+}
+.stat-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.75rem;
+}
+.stat {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+}
+.stat .label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.stat .value {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.stat .sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
 }

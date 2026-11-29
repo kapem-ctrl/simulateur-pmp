@@ -5,6 +5,8 @@ import type { AppInfo, AppSettings, PracticeFilter } from '../shared/api'
 import type { ExamMode } from '../shared/blueprint'
 import type { ExamState } from '../shared/examEngine'
 import type { Response } from '../shared/schema'
+import type { DatabaseSync } from 'node:sqlite'
+import { backupNow, dailyBackup, listBackups } from './backup'
 import { openDatabase } from './db'
 import { Store } from './store'
 
@@ -22,6 +24,10 @@ function contentDir(): string {
 const timeScale = Math.max(1, Number(process.env.PMP_TIME_SCALE ?? 1) || 1)
 
 let store: Store
+let db: DatabaseSync
+let pendingImport: string | null = null
+const backupDir = () => join(app.getPath('userData'), 'backups')
+const today = () => new Date().toISOString().slice(0, 10)
 let win: BrowserWindow | null = null
 
 function renderableKinds(dir: string): string[] {
@@ -113,6 +119,59 @@ function registerIpc() {
     return target.filePath
   })
 
+  handle('review:summary', () => store.reviewSummary())
+  handle('review:next', (exclude: string[]) => store.reviewNext(exclude))
+  handle('review:record', (qid: string, r: Response, ok: boolean, ms: number) => store.recordReview(qid, r, ok, ms))
+  handle('stats:dashboard', () => store.dashboard())
+
+  handle('journal:markdown', (days: number | null) => store.journal(days))
+  handle('journal:save', async (days: number | null) => {
+    const { markdown, count } = store.journal(days)
+    if (!count || !win) return null
+    const target = await dialog.showSaveDialog(win, {
+      title: "Exporter le journal d'erreurs",
+      defaultPath: join(app.getPath('documents'), `journal-erreurs-pmp-${today()}.md`),
+      filters: [{ name: 'Markdown', extensions: ['md'] }]
+    })
+    if (target.canceled || !target.filePath) return null
+    writeFileSync(target.filePath, markdown, 'utf-8')
+    return target.filePath
+  })
+
+  handle('data:backups', () => listBackups(backupDir()))
+  handle('data:backupNow', () => backupNow(db, backupDir()))
+  handle('data:openBackupFolder', async () => {
+    mkdirSync(backupDir(), { recursive: true })
+    await shell.openPath(backupDir())
+  })
+  handle('data:exportJson', async () => {
+    if (!win) return null
+    const target = await dialog.showSaveDialog(win, {
+      title: 'Exporter mes données',
+      defaultPath: join(app.getPath('documents'), `simulateur-pmp-donnees-${today()}.json`),
+      filters: [{ name: 'JSON', extensions: ['json'] }]
+    })
+    if (target.canceled || !target.filePath) return null
+    writeFileSync(target.filePath, store.exportData(app.getVersion()), 'utf-8')
+    return target.filePath
+  })
+  handle('data:pickImport', async () => {
+    if (!win) return null
+    const pick = await dialog.showOpenDialog(win, { title: 'Importer des données', properties: ['openFile'], filters: [{ name: 'JSON', extensions: ['json'] }] })
+    if (pick.canceled || !pick.filePaths[0]) return null
+    const path = pick.filePaths[0]
+    const preview = store.previewImport(readFileSync(path, 'utf-8'))
+    pendingImport = preview.ok ? path : null
+    return { ...preview, path }
+  })
+  handle('data:applyImport', async (path: string) => {
+    // N'accepte que le fichier choisi et vérifié juste avant via la boîte de dialogue
+    if (!pendingImport || path !== pendingImport) throw new Error('Import non confirmé')
+    await backupNow(db, backupDir())
+    store.importData(readFileSync(path, 'utf-8'))
+    pendingImport = null
+  })
+
   handle('settings:get', () => store.getSettings())
   handle('settings:set', (patch: Partial<AppSettings>) => store.setSettings(patch))
 }
@@ -121,13 +180,14 @@ app.whenReady().then(() => {
   Menu.setApplicationMenu(null)
   const dir = app.getPath('userData')
   if (!existsSync(dir)) mkdirSync(dir, { recursive: true })
-  const db = openDatabase(join(dir, 'pmp.db'))
+  db = openDatabase(join(dir, 'pmp.db'))
   store = new Store(db)
   const content = contentDir()
   const report = store.importBank(content, renderableKinds(content))
   if (report.errors.length) console.warn(`[banque] ${report.errors.length} question(s) écartée(s) à l'import`, report.errors.slice(0, 5))
   registerIpc()
   createWindow()
+  dailyBackup(db, backupDir()).catch((e) => console.warn('[sauvegarde] échec de la copie quotidienne', e))
 })
 
 app.on('window-all-closed', () => app.quit())

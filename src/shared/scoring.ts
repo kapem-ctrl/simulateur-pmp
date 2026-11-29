@@ -183,6 +183,8 @@ export interface ExamHistoryEntry {
 
 export const READY_PCT = 75
 
+const fr = (n: number) => `${String(n).replace('.', ',')} %`
+
 /**
  * Prêt = au moins 2 examens blancs complets consécutifs (les 2 derniers) à ≥ 75 %,
  * sans aucun domaine en Below Target ni Needs Improvement.
@@ -195,9 +197,9 @@ export function readiness(history: ExamHistoryEntry[]): { ready: boolean; reason
   const last2 = full.slice(-2)
   const low = last2.filter((h) => h.pct < READY_PCT)
   if (low.length) {
-    return { ready: false, reason: `Derniers examens complets : ${last2.map((h) => `${h.pct} %`).join(' puis ')}. Objectif : ${READY_PCT} % sur les deux.` }
+    return { ready: false, reason: `Derniers examens complets : ${last2.map((h) => fr(h.pct)).join(' puis ')}. Objectif : ${READY_PCT} % sur les deux.` }
   }
   const weak = last2.some((h) => h.domainBands.some((b) => b === 'below' || b === 'needs'))
   if (weak) return { ready: false, reason: 'Score global atteint, mais au moins un domaine est sous la cible (Below Target ou Needs Improvement).' }
-  return { ready: true, reason: `Deux examens complets consécutifs à ${last2.map((h) => `${h.pct} %`).join(' et ')}, tous les domaines au moins en Target.` }
+  return { ready: true, reason: `Deux examens complets consécutifs à ${last2.map((h) => fr(h.pct)).join(' et ')}, tous les domaines au moins en Target.` }
 }

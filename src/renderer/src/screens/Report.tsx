@@ -4,7 +4,7 @@ import { DOMAINS, DOMAIN_IDS, taskKey } from '@shared/eco'
 import type { CaseStudy, Question } from '@shared/schema'
 import { BAND_LABEL, readiness, READY_PCT, type ExamHistoryEntry, type ScoreLine } from '@shared/scoring'
 import { useApp } from '../App'
-import { api, formatDate, formatDuration } from '../api'
+import { api, formatDate, formatDuration, pct } from '../api'
 import { CasePanel } from '../components/CasePanel'
 import { Exhibit } from '../components/Exhibit'
 import { Explanation } from '../components/Explanation'
@@ -32,7 +32,7 @@ function Line({ label, line }: { label: string; line: ScoreLine }) {
       <td className="num">
         {line.correct}/{line.total}
       </td>
-      <td className="num">{line.total ? `${line.pct} %` : '—'}</td>
+      <td className="num">{line.total ? pct(line.pct) : '—'}</td>
       <td style={{ width: '35%' }}>
         <div className="meter" aria-hidden="true">
           <span style={{ width: `${line.pct}%`, background: line.pct >= READY_PCT ? 'var(--ok)' : line.pct >= 60 ? 'var(--accent)' : 'var(--bad)' }} />
@@ -66,7 +66,7 @@ export function Report({ id, initialTab }: { id: string; initialTab: 'results' |
   }, [id])
 
   if (error) return <p className="state-error">{error}</p>
-  if (!rec || !rec.score) return <p className="state-loading">Chargement des résultats…</p>
+  if (!rec || !rec.score) return <p className="state-loading" role="status">Chargement des résultats…</p>
   const s = rec.score
   const ready = readiness(history)
 
@@ -87,11 +87,11 @@ export function Report({ id, initialTab }: { id: string; initialTab: 'results' |
         </button>
       </header>
 
-      <div className="row" role="tablist" aria-label="Vue" style={{ marginBottom: '1.25rem' }}>
-        <button type="button" role="tab" aria-selected={tab === 'results'} className="btn" aria-pressed={tab === 'results'} onClick={() => setTab('results')}>
+      <div className="row" role="group" aria-label="Vue" style={{ marginBottom: '1.25rem' }}>
+        <button type="button" className="btn" aria-pressed={tab === 'results'} onClick={() => setTab('results')}>
           Résultats
         </button>
-        <button type="button" role="tab" aria-selected={tab === 'correction'} className="btn" aria-pressed={tab === 'correction'} onClick={() => setTab('correction')}>
+        <button type="button" className="btn" aria-pressed={tab === 'correction'} onClick={() => setTab('correction')}>
           Correction détaillée
         </button>
       </div>
@@ -102,13 +102,13 @@ export function Report({ id, initialTab }: { id: string; initialTab: 'results' |
             <div className="row" style={{ alignItems: 'flex-end', gap: '2rem' }}>
               <div>
                 <div className="muted small">Score global (questions notées)</div>
-                <div className="big-score">{s.scored.pct} %</div>
+                <div className="big-score">{pct(s.scored.pct)}</div>
                 <div className="muted small">
                   {s.scored.correct} bonnes réponses sur {s.scored.total} · {s.unanswered} sans réponse
                 </div>
               </div>
               <div className={`banner ${s.scored.pct >= READY_PCT ? 'banner-ok' : 'banner-warn'}`} style={{ flex: 1 }}>
-                Objectif : {READY_PCT} %. {s.scored.pct >= READY_PCT ? 'Atteint sur cet examen.' : `Il manque ${Math.round((READY_PCT - s.scored.pct) * 10) / 10} points.`}
+                Objectif : {READY_PCT} %. {s.scored.pct >= READY_PCT ? 'Atteint sur cet examen.' : `Il manque ${(Math.round((READY_PCT - s.scored.pct) * 10) / 10).toLocaleString('fr-FR')} points.`}
                 <br />
                 <strong>{ready.ready ? "Prêt pour l'examen" : 'Pas encore prêt'}</strong> : {ready.reason}
               </div>
@@ -129,7 +129,7 @@ export function Report({ id, initialTab }: { id: string; initialTab: 'results' |
                   </h3>
                   <span className={`band band-${s.byDomain[d].band}`}>{BAND_LABEL[s.byDomain[d].band]}</span>
                   <p style={{ marginTop: '0.5rem', marginBottom: 0 }}>
-                    {s.byDomain[d].pct} % ({s.byDomain[d].correct}/{s.byDomain[d].total})
+                    {pct(s.byDomain[d].pct)} ({s.byDomain[d].correct}/{s.byDomain[d].total})
                   </p>
                 </div>
               ))}
@@ -260,7 +260,7 @@ function Correction({ rec, questions, cases }: { rec: ExamRecord; questions: Map
 
   return (
     <div className="stack">
-      <div className="row" role="radiogroup" aria-label="Filtrer la correction">
+      <div className="row" role="group" aria-label="Filtrer la correction">
         {(
           [
             ['wrong', `Erreurs et sans réponse (${s.items.filter((i) => !i.correct).length})`],
@@ -272,8 +272,6 @@ function Correction({ rec, questions, cases }: { rec: ExamRecord; questions: Map
           <button
             key={f}
             type="button"
-            role="radio"
-            aria-checked={filter === f}
             aria-pressed={filter === f}
             className="btn btn-sm"
             onClick={() => {

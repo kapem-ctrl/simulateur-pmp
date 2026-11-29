@@ -41,8 +41,8 @@ export function OptionList({ question: q, order, response, struck = [], onChange
   const limitReached = multiple && selected.length >= q.selectCount
 
   return (
-    <div>
-      <p className="instruction" id={`${name}-instr`}>
+    <fieldset className="options-group">
+      <legend className="instruction">
         {multiple ? `Choisissez ${q.selectCount} réponses.` : 'Choisissez une réponse.'}
         {multiple && !reveal && (
           <span className="muted small" style={{ fontWeight: 400 }}>
@@ -50,8 +50,8 @@ export function OptionList({ question: q, order, response, struck = [], onChange
             ({selected.length}/{q.selectCount} sélectionnée{selected.length > 1 ? 's' : ''})
           </span>
         )}
-      </p>
-      <ul className="options" role={multiple ? 'group' : 'radiogroup'} aria-labelledby={`${name}-instr`}>
+      </legend>
+      <ul className="options">
         {order.map((id, i) => {
           const o = byId.get(id)
           if (!o) return null
@@ -112,6 +112,6 @@ export function OptionList({ question: q, order, response, struck = [], onChange
           )
         })}
       </ul>
-    </div>
+    </fieldset>
   )
 }

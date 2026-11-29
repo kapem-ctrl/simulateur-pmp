@@ -20,4 +20,10 @@ export const formatDuration = (ms: number): string => {
 export const formatDate = (iso?: string): string =>
   iso ? new Date(iso).toLocaleString('fr-FR', { dateStyle: 'medium', timeStyle: 'short' }) : ''
 
+/** Pourcentage au format français : 16,5 %. */
+export const pct = (n: number): string => `${n.toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %`
+
+/** Date courte : 29 nov. */
+export const formatDay = (iso?: string): string => (iso ? new Date(iso).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' }) : '')
+
 export const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F']

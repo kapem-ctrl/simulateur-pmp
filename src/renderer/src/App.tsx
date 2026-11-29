@@ -1,19 +1,23 @@
 import { createContext, useCallback, useContext, useEffect, useState } from 'react'
-import { DEFAULT_SETTINGS, type AppInfo, type AppSettings } from '@shared/api'
+import { DEFAULT_SETTINGS, type AppInfo, type AppSettings, type PracticeFilter } from '@shared/api'
 import type { ExamState } from '@shared/examEngine'
 import { api } from './api'
+import { Dashboard } from './screens/Dashboard'
 import { ExamRunner } from './screens/ExamRunner'
 import { Home } from './screens/Home'
 import { History } from './screens/History'
 import { Practice } from './screens/Practice'
 import { Report } from './screens/Report'
+import { ReviewErrors } from './screens/ReviewErrors'
 import { Settings } from './screens/Settings'
 
 export type Route =
   | { name: 'home' }
   | { name: 'exam'; state: ExamState }
   | { name: 'report'; id: string; tab?: 'results' | 'correction' }
-  | { name: 'practice' }
+  | { name: 'practice'; filter?: PracticeFilter }
+  | { name: 'dashboard' }
+  | { name: 'review' }
   | { name: 'history' }
   | { name: 'settings' }
 
@@ -66,12 +70,29 @@ export function App() {
     window.scrollTo(0, 0)
   }, [])
 
+  // WCAG 2.4.3 : au changement d'écran, le focus va sur le titre principal
+  useEffect(() => {
+    if (route.name === 'exam') return
+    let tries = 0
+    const id = window.setInterval(() => {
+      const h1 = document.querySelector<HTMLElement>('main h1, h1')
+      if (!h1 && ++tries < 40) return
+      window.clearInterval(id)
+      if (!h1) return
+      if (!h1.hasAttribute('tabindex')) h1.setAttribute('tabindex', '-1')
+      h1.focus({ preventScroll: true })
+    }, 50)
+    return () => window.clearInterval(id)
+  }, [route])
+
   return (
     <AppContext.Provider value={{ settings, updateSettings, info, navigate }}>
       {route.name === 'home' && <Home />}
       {route.name === 'exam' && <ExamRunner key={route.state.sessionId} initial={route.state} />}
       {route.name === 'report' && <Report id={route.id} initialTab={route.tab ?? 'results'} />}
-      {route.name === 'practice' && <Practice />}
+      {route.name === 'practice' && <Practice initialFilter={route.filter} />}
+      {route.name === 'dashboard' && <Dashboard />}
+      {route.name === 'review' && <ReviewErrors />}
       {route.name === 'history' && <History />}
       {route.name === 'settings' && <Settings />}
     </AppContext.Provider>

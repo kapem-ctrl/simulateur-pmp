@@ -3,12 +3,17 @@ import type { QuestionFlag, Theme } from '@shared/api'
 import type { Layout } from '@shared/blueprint'
 import { useApp } from '../App'
 import { api, formatDate } from '../api'
+import { DataSection } from '../components/DataSection'
 
 export function Settings() {
   const { navigate, settings, updateSettings, info } = useApp()
   const [flags, setFlags] = useState<QuestionFlag[] | null>(null)
   const [exported, setExported] = useState('')
   const [bands, setBands] = useState(settings.bands)
+
+  // Les réglages peuvent arriver après l'ouverture de l'écran
+  const savedBands = JSON.stringify(settings.bands)
+  useEffect(() => setBands(JSON.parse(savedBands)), [savedBands])
 
   useEffect(() => {
     api.flags.list().then(setFlags)
@@ -110,7 +115,7 @@ export function Settings() {
         <section className="card stack">
           <h2>Questions signalées</h2>
           {!flags ? (
-            <p className="state-loading">Chargement…</p>
+            <p className="state-loading" role="status">Chargement…</p>
           ) : flags.length === 0 ? (
             <p className="muted">Aucune question signalée.</p>
           ) : (
@@ -139,6 +144,8 @@ export function Settings() {
             </span>
           </div>
         </section>
+
+        <DataSection />
 
         {info && (
           <section className="card">

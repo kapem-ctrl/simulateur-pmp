@@ -1,95 +1,32 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import type { PracticeFilter } from '@shared/api'
 import { DOMAINS, DOMAIN_IDS, type DomainId } from '@shared/eco'
-import { isCorrect } from '@shared/scoring'
-import type { CaseStudy, Question, Response } from '@shared/schema'
 import { useApp } from '../App'
 import { api } from '../api'
-import { CasePanel } from '../components/CasePanel'
-import { Exhibit } from '../components/Exhibit'
-import { Explanation } from '../components/Explanation'
-import { FlagDialog } from '../components/FlagDialog'
-import { OptionList, toggleChoice } from '../components/OptionList'
+import { Drill } from '../components/Drill'
 
-export function Practice() {
+export function Practice({ initialFilter }: { initialFilter?: PracticeFilter }) {
   const { navigate } = useApp()
-  const [filter, setFilter] = useState<PracticeFilter>({ status: 'all' })
+  const [filter, setFilter] = useState<PracticeFilter>(initialFilter ?? { status: 'all' })
   const [count, setCount] = useState<number | null>(null)
   const [running, setRunning] = useState(false)
-  const [q, setQ] = useState<Question | null>(null)
-  const [caseData, setCaseData] = useState<CaseStudy | null>(null)
-  const [response, setResponse] = useState<Response | undefined>()
-  const [checked, setChecked] = useState(false)
-  const [seen, setSeen] = useState<string[]>([])
+  const [run, setRun] = useState(0)
   const [score, setScore] = useState({ done: 0, ok: 0 })
-  const [finished, setFinished] = useState(false)
-  const [flagging, setFlagging] = useState(false)
   const [error, setError] = useState('')
-  const startedAt = useRef(0)
-  const heading = useRef<HTMLHeadingElement>(null)
 
   useEffect(() => {
     setCount(null)
     api.practice.count(filter).then(setCount).catch((e) => setError(String(e)))
   }, [filter])
 
-  const next = async (exclude = seen) => {
-    setResponse(undefined)
-    setChecked(false)
-    const n = await api.practice.next(filter, exclude)
-    if (!n) {
-      setFinished(true)
-      setQ(null)
-      return
-    }
-    setQ(n)
-    setCaseData(n.caseId ? ((await api.bank.getCases([n.caseId]))[0] ?? null) : null)
-    startedAt.current = performance.now()
-    setTimeout(() => heading.current?.focus(), 0)
-  }
-
+  const fetchNext = useCallback((exclude: string[]) => api.practice.next(filter, exclude), [filter, run])
+  const record = useCallback(async (q: { id: string }, r: Parameters<typeof api.practice.record>[1], ok: boolean, ms: number) => {
+    await api.practice.record(q.id, r, ok, ms)
+  }, [])
   const begin = () => {
+    setRun((n) => n + 1)
     setRunning(true)
-    setFinished(false)
-    setSeen([])
-    setScore({ done: 0, ok: 0 })
-    next([])
   }
-
-  const validate = async () => {
-    if (!q || !response) return
-    const ok = isCorrect(q, response)
-    setChecked(true)
-    setScore((s) => ({ done: s.done + 1, ok: s.ok + (ok ? 1 : 0) }))
-    setSeen((s) => [...s, q.id])
-    await api.practice.record(q.id, response, ok, performance.now() - startedAt.current)
-  }
-
-  // Raccourcis : lettres pour répondre, Entrée pour valider puis passer à la suivante
-  useEffect(() => {
-    if (!running || !q) return
-    const onKey = (e: KeyboardEvent) => {
-      if (flagging || e.ctrlKey || e.metaKey || e.altKey) return
-      if ((e.target as HTMLElement).closest('input[type="text"], textarea, select')) return
-      const k = e.key.toLowerCase()
-      if (k === 'enter') {
-        e.preventDefault()
-        if (!checked && response) validate()
-        else if (checked) next()
-        return
-      }
-      if (checked || (q.interaction !== 'single' && q.interaction !== 'multiple')) return
-      let idx = -1
-      if (/^[1-6]$/.test(k)) idx = Number(k) - 1
-      else if (/^[a-f]$/.test(k)) idx = k.charCodeAt(0) - 97
-      if (idx >= 0 && idx < q.options.length) {
-        e.preventDefault()
-        setResponse((r) => toggleChoice(q, r, q.options[idx].id))
-      }
-    }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  })
 
   const set = (patch: Partial<PracticeFilter>) => setFilter((f) => ({ ...f, ...patch }))
   const domain = filter.domain as DomainId | undefined
@@ -179,7 +116,7 @@ export function Practice() {
   }
 
   return (
-    <main className="page" style={{ maxWidth: caseData ? 1300 : 900 }}>
+    <main className="page" style={{ maxWidth: 1300 }}>
       <header className="page-header">
         <h1>Entraînement ciblé</h1>
         <div className="row">
@@ -194,63 +131,20 @@ export function Practice() {
           </button>
         </div>
       </header>
-
-      {finished ? (
-        <div className="card state-empty">
-          <p>Plus aucune question pour ces filtres dans cette série.</p>
-          <button type="button" className="btn btn-primary" onClick={begin}>
-            Recommencer
-          </button>
-        </div>
-      ) : !q ? (
-        <p className="state-loading">Chargement…</p>
-      ) : (
-        <div className={caseData ? 'grid grid-2' : ''} style={caseData ? { alignItems: 'start' } : undefined}>
-          {caseData && (
-            <div className="card" style={{ maxHeight: '80vh', overflowY: 'auto' }}>
-              <CasePanel data={caseData} />
-            </div>
-          )}
-          <section className="card">
-            <h2 ref={heading} tabIndex={-1} className="small muted" style={{ fontWeight: 600 }}>
-              {DOMAINS[q.domain].fr} · tâche {q.task}
-            </h2>
-            <div className="stem">{q.stem}</div>
-            {q.chart && <Exhibit data={q.chart} />}
-            {(q.interaction === 'single' || q.interaction === 'multiple') && (
-              <OptionList
-                question={q}
-                order={q.options.map((o) => o.id)}
-                response={response}
-                onChange={checked ? undefined : setResponse}
-                reveal={checked}
-              />
-            )}
-            {checked && (
-              <p className={`verdict-banner banner ${isCorrect(q, response) ? 'banner-ok' : 'banner-bad'}`} role="status" style={{ marginTop: '1rem' }}>
-                {isCorrect(q, response) ? 'Bonne réponse.' : 'Réponse incorrecte.'}
-              </p>
-            )}
-            {checked && <Explanation question={q} />}
-            <div className="row" style={{ marginTop: '1rem' }}>
-              <button type="button" className="btn btn-sm" onClick={() => setFlagging(true)}>
-                Signaler cette question
-              </button>
-              <span className="spacer" />
-              {!checked ? (
-                <button type="button" className="btn btn-primary" disabled={!response} onClick={validate}>
-                  Valider <kbd>Entrée</kbd>
-                </button>
-              ) : (
-                <button type="button" className="btn btn-primary" onClick={() => next()}>
-                  Question suivante <kbd>Entrée</kbd>
-                </button>
-              )}
-            </div>
-          </section>
-        </div>
-      )}
-      {flagging && q && <FlagDialog questionId={q.id} onClose={() => setFlagging(false)} />}
+      <Drill
+        key={run}
+        fetchNext={fetchNext}
+        record={record}
+        onScore={setScore}
+        emptyState={
+          <>
+            <p>Plus aucune question pour ces filtres dans cette série.</p>
+            <button type="button" className="btn btn-primary" onClick={begin}>
+              Recommencer
+            </button>
+          </>
+        }
+      />
     </main>
   )
 }

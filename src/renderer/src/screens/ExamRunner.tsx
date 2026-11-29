@@ -168,7 +168,7 @@ export function ExamRunner({ initial }: { initial: ExamState }) {
   /* ---------------------------- rendu ---------------------------- */
 
   if (loadError && !questions) return <p className="state-error">Impossible de charger l'examen : {loadError}</p>
-  if (!questions) return <p className="state-loading">Chargement de l'examen…</p>
+  if (!questions) return <p className="state-loading" role="status">Chargement de l'examen…</p>
 
   if (state.phase === 'intro')
     return <IntroScreen state={state} onTutorial={() => dispatch({ type: 'openTutorial' })} onStart={() => dispatch({ type: 'start', now: now() })} onLeave={leave} />
@@ -192,7 +192,7 @@ export function ExamRunner({ initial }: { initial: ExamState }) {
         </button>
       </div>
     ) : (
-      <p className="state-loading">Calcul des résultats…</p>
+      <p className="state-loading" role="status">Calcul des résultats…</p>
     )
 
   const n = sectionCount(state)
@@ -344,9 +344,11 @@ export function ExamRunner({ initial }: { initial: ExamState }) {
             Retour aux questions
           </button>
         )}
-        <button type="button" className="btn btn-primary" onClick={() => dispatch({ type: 'next' })} disabled={state.phase !== 'question'}>
-          {atLast ? 'Révision ▶' : 'Suivant ▶'}
-        </button>
+        {state.phase === 'question' && (
+          <button type="button" className="btn btn-primary" onClick={() => dispatch({ type: 'next' })}>
+            {atLast ? 'Révision ▶' : 'Suivant ▶'}
+          </button>
+        )}
       </footer>
 
       {calc && <Calculator onClose={() => setCalc(false)} />}

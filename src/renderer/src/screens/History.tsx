@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import type { ExamListItem } from '@shared/api'
 import { useApp } from '../App'
-import { api, formatDate } from '../api'
+import { api, formatDate, pct } from '../api'
 
 export function History() {
   const { navigate } = useApp()
@@ -21,7 +21,7 @@ export function History() {
         </button>
       </header>
       {error && <p className="state-error">{error}</p>}
-      {!items && !error && <p className="state-loading">Chargement…</p>}
+      {!items && !error && <p className="state-loading" role="status">Chargement…</p>}
       {items && items.length === 0 && (
         <div className="card state-empty">
           <p>Aucun examen pour le moment. Lancez un mini-examen depuis l'accueil.</p>
@@ -49,7 +49,7 @@ export function History() {
                   <td>{formatDate(it.finishedAt ?? it.createdAt)}</td>
                   <td>{it.mode === 'full' ? 'Examen complet' : 'Mini-examen'}</td>
                   <td>{it.status === 'finished' ? 'Terminé' : 'En cours'}</td>
-                  <td className="num">{it.pct !== undefined ? `${it.pct} %` : '—'}</td>
+                  <td className="num">{it.pct !== undefined ? pct(it.pct) : '—'}</td>
                   <td>
                     {it.status === 'finished' && (
                       <div className="row" style={{ gap: '0.4rem' }}>
