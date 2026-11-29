@@ -202,7 +202,7 @@ function Matrix({ c }: { c: Extract<SvgExhibit, { kind: 'pi_matrix' }> }) {
 
 /* ------------------------------- Gantt ------------------------------ */
 
-function Gantt({ c }: { c: Extract<SvgExhibit, { kind: 'gantt' }> }) {
+function Gantt({ c, markerId }: { c: Extract<SvgExhibit, { kind: 'gantt' }>; markerId: string }) {
   const L = ganttLayout(c)
   const step = L.maxT > 24 ? Math.ceil(L.maxT / 12) : L.maxT > 12 ? 2 : 1
   const ticks = Array.from({ length: Math.floor(L.maxT / step) + 1 }, (_, k) => k * step)
@@ -251,7 +251,7 @@ function Gantt({ c }: { c: Extract<SvgExhibit, { kind: 'gantt' }> }) {
               const p = c.tasks[j]
               const px = L.xAt(p.start + p.duration)
               const py = L.row(j).y + L.row(j).h / 2
-              return <path key={d} d={`M${px},${py} H${px + 6} V${row.y + row.h / 2} H${x - 2}`} fill="none" stroke="var(--axis)" strokeWidth={1} markerEnd="url(#arrow)" />
+              return <path key={d} d={`M${px},${py} H${px + 6} V${row.y + row.h / 2} H${x - 2}`} fill="none" stroke="var(--axis)" strokeWidth={1} markerEnd={`url(#${markerId})`} />
             })}
           </g>
         )
@@ -412,6 +412,7 @@ export function ChartDataTable({ c }: { c: SvgExhibit }) {
  */
 export function QuestionChart({ data, overlay, interactive }: { data: SvgExhibit; overlay?: ReactNode; interactive?: boolean }) {
   const titleId = useId()
+  const markerId = `arrow-${useId().replace(/:/g, '')}`
   const h = viewBoxHeight(data)
   return (
     <figure className="exhibit" style={{ margin: '1rem 0' }}>
@@ -421,13 +422,13 @@ export function QuestionChart({ data, overlay, interactive }: { data: SvgExhibit
       <div className="exhibit-body qchart">
         <svg viewBox={`0 0 ${VB_W} ${h}`} role={interactive ? 'group' : 'img'} aria-labelledby={titleId}>
           <defs>
-            <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+            <marker id={markerId} viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
               <path d="M0,0 L8,4 L0,8 Z" fill="var(--axis)" />
             </marker>
           </defs>
           {isSeries(data) && <SeriesChart c={data} />}
           {data.kind === 'pi_matrix' && <Matrix c={data} />}
-          {data.kind === 'gantt' && <Gantt c={data} />}
+          {data.kind === 'gantt' && <Gantt c={data} markerId={markerId} />}
           {data.kind === 'kanban' && <Kanban c={data} />}
           {overlay}
         </svg>

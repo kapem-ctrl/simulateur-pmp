@@ -270,6 +270,17 @@ export function ExamRunner({ initial }: { initial: ExamState }) {
       <div className="exam-body">
         {state.phase === 'review' ? (
           <ReviewScreen
+            isIncomplete={(i) => {
+              const r = state.states[i].response
+              const qq = questions.get(state.items[i].qid)
+              if (!r || !qq) return false
+              if (qq.interaction === 'multiple' && r.kind === 'multiple') return r.choices.length < qq.selectCount
+              if (qq.interaction === 'matching' && r.kind === 'matching') return Object.keys(r.pairs).length < qq.left.length
+              if (qq.interaction === 'enhanced_matching' && r.kind === 'enhanced_matching') return Object.keys(r.placements).length < qq.tokens.length
+              if (qq.interaction === 'dropdown' && r.kind === 'dropdown') return Object.keys(r.values).length < qq.blanks.length
+              if (qq.interaction === 'hotspot' && r.kind === 'hotspot') return r.zones.length < qq.correct.length
+              return false
+            }}
             state={state}
             onGoto={(i) => dispatch({ type: 'goto', index: i })}
             onReview={(f) => dispatch({ type: 'reviewItems', filter: f })}

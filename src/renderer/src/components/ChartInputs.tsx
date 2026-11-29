@@ -48,7 +48,8 @@ export function HotspotInput({
     if (!onChange || reveal) return
     let next: string[]
     if (chosen.includes(zoneId)) next = chosen.filter((z) => z !== zoneId)
-    else next = need === 1 ? [zoneId] : chosen.length >= need ? chosen : [...chosen, zoneId]
+    // au-delà du nombre demandé, le choix le plus ancien est remplacé
+    else next = need === 1 ? [zoneId] : [...chosen, zoneId].slice(-need)
     if (at) setMarks((m) => ({ ...m, [zoneId]: at }))
     onChange(next.length ? { kind: 'hotspot', zones: next } : undefined)
   }

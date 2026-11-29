@@ -135,7 +135,20 @@ export function TutorialScreen({ onStart }: { onStart: () => void }) {
 /* Écran de révision de la section                                     */
 /* ------------------------------------------------------------------ */
 
-export function ReviewScreen({ state, onGoto, onReview, onEnd }: { state: ExamState; onGoto: (i: number) => void; onReview: (f: ReviewFilter) => void; onEnd: () => void }) {
+export function ReviewScreen({
+  state,
+  onGoto,
+  onReview,
+  onEnd,
+  isIncomplete
+}: {
+  state: ExamState
+  onGoto: (i: number) => void
+  onReview: (f: ReviewFilter) => void
+  onEnd: () => void
+  /** Réponse commencée mais pas terminée (emplacements ou listes vides). */
+  isIncomplete?: (index: number) => boolean
+}) {
   const [filter, setFilter] = useState<ReviewFilter>('all')
   const [start, end] = sectionRange(state)
   const sum = sectionSummary(state)
@@ -176,18 +189,19 @@ export function ReviewScreen({ state, onGoto, onReview, onEnd }: { state: ExamSt
             {indices.map((i) => {
               const st = state.states[i]
               const answered = isAnswered(st.response)
+              const incomplete = answered && !!isIncomplete?.(i)
               return (
                 <li key={i}>
                   <button
                     type="button"
                     className={`review-cell ${answered ? '' : 'unanswered'}`}
                     onClick={() => onGoto(i)}
-                    aria-label={`Question ${i + 1}, ${answered ? 'répondue' : 'non répondue'}${st.flagged ? ', marquée' : ''}`}
+                    aria-label={`Question ${i + 1}, ${incomplete ? 'incomplète' : answered ? 'répondue' : 'non répondue'}${st.flagged ? ', marquée' : ''}`}
                   >
                     <span className="n">
                       {i + 1} {st.flagged && <span className="flag-icon" aria-hidden="true">⚑</span>}
                     </span>
-                    <span className={`st ${answered ? '' : 'unanswered'}`}>{answered ? 'Répondue' : 'Non répondue'}</span>
+                    <span className={`st ${answered && !incomplete ? '' : 'unanswered'}`}>{incomplete ? 'Incomplète' : answered ? 'Répondue' : 'Non répondue'}</span>
                   </button>
                 </li>
               )
