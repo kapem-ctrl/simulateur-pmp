@@ -2,7 +2,7 @@
 
 Fichier de reprise : ce qui est fait, ce qui reste, les décisions prises. Le cahier des charges d'origine est dans `docs/Prompt_ClaudeCode_Simulateur_PMP.md`, et le plan validé est résumé ci-dessous.
 
-## État au 29/11/2026 : lots 1 et 2 terminés
+## État au 29/11/2026 : lots 1, 2 et 3 terminés
 
 ### Fait (lot 1 — moteur d'examen + 152 questions)
 
@@ -36,6 +36,30 @@ Fichier de reprise : ce qui est fait, ce qui reste, les décisions prises. Le ca
   - fermeture en plein examen puis reprise ;
   - test sur la vraie banque.
 - `npm run dist` → `release/Simulateur-PMP-Setup-0.1.0.exe` (NSIS, raccourcis Bureau et menu Démarrer). La version empaquetée a été testée : démarrage hors ligne, banque chargée.
+
+### Fait (lot 3 — tous les types de questions)
+
+- **Graphiques SVG maison** (`src/renderer/src/charts/QuestionChart.tsx`) :
+  - burndown, burnup, courbe en S de valeur acquise, diagramme de flux cumulé, courbes, barres ;
+  - matrice probabilité/impact, réutilisable en grille pouvoir/intérêt via `pAxis`/`iAxis` ;
+  - Gantt (dépendances, avancement, chemin critique marqué ★, « aujourd'hui ») ;
+  - Kanban (limites de WIP, dépassement signalé en texte).
+
+  Chaque graphique a une vue « Données du graphique ». Palette à 5 séries validée pour le daltonisme en clair et en sombre.
+- **Zones définies par leur contenu**, pas en pixels (`src/shared/chartLayout.ts`) : plage d'abscisses, case de matrice, tâche de Gantt, colonne de Kanban. Le validateur vérifie qu'elles correspondent au graphique et ne se chevauchent pas.
+- **Nouvelles interactions**, toutes à la souris (glisser-déposer ou clic) et au clavier (Tab, puis Entrée) :
+  - appariement sur 3 colonnes ;
+  - appariement amélioré (étiquettes A, B, C… déposées sur le graphique) ;
+  - pointer-cliquer (zones invisibles, repère au point cliqué) ;
+  - liste déroulante dans le texte.
+
+  Chacune a sa correction détaillée.
+- **104 nouvelles questions** (fichiers `tNN-lot3.json`) : 40 graphiques et 16 de chacun des autres types. Banque : 256 questions, quotas du palier 250 atteints. **L'examen blanc complet est maintenant disponible.**
+- **Séries EVM** (`src/shared/evm.ts`) : scénarios aléatoires cohérents ; CPI, SPI, CV, SV, EAC selon la nature de l'écart (4 formules), ETC, VAC, TCPI ; corrigé pas à pas ; questions d'interprétation et d'action du PM ; fiche des formules.
+- **Mode Scrum et agile** : fiche mémo originale (rôles, événements, artefacts et engagements, Kanban, métriques, hybride et SAFe) et entraînement sur les questions agiles et hybrides.
+- **Tests** :
+  - 49 tests Vitest, dont le rendu de chaque graphique et de chaque zone de la banque, et les formules EVM ;
+  - 6 tests Playwright, dont chaque nouveau type joué à la souris sur la vraie banque.
 
 ### Fait (lot 2 — sauvegarde et statistiques)
 
@@ -82,6 +106,7 @@ Fichier de reprise : ce qui est fait, ce qui reste, les décisions prises. Le ca
 | 1 | 1/152 (0,7 %) | Biais détecté ensuite : la bonne réponse était l'option la plus longue dans 58 % des QCM. |
 | Correction | — | Longueurs rééquilibrées : rang de longueur de la bonne réponse à 25 / 26 / 25 / 24 %. Contrôle ajouté au validateur (aucun rang au-delà de 40 %). |
 | 2 | 1/152 (0,7 %) | PEO-T04-0003 jugée ambiguë (options a et c) : option a reformulée. |
+| Lot 3 (104 nouvelles questions, 5 types) | 1/104 (1,0 %) | PEO-T05-0102 : bonne réponse correcte mais formulation ambiguë, reformulée. Rang de longueur de la bonne réponse sur toute la banque : 22 / 27 / 23 / 28 %. |
 
 **Point de vigilance :** un taux de désaccord aussi bas signifie que les questions sont sans ambiguïté, mais peut-être plus faciles que le vrai examen. Au lot 4, il faudra durcir les difficiles (deux options défendables, une seule « plus PMI ») et mesurer à nouveau.
 
@@ -103,10 +128,6 @@ Fichier de reprise : ce qui est fait, ce qui reste, les décisions prises. Le ca
 
 ## Reste à faire
 
-- **Lot 3 — tous les types de questions :**
-  - graphiques (burndown, burnup, CFD, courbe en S, matrice P×I, Gantt, Kanban), appariement, appariement amélioré, hotspot, liste déroulante, avec alternatives au clavier ;
-  - environ 100 questions de ces types (ce qui ouvre l'examen complet) ;
-  - séries EVM, mode Scrum/agile.
 - **Lot 4 — extension de la banque :** paliers 600 puis 1 500, au moins 40 questions par tâche, au moins 60 cas. Durcir la difficulté.
 - **Passes d'interface :** à refaire sur les nouveaux écrans des lots 3 et 4. Idée notée : n'afficher le bouton « barrer » d'une option qu'au survol ou au focus, pour alléger l'écran.
 - **Journal d'erreurs :** `docs/Journal_erreurs_PMP.md` est absent. Le déposer pour affiner la surpondération des points faibles.

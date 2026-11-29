@@ -67,7 +67,7 @@
         { "id": "a", "text": "Préparer une demande de changement pour repousser la mise en service et allonger la formation, comme le souhaitent les chefs d'équipe." },
         { "id": "b", "text": "Réunir les deux groupes en atelier sur le coût et l'ergonomie, les critères qui les opposent le plus nettement." },
         { "id": "c", "text": "Transmettre le graphique au sponsor et lui demander de trancher entre la priorité de la direction et celle du terrain." },
-        { "id": "d", "text": "Animer un atelier commun sur le délai et la formation, en partant des critères où les deux groupes s'accordent." }
+        { "id": "d", "text": "Animer un atelier commun sur leurs deux désaccords, délai et formation, en partant du consensus sur la sécurité." }
       ],
       "correct": "d",
       "distractorRationale": {

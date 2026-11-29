@@ -1,6 +1,14 @@
 # Simulateur PMP 2026
 
-Application de bureau, 100 % hors ligne, pour s'entraîner à l'examen PMP (ECO juillet 2026) : examens blancs au format officiel, entraînement ciblé et suivi de la progression. Toutes les questions sont originales.
+Application de bureau, 100 % hors ligne, pour s'entraîner à l'examen PMP (ECO juillet 2026). Toutes les questions sont originales.
+
+Elle propose :
+- des examens blancs au format officiel, avec les 8 types de questions de l'ECO 2026 ;
+- un entraînement ciblé ;
+- la révision espacée des erreurs ;
+- des séries de calculs EVM ;
+- un mode Scrum et agile ;
+- un tableau de bord et l'export du journal d'erreurs.
 
 ## Installer (Windows)
 
