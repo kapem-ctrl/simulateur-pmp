@@ -289,6 +289,10 @@ export class Store {
     if (f.approach) where.push('q.approach = ?') && params.push(f.approach)
     if (f.type) where.push('q.type = ?') && params.push(f.type)
     if (f.difficulty) where.push('q.difficulty = ?') && params.push(f.difficulty)
+    if (f.agileFocus)
+      where.push(
+        `(q.approach IN ('agile', 'hybrid') OR ${['scrum-roles', 'kanban', 'metriques-agiles', 'backlog', 'safe'].map((t) => `q.json LIKE '%"${t}"%'`).join(' OR ')})`
+      )
     if (f.status === 'unseen') where.push('NOT EXISTS (SELECT 1 FROM attempts a WHERE a.question_id = q.id)')
     if (f.status === 'missed')
       where.push('(SELECT a.correct FROM attempts a WHERE a.question_id = q.id AND a.pretest = 0 ORDER BY a.created_at DESC, a.id DESC LIMIT 1) = 0')

@@ -1,0 +1,179 @@
+{
+  "domain": "people",
+  "task": 6,
+  "questions": [
+    {
+      "id": "PEO-T06-0101",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [2, 3],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet à la direction du numérique d'une métropole. Le portail des démarches en ligne suit une approche prédictive : exigences signées, références de base (baselines) et comité de contrôle des changements (CCB). Un mois après la mise en service du lot 2, vous présentez le tableau de bord ci-dessus. Quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "dashboard",
+        "title": "Portail des démarches — lot 2, un mois après la mise en service",
+        "tiles": [
+          { "label": "Jalons du lot 2", "value": "4 sur 4 tenus", "status": "ok" },
+          { "label": "Indice de performance des coûts (CPI)", "value": "1,02", "status": "ok" },
+          { "label": "Exigences signées livrées", "value": "100 %", "status": "ok" },
+          { "label": "Satisfaction des usagers (clients externes)", "value": "4,4 / 5", "status": "ok" },
+          { "label": "Satisfaction des agents de l'urbanisme (clients internes)", "value": "2,2 / 5", "status": "bad" },
+          { "label": "Tickets des agents : question d'utilisation", "value": "4", "status": "ok" },
+          { "label": "Tickets des agents : besoin non couvert", "value": "36", "status": "bad", "note": "Motif principal : ressaisie des dossiers dans l'outil métier" }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Prévoir une formation complémentaire des agents de l'urbanisme à l'utilisation du nouveau portail." },
+        { "id": "b", "text": "Clore le lot 2, puisque les jalons, le budget et les exigences signées sont tous respectés." },
+        { "id": "c", "text": "Analyser l'écart avec les agents de l'urbanisme puis, si une exigence manque, soumettre une demande de changement." },
+        { "id": "d", "text": "Demander à l'équipe de développer dès maintenant une interface avec l'outil métier pour supprimer la ressaisie." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le tableau de bord ne compte que 4 tickets d'utilisation contre 36 pour besoin non couvert : l'insatisfaction vient d'un écart de périmètre, pas d'un manque de formation.",
+        "b": "Tenir les jalons, le budget et les exigences signées ne suffit pas : la note très basse d'un client interne montre que le résultat ne répond pas à ses attentes. Clore le lot revient à ignorer ce signal.",
+        "d": "Développer une interface non prévue modifie le périmètre sans analyse d'impact ni décision du CCB : c'est une action unilatérale qui contourne la maîtrise intégrée des changements."
+      },
+      "explanation": "Le tableau de bord est au vert sur les indicateurs de livraison (jalons, CPI, exigences signées) et chez les usagers, clients externes. Il révèle pourtant un écart net avec les attentes d'un client interne : les agents de l'urbanisme notent le portail 2,2 sur 5 et signalent surtout des besoins non couverts (36 tickets, contre 4 questions d'utilisation). Le problème n'est donc pas la formation, mais une exigence probablement absente du périmètre : la ressaisie des dossiers dans leur outil métier. Le chef de projet analyse cet écart avec les agents, puis, si une nouvelle exigence est confirmée, en évalue l'impact et soumet une demande de changement (change request) au CCB. Une livraison conforme aux exigences signées ne garantit pas la satisfaction : suivre les attentes de chaque client, interne comme externe, et y répondre par le processus prévu fait partie du rôle du chef de projet. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Livraison conforme mais client insatisfait : analyser l'écart, puis passer par la maîtrise des changements.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T06-0102",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'application de réservation d'un réseau de salles de sport. Après chaque sprint, une enquête intégrée à l'application mesure le score de recommandation net (Net Promoter Score, NPS) des abonnés. À la Sprint Review du sprint 7, le Product Owner propose d'annoncer à la direction que les attentes des abonnés sont désormais satisfaites. D'après le graphique, quelle est la MEILLEURE réponse ?",
+      "chart": {
+        "kind": "line",
+        "title": "Enquête NPS des abonnés après chaque sprint",
+        "xLabel": "Sprint",
+        "yLabel": "Valeur",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7"],
+        "series": [
+          { "name": "NPS", "values": [14, 16, 19, 27, 35, 42, 48] },
+          { "name": "Nombre de répondants", "values": [150, 142, 135, 80, 46, 27, 18] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Aider le Product Owner à préparer l'annonce, puisque le NPS progresse nettement à chaque sprint depuis le début." },
+        { "id": "b", "text": "Suggérer au Product Owner d'annoncer le résultat en mentionnant la baisse du nombre de répondants, par transparence." },
+        { "id": "c", "text": "Demander aux développeurs d'afficher l'enquête plus souvent dès le sprint 8 afin de récolter davantage de réponses." },
+        { "id": "d", "text": "Montrer au Product Owner la chute du nombre de répondants et l'aider à en trouver la cause avant de conclure." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le NPS monte, mais il repose sur 18 réponses contre 150 au départ : annoncer une satisfaction acquise sur cette base revient à ignorer la moitié du graphique.",
+        "b": "La transparence est louable, mais l'annonce affirmerait quand même une satisfaction que les données ne démontrent pas. Il faut d'abord comprendre pourquoi les abonnés ne répondent plus.",
+        "c": "Le contenu de l'application relève du Product Owner, pas d'une consigne du Scrum Master aux développeurs. Afficher l'enquête plus souvent traite le symptôme sans en connaître la cause."
+      },
+      "explanation": "Le NPS progresse de 14 à 48, mais le nombre de répondants s'effondre de 150 à 18, avec une rupture nette au sprint 4. Un indicateur de satisfaction calculé sur un échantillon qui fond n'est plus représentatif : les abonnés déçus ont pu cesser de répondre, voire d'utiliser l'application, et seuls les plus satisfaits restent visibles. Le Scrum Master, en leader-serviteur (servant leader), rend ce signal visible au Product Owner et l'aide à en chercher la cause (modification de l'enquête, baisse d'usage, lassitude), par exemple en interrogeant directement des abonnés qui ne répondent plus, avant toute conclusion sur les attentes. Annoncer le résultat avec une mention de transparence est défendable, mais cela affirme tout de même une satisfaction non démontrée : l'honnêteté impose de vérifier avant de communiquer. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Satisfaction en hausse mais répondants en chute : vérifier la représentativité avant de conclure.",
+      "tags": ["metriques-agiles"]
+    },
+    {
+      "id": "PEO-T06-0103",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [3],
+      "approach": "hybrid",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Vous dirigez, chez un opérateur télécom, le lancement d'une offre de fibre pour les entreprises. Le réseau est déployé en phases prédictives et l'espace client en ligne est livré par itérations mensuelles. Les clients externes sont les entreprises abonnées ; les clients internes sont les conseillers commerciaux qui utilisent l'espace client. Le plan d'engagement des parties prenantes (stakeholder engagement plan) déclenche une alerte lorsqu'un même public reste sous le seuil deux mois consécutifs. Cliquez sur le mois où cette alerte est atteinte pour la première fois.",
+      "chart": {
+        "kind": "line",
+        "title": "Satisfaction mensuelle (CSAT, sur 5)",
+        "xLabel": "Mois",
+        "yLabel": "CSAT",
+        "x": ["Janv.", "Févr.", "Mars", "Avr.", "Mai", "Juin", "Juil.", "Août", "Sept.", "Oct."],
+        "series": [
+          { "name": "Clients externes", "values": [4.1, 3.9, 3.2, 3.8, 4.0, 4.1, 4.0, 4.2, 4.3, 4.3] },
+          { "name": "Clients internes", "values": [4.2, 4.0, 3.9, 3.1, 3.8, 3.2, 2.9, 3.7, 4.0, 4.1] },
+          { "name": "Seuil d'alerte", "values": [3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5, 3.5], "style": "dashed" }
+        ]
+      },
+      "zones": [
+        { "id": "janv", "label": "Janvier", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "fevr", "label": "Février", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "mars", "label": "Mars", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "avr", "label": "Avril", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "mai", "label": "Mai", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "juin", "label": "Juin", "ref": { "kind": "x", "from": 5, "to": 5 } },
+        { "id": "juil", "label": "Juillet", "ref": { "kind": "x", "from": 6, "to": 6 } },
+        { "id": "aout", "label": "Août", "ref": { "kind": "x", "from": 7, "to": 7 } },
+        { "id": "sept", "label": "Septembre", "ref": { "kind": "x", "from": 8, "to": 8 } },
+        { "id": "oct", "label": "Octobre", "ref": { "kind": "x", "from": 9, "to": 9 } }
+      ],
+      "correct": ["juil"],
+      "distractorRationale": {
+        "mars": "En mars, seuls les clients externes passent sous le seuil (3,2), et ils remontent dès avril : un mois isolé ne déclenche pas l'alerte.",
+        "avr": "Mars et avril sont sous le seuil pour deux publics différents (externes, puis internes). La règle porte sur un même public, et les clients internes remontent à 3,8 en mai.",
+        "juin": "Juin est le premier des deux mois consécutifs sous le seuil pour les clients internes : l'alerte n'est atteinte qu'au second, en juillet."
+      },
+      "explanation": "Les clients internes passent sous le seuil de 3,5 en juin (3,2), puis y restent en juillet (2,9) : c'est le premier cas où un même public reste sous le seuil deux mois consécutifs, donc l'alerte prévue est atteinte en juillet. Les creux de mars (clients externes) et d'avril (clients internes) sont isolés et concernent des publics différents. Une fois l'alerte atteinte, le chef de projet applique la réponse prévue par le plan d'engagement : rencontrer les conseillers pour comprendre l'écart entre l'espace client livré et leurs attentes, puis faire ajuster le contenu des itérations suivantes. Fixer à l'avance des seuils et une règle de déclenchement permet de distinguer un signal durable d'une variation passagère, et de réagir sans attendre la fin du projet. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Suivre la satisfaction de chaque public contre un seuil défini à l'avance, et réagir dès que la règle d'alerte est atteinte.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T06-0104",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 1,
+      "stem": "Une université lance, avec une équipe Scrum, une plateforme d'inscription en ligne. Les étudiants en sont les clients externes ; le service de la scolarité, qui traitera les dossiers, en est le client interne. Complétez la démarche du chef de projet pour identifier leurs attentes et y aligner le résultat.",
+      "template": "Avant le premier sprint, le chef de projet facilite {{d1}}. Le Product Owner traduit ensuite ces attentes en {{d2}}. Pour vérifier que le résultat reste aligné sur les attentes, l'équipe {{d3}}.",
+      "blanks": [
+        {
+          "id": "d1",
+          "options": [
+            "un atelier avec la seule direction de l'université",
+            "des entretiens et des ateliers avec des représentants des deux publics",
+            "la rédaction d'un cahier des charges complet par les développeurs"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "d2",
+          "options": [
+            "une référence de base du périmètre à faire approuver par le CCB",
+            "des tâches assignées à chaque développeur",
+            "des éléments du backlog produit assortis de critères d'acceptation"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "d3",
+          "options": [
+            "présente chaque incrément aux deux publics lors de la Sprint Review",
+            "attend la mise en service pour mesurer leur satisfaction",
+            "envoie un rapport d'avancement mensuel à la direction"
+          ],
+          "correct": 0
+        }
+      ],
+      "distractorRationale": {
+        "d1": "Consulter la seule direction, ou laisser les développeurs écrire seuls un cahier des charges, écarte les personnes qui vivront avec le résultat : les étudiants et les agents de la scolarité.",
+        "d2": "Une référence de base approuvée par un CCB relève du prédictif, et assigner des tâches aux développeurs contredit l'autogestion de l'équipe : en agile, les attentes deviennent des éléments du backlog produit.",
+        "d3": "Attendre la mise en service ou se limiter à un rapport à la direction retarde la détection des écarts : la Sprint Review permet d'inspecter l'incrément avec les parties prenantes à chaque sprint."
+      },
+      "explanation": "Identifier les attentes commence par aller vers les deux publics : les étudiants, clients externes, et le service de la scolarité, client interne, dont les besoins (contrôle des pièces, traitement des dossiers) diffèrent. Des entretiens et des ateliers avec leurs représentants font émerger ces attentes. Le Product Owner les traduit en éléments du backlog produit (product backlog) assortis de critères d'acceptation (acceptance criteria), qu'il ordonne selon la valeur. Pour maintenir l'alignement, l'équipe présente chaque incrément aux deux publics lors de la Sprint Review : un écart entre le résultat et les attentes apparaît alors en quelques semaines, et non à la mise en service. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "En agile : recueillir les attentes de chaque public, les traduire en backlog, puis les vérifier à chaque Sprint Review.",
+      "tags": ["backlog"]
+    }
+  ]
+}

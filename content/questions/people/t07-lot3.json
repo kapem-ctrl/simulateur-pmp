@@ -1,0 +1,145 @@
+{
+  "domain": "people",
+  "task": 7,
+  "questions": [
+    {
+      "id": "PEO-T07-0101",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour le déploiement de la fibre optique dans une communauté de communes, selon un plan de management prédictif approuvé. Le projet est en semaine 6 sur 30. Yusuf, technicien senior, quitte l'entreprise en semaine 12. D'après la matrice des compétences ci-dessus, quelle connaissance devez-vous faire transférer EN PRIORITÉ pour sécuriser la suite du projet ?",
+      "chart": {
+        "kind": "table",
+        "title": "Matrice des compétences de l'équipe",
+        "columns": ["Compétence", "Requise jusqu'à", "Yusuf", "Mei", "Olga", "Tomás"],
+        "rows": [
+          ["Conception des tracés du réseau", "S10", 3, 0, 1, 0],
+          ["Configuration des équipements", "S30", 3, 1, 0, 0],
+          ["Mesures et recette optique", "S30", 3, 2, 3, 1],
+          ["Autorisations de voirie", "S30", 0, 1, 0, 3]
+        ],
+        "note": "Niveaux : 0 = aucun, 1 = notions, 2 = autonome, 3 = expert. Yusuf quitte l'entreprise en semaine 12 ; les autres membres restent jusqu'à la fin du projet."
+      },
+      "options": [
+        { "id": "a", "text": "La conception des tracés du réseau, avec Olga en binôme auprès de Yusuf." },
+        { "id": "b", "text": "Les autorisations de voirie, avec Mei en binôme auprès de Tomás." },
+        { "id": "c", "text": "La configuration des équipements, avec Mei en binôme auprès de Yusuf." },
+        { "id": "d", "text": "Les mesures et la recette optique, avec Tomás en binôme auprès de Yusuf." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Yusuf est bien le seul expert des tracés, mais cette compétence n'est plus requise après la semaine 10, avant son départ : le projet n'en aura plus besoin.",
+        "b": "Tomás est le seul à maîtriser la voirie, ce qui est un risque à traiter, mais il reste jusqu'à la fin du projet : ce n'est pas la perte la plus proche.",
+        "d": "La recette optique est déjà couverte après le départ de Yusuf : Olga est experte et Mei autonome."
+      },
+      "explanation": "La matrice des compétences (skills matrix) sert à repérer les connaissances essentielles détenues par une seule personne (point de défaillance unique, single point of failure). Il faut croiser trois informations : qui part, quand, et jusqu'à quand chaque compétence est requise. La configuration des équipements reste nécessaire jusqu'en semaine 30, Yusuf en est le seul expert et personne n'y est autonome : c'est le seul savoir qui manquera au projet après la semaine 12. Mei, qui en a déjà des notions, est la successeure naturelle, et le travail en binôme sur le terrain transmet aussi la part tacite de ce savoir-faire pendant les six semaines restantes. La conception des tracés s'achève avant le départ de Yusuf, la recette optique est déjà couverte par Olga et Mei, et la dépendance à Tomás est un risque réel mais moins urgent, puisqu'il reste. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Matrice des compétences : prioriser le savoir détenu par une seule personne qui part avant la fin du besoin.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T07-0102",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une chef de projet dirige la construction d'une centrale solaire avec stockage par batteries. Les travaux suivent un plan prédictif jalonné, et la plateforme de pilotage du site est développée en sprints de deux semaines. Dans six semaines, la revue de passage en exploitation (phase gate) vérifiera que l'équipe d'exploitation peut reprendre le site. D'après le graphique, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Préparation de l'équipe d'exploitation par domaine",
+        "xLabel": "Domaine",
+        "yLabel": "%",
+        "x": ["Onduleurs", "Batteries", "Pilotage", "Poste HTA", "Sécurité"],
+        "series": [
+          { "name": "Procédures documentées et validées", "values": [55, 90, 95, 85, 90] },
+          { "name": "Techniciens autonomes en mise en situation", "values": [85, 80, 25, 80, 90] }
+        ],
+        "note": "Mises en situation réalisées par l'équipe d'exploitation au cours du dernier mois."
+      },
+      "options": [
+        { "id": "a", "text": "Faire compléter en priorité les procédures des onduleurs, le domaine le moins documenté." },
+        { "id": "b", "text": "Organiser des mises en situation où les techniciens pilotent la plateforme avec les développeurs." },
+        { "id": "c", "text": "Faire rédiger par les développeurs un guide plus détaillé de la plateforme de pilotage." },
+        { "id": "d", "text": "Demander au sponsor de reporter la revue de phase jusqu'à ce que tous les domaines dépassent 80 %." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "C'est le domaine le moins documenté, mais 85 % des techniciens y sont déjà autonomes : la connaissance existe dans l'équipe et pourra être formalisée ensuite, sans menacer la reprise du site.",
+        "c": "Les procédures de pilotage sont déjà écrites à 95 % : l'écart porte sur la pratique, et un document de plus ne rendra pas les techniciens autonomes.",
+        "d": "Escalade prématurée : six semaines restent pour combler un écart ciblé, et le chef de projet dispose des leviers pour le faire."
+      },
+      "explanation": "Le graphique distingue la connaissance explicite (explicit knowledge), c'est-à-dire les procédures écrites, et la capacité réelle des techniciens, qui repose aussi sur un savoir tacite (tacit knowledge). Pour le pilotage, 95 % des procédures sont écrites mais seuls 25 % des techniciens sont autonomes : le manque n'est pas documentaire, il est pratique. C'est le seul domaine où l'exploitation ne pourrait pas reprendre le site, et ce savoir se transmet en pratiquant avec ceux qui le détiennent, les développeurs, pendant les sprints restants. Le piège est l'option a : les onduleurs sont le domaine le moins documenté, mais les techniciens y sont déjà autonomes à 85 %, donc le risque pour la reprise est faible et la formalisation peut suivre. Un guide de plus ne comble pas un écart de pratique, et demander un report est une escalade prématurée. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Documenté ne veut pas dire maîtrisé : un écart de pratique se comble en pratiquant avec les experts, pas avec plus de documents.",
+      "tags": ["transition"]
+    },
+    {
+      "id": "PEO-T07-0103",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe Scrum qui développe l'application de réservation d'un réseau de salles de sport. Associez chaque pratique de transfert des connaissances à la situation qu'elle traite le mieux.",
+      "left": [
+        { "id": "binome", "text": "Programmation en binôme (pair programming)" },
+        { "id": "ia", "text": "Base de connaissances avec recherche assistée par IA" },
+        { "id": "cop", "text": "Communauté de pratique (community of practice)" },
+        { "id": "retro", "text": "Rétrospective de sprint (Sprint Retrospective)" },
+        { "id": "support", "text": "Session de prise en main avec le service client" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Un développeur arrivé ce sprint doit acquérir les réflexes de débogage d'un collègue expérimenté sur le code du produit." },
+        { "id": "r2", "text": "Les développeurs perdent du temps à retrouver des décisions d'architecture déjà rédigées, éparpillées dans des centaines de pages." },
+        { "id": "r3", "text": "Les testeurs de quatre équipes de l'entreprise butent sur les mêmes difficultés d'automatisation et veulent mettre leurs solutions en commun." },
+        { "id": "r4", "text": "Après un incident de mise en production, l'équipe veut analyser sa façon de travailler et choisir une amélioration pour le sprint suivant." },
+        { "id": "r5", "text": "Avant la mise en production, les conseillers doivent manipuler les nouvelles fonctionnalités pour savoir les expliquer aux abonnés." }
+      ],
+      "correct": { "binome": "r1", "ia": "r2", "cop": "r3", "retro": "r4", "support": "r5" },
+      "distractorRationale": {
+        "ia": "La base assistée par IA retrouve vite une connaissance déjà écrite ; elle ne fait acquérir ni un geste de débogage ni la manipulation des nouvelles fonctionnalités.",
+        "cop": "La communauté de pratique réunit des personnes de plusieurs équipes autour d'un sujet commun, alors que la rétrospective porte sur la façon de travailler d'une seule équipe.",
+        "support": "La session de prise en main prépare les futurs utilisateurs côté exploitation ; elle ne remplace pas le travail en binôme entre développeurs sur le code."
+      },
+      "explanation": "Chaque pratique répond à un type de connaissance et à un public. Le travail en binôme (pair programming) transmet un savoir tacite en travaillant ensemble sur le code réel. Une base de connaissances avec recherche assistée par IA aide à retrouver une connaissance explicite déjà écrite. La communauté de pratique relie des personnes de plusieurs équipes autour d'un même sujet. La rétrospective permet à l'équipe d'analyser sa façon de travailler et de décider d'une amélioration. Enfin, une session de prise en main prépare le transfert vers les opérations : les conseillers manipulent les fonctionnalités avant de les expliquer. Le Scrum Master facilite ces pratiques sans les imposer. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Savoir tacite : binôme ou prise en main ; savoir explicite : base de connaissances ; partage entre équipes : communauté de pratique.",
+      "tags": ["ia", "transition"]
+    },
+    {
+      "id": "PEO-T07-0104",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [2, 3],
+      "approach": "predictive",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'un bâtiment de blocs opératoires dans un centre hospitalier. Le projet suit un plan de management prédictif, et le plan de transition (transition plan) prévoit de remettre aux services techniques une base de connaissances interrogeable par un assistant d'IA homologué. Complétez l'analyse du chef de projet.",
+      "template": "Les milliers de pages du dossier des ouvrages exécutés sont des connaissances {{d1}} : l'assistant d'IA aide les techniciens à y retrouver une information. Le savoir-faire des ingénieurs de mise en service pour rééquilibrer la ventilation des salles d'opération se transmet surtout par {{d2}}. Pour que la base reste fiable après la clôture du projet, sa mise à jour est confiée à {{d3}}.",
+      "blanks": [
+        { "id": "d1", "options": ["tacites", "explicites", "non formalisées"], "correct": 1 },
+        { "id": "d2", "options": ["une synthèse de leurs notes rédigée par l'IA", "la lecture approfondie des rapports d'essais", "des interventions réalisées en binôme avec les techniciens"], "correct": 2 },
+        { "id": "d3", "options": ["un responsable désigné aux services techniques", "l'équipe projet, jusqu'à sa dissolution", "l'éditeur de l'assistant d'IA"], "correct": 0 }
+      ],
+      "distractorRationale": {
+        "d1": "Le dossier des ouvrages exécutés est écrit et structuré : c'est une connaissance explicite, ce qui permet justement à l'IA de l'indexer.",
+        "d2": "Une synthèse par l'IA ou la lecture des rapports ne transmettent que la part écrite ; le réglage fin s'apprend en le pratiquant avec les ingénieurs.",
+        "d3": "L'équipe projet est dissoute à la clôture et l'éditeur ne connaît pas le bâtiment : la base doit appartenir à l'exploitation qui l'utilise."
+      },
+      "explanation": "Le dossier des ouvrages exécutés (as-built documentation) est une connaissance explicite (explicit knowledge) : écrite et structurée, elle se prête bien à une recherche assistée par IA. Le rééquilibrage de la ventilation des salles d'opération est en revanche un savoir-faire tacite (tacit knowledge), acquis par l'expérience : il se transmet en intervenant en binôme avec les ingénieurs de mise en service, tant qu'ils sont présents. Enfin, une base de connaissances n'a de valeur que si elle reste à jour : elle doit avoir un responsable au sein de l'exploitation, qui l'utilisera après la clôture, et non dans l'équipe projet, temporaire, ni chez l'éditeur de l'outil. Le transfert vers les opérations se prépare donc dès le plan de transition. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Explicite : base de connaissances, IA possible ; tacite : binôme ; base remise à l'exploitation : un responsable côté exploitation.",
+      "tags": ["ia", "transition"]
+    }
+  ]
+}

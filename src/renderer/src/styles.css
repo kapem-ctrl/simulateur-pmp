@@ -756,6 +756,9 @@ table.data th.num {
 :root[data-theme='light'] {
   --series-1: #1f56b3;
   --series-2: #c2410c;
+  --series-3: #00897b;
+  --series-4: #7c3aed;
+  --series-5: #a16207;
   --grid: #e2e6eb;
   --axis: #8a94a3;
   --seq-1: #dbe7fb;
@@ -772,6 +775,9 @@ table.data th.num {
 :root[data-theme='dark'] {
   --series-1: #4a80dc;
   --series-2: #cc6a2c;
+  --series-3: #0e9e8e;
+  --series-4: #9070e0;
+  --series-5: #b0891a;
   --grid: #2c3642;
   --axis: #6b7788;
   --seq-1: #1e2b40;
@@ -917,4 +923,164 @@ table.data th.num {
 .stat .sub {
   font-size: 0.8rem;
   color: var(--text-muted);
+}
+
+/* Graphiques des questions */
+.qchart {
+  position: relative;
+  background: var(--surface);
+}
+.qchart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+}
+.qchart text {
+  fill: var(--text-muted);
+  font-size: 12px;
+  font-family: inherit;
+}
+.qchart .t-strong {
+  fill: var(--text);
+  font-weight: 700;
+}
+.qchart .chip-text {
+  fill: var(--text);
+  font-size: 11px;
+}
+.qchart .hit {
+  fill: transparent;
+  cursor: crosshair;
+}
+.qchart .hit:focus-visible {
+  outline: none;
+  stroke: var(--focus);
+  stroke-width: 3;
+}
+.qchart .target {
+  fill: var(--accent-soft);
+  fill-opacity: 0.12;
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+  cursor: pointer;
+}
+.qchart .target.filled {
+  fill-opacity: 0.25;
+  stroke-dasharray: none;
+}
+.qchart .target:focus-visible {
+  outline: none;
+  stroke: var(--focus);
+  stroke-width: 3;
+}
+.qchart .target.ok {
+  stroke: var(--ok);
+  stroke-dasharray: none;
+}
+.qchart .target.ko {
+  stroke: var(--bad);
+  stroke-dasharray: none;
+}
+.qchart .zone-correct {
+  fill: var(--ok-soft);
+  fill-opacity: 0.3;
+  stroke: var(--ok);
+  stroke-width: 2;
+}
+.qchart .zone-wrong {
+  fill: var(--bad-soft);
+  fill-opacity: 0.3;
+  stroke: var(--bad);
+  stroke-width: 2;
+}
+.chart-data summary {
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  padding: 0.25rem 0;
+}
+.tokens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+.token {
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: grab;
+  min-height: 2.25rem;
+}
+.token[aria-pressed='true'] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-contrast);
+}
+.token.placed {
+  opacity: 0.5;
+}
+.match-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1.6fr);
+  gap: 0.6rem 1rem;
+  align-items: stretch;
+}
+.match-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.slot {
+  border: 2px dashed var(--border-strong);
+  border-radius: var(--radius);
+  min-height: 3rem;
+  padding: 0.4rem 0.6rem;
+  background: var(--surface-2);
+  font: inherit;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  width: 100%;
+}
+.slot.filled {
+  border-style: solid;
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.slot.ok {
+  border-color: var(--ok);
+  background: var(--ok-soft);
+}
+.slot.ko {
+  border-color: var(--bad);
+  background: var(--bad-soft);
+}
+.desc {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.5rem 0.75rem;
+  background: var(--surface);
+}
+.dropdown-text {
+  line-height: 2.4;
+  font-size: 1.05rem;
+}
+.dropdown-text select {
+  margin: 0 0.25rem;
+  min-height: 2.2rem;
+}
+.dropdown-text select.ok {
+  border-color: var(--ok);
+  background: var(--ok-soft);
+}
+.dropdown-text select.ko {
+  border-color: var(--bad);
+  background: var(--bad-soft);
 }

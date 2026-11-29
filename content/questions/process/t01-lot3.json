@@ -1,0 +1,165 @@
+{
+  "domain": "process",
+  "task": 1,
+  "questions": [
+    {
+      "id": "PRO-T01-0101",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [5, 7],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous consolidez le plan de management du projet intégré de Kerlogis, qui automatise un entrepôt : la pose des convoyeurs suit des phases prédictives, tandis que le logiciel de gestion d'entrepôt (WMS) est développé en itérations. Le sponsor souhaite une mise en service en semaine 16 et le plan ne lui a pas encore été soumis. D'après le diagramme de Gantt, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "gantt",
+        "title": "Plan intégré consolidé — entrepôt Kerlogis",
+        "unit": "semaines",
+        "tasks": [
+          { "id": "T1", "name": "Conception détaillée", "start": 0, "duration": 4 },
+          { "id": "T2", "name": "Livraison convoyeurs", "start": 4, "duration": 8, "deps": ["T1"] },
+          { "id": "T3", "name": "WMS : itération 1", "start": 4, "duration": 3, "deps": ["T1"] },
+          { "id": "T4", "name": "WMS : itération 2", "start": 7, "duration": 3, "deps": ["T3"] },
+          { "id": "T5", "name": "WMS : itération 3", "start": 10, "duration": 3, "deps": ["T4"] },
+          { "id": "T6", "name": "Pose des convoyeurs", "start": 12, "duration": 4, "deps": ["T2"] },
+          { "id": "T7", "name": "Tests d'intégration", "start": 14, "duration": 2, "deps": ["T5", "T6"] },
+          { "id": "T8", "name": "Mise en service", "start": 16, "duration": 0, "milestone": true, "deps": ["T7"] }
+        ],
+        "note": "Flèches : dépendances fin-début (finish-to-start)."
+      },
+      "options": [
+        { "id": "a", "text": "Soumettre au comité de contrôle des changements (CCB) une demande qui reporte la mise en service à la semaine 18." },
+        { "id": "b", "text": "Demander à l'équipe WMS de raccourcir ses itérations afin de libérer deux semaines avant les tests d'intégration." },
+        { "id": "c", "text": "Replacer les tests après la fin de la pose, puis analyser avec les responsables l'impact et les options pour la mise en service." },
+        { "id": "d", "text": "Maintenir les tests en semaine 14 en les menant en parallèle de la pose, sur les tronçons de convoyeurs déjà installés." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le plan n'est pas encore approuvé : il n'existe aucune référence de base à faire modifier par le CCB. Il faut d'abord corriger le plan et analyser les options, pas acter un report.",
+        "b": "Le Gantt montre que l'itération 3 du WMS se termine en semaine 13, avant les tests : la contrainte vient de la pose des convoyeurs, pas du logiciel.",
+        "d": "Le chevauchement (fast-tracking) peut faire partie des options, mais le décider seul laisse un plan incohérent et ajoute un risque de reprise que personne n'a analysé."
+      },
+      "explanation": "La bonne réponse est c. Les flèches représentent des dépendances fin-début (finish-to-start) : les tests d'intégration (T7) ne peuvent commencer qu'à la fin de la pose des convoyeurs (T6), soit en semaine 16, et non en semaine 14. Le plan consolidé contient donc une incohérence qui repousse en réalité la mise en service à la semaine 18. Le WMS n'est pas en cause : son itération 3 se termine en semaine 13. Évaluer le plan consolidé sert justement à repérer ces dépendances avant de figer les références de base (baselines). Le chef de projet corrige la logique, puis étudie avec les responsables concernés les options possibles (tests partiels par zone, renfort pour la pose, autre séquencement) et leurs risques, avant de présenter au sponsor un plan réaliste. Les tests en parallèle de l'option d sont l'une de ces options : ils ne se décident pas seul et ne doivent pas masquer l'incohérence du plan. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Plan consolidé : vérifier la logique des dépendances avant de figer les références de base, puis analyser les options avec les responsables.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "PRO-T01-0102",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [6, 7],
+      "approach": "predictive",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la rénovation énergétique d'un lycée, conduite selon une approche prédictive. Avant de soumettre au sponsor le plan de management du projet et ses références de base (baselines), vous comparez l'effort estimé par chaque responsable de lot à la capacité prévue dans le plan des ressources. Glissez chaque constat sur le lot de travaux qu'il décrit.",
+      "chart": {
+        "kind": "bar",
+        "title": "Effort estimé et capacité prévue par lot de travaux",
+        "xLabel": "Lot de travaux",
+        "yLabel": "Jours-personnes",
+        "x": ["Isolation", "Toiture", "Chauffage", "Plomberie", "Fenêtres", "VMC"],
+        "series": [
+          { "name": "Effort estimé", "values": [120, 80, 180, 100, 60, 40] },
+          { "name": "Capacité prévue", "values": [120, 100, 120, 0, 140, 60] }
+        ]
+      },
+      "targets": [
+        { "id": "isolation", "label": "Isolation", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "toiture", "label": "Toiture", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "chauffage", "label": "Chauffage", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "plomberie", "label": "Plomberie", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "fenetres", "label": "Fenêtres", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "vmc", "label": "VMC", "ref": { "kind": "x", "from": 5, "to": 5 } }
+      ],
+      "tokens": [
+        { "id": "surcharge", "text": "Surcharge : niveler ou renforcer" },
+        { "id": "lacune", "text": "Lacune : aucune ressource prévue" },
+        { "id": "excedent", "text": "Plus forte capacité excédentaire" },
+        { "id": "equilibre", "text": "Capacité égale à l'effort" }
+      ],
+      "correct": { "surcharge": "chauffage", "lacune": "plomberie", "excedent": "fenetres", "equilibre": "isolation" },
+      "distractorRationale": {
+        "excedent": "La toiture et la VMC ont aussi plus de capacité que d'effort, mais seulement 20 jours-personnes, contre 80 pour les fenêtres.",
+        "lacune": "La plomberie n'a pas de barre de capacité : ses 100 jours-personnes d'effort n'ont aucune ressource en face. Ce n'est pas un lot sans travail."
+      },
+      "explanation": "Le chauffage demande 180 jours-personnes pour 120 prévus : cette surcharge se traite par un nivellement des ressources (resource leveling), un renfort ou une révision de l'échéancier, avant l'approbation du plan. La plomberie compte 100 jours-personnes d'effort et aucune capacité : c'est une lacune du plan des ressources, par exemple un sous-traitant pas encore retenu. Les fenêtres disposent de 140 jours-personnes pour 60 d'effort, soit 80 d'excédent, la plus forte marge ; la toiture et la VMC n'en ont que 20. L'isolation est équilibrée, avec 120 jours-personnes de chaque côté. Confronter l'effort et la capacité lot par lot avant de figer les références de base évite d'approuver un plan irréalisable et permet de réaffecter les ressources en trop. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Avant d'approuver le plan, confronter lot par lot l'effort estimé à la capacité prévue : surcharges et lacunes se traitent avant la baseline.",
+      "tags": ["estimation"]
+    },
+    {
+      "id": "PRO-T01-0103",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [3, 9],
+      "approach": "agile",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet agile chez Transvalia, opérateur de transport, où une équipe Scrum développe le nouveau site de vente de billets. La politique de numérique responsable impose un poids moyen de page de 1 000 Ko au plus, plafond abaissé à 750 Ko à partir du sprint 5. Pour le plan de release (release plan), les développeurs ont estimé ce poids après chaque sprint. Cliquez sur le premier sprint dont l'incrément ne respecterait pas l'exigence.",
+      "chart": {
+        "kind": "bar",
+        "title": "Poids moyen estimé des pages après chaque sprint",
+        "xLabel": "Sprint",
+        "yLabel": "Ko",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "series": [
+          { "name": "Poids estimé", "values": [520, 610, 940, 700, 790, 980] }
+        ],
+        "note": "Le sprint 4 prévoit une optimisation des images."
+      },
+      "zones": [
+        { "id": "s1", "label": "S1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "s2", "label": "S2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "s3", "label": "S3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "s4", "label": "S4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "s5", "label": "S5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "s6", "label": "S6", "ref": { "kind": "x", "from": 5, "to": 5 } }
+      ],
+      "correct": ["s5"],
+      "distractorRationale": {
+        "s3": "Avec 940 Ko, S3 est proche du plafond, mais le seuil de 1 000 Ko s'applique encore à ce sprint : l'incrément est conforme.",
+        "s6": "S6 dépasse lui aussi le plafond de 750 Ko et affiche le poids le plus élevé, mais ce n'est pas le premier sprint non conforme."
+      },
+      "explanation": "Jusqu'au sprint 4, le plafond est de 1 000 Ko : les incréments de S1 à S4 (de 520 à 940 Ko) le respectent. À partir du sprint 5, il passe à 750 Ko : avec 790 Ko, l'incrément du sprint 5 est le premier qui ne serait pas conforme, avant celui du sprint 6 (980 Ko). La durabilité fait partie des exigences d'information indispensables du projet : la vérifier dès le plan de release permet d'agir avant la livraison. Le chef de projet partage cette analyse avec la Product Owner et les développeurs : l'exigence peut entrer dans la définition de terminé (Definition of Done), et des éléments d'écoconception sont ajoutés au backlog produit, que la Product Owner ordonne. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Exigence de durabilité : la vérifier sur chaque incrément planifié, avec le seuil en vigueur à la date de livraison.",
+      "tags": ["durabilite", "backlog"]
+    },
+    {
+      "id": "PRO-T01-0104",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Le bureau des projets (PMO) d'un groupe d'ingénierie, dont la méthodologie standard est prédictive, rédige un guide d'adaptation (tailoring) pour aider ses chefs de projet à recommander une approche de développement. Associez chaque approche au contexte de projet qui lui convient le mieux.",
+      "left": [
+        { "id": "predictive", "text": "Approche prédictive" },
+        { "id": "agile", "text": "Approche agile (adaptative)" },
+        { "id": "hybride", "text": "Approche hybride" },
+        { "id": "incrementale", "text": "Approche incrémentale" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Application de covoiturage inédite : besoins des usagers encore inconnus, retours fréquents attendus pour faire évoluer le produit" },
+        { "id": "r2", "text": "Réseau de fibre optique : exigences connues dès le départ, chaque quartier étant mis en service dès qu'il est raccordé" },
+        { "id": "r3", "text": "Station d'épuration : exigences fixées par la réglementation, ouvrage mis en service en une fois, modifications très coûteuses en cours de chantier" },
+        { "id": "r4", "text": "Hôpital de jour : bâtiment aux plans et au permis figés, accompagné d'une application de rendez-vous à concevoir avec les patients" }
+      ],
+      "correct": { "predictive": "r3", "agile": "r1", "hybride": "r4", "incrementale": "r2" },
+      "distractorRationale": {
+        "incrementale": "L'incrémental livre par tranches un périmètre déjà connu : il ne suppose pas des besoins à découvrir, contrairement à l'application de covoiturage.",
+        "predictive": "La fibre a aussi des exigences stables, mais elle apporte de la valeur quartier par quartier ; la station d'épuration n'est utile qu'une fois achevée."
+      },
+      "explanation": "Le choix de l'approche dépend de la stabilité des exigences et du rythme auquel la valeur peut être livrée. La station d'épuration, aux exigences figées et mise en service en une fois, relève du prédictif (predictive). L'application de covoiturage, dont les besoins restent à découvrir, appelle une approche agile (adaptive), fondée sur des itérations et des retours fréquents. L'hôpital de jour combine un bâtiment prévisible et une application incertaine : une approche hybride (hybrid) planifie le premier par phases et développe la seconde par itérations. Enfin, le réseau de fibre a un périmètre connu, mais chaque quartier raccordé apporte déjà de la valeur : l'approche incrémentale (incremental) livre le produit par tranches utilisables, sans remettre en cause les exigences. Un guide d'adaptation aide à évaluer ces critères projet par projet au lieu d'imposer une méthode unique. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Exigences stables et livraison unique : prédictif ; besoins à découvrir : agile ; périmètre connu livré par tranches : incrémental ; mélange des deux : hybride.",
+      "tags": ["tailoring"]
+    }
+  ]
+}

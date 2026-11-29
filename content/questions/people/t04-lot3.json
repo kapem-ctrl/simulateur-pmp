@@ -1,0 +1,183 @@
+{
+  "domain": "people",
+  "task": 4,
+  "questions": [
+    {
+      "id": "PEO-T04-0101",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [2, 4],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la construction de la station d'épuration de la communauté d'agglomération de Rives-sur-Loir. Le plan de management du projet est approuvé et toutes les autorisations administratives ont été obtenues. Le génie civil démarre dans deux mois. Le comité de pilotage vous demande où porter en priorité l'effort d'implication. D'après l'extrait du registre des parties prenantes (stakeholder register) ci-dessus, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "table",
+        "title": "Registre des parties prenantes (extrait)",
+        "columns": ["Partie prenante", "Pouvoir", "Intérêt", "Implication actuelle", "Implication souhaitée"],
+        "rows": [
+          ["Régie des eaux (futur exploitant)", "Élevé", "Élevé", "Réticent", "Moteur"],
+          ["Association des riverains", "Moyen", "Élevé", "Réticent", "Neutre"],
+          ["Préfecture (autorisations)", "Élevé", "Moyen", "Neutre", "Favorable"],
+          ["Élu chargé de l'environnement", "Élevé", "Faible", "Favorable", "Favorable"],
+          ["Entreprise de génie civil", "Faible", "Élevé", "Favorable", "Favorable"]
+        ],
+        "note": "Niveaux d'implication : non informé, réticent, neutre, favorable, moteur."
+      },
+      "options": [
+        { "id": "a", "text": "Organiser une nouvelle réunion publique avec l'association des riverains pour répondre à ses craintes sur les odeurs." },
+        { "id": "b", "text": "Rencontrer la direction de la régie des eaux pour comprendre ses réserves et l'associer aux choix d'exploitation." },
+        { "id": "c", "text": "Proposer à la préfecture un point mensuel sur l'avancement afin de la faire passer de neutre à favorable." },
+        { "id": "d", "text": "Demander au sponsor d'intervenir auprès de la régie des eaux pour qu'elle cesse de freiner le projet." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Les riverains méritent une action, mais leur pouvoir est moyen et l'écart à combler n'est que d'un niveau (de réticent à neutre).",
+        "c": "Les autorisations sont obtenues : l'écart de la préfecture est faible et un suivi régulier suffit, ce n'est pas la priorité.",
+        "d": "Faire intervenir le sponsor avant d'avoir rencontré la régie est une escalade prématurée qui risque de durcir sa résistance."
+      },
+      "explanation": "La matrice d'évaluation de l'implication des parties prenantes (stakeholder engagement assessment matrix) compare le niveau actuel et le niveau souhaité. Le plus grand écart, de réticent à moteur, concerne la régie des eaux, qui a aussi un pouvoir et un intérêt élevés et exploitera l'ouvrage : sans son adhésion, les bénéfices attendus ne seront pas obtenus. Le chef de projet va donc d'abord vers elle, écoute ses réserves et l'associe aux décisions qui la touchent (conception, essais, transfert à l'exploitation). C'est ainsi qu'il instaure la confiance et la fait progresser vers un rôle moteur. Les riverains appellent aussi une action, mais leur pouvoir est moyen et leur écart n'est que d'un niveau ; la préfecture a délivré les autorisations. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Prioriser l'implication là où l'écart entre niveau actuel et souhaité est grand et le pouvoir élevé.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T04-0102",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe, en sprints de deux semaines, l'application de retrait en magasin de l'enseigne de bricolage Maison Kerbrat. Avec le Product Owner, vous préparez l'analyse des parties prenantes. La directrice générale finance le produit, peut l'arrêter à chaque revue trimestrielle et assiste à toutes les revues de sprint (Sprint Review). Le délégué à la protection des données doit valider le traitement des données clients avant la mise en production, mais ne souhaite pas suivre le reste du produit. Les vendeurs prépareront chaque jour les commandes et posent beaucoup de questions, sans pouvoir de décision. Le fournisseur de l'API de cartographie fournit un service standard à des milliers de clients et n'a aucun rôle dans les choix du produit. Glissez chaque partie prenante dans la case de la grille pouvoir/intérêt (power/interest grid) qui lui correspond.",
+      "chart": {
+        "kind": "pi_matrix",
+        "title": "Grille pouvoir/intérêt — application de retrait",
+        "probabilities": ["Faible", "Moyen", "Élevé"],
+        "impacts": ["Faible", "Moyen", "Élevé"],
+        "pAxis": "Pouvoir",
+        "iAxis": "Intérêt",
+        "items": []
+      },
+      "targets": [
+        { "id": "hh", "label": "Pouvoir élevé, intérêt élevé", "ref": { "kind": "cell", "p": 2, "i": 2 } },
+        { "id": "hf", "label": "Pouvoir élevé, intérêt faible", "ref": { "kind": "cell", "p": 2, "i": 0 } },
+        { "id": "mm", "label": "Pouvoir moyen, intérêt moyen", "ref": { "kind": "cell", "p": 1, "i": 1 } },
+        { "id": "fh", "label": "Pouvoir faible, intérêt élevé", "ref": { "kind": "cell", "p": 0, "i": 2 } },
+        { "id": "ff", "label": "Pouvoir faible, intérêt faible", "ref": { "kind": "cell", "p": 0, "i": 0 } }
+      ],
+      "tokens": [
+        { "id": "dg", "text": "Directrice générale" },
+        { "id": "dpo", "text": "Délégué à la protection des données" },
+        { "id": "vendeurs", "text": "Vendeurs en magasin" },
+        { "id": "carto", "text": "Fournisseur de l'API de cartographie" }
+      ],
+      "correct": { "dg": "hh", "dpo": "hf", "vendeurs": "fh", "carto": "ff" },
+      "distractorRationale": {
+        "dpo": "Son avis peut bloquer la mise en production (pouvoir élevé), mais il ne s'intéresse qu'à la protection des données (intérêt faible) : il est à satisfaire, pas à gérer étroitement.",
+        "vendeurs": "Leur travail quotidien change, d'où un intérêt élevé, mais ils ne décident pas : pouvoir faible, à tenir informés."
+      },
+      "explanation": "La grille pouvoir/intérêt (power/interest grid) classe chaque partie prenante selon sa capacité à peser sur les décisions et son degré de préoccupation. La directrice générale finance le produit et suit chaque revue : pouvoir et intérêt élevés, à gérer étroitement (manage closely). Le délégué à la protection des données peut bloquer la mise en production, mais ne s'intéresse qu'à un point précis : pouvoir élevé, intérêt faible, à satisfaire (keep satisfied). Les vendeurs sont très concernés sans décider : à tenir informés (keep informed), par exemple en les invitant aux revues de sprint. Le fournisseur de cartographie n'a ni enjeu ni influence : on le surveille (monitor). La case centrale reste vide. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Grille pouvoir/intérêt : gérer étroitement, satisfaire, tenir informé ou surveiller selon la case.",
+      "tags": ["conformite"]
+    },
+    {
+      "id": "PEO-T04-0103",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [2, 4],
+      "approach": "hybrid",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Lumio Télécom pour le remplacement du système de facturation. La migration des données suit un plan prédictif avec jalons ; le nouvel espace client est développé en itérations de trois semaines. La grille pouvoir/intérêt ci-dessus est à jour. Aujourd'hui, la direction financière reçoit uniquement le rapport d'avancement mensuel par courriel ; l'autorité de régulation reçoit une note de conformité à chaque jalon ; les conseillers clients sont invités aux démonstrations de fin d'itération ; le service juridique est consulté avant chaque revue de phase ; l'imprimeur des factures fait l'objet d'un suivi trimestriel. Cliquez sur la partie prenante dont le mode d'implication est le moins adapté à sa position dans la grille.",
+      "chart": {
+        "kind": "pi_matrix",
+        "title": "Grille pouvoir/intérêt — nouvelle facturation",
+        "probabilities": ["Faible", "Modéré", "Fort", "Très fort"],
+        "impacts": ["Faible", "Modéré", "Fort", "Très fort"],
+        "pAxis": "Pouvoir",
+        "iAxis": "Intérêt",
+        "items": [
+          { "label": "Direction financière", "p": 3, "i": 3 },
+          { "label": "Autorité de régulation", "p": 3, "i": 1 },
+          { "label": "Service juridique", "p": 2, "i": 0 },
+          { "label": "Conseillers clients", "p": 1, "i": 3 },
+          { "label": "Imprimeur", "p": 0, "i": 0 }
+        ]
+      },
+      "zones": [
+        { "id": "fin", "label": "Direction financière", "ref": { "kind": "cell", "p": 3, "i": 3 } },
+        { "id": "regul", "label": "Autorité de régulation", "ref": { "kind": "cell", "p": 3, "i": 1 } },
+        { "id": "jur", "label": "Service juridique", "ref": { "kind": "cell", "p": 2, "i": 0 } },
+        { "id": "conseil", "label": "Conseillers clients", "ref": { "kind": "cell", "p": 1, "i": 3 } },
+        { "id": "impr", "label": "Imprimeur", "ref": { "kind": "cell", "p": 0, "i": 0 } }
+      ],
+      "correct": ["fin"],
+      "distractorRationale": {
+        "regul": "Pouvoir très fort mais intérêt modéré : une note de conformité à chaque jalon suffit à la tenir satisfaite.",
+        "conseil": "Très concernés mais peu puissants : les inviter aux démonstrations les tient informés et apporte des retours utiles.",
+        "jur": "Puissant mais peu concerné : une consultation ciblée avant chaque revue de phase correspond à une stratégie « satisfaire »."
+      },
+      "explanation": "La direction financière est en haut à droite de la grille : pouvoir et intérêt très forts. Elle doit être gérée étroitement (manage closely) : participation aux décisions clés, points réguliers, présence aux revues de phase et aux démonstrations qui touchent la facturation. Un simple rapport mensuel par courriel la laisse spectatrice et l'expose à découvrir trop tard un problème qui affecte les revenus. Les autres modes sont cohérents : l'autorité de régulation et le service juridique, puissants mais moins concernés, sont tenus satisfaits par des notes et consultations ciblées ; les conseillers, très concernés mais peu puissants, sont informés et associés via les démonstrations ; l'imprimeur est suivi de loin. Le chef de projet met donc à jour le plan d'implication des parties prenantes (stakeholder engagement plan). Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Le mode d'implication suit la position dans la grille : pouvoir et intérêt forts, implication active.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T04-0104",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [6],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe, en sprints de deux semaines, une application de suivi des distributions alimentaires pour l'ONG Terra Nova. Moussa Diallo, coordinateur régional très respecté des équipes de terrain, doute de l'outil : un logiciel précédent, conçu au siège sans consulter le terrain, a été abandonné après six mois. Les équipes locales suivent son avis. La Product Owner, Aiko, vous demande comment gagner sa confiance. Complétez la démarche.",
+      "template": "Aiko devrait d'abord {{d1}}. Elle peut ensuite {{d2}}, afin que son influence auprès des équipes locales serve l'adoption. La confiance se consolidera surtout si l'équipe {{d3}}.",
+      "blanks": [
+        {
+          "id": "d1",
+          "options": [
+            "lui transmettre la feuille de route validée par le siège",
+            "demander au directeur des opérations d'appuyer le projet auprès de lui",
+            "rencontrer Moussa pour comprendre ses réserves et l'échec de l'ancien outil",
+            "attendre que l'outil ait fait ses preuves dans un autre pays"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "d2",
+          "options": [
+            "l'inviter aux revues de sprint (Sprint Review) pour tester l'incrément et proposer des priorités",
+            "lui demander d'imposer l'outil aux équipes locales dès la prochaine version",
+            "lui confier la priorisation du backlog produit à la place de la Product Owner",
+            "lui envoyer un compte rendu écrit à la fin de chaque sprint"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "d3",
+          "options": [
+            "livre toutes les fonctionnalités qu'il réclame, quelle que soit leur valeur",
+            "tient ses engagements et montre comment ses retours ont modifié le produit",
+            "évite de lui présenter les fonctionnalités encore imparfaites"
+          ],
+          "correct": 1
+        }
+      ],
+      "distractorRationale": {
+        "d1": "Lui présenter une décision déjà prise ou faire intervenir sa hiérarchie, c'est reproduire l'erreur du siège ; attendre laisse le doute s'installer.",
+        "d2": "Lui faire imposer l'outil use son crédit auprès des équipes ; lui confier la priorisation retire ce rôle à la Product Owner ; un compte rendu écrit le laisse spectateur.",
+        "d3": "Promettre tout ce qu'il demande ou cacher les imperfections détruit la confiance dès la première déception."
+      },
+      "explanation": "Moussa est un leader d'opinion : son avis oriente les équipes locales. La confiance se construit d'abord par l'écoute : comprendre ses réserves et ce qui a fait échouer l'ancien outil, au lieu de lui présenter une décision ou de faire pression par la hiérarchie. La Product Owner l'implique ensuite concrètement : en revue de sprint (Sprint Review), il teste l'incrément, et ses retours alimentent le backlog produit, dont Aiko garde la priorisation. Enfin, la confiance repose sur la fiabilité et la transparence : tenir ses engagements et montrer ce que ses retours ont changé. Moussa peut alors devenir un relais (champion) de l'adoption. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Confiance : écouter, impliquer, tenir parole ; l'influence d'un leader d'opinion se gagne, elle ne s'impose pas.",
+      "tags": ["leadership", "scrum-roles"]
+    }
+  ]
+}

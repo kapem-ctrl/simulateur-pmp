@@ -1,0 +1,170 @@
+{
+  "domain": "people",
+  "task": 8,
+  "questions": [
+    {
+      "id": "PEO-T08-0101",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour l'extension d'un hôpital qui reste en activité pendant les travaux. Le projet suit une approche prédictive et son plan de management des communications (communications management plan) est approuvé. Les coupures d'eau et d'électricité ont lieu toutes les deux à trois semaines. Une cadre de santé se plaint d'avoir découvert la dernière la veille au soir. D'après l'extrait du plan ci-dessus, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "table",
+        "title": "Plan de management des communications (extrait)",
+        "columns": ["Destinataire", "Contenu", "Fréquence", "Canal"],
+        "rows": [
+          ["Directrice générale (sponsor)", "Synthèse coûts, délais et risques majeurs", "Mensuelle", "Entretien individuel"],
+          ["Comité de pilotage", "Rapport de performance et demandes de changement", "Mensuelle", "Réunion du comité"],
+          ["Cadres de santé des services voisins", "Calendrier des coupures d'eau et d'électricité", "Trimestrielle", "Lettre d'information"],
+          ["Entreprises de travaux", "Planning détaillé et consignes de sécurité", "Hebdomadaire", "Réunion de chantier"],
+          ["Agence régionale de santé", "Dossier de conformité sanitaire", "À chaque jalon", "Courrier officiel"]
+        ],
+        "note": "Version approuvée en début de projet."
+      },
+      "options": [
+        { "id": "a", "text": "Rappeler à la cadre de santé que le calendrier des coupures figure dans la lettre d'information du projet." },
+        { "id": "b", "text": "Revoir avec les cadres de santé le préavis nécessaire, puis adapter la fréquence et le canal dans le plan." },
+        { "id": "c", "text": "Ajouter le calendrier des coupures au rapport mensuel du comité de pilotage, qui le relaiera ensuite aux services." },
+        { "id": "d", "text": "Envoyer à tout le personnel un courriel la veille de chaque coupure, sans modifier le plan approuvé." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le plan prévoit une lettre trimestrielle pour des coupures qui ont lieu toutes les deux à trois semaines : rappeler ce canal défend un dispositif inadapté au lieu de le corriger.",
+        "c": "Le comité de pilotage n'est pas un canal opérationnel : sa fréquence mensuelle reste trop lente et l'intermédiaire ajoute du délai et des pertes d'information.",
+        "d": "Un courriel général envoyé la veille ne laisse toujours pas le temps de réorganiser les soins et ne cible pas les bons destinataires ; le plan reste faux."
+      },
+      "explanation": "L'extrait du plan montre que les cadres de santé reçoivent le calendrier des coupures par une lettre d'information trimestrielle, alors que les coupures ont lieu toutes les deux à trois semaines : l'information arrive forcément trop tard. La cause est dans le plan, pas dans le comportement de la cadre. Le chef de projet commence par comprendre le besoin réel des destinataires (le préavis nécessaire pour réorganiser les soins), puis adapte la fréquence et le canal, par exemple un calendrier glissant et un avis ciblé avant chaque coupure, et met à jour le plan de management des communications. Un courriel général envoyé la veille traite le symptôme sans régler le délai, et passer par le comité de pilotage ajoute un intermédiaire inutile. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Information qui arrive trop tard : revoir avec les destinataires la fréquence et le canal prévus au plan, puis le mettre à jour.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T08-0102",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [2, 6],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez le déploiement d'une billettique sans contact sur un réseau de bus. L'équipement des véhicules suit des phases prédictives avec revues de phase (phase gates) ; l'application mobile avance en itérations de deux semaines. La gouvernance impose de signaler « critique » tout indicateur qui s'écarte de plus de 10 % de sa cible. L'assistant d'IA du bureau des projets (PMO) a généré ce tableau de bord pour la revue de phase de jeudi. Quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "dashboard",
+        "title": "Tableau de bord de statut — revue de phase 2",
+        "tiles": [
+          { "label": "SPI — équipement des bus", "value": "0,84", "status": "ok", "note": "Cible : 1,00" },
+          { "label": "CPI — équipement des bus", "value": "0,95", "status": "ok", "note": "Cible : 1,00" },
+          { "label": "Vélocité — application", "value": "29 points", "status": "ok", "note": "Cible : 30 points" },
+          { "label": "Risques élevés ouverts", "value": "2", "status": "warn", "note": "Propriétaire et réponse définis" },
+          { "label": "Satisfaction des testeurs", "value": "4,3 / 5", "status": "ok", "note": "Cible : 4,0 / 5" }
+        ],
+        "note": "Généré par l'assistant d'IA du PMO ; statuts calculés automatiquement à partir de l'outil de suivi."
+      },
+      "options": [
+        { "id": "a", "text": "Diffuser le tableau tel quel, puisqu'il provient de l'outil officiel du PMO et que ses données sont à jour." },
+        { "id": "b", "text": "Demander au PMO de corriger la règle de calcul de l'assistant d'IA, puis reporter la revue de phase d'ici là." },
+        { "id": "c", "text": "Passer le SPI en critique et demander au comité de pilotage de définir lui-même un plan de rattrapage." },
+        { "id": "d", "text": "Vérifier le SPI à la source, le passer en critique et présenter au comité la cause et des options." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le SPI de 0,84 dépasse la tolérance de 10 % mais apparaît « conforme » : diffuser ce tableau sans vérification transmet à la gouvernance une information fausse.",
+        "b": "Faire corriger l'outil est utile, mais en parallèle : reporter la revue de phase prive la gouvernance d'une information dont elle a besoin maintenant, alors que le chef de projet peut corriger le statut lui-même.",
+        "c": "Le comité décide, mais il attend du chef de projet une analyse de la cause et des options de rattrapage ; lui renvoyer le problème brut n'aide pas la décision."
+      },
+      "explanation": "Le SPI de 0,84 s'écarte de 16 % de sa cible : selon la tolérance fixée par la gouvernance, il doit être signalé « critique », alors que l'assistant d'IA l'affiche « conforme ». Les autres indicateurs restent dans la tolérance (CPI à 0,95, vélocité de 29 points pour 30, satisfaction au-dessus de la cible). Le chef de projet reste responsable du contenu du rapport, même généré par une IA : il vérifie la donnée à la source, corrige le statut et prépare pour la revue de phase (phase gate) l'analyse de la cause et des options de rattrapage, afin que le comité décide en connaissance de cause. Signaler au PMO le défaut de la règle de calcul se fait en parallèle, sans retarder la revue. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Tableau de bord généré par IA : vérifier les données, appliquer les seuils de la gouvernance, puis présenter causes et options.",
+      "tags": ["ia", "gouvernance"]
+    },
+    {
+      "id": "PEO-T08-0103",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [1, 5],
+      "approach": "agile",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Une start-up de télémédecine développe sa plateforme de téléconsultation avec une équipe Scrum, en sprints de deux semaines. Associez chaque destinataire au format de communication le plus adapté à son besoin.",
+      "left": [
+        { "id": "dev", "text": "Développeurs de l'équipe Scrum" },
+        { "id": "medecins", "text": "Médecins utilisateurs du pilote" },
+        { "id": "ca", "text": "Conseil d'administration de la start-up" },
+        { "id": "support", "text": "Équipe du support client" },
+        { "id": "services", "text": "Collaborateurs d'autres services, curieux de l'avancement" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Notes de version (release notes) et courte formation avant chaque mise en production" },
+        { "id": "r2", "text": "Point quotidien de 15 minutes pour synchroniser le travail et repérer les obstacles" },
+        { "id": "r3", "text": "Tableau d'avancement en ligne, consultable à tout moment en libre-service" },
+        { "id": "r4", "text": "Synthèse trimestrielle : avancement de la release, budget, risques et décisions attendues" },
+        { "id": "r5", "text": "Démonstration de l'incrément, suivie du recueil de leurs retours sur l'usage" }
+      ],
+      "correct": { "dev": "r2", "medecins": "r5", "ca": "r4", "support": "r1", "services": "r3" },
+      "distractorRationale": {
+        "services": "Des collaborateurs simplement curieux n'ont pas à mobiliser l'équipe dans une démonstration : un tableau consultable en libre-service répond à leur besoin.",
+        "ca": "Le conseil d'administration exerce la gouvernance : il attend une synthèse orientée décisions, pas le détail du travail quotidien ni une démonstration fonctionnelle."
+      },
+      "explanation": "Le format se choisit selon le besoin du destinataire. Les développeurs se synchronisent chaque jour au Daily Scrum, un événement qui leur appartient. Les médecins du pilote voient l'incrément en revue de sprint (Sprint Review) et donnent leurs retours, qui alimentent le backlog produit. Le conseil d'administration, qui exerce la gouvernance, attend une synthèse orientée décisions : avancement de la release, budget, risques. Le support client doit connaître les changements avant chaque mise en production pour répondre aux patients et aux médecins : notes de version et courte formation. Enfin, les collaborateurs simplement curieux consultent un radiateur d'information (information radiator) en libre-service, sans solliciter l'équipe. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Un format par besoin : se synchroniser, donner son avis, décider, se préparer ou simplement suivre.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "PEO-T08-0104",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 2,
+      "stem": "Un transporteur développe un outil de suivi des colis avec une équipe Scrum répartie entre Lisbonne et Manille, qui ne partage que deux heures de plage horaire commune. Depuis deux sprints, des choix d'architecture tranchés par messages écrits sont contestés le lendemain. La Scrum Master, Lucía, anime un atelier avec l'équipe. Complétez les accords que l'équipe doit adopter.",
+      "template": "Les arbitrages techniques complexes se tranchent par {{d1}}. La synchronisation quotidienne passe par {{d2}}. Ces accords sont consignés dans la charte d'équipe (team charter) et leur efficacité est réexaminée {{d3}}.",
+      "blanks": [
+        {
+          "id": "d1",
+          "options": [
+            "un courriel détaillé adressé à toute l'équipe",
+            "une visioconférence pendant la plage commune",
+            "un vote sur le fil de discussion de l'équipe",
+            "une décision écrite de la Scrum Master"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "d2",
+          "options": [
+            "un compte rendu quotidien rédigé par la Scrum Master",
+            "des appels individuels de la Scrum Master à chaque développeur",
+            "un Daily Scrum pendant la plage commune, appuyé par le tableau partagé"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "d3",
+          "options": [
+            "à chaque rétrospective de sprint (Sprint Retrospective)",
+            "à chaque revue de sprint, avec les parties prenantes",
+            "lors de l'audit annuel du bureau des projets"
+          ],
+          "correct": 0
+        }
+      ],
+      "distractorRationale": {
+        "d1": "Un courriel ou un vote écrit reste un échange asynchrone et pauvre : c'est précisément ce qui fait contester les décisions. Une décision de la Scrum Master contredit l'autogestion de l'équipe.",
+        "d2": "Un compte rendu ou des appels individuels font de la Scrum Master un relais : les développeurs ne se synchronisent plus entre eux et le travail reste peu visible.",
+        "d3": "La revue de sprint porte sur l'incrément avec les parties prenantes ; le fonctionnement de l'équipe, y compris sa communication, s'inspecte en rétrospective, à chaque sprint plutôt qu'une fois par an."
+      },
+      "explanation": "Pour une équipe répartie, la richesse du canal doit suivre la complexité du sujet. Les choix d'architecture tranchés par écrit sont contestés le lendemain : un sujet complexe se traite dans un échange synchrone, en visioconférence pendant la plage commune, où chacun peut questionner et reformuler. La synchronisation quotidienne passe par le Daily Scrum, tenu par les développeurs sur cette même plage et appuyé par un tableau partagé qui rend le travail visible. Ces accords de travail (working agreements) figurent dans la charte d'équipe, et l'équipe vérifie qu'ils fonctionnent à chaque rétrospective : c'est la boucle de retour appliquée à la communication elle-même. La Scrum Master facilite ces accords sans les imposer. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Sujet complexe : canal synchrone et riche ; accords de communication revus à chaque rétrospective.",
+      "tags": ["scrum-roles"]
+    }
+  ]
+}

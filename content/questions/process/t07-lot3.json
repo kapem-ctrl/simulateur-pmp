@@ -1,0 +1,165 @@
+{
+  "domain": "process",
+  "task": 7,
+  "questions": [
+    {
+      "id": "PRO-T07-0101",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [6, 7],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master de l'équipe qui développe le portail de réservation de la compagnie de ferries Marévia. Avant la rétrospective, vous avez classé par origine les 60 défauts échappés (escaped defects) signalés par les clients sur les trois derniers sprints. D'après ce diagramme de Pareto, quelle est la MEILLEURE action à proposer ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Défauts échappés par origine (sprints 7 à 9)",
+        "xLabel": "Origine",
+        "yLabel": "Défauts",
+        "x": ["Régression", "Critères", "Navigateur", "Traduction", "Autre"],
+        "series": [
+          { "name": "Défauts échappés", "values": [33, 13, 7, 4, 3] }
+        ],
+        "note": "Régression : fonction existante cassée par une nouvelle livraison. Critères : critère d'acceptation ambigu."
+      },
+      "options": [
+        { "id": "a", "text": "Aider la Product Owner et les développeurs à rédiger des critères d'acceptation plus précis lors de l'affinage du backlog." },
+        { "id": "b", "text": "Corriger d'abord les défauts de navigateur et de traduction, plus rapides à traiter, pour réduire vite le total." },
+        { "id": "c", "text": "Faciliter l'ajout de tests de non-régression automatisés à la Definition of Done de l'équipe." },
+        { "id": "d", "text": "Publier le nombre de défauts échappés imputables à chaque développeur pour responsabiliser l'équipe." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Les critères ambigus ne pèsent que 13 défauts sur 60 (22 %) : l'action est utile, mais elle vient après la cause dominante.",
+        "b": "Ces deux catégories ne totalisent que 11 défauts : viser les corrections faciles contredit la logique de Pareto, qui concentre l'effort sur les causes vitales.",
+        "d": "Chercher des coupables détruit la sécurité psychologique et pousse à masquer les défauts, sans traiter leur cause."
+      },
+      "explanation": "Le diagramme de Pareto (Pareto chart) classe les causes par fréquence décroissante pour concentrer l'effort sur les quelques causes vitales. Ici, les régressions représentent 33 défauts sur 60, soit 55 % à elles seules : c'est la cause à traiter en priorité. Une fonction existante cassée par une nouvelle livraison révèle l'absence de filet de tests de non-régression. En leader-serviteur, le Scrum Master présente ces données en rétrospective (Sprint Retrospective) et aide l'équipe à intégrer des tests de non-régression automatisés à sa définition de terminé (Definition of Done) : la qualité est alors construite dans chaque incrément au lieu d'être inspectée après coup. Les critères d'acceptation ambigus (22 %) méritent une action ensuite, pas en premier. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Pareto : traiter d'abord la cause dominante, puis ancrer la solution dans la Definition of Done.",
+      "tags": ["metriques-agiles"]
+    },
+    {
+      "id": "PRO-T07-0102",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [3, 6],
+      "approach": "predictive",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Pylonex pour la fabrication de 400 pylônes haute tension, pilotée selon un plan de management de la qualité (quality management plan) et des références de base approuvés. Le plan prévoit une carte de contrôle (control chart) de l'épaisseur de galvanisation de chaque lot. Glissez chaque interprétation sur la partie du graphique qu'elle décrit.",
+      "chart": {
+        "kind": "line",
+        "title": "Carte de contrôle : épaisseur de zinc par lot",
+        "xLabel": "Lot",
+        "yLabel": "µm",
+        "x": ["L1", "L2", "L3", "L4", "L5", "L6", "L7", "L8", "L9", "L10", "L11", "L12"],
+        "series": [
+          { "name": "Épaisseur mesurée", "values": [84, 87, 83, 96, 68, 86, 88, 87, 89, 86, 90, 88] },
+          { "name": "Limite sup. de contrôle", "values": [93, 93, 93, 93, 93, 93, 93, 93, 93, 93, 93, 93], "style": "dashed" },
+          { "name": "Limite inf. de contrôle", "values": [77, 77, 77, 77, 77, 77, 77, 77, 77, 77, 77, 77], "style": "dashed" }
+        ],
+        "note": "Moyenne du processus : 85 µm. Spécifications du client : 70 à 100 µm."
+      },
+      "targets": [
+        { "id": "l1-3", "label": "L1 à L3", "ref": { "kind": "x", "from": 0, "to": 2 } },
+        { "id": "l4", "label": "L4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "l5", "label": "L5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "l6-12", "label": "L6 à L12", "ref": { "kind": "x", "from": 5, "to": 11 } }
+      ],
+      "tokens": [
+        { "id": "commune", "text": "Variation de cause commune : ne pas ajuster" },
+        { "id": "controle", "text": "Hors contrôle, mais conforme aux spécifications" },
+        { "id": "nonconf", "text": "Non conforme : isoler le lot" },
+        { "id": "serie", "text": "Série d'un même côté de la moyenne" }
+      ],
+      "correct": { "commune": "l1-3", "controle": "l4", "nonconf": "l5", "serie": "l6-12" },
+      "distractorRationale": {
+        "controle": "L4 est hors contrôle (96 µm au-delà de 93 µm) mais reste sous la spécification de 100 µm : il ne faut pas le confondre avec le lot non conforme L5 (68 µm, sous le minimum de 70 µm).",
+        "serie": "Aucun point de L6 à L12 ne franchit une limite, mais sept points consécutifs au-dessus de la moyenne signalent une cause spéciale ; L1 à L3, eux, alternent autour de la moyenne."
+      },
+      "explanation": "Une carte de contrôle compare chaque mesure aux limites de contrôle, calculées sur le processus lui-même (voix du processus), alors que les spécifications expriment l'exigence du client (voix du client). Les lots L1 à L3 varient de façon aléatoire autour de 85 µm, entre les limites : c'est une variation de cause commune, et ajuster le procédé ne ferait qu'ajouter de la variabilité. En L4, 96 µm dépasse la limite supérieure de contrôle (93 µm) tout en restant sous la spécification de 100 µm : le produit est conforme, mais une cause spéciale (assignable cause) doit être recherchée. En L5, 68 µm est sous la spécification minimale de 70 µm : le lot est non conforme et doit être isolé. De L6 à L12, sept points consécutifs se situent au-dessus de la moyenne : selon la règle des sept (rule of seven), le processus n'est plus sous contrôle, même sans point hors limites. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Limites de contrôle = voix du processus ; spécifications = voix du client. Sept points d'un même côté : cause spéciale.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T07-0103",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [4, 5],
+      "approach": "hybrid",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Vous dirigez chez Embaliva le développement d'une barquette alimentaire compostable. La formule est mise au point en itérations de deux semaines, puis l'industrialisation suit des phases prédictives. La revue de passage de phase (phase gate) exige un prototype qui satisfait à la fois à la norme de compostabilité industrielle et à l'exigence de résistance du client. Le graphique exprime chaque résultat en pourcentage du seuil exigé. Cliquez sur la première itération dont le prototype peut être présenté à la revue de phase.",
+      "chart": {
+        "kind": "line",
+        "title": "Résultats des prototypes (% du seuil exigé)",
+        "xLabel": "Itération",
+        "yLabel": "% du seuil",
+        "x": ["It1", "It2", "It3", "It4", "It5", "It6", "It7", "It8"],
+        "series": [
+          { "name": "Compostabilité", "values": [72, 85, 96, 104, 101, 106, 108, 109] },
+          { "name": "Résistance", "values": [118, 112, 104, 93, 97, 103, 105, 106] },
+          { "name": "Seuil exigé", "values": [100, 100, 100, 100, 100, 100, 100, 100], "style": "dashed" }
+        ]
+      },
+      "zones": [
+        { "id": "it1", "label": "It1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "it2", "label": "It2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "it3", "label": "It3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "it4", "label": "It4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "it5", "label": "It5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "it6", "label": "It6", "ref": { "kind": "x", "from": 5, "to": 5 } },
+        { "id": "it7", "label": "It7", "ref": { "kind": "x", "from": 6, "to": 6 } },
+        { "id": "it8", "label": "It8", "ref": { "kind": "x", "from": 7, "to": 7 } }
+      ],
+      "correct": ["it6"],
+      "distractorRationale": {
+        "it3": "La résistance est conforme (104 %), mais la compostabilité n'atteint que 96 % du seuil de la norme.",
+        "it4": "La compostabilité franchit enfin le seuil (104 %), mais la résistance chute à 93 % : le prototype n'est pas conforme.",
+        "it5": "La compostabilité reste conforme (101 %), mais la résistance (97 %) est encore sous le seuil.",
+        "it7": "Le prototype de l'itération 7 est conforme, mais ce n'est pas la première itération à l'être."
+      },
+      "explanation": "Un prototype est conforme lorsqu'il satisfait à toutes les exigences de qualité : ici l'exigence réglementaire et environnementale de compostabilité et l'exigence fonctionnelle de résistance. L'itération 6 est la première où les deux courbes dépassent le seuil de 100 % (106 % et 103 %). En It4 et It5, la compostabilité est atteinte, mais la formule plus biodégradable a fait chuter la résistance sous le seuil : améliorer un critère de durabilité ne doit pas dégrader un autre critère d'acceptation (acceptance criteria). Les itérations courtes ont permis d'explorer ce compromis rapidement ; la revue de phase vérifie ensuite la conformité de l'ensemble avant d'engager les investissements d'industrialisation. Présenter un prototype partiellement conforme exposerait à un refus ou à des reprises plus coûteuses plus tard. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Conformité = toutes les exigences à la fois : la durabilité ne se négocie pas contre la fonction, ni l'inverse.",
+      "tags": ["durabilite", "conformite"]
+    },
+    {
+      "id": "PRO-T07-0104",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [5],
+      "approach": "predictive",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la construction d'une centrale photovoltaïque au sol de 30 MW, pilotée selon un plan de management de projet approuvé. Pour préparer le budget de la qualité, associez chaque catégorie du coût de la qualité (cost of quality) à l'exemple qui lui correspond.",
+      "left": [
+        { "id": "prev", "text": "Coût de prévention (prevention)" },
+        { "id": "eval", "text": "Coût d'évaluation (appraisal)" },
+        { "id": "int", "text": "Défaillance interne (internal failure)" },
+        { "id": "ext", "text": "Défaillance externe (external failure)" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Thermographie par drone de tous les panneaux posés, avant la réception" },
+        { "id": "r2", "text": "Démontage et recyclage de modules fissurés lors de la pose, avant la mise en service" },
+        { "id": "r3", "text": "Formation des monteurs au couple de serrage avant le début du chantier" },
+        { "id": "r4", "text": "Pénalités versées à l'exploitant pour une production inférieure à la garantie la première année" }
+      ],
+      "correct": { "prev": "r3", "eval": "r1", "int": "r2", "ext": "r4" },
+      "distractorRationale": {
+        "eval": "La thermographie détecte les défauts sans les empêcher : c'est un coût d'évaluation, pas de prévention.",
+        "int": "Les modules fissurés sont découverts et remplacés avant la mise en service : il s'agit d'une défaillance interne, pas externe."
+      },
+      "explanation": "Le coût de la qualité (cost of quality) regroupe les coûts de conformité, engagés pour obtenir la qualité, et les coûts de non-conformité, subis à cause des défauts. La formation des monteurs empêche les défauts d'apparaître : c'est de la prévention. La thermographie par drone vérifie les panneaux posés sans rien empêcher : c'est de l'évaluation, comme toute inspection. Le démontage et le recyclage de modules fissurés, découverts avant la mise en service, sont une défaillance interne ; ils ajoutent aussi des déchets et une empreinte carbone évitables. Les pénalités payées à l'exploitant après la mise en service sont une défaillance externe, en général la plus coûteuse. Le repère clé est le moment de la découverte : avant ou après la remise du livrable au client. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Prévention et évaluation = coûts de conformité ; défaillances internes (avant livraison) et externes (après) = non-conformité.",
+      "tags": ["durabilite"]
+    }
+  ]
+}

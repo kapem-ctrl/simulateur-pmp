@@ -1,0 +1,155 @@
+{
+  "domain": "process",
+  "task": 2,
+  "questions": [
+    {
+      "id": "PRO-T02-0101",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet et Scrum Master d'une équipe qui développe le portail de réservation du réseau de médiathèques de Kerlouan. La release doit être livrée à la fin du sprint 8. D'après le graphique d'avancement de la release (burnup chart) présenté après le sprint 6, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "burnup",
+        "title": "Release « Réservation en ligne »",
+        "xLabel": "Sprint",
+        "yLabel": "Points de stories",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "series": [
+          { "name": "Terminé", "values": [15, 31, 45, 60, 76, 90] },
+          { "name": "Périmètre total", "values": [120, 128, 137, 145, 154, 162], "style": "dashed" }
+        ],
+        "note": "Livraison de la release prévue à la fin du sprint 8."
+      },
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs d'augmenter leur vélocité pour rattraper l'écart avant la fin du sprint 8." },
+        { "id": "b", "text": "Montrer au Product Owner la hausse continue du périmètre et l'aider à arbitrer la release." },
+        { "id": "c", "text": "Geler le backlog produit et refuser toute nouvelle demande des parties prenantes jusqu'à la livraison." },
+        { "id": "d", "text": "Analyser avec l'équipe la chute de vélocité observée depuis le sprint 3." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La vélocité est stable (environ 15 points par sprint) : l'écart vient du périmètre, et presser l'équipe dégrade la qualité et le rythme soutenable.",
+        "c": "Geler le backlog est une décision unilatérale qui revient au Product Owner ; elle bloquerait aussi des demandes qui ont peut-être plus de valeur que le contenu actuel.",
+        "d": "Le graphique ne montre aucune chute : le terminé progresse de 14 à 16 points à chaque sprint."
+      },
+      "explanation": "Le travail terminé progresse d'environ 15 points par sprint : la vélocité est stable et l'équipe n'est pas en cause. C'est la ligne du périmètre total qui monte à chaque sprint, de 120 à 162 points, soit 8 à 9 points de plus par sprint : c'est une dérive du périmètre (scope creep). Il reste 72 points pour environ 30 points de capacité sur les deux derniers sprints : la release ne sera pas complète au sprint 8 si rien ne change. Le chef de projet, en leader-serviteur, rend cet écart transparent et aide le Product Owner, qui décide du contenu et de la priorité du backlog produit, à arbitrer avec les parties prenantes : reporter des éléments de moindre valeur, revoir le découpage ou décaler la date. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Burnup dont le périmètre monte sans cesse : le PO arbitre le contenu, on ne presse pas l'équipe.",
+      "tags": ["metriques-agiles", "backlog", "scrum-roles"]
+    },
+    {
+      "id": "PRO-T02-0102",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [1, 3],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez, en approche prédictive, la sécurisation du siège de la communauté d'agglomération du Val-Sorbier. La WBS et son dictionnaire viennent d'être rédigés ; la référence de base du périmètre (scope baseline) sera soumise à l'approbation du sponsor vendredi. Le plan de management du projet prévoit un comité de contrôle des changements (CCB) pour toute modification des références de base. D'après l'extrait ci-dessus, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "table",
+        "title": "Matrice de traçabilité des exigences (extrait)",
+        "columns": ["Exigence", "Source", "Élément de WBS", "Critère d'acceptation"],
+        "rows": [
+          ["EX-01 Badge d'accès aux 3 bâtiments", "Services généraux", "1.2 Contrôle d'accès", "Badge lu en moins d'une seconde"],
+          ["EX-02 Caméras sur les parkings", "Services généraux", "1.3 Vidéoprotection", "100 % des places couvertes"],
+          ["EX-03 Journal des accès conservé 90 jours", "Déléguée à la protection des données", "—", "Purge automatique vérifiée à J+90"],
+          ["EX-04 Formation des agents d'accueil", "Ressources humaines", "1.6 Formation", "12 agents formés et évalués"]
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Soumettre la référence de base vendredi et inscrire EX-03 au journal des points à traiter (issue log)." },
+        { "id": "b", "text": "Soumettre au CCB une demande de changement pour ajouter EX-03 avant de présenter la baseline." },
+        { "id": "c", "text": "Compléter la WBS et son dictionnaire pour couvrir EX-03, puis soumettre la baseline." },
+        { "id": "d", "text": "Faire reformuler le critère d'acceptation d'EX-04, trop vague pour permettre de valider le livrable." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Faire approuver une baseline que l'on sait incomplète reporte le problème : l'écart est connu et se corrige maintenant, en planification.",
+        "b": "La demande de changement s'applique à une référence de base approuvée ; tant qu'elle ne l'est pas, compléter la WBS fait partie de la planification.",
+        "d": "« 12 agents formés et évalués » est un critère mesurable ; le seul défaut de l'extrait est l'exigence EX-03, rattachée à aucun élément de WBS."
+      },
+      "explanation": "La matrice de traçabilité des exigences (requirements traceability matrix) montre que l'exigence EX-03, portée par la déléguée à la protection des données, n'est rattachée à aucun élément de la WBS : la décomposition ne couvre pas tout le périmètre (règle des 100 %). Comme la référence de base du périmètre n'est pas encore approuvée, le chef de projet complète lui-même la WBS et son dictionnaire (WBS dictionary) avec un lot de travail (work package) et ses critères d'acceptation, puis soumet la baseline. La demande de changement au CCB est la bonne voie après l'approbation : la maîtrise intégrée des changements protège des références de base approuvées, elle n'est pas faite pour terminer la planification. Soumettre en l'état créerait une baseline incomplète et un risque de non-conformité. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Exigence sans élément de WBS : avant la baseline, compléter la WBS ; après, demande de changement.",
+      "tags": ["conformite", "gouvernance"]
+    },
+    {
+      "id": "PRO-T02-0103",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 2,
+      "stem": "Une équipe Scrum développe l'application de suivi des traitements de la clinique Saint-Aurèle. Glissez chaque événement sur le sprint qu'il explique, d'après le graphique d'avancement de la release (burnup chart).",
+      "chart": {
+        "kind": "burnup",
+        "title": "Release 1 — suivi des traitements",
+        "xLabel": "Sprint",
+        "yLabel": "Points de stories",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "series": [
+          { "name": "Terminé", "values": [16, 32, 32, 48, 62, 78] },
+          { "name": "Périmètre total", "values": [84, 84, 84, 100, 78, 78], "style": "dashed" }
+        ]
+      },
+      "targets": [
+        { "id": "s1", "label": "S1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "s2", "label": "S2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "s3", "label": "S3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "s4", "label": "S4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "s5", "label": "S5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "s6", "label": "S6", "ref": { "kind": "x", "from": 5, "to": 5 } }
+      ],
+      "tokens": [
+        { "id": "ajout", "text": "De nouvelles exigences entrent dans la release" },
+        { "id": "retrait", "text": "Le Product Owner retire des stories de faible valeur" },
+        { "id": "dod", "text": "Aucune story ne satisfait la définition de terminé" },
+        { "id": "fin", "text": "Tout le périmètre de la release est livré" }
+      ],
+      "correct": { "ajout": "s4", "retrait": "s5", "dod": "s3", "fin": "s6" },
+      "distractorRationale": {
+        "dod": "Une story réalisée à moitié ne compte pas : le terminé plat au sprint 3 signale qu'aucune story n'a atteint la définition de terminé, sans que le périmètre bouge.",
+        "retrait": "La baisse de la ligne du périmètre au sprint 5 est un retrait de stories, pas une perte de travail terminé, qui continue de monter.",
+        "fin": "Au sprint 5, il reste encore 16 points ; le périmètre n'est entièrement livré qu'au sprint 6, quand les deux lignes se rejoignent."
+      },
+      "explanation": "Le burnup sépare deux informations : la ligne du terminé, qui ne compte que les stories conformes à la définition de terminé (Definition of Done), et la ligne du périmètre total. Au sprint 3, le terminé reste à 32 points : aucune story n'a été acceptée, même si du travail a pu être engagé. Au sprint 4, le périmètre passe de 84 à 100 points : de nouvelles exigences entrent dans la release. Au sprint 5, il redescend à 78 points : le Product Owner, qui décide du contenu et de la priorité, a retiré des éléments de faible valeur pour protéger la date. Au sprint 6, le terminé rejoint le périmètre à 78 points : la release est complète. Lire les deux lignes distingue un problème de livraison d'une décision de périmètre. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Burnup : un terminé plat signale un problème de livraison ; un total qui bouge, une décision de périmètre.",
+      "tags": ["metriques-agiles", "backlog"]
+    },
+    {
+      "id": "PRO-T02-0104",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [1, 3],
+      "approach": "hybrid",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 1,
+      "stem": "Complétez la note de cadrage de la cheffe de projet du syndicat d'énergie Volténa, qui déploie un réseau de bornes de recharge selon une approche hybride : installation des bornes en phases prédictives, application mobile développée en sprints avec une Product Owner.",
+      "template": "Une fois approuvé, le périmètre des travaux d'installation est figé dans {{d1}}. Pour l'application mobile, la Product Owner décompose chaque epic en {{d2}}, puis précise leurs critères d'acceptation. Si une commune demande dix bornes de plus pendant les travaux, la demande passe par {{d3}}.",
+      "blanks": [
+        { "id": "d1", "options": ["la charte du projet", "la référence de base du périmètre", "le plan de management des exigences", "le registre des parties prenantes"], "correct": 1 },
+        { "id": "d2", "options": ["lots de travail", "tâches techniques", "user stories", "jalons de livraison"], "correct": 2 },
+        { "id": "d3", "options": ["la maîtrise intégrée des changements", "l'affinage du backlog produit", "un accord direct avec le conducteur de travaux", "la prochaine revue de sprint"], "correct": 0 }
+      ],
+      "distractorRationale": {
+        "d1": "La charte autorise le projet et n'en donne qu'un périmètre de haut niveau ; le périmètre détaillé approuvé forme la référence de base du périmètre.",
+        "d2": "Les lots de travail appartiennent à la WBS prédictive et les tâches sont le découpage technique des développeurs : la PO découpe les epics en user stories.",
+        "d3": "Les bornes relèvent de la partie prédictive : l'affinage du backlog ne concerne que l'application, et un accord direct contournerait le CCB."
+      },
+      "explanation": "Dans un projet hybride, chaque partie garde ses outils de périmètre. Pour l'installation, menée en prédictif, le périmètre approuvé est la référence de base du périmètre (scope baseline) : énoncé du périmètre, WBS et dictionnaire de la WBS. Pour l'application, la Product Owner décompose les epics en user stories assez petites pour tenir dans un sprint, chacune avec ses critères d'acceptation (acceptance criteria). Dix bornes supplémentaires modifient la baseline de la partie prédictive : la demande passe par la maîtrise intégrée des changements, avec une analyse d'impact sur le coût et le délai, puis la décision du comité de contrôle des changements (CCB). Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Hybride : baseline et CCB pour la partie prédictive, backlog et user stories pour la partie agile.",
+      "tags": ["tailoring", "backlog"]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "domain": "process",
+  "task": 5,
+  "questions": [
+    {
+      "id": "PRO-T05-0101",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour un opérateur ferroviaire régional qui achète un système d'information voyageurs selon une approche prédictive. Le plan de management des approvisionnements (procurement management plan) fixe les critères de sélection des sources et leur pondération. D'après la grille d'évaluation ci-dessus, quelle offre l'équipe d'évaluation doit-elle recommander ?",
+      "chart": {
+        "kind": "table",
+        "title": "Grille d'évaluation pondérée des offres (notes sur 5)",
+        "columns": ["Critère (poids)", "Voltara", "Ixelis", "Mareval"],
+        "rows": [
+          ["Valeur technique (40 %)", 3, 5, 4],
+          ["Prix (30 %)", 5, 2, 3],
+          ["Délai de livraison (20 %)", 4, 3, 4],
+          ["Engagement environnemental (10 %)", 4, 3, 5]
+        ],
+        "note": "Critère éliminatoire du plan : une note de valeur technique inférieure à 4/5 rend l'offre irrecevable."
+      },
+      "options": [
+        { "id": "a", "text": "Voltara, qui obtient le meilleur total pondéré et la meilleure note de prix." },
+        { "id": "b", "text": "Ixelis, qui obtient la meilleure note sur le critère le plus pondéré." },
+        { "id": "c", "text": "Mareval, qui obtient le meilleur total pondéré des offres recevables." },
+        { "id": "d", "text": "Voltara, après lui avoir demandé de renforcer son offre technique." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Voltara a bien le meilleur total (3,9), mais sa note technique de 3/5 tombe sous le seuil éliminatoire : l'offre est écartée avant le classement.",
+        "b": "Ixelis domine le critère technique, mais le classement se fait sur le total pondéré, où elle n'obtient que 3,5.",
+        "d": "Laisser un soumissionnaire corriger son offre après la remise rompt l'équité entre les candidats et les règles annoncées."
+      },
+      "explanation": "Le total pondéré se calcule note × poids : Voltara 1,2 + 1,5 + 0,8 + 0,4 = 3,9 ; Mareval 1,6 + 0,9 + 0,8 + 0,5 = 3,8 ; Ixelis 2,0 + 0,6 + 0,6 + 0,3 = 3,5. Mais la note de la grille rappelle un critère éliminatoire (screening criterion) : une valeur technique inférieure à 4/5 rend l'offre irrecevable. Voltara, malgré le meilleur total et le meilleur prix, est donc écartée avant le classement. Parmi les offres recevables, Mareval obtient le meilleur total pondéré : l'équipe la recommande en appliquant exactement les critères de sélection des sources (source selection criteria) annoncés aux soumissionnaires. Changer les règles ou laisser un candidat corriger son offre après la remise romprait l'équité exigée par le code de déontologie. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Grille pondérée : écarter d'abord les offres sous le seuil éliminatoire, puis classer les autres par total pondéré.",
+      "tags": ["contrats", "ethique", "durabilite"]
+    },
+    {
+      "id": "PRO-T05-0102",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [4, 8],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous dirigez le lancement d'un vélo électrique selon une approche hybride : le logiciel embarqué est développé en sprints, l'industrialisation suit des phases prédictives avec revues de phase (phase gates). Le contrat du fournisseur de batteries fixe des seuils de performance. D'après le graphique, quelle est la MEILLEURE action du chef de projet ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Fournisseur de batteries — performance mensuelle",
+        "xLabel": "Mois",
+        "yLabel": "%",
+        "x": ["Janv.", "Févr.", "Mars", "Avr.", "Mai", "Juin"],
+        "series": [
+          { "name": "Livraisons à l'heure", "values": [98, 96, 91, 86, 82, 78] },
+          { "name": "Lots conformes", "values": [97, 98, 97, 98, 97, 98] }
+        ],
+        "note": "Seuils contractuels : 95 % pour chacun des deux indicateurs."
+      },
+      "options": [
+        { "id": "a", "text": "Analyser avec l'acheteur et le fournisseur la dérive des délais, puis convenir d'un plan d'action correctif." },
+        { "id": "b", "text": "Exiger du fournisseur un plan de contrôle qualité renforcé, puisque la conformité des lots passe sous le seuil contractuel." },
+        { "id": "c", "text": "Ne rien changer, car la qualité des lots reste stable et les retards ne relèvent que de la logistique du fournisseur." },
+        { "id": "d", "text": "Recommander au sponsor de résilier le contrat et de lancer immédiatement un nouvel appel d'offres pour les batteries." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "La conformité des lots reste entre 97 et 98 %, au-dessus du seuil : c'est l'indicateur de délai qui se dégrade.",
+        "c": "Les retards sous le seuil contractuel depuis mars menacent l'industrialisation : les ignorer contredit la gestion proactive du fournisseur.",
+        "d": "La résiliation est un dernier recours : le chef de projet n'a pas encore cherché la cause ni demandé de plan correctif."
+      },
+      "explanation": "Les livraisons à l'heure baissent chaque mois, de 98 % en janvier à 78 % en juin, et passent sous le seuil contractuel de 95 % dès mars, alors que la conformité des lots reste stable entre 97 et 98 %. Le problème porte donc sur les délais, pas sur la qualité. Le chef de projet ne peut pas l'ignorer : cette dérive menace la prochaine revue de phase de l'industrialisation. Avec l'acheteur, qui détient l'autorité contractuelle, il organise une revue de performance du fournisseur (supplier performance review), présente les données, cherche la cause racine et obtient un plan d'action correctif suivi selon les clauses du contrat. Pénalités ou résiliation ne viennent qu'en dernier recours, si ce plan échoue. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Indicateur fournisseur sous le seuil : revue de performance et plan correctif avec le fournisseur avant toute sanction.",
+      "tags": ["contrats"]
+    },
+    {
+      "id": "PRO-T05-0103",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour l'extension d'un aéroport régional, menée selon une approche prédictive avec un plan de management des approvisionnements. Associez chaque type de contrat à l'achat pour lequel il est le plus adapté.",
+      "left": [
+        { "id": "ffp", "text": "Prix forfaitaire ferme (FFP)" },
+        { "id": "fpif", "text": "Prix forfaitaire avec intéressement (FPIF)" },
+        { "id": "fpepa", "text": "Prix forfaitaire avec ajustement économique (FP-EPA)" },
+        { "id": "cpff", "text": "Coûts remboursables plus honoraires fixes (CPFF)" },
+        { "id": "tm", "text": "Temps et matériel (T&M)" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Maintenance des passerelles sur six ans, au prix révisé chaque année selon un indice publié des salaires" },
+        { "id": "r2", "text": "Renfort de deux ingénieurs pendant six semaines, payés au taux horaire convenu, dans la limite d'un montant maximal" },
+        { "id": "r3", "text": "Parking à étages aux plans d'exécution figés : l'aéroport veut un prix total connu dès la signature" },
+        { "id": "r4", "text": "Étude d'un procédé de dégivrage inédit, au périmètre impossible à définir : coûts réels remboursés, marge du vendeur constante" },
+        { "id": "r5", "text": "Système de tri des bagages : coût cible, partage des écarts entre les parties et prix plafond" }
+      ],
+      "correct": { "ffp": "r3", "fpif": "r5", "fpepa": "r1", "cpff": "r4", "tm": "r2" },
+      "distractorRationale": {
+        "fpif": "Le coût cible, le partage des écarts et le prix plafond signent le FPIF ; un CPFF n'a ni plafond ni partage.",
+        "cpff": "Des honoraires fixes laissent la marge du vendeur constante, alors que l'acheteur rembourse les coûts réels : c'est le CPFF, pas un intéressement.",
+        "tm": "Un paiement au taux horaire pour un renfort court relève du temps et matériel ; le coût remboursable vise un travail au périmètre incertain."
+      },
+      "explanation": "Le type de contrat répartit le risque entre acheteur et vendeur selon la précision du périmètre. Le prix forfaitaire ferme (firm fixed price) convient au parking aux plans figés : le prix est connu et le vendeur porte le risque de coût. Le FPIF fixe un coût cible, un partage des écarts et un prix plafond qui borne l'exposition de l'acheteur. Le FP-EPA (economic price adjustment) protège les deux parties contre l'inflation sur un contrat pluriannuel. Le CPFF rembourse les coûts réels d'un travail impossible à définir, avec des honoraires fixes : l'acheteur porte le risque de coût. Le temps et matériel paie un taux horaire pour un renfort ponctuel, avec un plafond (not-to-exceed) qui limite la dépense. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Périmètre défini : prix forfaitaire ; périmètre incertain : coûts remboursables ; renfort ponctuel : temps et matériel.",
+      "tags": ["contrats"]
+    },
+    {
+      "id": "PRO-T05-0104",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [6, 7],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 2,
+      "stem": "Une ONG de protection de l'enfance confie à une agence numérique la refonte de sa plateforme de dons. Le développement suivra Scrum, avec des sprints d'une semaine et une Product Owner de l'ONG ; les priorités du backlog produit changeront au fil des campagnes. Le chef de projet prépare la négociation du contrat avec la responsable des achats. Complétez leur note de stratégie.",
+      "template": "Avant la séance, ils déterminent {{d1}}, pour savoir à partir de quel seuil renoncer à un accord. Comme les priorités changeront en cours de route, ils demandent {{d2}}. Pendant la séance, ils visent {{d3}}, car l'équipe de l'agence travaillera chaque semaine avec la Product Owner.",
+      "blanks": [
+        {
+          "id": "d1",
+          "options": [
+            "le prix d'ouverture à annoncer en premier",
+            "leur meilleure solution de rechange (BATNA)",
+            "la liste des concessions à refuser par principe"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "d2",
+          "options": [
+            "une spécification complète figée en annexe",
+            "une pénalité pour chaque story modifiée",
+            "une option de périmètre dynamique (dynamic scope option)"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "d3",
+          "options": [
+            "un accord gagnant-gagnant qui préserve la relation",
+            "le rabais maximal, quitte à fragiliser l'agence",
+            "un engagement de vélocité minimale par sprint"
+          ],
+          "correct": 0
+        }
+      ],
+      "distractorRationale": {
+        "d1": "Un prix d'ouverture est une tactique de séance : il ne dit pas à partir de quand renoncer. C'est la BATNA qui fixe ce seuil.",
+        "d2": "Une spécification figée ou une pénalité par story modifiée s'opposent à un backlog dont les priorités changent à chaque campagne.",
+        "d3": "Un rabais arraché fragilise un partenaire avec qui l'équipe travaillera chaque semaine ; un engagement de vélocité pousse à gonfler les estimations."
+      },
+      "explanation": "La meilleure solution de rechange à un accord négocié (best alternative to a negotiated agreement, BATNA) se fixe avant la séance : elle indique le point à partir duquel l'ONG gagne davantage à renoncer, par exemple en confiant le travail à un autre prestataire. Comme les priorités du backlog changeront, une option de périmètre dynamique permet à la Product Owner de modifier le contenu à des points convenus, sans renégocier tout le contrat. Enfin, l'agence et l'ONG collaboreront chaque semaine : un accord gagnant-gagnant, qui préserve la confiance, sert mieux la valeur qu'un rabais arraché à un fournisseur fragilisé. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Négocier un contrat agile : connaître sa BATNA, prévoir un périmètre flexible, viser un accord gagnant-gagnant.",
+      "tags": ["contrats", "backlog"]
+    }
+  ]
+}

@@ -47,3 +47,10 @@ export function splitEven(n: number, parts: number): number[] {
   const extra = n % parts
   return Array.from({ length: parts }, (_, i) => base + (i < extra ? 1 : 0))
 }
+
+/** Graine stable dérivée d'un texte (ordre d'affichage reproductible par question). */
+export function seedFrom(text: string): number {
+  let h = 2166136261
+  for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 16777619)
+  return h >>> 0
+}

@@ -145,6 +145,22 @@ export function Home() {
         </section>
 
         <section className="card home-card">
+          <h2>Séries EVM</h2>
+          <p className="muted">Calculs générés au hasard (CPI, SPI, EAC selon la situation, TCPI…) avec corrigé pas à pas, et questions d'interprétation.</p>
+          <button type="button" className="btn" onClick={() => navigate({ name: 'evm' })}>
+            Lancer une série
+          </button>
+        </section>
+
+        <section className="card home-card">
+          <h2>Mode Scrum et agile</h2>
+          <p className="muted">Fiche mémo (rôles, événements, artefacts, Kanban, métriques, hybride) et entraînement ciblé sur l'agile.</p>
+          <button type="button" className="btn" onClick={() => navigate({ name: 'agile' })}>
+            Ouvrir
+          </button>
+        </section>
+
+        <section className="card home-card">
           <h2>Révision des erreurs</h2>
           <p className="muted">
             {!review

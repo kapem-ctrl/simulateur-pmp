@@ -1,0 +1,159 @@
+{
+  "domain": "people",
+  "task": 5,
+  "questions": [
+    {
+      "id": "PEO-T05-0101",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [2, 3],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la rénovation énergétique du lycée des Tilleuls, à Pontarive. Le plan de management du projet et les références de base (baselines) viennent d'être approuvés. Vous avez mené des entretiens avec chaque catégorie de parties prenantes ; le tableau ci-dessus synthétise les attentes consignées dans le registre des parties prenantes (stakeholder register). D'après ce tableau, quelle est la MEILLEURE action à mener maintenant ?",
+      "chart": {
+        "kind": "table",
+        "title": "Attentes exprimées par catégorie de parties prenantes",
+        "columns": ["Catégorie", "Pouvoir / intérêt", "Attente exprimée", "Prise en compte dans le plan"],
+        "rows": [
+          ["Région (sponsor)", "Fort / fort", "Consommation d'énergie réduite de 40 %", "Oui : objectif du périmètre"],
+          ["Direction du lycée", "Fort / fort", "Aucun bruit de chantier pendant les examens de juin", "Non : réfection de la toiture planifiée en juin"],
+          ["Enseignants", "Faible / fort", "Connaître chaque lundi les salles fermées", "Oui : plan de communication"],
+          ["Association des parents", "Faible / faible", "Une visite du chantier pour les élèves", "Non : rien de prévu"],
+          ["Riverains", "Faible / moyen", "Aucun camion avant 8 h", "Oui : clause du marché de travaux"]
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Rencontrer l'association des parents pour étudier sa demande de visite, à laquelle le plan n'apporte aucune réponse." },
+        { "id": "b", "text": "Rencontrer la direction du lycée pour confronter son attente au planning approuvé, puis analyser l'impact des options." },
+        { "id": "c", "text": "Renforcer l'information hebdomadaire des enseignants, la catégorie dont l'intérêt pour le projet est le plus marqué." },
+        { "id": "d", "text": "Décaler la réfection de la toiture à juillet dans le planning, afin de garantir aux examens le calme attendu par la direction." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Cette attente n'est pas couverte, mais elle émane d'une catégorie à pouvoir et intérêt faibles (à surveiller) et ne remet pas en cause le plan : elle peut être traitée plus tard.",
+        "c": "L'attente des enseignants est déjà couverte par le plan de communication, et leur intérêt n'est pas plus fort que celui de la direction du lycée ou du sponsor.",
+        "d": "Modifier le planning approuvé sans analyse d'impact ni demande de changement contourne la maîtrise intégrée des changements ; de plus, la solution n'a pas été discutée avec la direction."
+      },
+      "explanation": "La bonne réponse est b. Le tableau montre deux attentes non couvertes par le plan. Celle de la direction du lycée est prioritaire : elle vient d'une catégorie à pouvoir et intérêt forts, à gérer étroitement, et elle contredit directement le planning approuvé, qui prévoit la toiture en juin. Le chef de projet en discute d'abord avec la direction pour préciser le besoin réel (dates des épreuves, bâtiments concernés) et explorer des options : travaux silencieux ces jours-là, autre ordre des bâtiments, décalage. Il en analyse ensuite l'impact ; si l'option retenue modifie une référence de base, elle passe par une demande de changement soumise au comité de contrôle des changements (CCB). La visite souhaitée par les parents, catégorie à surveiller, peut attendre. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Attente d'un acteur puissant qui contredit le plan : en discuter et analyser l'impact avant toute modification de la baseline.",
+      "tags": ["durabilite"]
+    },
+    {
+      "id": "PEO-T05-0102",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [3],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une chef de projet, Mei Lin Zhao, dirige chez Nordalis le déploiement d'un système de gestion d'entrepôt. L'approche est hybride : jalons et revues de phase (phase gates) prédictifs, paramétrage des écrans en itérations. La mise en service est un jalon de la référence de base de l'échéancier (schedule baseline). Après des entretiens individuels, deux groupes ont noté l'importance de cinq critères (graphique). Que doit faire Mei Lin en PREMIER ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Importance des critères par groupe (note sur 10)",
+        "xLabel": "Critère",
+        "yLabel": "Note moyenne",
+        "x": ["Coût", "Délai", "Sécurité", "Formation", "Ergonomie"],
+        "series": [
+          { "name": "Direction des opérations", "values": [7, 9, 8, 3, 5] },
+          { "name": "Chefs d'équipe d'entrepôt", "values": [6, 3, 8, 9, 6] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Préparer une demande de changement pour repousser la mise en service et allonger la formation, comme le souhaitent les chefs d'équipe." },
+        { "id": "b", "text": "Réunir les deux groupes en atelier sur le coût et l'ergonomie, les critères qui les opposent le plus nettement." },
+        { "id": "c", "text": "Transmettre le graphique au sponsor et lui demander de trancher entre la priorité de la direction et celle du terrain." },
+        { "id": "d", "text": "Animer un atelier commun sur le délai et la formation, en partant des critères où les deux groupes s'accordent." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le jalon de mise en service relève bien de la maîtrise des changements, mais déposer la demande maintenant tranche en faveur d'un seul groupe avant toute discussion : elle ne viendra, si besoin, qu'après l'alignement.",
+        "b": "Le graphique montre l'inverse : sur le coût et l'ergonomie, les notes ne diffèrent que d'un point. Les écarts majeurs portent sur le délai et la formation.",
+        "c": "La chef de projet peut faciliter elle-même ce désaccord : saisir le sponsor avant d'avoir cherché un compromis est une escalade prématurée."
+      },
+      "explanation": "La bonne réponse est d. Le graphique montre un accord sur le coût, la sécurité et l'ergonomie (0 à 1 point d'écart) et deux divergences fortes et liées : la direction privilégie le délai (9 contre 3), les chefs d'équipe la formation (9 contre 3). Les attentes ont déjà été recueillies en entretiens ; l'étape suivante consiste à faciliter une discussion commune qui part du terrain d'entente, puis cherche un compromis sur les deux points de friction, par exemple une mise en service entrepôt par entrepôt ou une formation intégrée aux itérations. La demande de changement (option a) est le distracteur le plus solide, puisque le jalon fait partie de la référence de base ; mais elle ne s'impose que si la solution partagée modifie ce jalon. La déposer maintenant imposerait le point de vue d'un seul groupe. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Priorités divergentes : faciliter d'abord l'alignement à partir du terrain commun ; la demande de changement suit la solution partagée.",
+      "tags": ["changement-org"]
+    },
+    {
+      "id": "PEO-T05-0103",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la rénovation du pont suspendu de Saint-Aubrac. Le plan de management du projet est en cours d'élaboration et vous préparez le plan d'implication des parties prenantes (stakeholder engagement plan). Glissez chaque partie prenante dans la case de la grille pouvoir/intérêt qui lui correspond, d'après sa description.",
+      "chart": {
+        "kind": "pi_matrix",
+        "title": "Grille pouvoir/intérêt du projet",
+        "probabilities": ["Faible", "Moyen", "Fort"],
+        "impacts": ["Faible", "Moyen", "Fort"],
+        "pAxis": "Pouvoir",
+        "iAxis": "Intérêt",
+        "items": []
+      },
+      "targets": [
+        { "id": "fort-fort", "label": "Pouvoir fort, intérêt fort", "ref": { "kind": "cell", "p": 2, "i": 2 } },
+        { "id": "fort-faible", "label": "Pouvoir fort, intérêt faible", "ref": { "kind": "cell", "p": 2, "i": 0 } },
+        { "id": "moyen-moyen", "label": "Pouvoir moyen, intérêt moyen", "ref": { "kind": "cell", "p": 1, "i": 1 } },
+        { "id": "faible-fort", "label": "Pouvoir faible, intérêt fort", "ref": { "kind": "cell", "p": 0, "i": 2 } },
+        { "id": "faible-faible", "label": "Pouvoir faible, intérêt faible", "ref": { "kind": "cell", "p": 0, "i": 0 } }
+      ],
+      "tokens": [
+        { "id": "maire", "text": "Maire, sponsor : préside chaque comité de pilotage" },
+        { "id": "patrimoine", "text": "Inspectrice du patrimoine : peut suspendre le chantier, ne vient qu'aux jalons" },
+        { "id": "pecheurs", "text": "Association de pêcheurs : écrit chaque semaine, sans voix aux décisions" },
+        { "id": "tourisme", "text": "Office de tourisme : peu concerné, sans influence" }
+      ],
+      "correct": { "maire": "fort-fort", "patrimoine": "fort-faible", "pecheurs": "faible-fort", "tourisme": "faible-faible" },
+      "distractorRationale": {
+        "patrimoine": "Son pouvoir est fort, mais elle ne suit pas le projet au quotidien : la placer en intérêt fort confond pouvoir et intérêt.",
+        "pecheurs": "Une forte mobilisation ne donne aucun pouvoir de décision : l'association reste en pouvoir faible, même si son intérêt est fort."
+      },
+      "explanation": "Dans une grille pouvoir/intérêt (power/interest grid), le maire, sponsor qui préside chaque comité, combine pouvoir et intérêt forts : on le gère étroitement. L'inspectrice du patrimoine peut suspendre le chantier (pouvoir fort) mais ne se manifeste qu'aux jalons (intérêt faible) : il faut la satisfaire sans la noyer d'informations. L'association de pêcheurs, très mobilisée mais sans voix dans les décisions, est à tenir informée. L'office de tourisme, peu concerné et sans influence, est à surveiller. Ce classement par catégorie permet de doser l'effort d'implication et d'anticiper les attentes de chacun dans le plan d'implication des parties prenantes. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Pouvoir fort, intérêt faible : satisfaire ; pouvoir faible, intérêt fort : tenir informé. La mobilisation n'est pas du pouvoir.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T05-0104",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [3, 4],
+      "approach": "agile",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe Scrum qui développe la plateforme de prise de rendez-vous du réseau de cliniques vétérinaires Vétérys. Associez chaque pratique à l'attente de partie prenante qu'elle permet le mieux de traiter.",
+      "left": [
+        { "id": "revue", "text": "Revue de sprint (Sprint Review)" },
+        { "id": "criteres", "text": "Critères d'acceptation (acceptance criteria)" },
+        { "id": "dod", "text": "Definition of Done" },
+        { "id": "roadmap", "text": "Feuille de route produit (product roadmap)" },
+        { "id": "mentorat", "text": "Mentorat par un PO expérimenté" }
+      ],
+      "right": [
+        { "id": "r1", "text": "La directrice du réseau veut savoir à quel trimestre ses grandes demandes seront livrées." },
+        { "id": "r2", "text": "La déléguée à la protection des données exige que tout incrément soit testé et sécurisé, quelle que soit la story." },
+        { "id": "r3", "text": "Le nouveau Product Owner promet des dates fermes aux cliniques et n'ose refuser aucune demande." },
+        { "id": "r4", "text": "Les vétérinaires veulent manipuler le produit et donner leur avis avant la suite du développement." },
+        { "id": "r5", "text": "Le responsable de l'accueil veut connaître les conditions précises auxquelles sa story sera acceptée." }
+      ],
+      "correct": { "revue": "r4", "criteres": "r5", "dod": "r2", "roadmap": "r1", "mentorat": "r3" },
+      "distractorRationale": {
+        "dod": "Une exigence de qualité valable pour tout incrément relève de la Definition of Done, portée par toute l'équipe, et non des critères d'acceptation d'une story : le PO n'est pas un testeur QA.",
+        "criteres": "Les critères d'acceptation sont propres à une story : ils disent quand le Product Owner l'accepte, pas quel niveau de qualité s'applique à tout le produit."
+      },
+      "explanation": "Chaque pratique répond à un type d'attente. La revue de sprint permet aux parties prenantes d'inspecter l'incrément et d'orienter la suite. La feuille de route rend visibles les horizons de livraison sans figer de dates. Les critères d'acceptation, propres à chaque story, précisent quand le Product Owner l'accepte ; la Definition of Done fixe, pour tout incrément, le niveau de qualité (tests, sécurité) dont toute l'équipe est responsable : le PO n'est pas un testeur QA. Enfin, un PO débutant qui promet des dates fermes gagne à être accompagné par un pair expérimenté : le mentorat l'aide à dire non et à renvoyer les demandes vers le backlog produit. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Critères d'acceptation : quand le PO accepte une story ; Definition of Done : qualité de tout incrément, portée par l'équipe.",
+      "tags": ["scrum-roles"]
+    }
+  ]
+}

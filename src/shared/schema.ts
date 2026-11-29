@@ -113,8 +113,13 @@ export const SeriesChartSchema = z.strictObject({
 export const PIMatrixSchema = z.strictObject({
   kind: z.literal('pi_matrix'),
   title: z.string().min(1),
-  probabilities: z.array(z.string()).min(3),
-  impacts: z.array(z.string()).min(3),
+  /** Libellés de l'axe vertical, du plus faible au plus fort (index 0 = en bas). */
+  probabilities: z.array(z.string()).min(3).max(5),
+  /** Libellés de l'axe horizontal, du plus faible au plus fort. */
+  impacts: z.array(z.string()).min(3).max(5),
+  /** Titres des axes (par défaut « Probabilité » et « Impact ») : permet une grille pouvoir/intérêt. */
+  pAxis: z.string().optional(),
+  iAxis: z.string().optional(),
   items: z.array(
     z.strictObject({ label: z.string().min(1), p: z.number().int().min(0), i: z.number().int().min(0) })
   ),
@@ -170,6 +175,10 @@ export type Exhibit = z.infer<typeof ExhibitSchema>
 
 /** Types de pièces jointes rendus au lot 1. Les autres arrivent au lot 3. */
 export const LOT1_EXHIBIT_KINDS = ['table', 'dashboard'] as const
+
+/** Pièces jointes dessinées en SVG, seules utilisables pour le pointer-cliquer et l'appariement amélioré. */
+export const SVG_CHART_KINDS = ['burndown', 'burnup', 'scurve', 'cfd', 'line', 'bar', 'pi_matrix', 'gantt', 'kanban'] as const
+export const ALL_EXHIBIT_KINDS = ['table', 'dashboard', ...SVG_CHART_KINDS] as const
 
 /* ------------------------------------------------------------------ */
 /* Questions                                                           */
@@ -235,34 +244,50 @@ const ItemSchema = z.strictObject({ id: z.string().min(1), text: z.string().min(
 export const MatchingQuestionSchema = z.strictObject({
   ...BaseFields,
   interaction: z.literal('matching'),
+  /** Éléments à glisser (colonne 1). */
   left: z.array(ItemSchema).min(3).max(6),
-  right: z.array(ItemSchema).min(3).max(8),
+  /** Descriptions (colonne 3), chacune avec un emplacement (colonne 2). */
+  right: z.array(ItemSchema).min(3).max(6),
+  /** id d'élément → id de description. */
   correct: z.record(z.string(), z.string()),
   distractorRationale: z.record(z.string(), z.string()).optional()
 })
 
-const Zone = z.strictObject({
-  id: z.string().min(1),
-  label: z.string().min(1),
-  x: z.number(),
-  y: z.number(),
-  w: z.number().positive(),
-  h: z.number().positive()
-})
+/**
+ * Zone d'un graphique, définie par son contenu plutôt qu'en pixels :
+ * - x : plage d'abscisses (indices inclus) d'un graphique en séries ;
+ * - cell : case (probabilité, impact) d'une matrice ;
+ * - task : barre d'une tâche de Gantt ;
+ * - column : colonne d'un tableau Kanban.
+ * L'affichage calcule la position exacte (src/shared/chartLayout.ts).
+ */
+export const ChartRefSchema = z.discriminatedUnion('kind', [
+  z.strictObject({ kind: z.literal('x'), from: z.number().int().min(0), to: z.number().int().min(0) }),
+  z.strictObject({ kind: z.literal('cell'), p: z.number().int().min(0), i: z.number().int().min(0) }),
+  z.strictObject({ kind: z.literal('task'), id: z.string().min(1) }),
+  z.strictObject({ kind: z.literal('column'), index: z.number().int().min(0) })
+])
+export type ChartRef = z.infer<typeof ChartRefSchema>
 
+const ZoneSchema = z.strictObject({ id: z.string().min(1), label: z.string().min(1), ref: ChartRefSchema })
+export type Zone = z.infer<typeof ZoneSchema>
+
+/** Pointer-cliquer : zones invisibles ; il faut cliquer dans la ou les bonnes zones. */
 export const HotspotQuestionSchema = z.strictObject({
   ...BaseFields,
   interaction: z.literal('hotspot'),
-  zones: z.array(Zone).min(2),
-  correct: z.array(z.string()).min(1),
+  zones: z.array(ZoneSchema).min(3).max(12),
+  correct: z.array(z.string()).min(1).max(3),
   distractorRationale: z.record(z.string(), z.string()).optional()
 })
 
+/** Appariement amélioré : glisser chaque étiquette sur un emplacement du graphique. */
 export const EnhancedMatchingQuestionSchema = z.strictObject({
   ...BaseFields,
   interaction: z.literal('enhanced_matching'),
-  targets: z.array(Zone).min(2),
-  tokens: z.array(ItemSchema).min(2),
+  targets: z.array(ZoneSchema).min(2).max(8),
+  tokens: z.array(ItemSchema).min(2).max(6),
+  /** id d'étiquette → id d'emplacement. Chaque étiquette a exactement un emplacement. */
   correct: z.record(z.string(), z.string()),
   distractorRationale: z.record(z.string(), z.string()).optional()
 })
@@ -293,6 +318,10 @@ export const QuestionSchema = z.discriminatedUnion('interaction', [
 ])
 export type Question = z.infer<typeof QuestionSchema>
 export type SingleQuestion = z.infer<typeof SingleQuestionSchema>
+export type MatchingQuestion = z.infer<typeof MatchingQuestionSchema>
+export type HotspotQuestion = z.infer<typeof HotspotQuestionSchema>
+export type EnhancedMatchingQuestion = z.infer<typeof EnhancedMatchingQuestionSchema>
+export type DropdownQuestion = z.infer<typeof DropdownQuestionSchema>
 export type MultipleQuestion = z.infer<typeof MultipleQuestionSchema>
 
 export const QuestionFileSchema = z.strictObject({

@@ -166,3 +166,48 @@ Fichier `content/cases/CASE-NNN.json` :
 - [ ] L'approche (prédictive, agile ou hybride) est-elle reconnaissable dans le scénario ?
 - [ ] Les identifiants, catalyseurs, `correct` et `distractorRationale` sont-ils cohérents ?
 - [ ] Le JSON est-il valide (UTF-8, guillemets droits, pas de virgule finale) ?
+
+## 13. Nouveaux types (lot 3) : graphique, appariement, appariement amélioré, pointer-cliquer, liste déroulante
+
+Exemples complets et valides : `content/examples/types-lot3.json` (à lire avant d'écrire). Les questions du lot 3 vont dans un **nouveau fichier** `content/questions/<domaine>/tNN-lot3.json` (même format que `tNN.json` : `{ "domain", "task", "questions": [...] }`), avec des ids `XXX-TNN-0101`, `0102`… Ne modifie jamais les fichiers existants.
+
+### Pièces jointes (`chart`)
+Le graphique doit être **nécessaire** pour répondre : la question porte sur ce qu'il montre (lecture, tendance, interprétation, action du PM).
+
+| kind | Usage | Champs |
+|---|---|---|
+| `burndown` | travail restant d'un sprint ou d'une release | `x` (jours, sprints), `series` : « Travail restant » et « Idéal » (`"style": "dashed"`) |
+| `burnup` | travail terminé et périmètre total | `series` : « Terminé » et « Périmètre total » (dashed) |
+| `scurve` | courbe en S de valeur acquise | `series` : PV, EV, AC **cumulés et cohérents** ; `null` pour les mois futurs |
+| `cfd` | diagramme de flux cumulé | une série par état, **de bas en haut** : Terminé, puis En test, En cours, À faire ; valeurs = nombre de cartes |
+| `line` / `bar` | tendance ou comparaison (vélocité, défauts, satisfaction, charge) | `x`, `series` (1 à 3) |
+| `pi_matrix` | matrice probabilité/impact ou grille pouvoir/intérêt | `probabilities` et `impacts` (3 à 5 libellés, du plus faible au plus fort), `items` `{label, p, i}` (index), `pAxis`/`iAxis` facultatifs (« Pouvoir », « Intérêt ») |
+| `gantt` | échéancier | `unit` (« semaines »), `tasks` `{id, name, start, duration, deps?, progress?, milestone?, critical?}`, `today?` |
+| `kanban` | tableau Kanban | `columns` `{name, wip?, cards: [textes]}` (2 à 6 colonnes, au plus 6 cartes par colonne) |
+| `table` / `dashboard` | tableau ou tableau de bord (pour `graphic` seulement) | voir section 11 |
+
+Règles : `series[].values` a autant de valeurs que `x` ; libellés courts (`x` ≤ 10 caractères, noms de tâches ≤ 28) ; au plus 12 points en abscisse et 12 tâches de Gantt.
+
+### `graphic`
+`"type": "graphic"` avec `"interaction": "single"` (4 options) ou `"multiple"` (5 ou 6 options), et un `chart` de n'importe quel type. L'énoncé (20 à 80 mots) renvoie au graphique (« D'après le graphique… »).
+
+### `matching` (appariement)
+`left` = éléments à glisser (3 à 6), `right` = descriptions (autant que d'éléments), `correct` = `{ idÉlément: idDescription }` (bijection). Les descriptions doivent permettre une seule association correcte : évite deux descriptions proches. `distractorRationale` (facultatif mais attendu) : clé = id d'un élément souvent mal placé, texte = pourquoi.
+
+### `dropdown` (liste déroulante)
+`template` : phrase ou court paragraphe avec 1 à 3 trous `{{d1}}`, `{{d2}}`… ; `blanks` : `{id, options (3 à 5 textes), correct (index de la bonne option, à varier : pas toujours 0)}`. Chaque trou a une seule option correcte dans le contexte. `distractorRationale` : clé = id du trou.
+
+### `hotspot` (pointer-cliquer)
+Le candidat clique sur une zone invisible du graphique. `chart` obligatoire, de type SVG (`burndown`, `burnup`, `scurve`, `cfd`, `line`, `bar`, `pi_matrix`, `gantt`, `kanban`). `zones` (3 à 12) **décrites par leur contenu** :
+- `{"kind": "x", "from": 2, "to": 2}` : la colonne de l'abscisse d'index 2 (plage possible `from`–`to`) ;
+- `{"kind": "cell", "p": 3, "i": 4}` : la case d'une matrice ;
+- `{"kind": "task", "id": "T3"}` : la ligne d'une tâche de Gantt ;
+- `{"kind": "column", "index": 1}` : une colonne de Kanban.
+
+Les zones couvrent **toutes les réponses plausibles** (par exemple une zone par sprint) et ne se chevauchent pas. `correct` : 1 zone (exceptionnellement 2 ou 3, et l'énoncé dit alors combien). L'énoncé dit clairement quoi chercher (« Cliquez sur le sprint où… »). `distractorRationale` : clé = id d'une zone tentante.
+
+### `enhanced_matching` (appariement amélioré)
+Le candidat glisse des étiquettes (`tokens`, 2 à 6) sur des emplacements du graphique (`targets`, mêmes zones que le hotspot, au moins autant que d'étiquettes). `correct` = `{ idÉtiquette: idEmplacement }` : chaque étiquette a exactement un emplacement, deux étiquettes ne vont jamais au même. Exemples : placer des statuts (« en avance », « en retard ») sur les sprints d'un burndown ; placer des risques dans les cases d'une matrice ; placer des cartes dans les colonnes d'un Kanban.
+
+### Contrôle
+`npx tsx scripts/bank-validate.ts --file questions/<domaine>/tNN-lot3.json` vérifie les zones (cohérence avec le graphique, absence de chevauchement), les correspondances, les trous et les longueurs. Pour les QCM, `npx tsx scripts/length-ranks.ts questions/<domaine>/tNN-lot3.json` montre le rang de longueur de la bonne réponse : varie-le (la bonne réponse ne doit pas être systématiquement la plus longue ni la 2ᵉ plus longue).

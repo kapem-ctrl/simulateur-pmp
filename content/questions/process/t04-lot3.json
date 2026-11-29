@@ -1,0 +1,160 @@
+{
+  "domain": "process",
+  "task": 4,
+  "questions": [
+    {
+      "id": "PRO-T04-0101",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous planifiez les ressources d'un projet hybride de la banque Aurelis : l'infrastructure suit des phases prédictives, les API sont développées par itérations. Les tests reposent sur le pool de testeurs de la DSI, partagé entre plusieurs projets, qui vous alloue 10 jours-personne par semaine. La date de bascule est imposée par le régulateur. D'après le graphique de la charge de test prévue, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Pool de test : charge prévue du projet",
+        "xLabel": "Semaine",
+        "yLabel": "Jours-personne",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Charge prévue", "values": [7, 9, 14, 15, 15, 14, 13, 8] },
+          { "name": "Capacité allouée", "values": [10, 10, 10, 10, 10, 10, 10, 10], "style": "dashed" }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Lisser la charge en déplaçant une partie des tests de S3 à S7 vers S1, S2 et S8, où il reste de la capacité." },
+        { "id": "b", "text": "Niveler la charge sur la capacité allouée, puis annoncer au sponsor le décalage de la date de bascule qui en résulte." },
+        { "id": "c", "text": "Chiffrer le déficit de S3 à S7 et négocier avec le responsable du pool un renfort ciblé sur ces semaines." },
+        { "id": "d", "text": "Demander au sponsor d'obtenir de la DSI que votre projet passe en priorité sur le pool pendant toute la période." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La capacité libre de S1, S2 et S8 (6 jours-personne) ne couvre pas le dépassement de S3 à S7 (21 jours-personne) : le lissage réduit le pic sans le résorber.",
+        "b": "Le nivellement allongerait l'échéancier alors que la date de bascule est imposée par le régulateur ; il faut d'abord chercher la capacité manquante.",
+        "d": "Escalade prématurée : le chef de projet n'a pas encore négocié avec le responsable du pool, et une priorité absolue ignore les autres projets qui partagent la ressource."
+      },
+      "explanation": "La bonne réponse est c. Le graphique montre un dépassement de la capacité allouée de S3 à S7 : 4 + 5 + 5 + 4 + 3 = 21 jours-personne. La capacité inutilisée en S1, S2 et S8 ne totalise que 6 jours-personne (3 + 1 + 2). Le lissage des ressources (resource smoothing) peut atténuer le pic, mais le déficit est structurel. Le nivellement des ressources (resource leveling) ramènerait la charge sous la capacité en allongeant l'échéancier, ce qui est exclu puisque la date de bascule est réglementaire. Il faut donc acquérir de la capacité : le chef de projet s'appuie sur ce besoin chiffré pour négocier avec le responsable du pool, qui arbitre entre les projets utilisant cette ressource partagée. Le sponsor n'intervient que si la négociation échoue, et le chef de projet lui apporte alors des options. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Pic absorbable par la capacité libre : lisser ; déficit structurel : chiffrer le besoin et négocier la capacité manquante.",
+      "tags": ["escalade"]
+    },
+    {
+      "id": "PRO-T04-0102",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Nordelys, éditeur d'applications de télémédecine, et accompagnez une équipe Scrum stable de cinq développeurs. Le graphique compare, sprint par sprint, la capacité de l'équipe (jours de développement disponibles) et sa vélocité (velocity). Glissez chaque constat sur le sprint qu'il décrit.",
+      "chart": {
+        "kind": "line",
+        "title": "Capacité et vélocité par sprint",
+        "xLabel": "Sprint",
+        "yLabel": "Jours / points",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "series": [
+          { "name": "Capacité (jours)", "values": [40, 40, 28, 40, 48, 40], "style": "dashed" },
+          { "name": "Vélocité (points)", "values": [32, 33, 23, 21, 32, 33] }
+        ]
+      },
+      "targets": [
+        { "id": "s1", "label": "S1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "s2", "label": "S2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "s3", "label": "S3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "s4", "label": "S4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "s5", "label": "S5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "s6", "label": "S6", "ref": { "kind": "x", "from": 5, "to": 5 } }
+      ],
+      "tokens": [
+        { "id": "capa", "text": "Baisse expliquée par la capacité" },
+        { "id": "analyse", "text": "Baisse à analyser avec l'équipe" },
+        { "id": "renfort", "text": "Renfort sans effet sur la vélocité" }
+      ],
+      "correct": { "capa": "s3", "analyse": "s4", "renfort": "s5" },
+      "distractorRationale": {
+        "capa": "En S4, la capacité est revenue à 40 jours : la baisse de vélocité n'est pas proportionnelle à la capacité, contrairement à S3.",
+        "renfort": "Seul S5 dépasse la capacité habituelle (48 jours) ; ajouter une personne à une équipe stable ne relève pas aussitôt la vélocité."
+      },
+      "explanation": "Sur un sprint habituel, l'équipe livre environ 0,8 point par jour disponible (32 points pour 40 jours). En S3, la capacité tombe à 28 jours et la vélocité à 23 points : le ratio reste le même, la baisse vient de la disponibilité et se prévoit dès la planification du sprint (Sprint Planning). En S4, la capacité est normale mais la vélocité chute à 21 points : la cause est ailleurs (obstacle, dette technique, interruptions) et l'équipe l'analyse, par exemple en rétrospective (Sprint Retrospective). En S5, un développeur prêté porte la capacité à 48 jours sans hausse de vélocité : intégrer un nouveau venu consomme du temps de l'équipe. Planifier la capacité d'une équipe stable consiste à appliquer son rythme observé aux jours réellement disponibles. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Équipe stable : rapporter la vélocité à la capacité disponible, et analyser toute baisse que la capacité n'explique pas.",
+      "tags": ["metriques-agiles", "estimation"]
+    },
+    {
+      "id": "PRO-T04-0103",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [1],
+      "approach": "agile",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Vous accompagnez une équipe Scrum stable chez Solvane, une start-up de l'énergie. Sa vélocité (velocity) est régulière : 30 points par sprint lorsque ses cinq développeurs sont tous disponibles, soit 50 jours. Le Product Owner veut savoir quand une fonctionnalité de facturation de 110 points, en tête du backlog produit (product backlog), sera terminée si l'équipe y consacre toute sa capacité. Le graphique montre la capacité prévue des prochains sprints, congés et formations déduits. Cliquez sur le sprint au cours duquel la fonctionnalité sera vraisemblablement terminée.",
+      "chart": {
+        "kind": "bar",
+        "title": "Capacité prévue par sprint",
+        "xLabel": "Sprint",
+        "yLabel": "Jours disponibles",
+        "x": ["S7", "S8", "S9", "S10", "S11", "S12"],
+        "series": [
+          { "name": "Capacité prévue", "values": [50, 30, 50, 30, 50, 50] }
+        ]
+      },
+      "zones": [
+        { "id": "s7", "label": "S7", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "s8", "label": "S8", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "s9", "label": "S9", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "s10", "label": "S10", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "s11", "label": "S11", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "s12", "label": "S12", "ref": { "kind": "x", "from": 5, "to": 5 } }
+      ],
+      "correct": ["s11"],
+      "distractorRationale": {
+        "s10": "S10 suppose 30 points à chaque sprint ; avec 30 jours en S8 et S10, l'équipe ne livre que 18 points sur ces sprints et le cumul n'atteint que 96 points fin S10.",
+        "s12": "Le cumul atteint 126 points dès la fin de S11 : la fonctionnalité de 110 points est terminée avant S12."
+      },
+      "explanation": "Une vélocité de 30 points pour 50 jours correspond à 0,6 point par jour disponible. Sprint par sprint, on prévoit 30, 18, 30, 18 puis 30 points, soit un cumul de 30, 48, 78, 96 et 126 points : les 110 points sont atteints au cours de S11. Une prévision fondée sur la vélocité brute (30 points par sprint) annoncerait S10, car elle ignore les congés et formations visibles en S8 et S10. Le chef de projet aide le Product Owner à fonder ses prévisions sur la capacité réelle de l'équipe stable plutôt que sur une moyenne, sans compenser l'écart par des heures supplémentaires. Cette prévision reste une estimation, mise à jour à chaque sprint avec la vélocité observée. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Prévision agile : vélocité par jour disponible multipliée par la capacité prévue de chaque sprint, et non vélocité moyenne brute.",
+      "tags": ["estimation", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T04-0104",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour l'extension d'un entrepôt frigorifique chez Polarfret, un projet mené selon une approche prédictive. Avant de soumettre l'échéancier au sponsor, vous passez en revue les techniques d'optimisation des ressources et de compression des délais avec votre équipe. Associez chaque technique à son effet principal.",
+      "left": [
+        { "id": "niv", "text": "Nivellement des ressources (resource leveling)" },
+        { "id": "lis", "text": "Lissage des ressources (resource smoothing)" },
+        { "id": "crash", "text": "Compression des délais (crashing)" },
+        { "id": "ft", "text": "Exécution accélérée (fast tracking)" },
+        { "id": "cal", "text": "Calendrier des ressources (resource calendar)" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Déplace des activités dans leur marge pour équilibrer la charge, sans toucher à la date de fin" },
+        { "id": "r2", "text": "Indique quand chaque ressource est disponible et pour quelle durée" },
+        { "id": "r3", "text": "Décale des activités selon la disponibilité des ressources, quitte à reculer la date de fin" },
+        { "id": "r4", "text": "Réalise en parallèle des activités prévues en séquence, en acceptant un risque de reprise" },
+        { "id": "r5", "text": "Raccourcit des activités critiques en y ajoutant des ressources, moyennant un surcoût" }
+      ],
+      "correct": { "niv": "r3", "lis": "r1", "crash": "r5", "ft": "r4", "cal": "r2" },
+      "distractorRationale": {
+        "lis": "Le lissage reste dans la marge disponible : contrairement au nivellement, il ne recule pas la date de fin.",
+        "ft": "L'exécution accélérée n'ajoute pas de ressources : elle fait chevaucher des activités, alors que la compression (crashing) en ajoute et coûte plus cher."
+      },
+      "explanation": "Le nivellement des ressources ajuste les dates de début et de fin aux contraintes de ressources : il peut allonger le chemin critique et reculer la date de fin. Le lissage ne déplace les activités qu'à l'intérieur de leur marge (float) : la date de fin et le chemin critique restent inchangés, mais certaines surallocations peuvent subsister. La compression des délais (crashing) ajoute des ressources aux activités critiques pour les raccourcir, au prix d'un surcoût. L'exécution accélérée (fast tracking) fait chevaucher des activités séquentielles, ce qui accroît le risque de reprise. Le calendrier des ressources indique les périodes de disponibilité de chaque ressource et sert d'entrée au nivellement comme au lissage. Le choix de la technique dépend de deux questions : la date de fin peut-elle bouger, et le budget permet-il d'ajouter des ressources ? Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Nivellement : la date peut bouger ; lissage : on reste dans la marge ; crashing : on paie ; fast tracking : on prend un risque.",
+      "tags": []
+    }
+  ]
+}

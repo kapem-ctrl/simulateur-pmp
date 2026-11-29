@@ -1,0 +1,179 @@
+{
+  "domain": "process",
+  "task": 9,
+  "questions": [
+    {
+      "id": "PRO-T09-0101",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [5],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous accompagnez une équipe Scrum sur un sprint de 10 jours. Le graphique d'avancement (burndown chart) ci-dessus est présenté au Daily Scrum du jour 6. Quelle est la MEILLEURE interprétation ?",
+      "chart": {
+        "kind": "burndown",
+        "title": "Sprint 4 — travail restant",
+        "xLabel": "Jour du sprint",
+        "yLabel": "Points restants",
+        "x": ["J0", "J1", "J2", "J3", "J4", "J5", "J6"],
+        "series": [
+          { "name": "Travail restant", "values": [40, 40, 39, 38, 38, 37, 36] },
+          { "name": "Idéal", "values": [40, 36, 32, 28, 24, 20, 16], "style": "dashed" }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "L'équipe est en avance : le travail restant reste stable." },
+        { "id": "b", "text": "Le travail avance très peu : l'équipe doit chercher la cause avec le Scrum Master." },
+        { "id": "c", "text": "Le Product Owner doit retirer des stories du sprint sans consulter l'équipe." },
+        { "id": "d", "text": "Le graphique montre une hausse du périmètre en cours de sprint." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La courbe réelle est loin au-dessus de l'idéal : l'équipe est en retard, pas en avance.",
+        "c": "Le périmètre du sprint se renégocie avec les développeurs, pas unilatéralement.",
+        "d": "Le travail restant ne remonte jamais : rien n'indique un ajout de périmètre."
+      },
+      "explanation": "La courbe de travail restant (burndown) baisse à peine alors que l'idéal descend de 4 points par jour : le travail avance peu. L'équipe en analyse la cause (obstacle, stories mal découpées) avec l'aide du Scrum Master. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Burndown plat : chercher l'obstacle avec l'équipe, pas forcer le périmètre.",
+      "tags": ["metriques-agiles"]
+    },
+    {
+      "id": "PRO-T09-0102",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Ce graphique montre la valeur planifiée (PV), la valeur acquise (EV) et le coût réel (AC) cumulés d'un projet de construction. Cliquez sur le premier mois où le projet est à la fois en retard et en dépassement de coût.",
+      "chart": {
+        "kind": "scurve",
+        "title": "Valeur acquise cumulée (k€)",
+        "xLabel": "Mois",
+        "yLabel": "k€",
+        "x": ["M1", "M2", "M3", "M4", "M5", "M6"],
+        "series": [
+          { "name": "PV", "values": [50, 120, 210, 300, 380, 450] },
+          { "name": "EV", "values": [50, 120, 200, 270, 330, null] },
+          { "name": "AC", "values": [48, 118, 205, 300, 370, null] }
+        ]
+      },
+      "zones": [
+        { "id": "m1", "label": "M1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "m2", "label": "M2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "m3", "label": "M3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "m4", "label": "M4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "m5", "label": "M5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "m6", "label": "M6", "ref": { "kind": "x", "from": 5, "to": 5 } }
+      ],
+      "correct": ["m3"],
+      "distractorRationale": {
+        "m2": "En M2, EV = PV = 120 et AC = 118 : ni retard ni dépassement.",
+        "m4": "M4 est en retard et en dépassement, mais ce n'est pas le premier mois."
+      },
+      "explanation": "En M3, EV (200) < PV (210), donc SPI < 1 (retard), et EV (200) < AC (205), donc CPI < 1 (dépassement). C'est le premier mois où les deux sont défavorables. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "EV sous PV = retard ; EV sous AC = dépassement de coût.",
+      "tags": ["evm"]
+    },
+    {
+      "id": "PRO-T09-0103",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [5],
+      "approach": "agile",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 2,
+      "stem": "Glissez chaque statut sur le sprint qu'il décrit, d'après le graphique d'avancement de la release (burnup chart).",
+      "chart": {
+        "kind": "burnup",
+        "title": "Release 2 — points terminés",
+        "xLabel": "Sprint",
+        "yLabel": "Points",
+        "x": ["S1", "S2", "S3", "S4"],
+        "series": [
+          { "name": "Terminé", "values": [20, 30, 60, 80] },
+          { "name": "Périmètre total", "values": [100, 100, 100, 120], "style": "dashed" }
+        ]
+      },
+      "targets": [
+        { "id": "s2", "label": "S2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "s3", "label": "S3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "s4", "label": "S4", "ref": { "kind": "x", "from": 3, "to": 3 } }
+      ],
+      "tokens": [
+        { "id": "lent", "text": "Livraison la plus faible" },
+        { "id": "rapide", "text": "Meilleure livraison" },
+        { "id": "scope", "text": "Ajout de périmètre" }
+      ],
+      "correct": { "lent": "s2", "rapide": "s3", "scope": "s4" },
+      "distractorRationale": {
+        "scope": "La ligne de périmètre ne monte qu'au sprint 4 : c'est un ajout de périmètre, pas une baisse de vélocité."
+      },
+      "explanation": "S2 ajoute 10 points (le plus faible), S3 ajoute 30 points (le meilleur) et le périmètre total passe de 100 à 120 en S4. Un burnup sépare l'avancement (ligne du terminé) et le périmètre (ligne du total). Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Burnup : la ligne du haut montre le périmètre, celle du bas le travail livré.",
+      "tags": ["metriques-agiles"]
+    },
+    {
+      "id": "PRO-T09-0104",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [7],
+      "approach": "hybrid",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Associez chaque artefact à l'information qu'il communique le mieux à la gouvernance d'un projet hybride.",
+      "left": [
+        { "id": "burnup", "text": "Burnup de release" },
+        { "id": "registre", "text": "Registre des risques (risk register)" },
+        { "id": "cfd", "text": "Diagramme de flux cumulé (CFD)" },
+        { "id": "evm", "text": "Rapport de valeur acquise (EVM)" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Avancement et évolution du périmètre de la partie agile" },
+        { "id": "r2", "text": "Menaces et opportunités, leur propriétaire et leur réponse" },
+        { "id": "r3", "text": "Goulots d'étranglement et travail en cours par étape" },
+        { "id": "r4", "text": "Performance de coût et de délai de la partie prédictive" }
+      ],
+      "correct": { "burnup": "r1", "registre": "r2", "cfd": "r3", "evm": "r4" },
+      "distractorRationale": {
+        "cfd": "Le CFD montre le flux (WIP, files d'attente), pas le respect du budget."
+      },
+      "explanation": "Chaque artefact répond à une question précise : le burnup à « où en est la release et le périmètre a-t-il bougé ? », le registre des risques aux menaces et opportunités, le CFD au flux et le rapport EVM à la performance de coût et de délai. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Choisir l'artefact selon la question posée par le destinataire.",
+      "tags": ["metriques-agiles", "evm"]
+    },
+    {
+      "id": "PRO-T09-0105",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [6],
+      "approach": "predictive",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 2,
+      "stem": "Complétez l'analyse du chef de projet à partir des indicateurs du mois : CPI = 0,82 et SPI = 1,04.",
+      "template": "Le projet est {{d1}} et {{d2}}. La priorité est donc de {{d3}}.",
+      "blanks": [
+        { "id": "d1", "options": ["en dépassement de coût", "sous le budget", "exactement dans le budget"], "correct": 0 },
+        { "id": "d2", "options": ["en retard", "légèrement en avance", "exactement dans les délais"], "correct": 1 },
+        { "id": "d3", "options": ["analyser la cause du surcoût", "accélérer le planning", "réduire le périmètre sans demande de changement"], "correct": 0 }
+      ],
+      "distractorRationale": {
+        "d3": "Réduire le périmètre sans demande de changement contourne la maîtrise des changements."
+      },
+      "explanation": "Un CPI de 0,82 (inférieur à 1) signale un dépassement de coût, et un SPI de 1,04 une légère avance. Le chef de projet analyse d'abord la cause racine du surcoût avant toute action corrective. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "CPI < 1 : surcoût ; SPI > 1 : avance. Analyser la cause avant d'agir.",
+      "tags": ["evm"]
+    }
+  ]
+}

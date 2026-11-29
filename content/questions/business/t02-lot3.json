@@ -1,0 +1,178 @@
+{
+  "domain": "business",
+  "task": 2,
+  "questions": [
+    {
+      "id": "BUS-T02-0101",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'un parc photovoltaïque de Solenza Énergie, piloté selon un plan de management de projet prédictif. L'auditeur de conformité vient de vous remettre les résultats ci-dessus, exigence par exigence. D'après ce tableau, quelle est la MEILLEURE action du chef de projet ?",
+      "chart": {
+        "kind": "table",
+        "title": "Audit de conformité du chantier (semaine 14)",
+        "columns": ["Exigence", "Catégorie", "Constat d'audit", "Conséquence du non-respect"],
+        "rows": [
+          ["Travaux électriques sous tension", "Santé et sécurité", "Non conforme : 3 intervenants sans habilitation électrique valide", "Électrocution, arrêt du chantier par l'inspection du travail"],
+          ["Protection des zones humides balisées", "Durabilité (permis)", "Conforme", "—"],
+          ["Registre des déchets dangereux", "Réglementaire", "Incomplet : 2 bordereaux de suivi manquants", "Amende administrative"],
+          ["Bilan carbone des structures en acier", "Durabilité (contrat)", "Écart : 6 % au-dessus du plafond", "Pénalité financière à la réception"],
+          ["Accueil sécurité des sous-traitants", "Santé et sécurité", "Conforme", "—"]
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Faire lancer par l'équipe qualité une analyse des causes racines des trois écarts avant toute action corrective." },
+        { "id": "b", "text": "Faire retirer des travaux sous tension les intervenants non habilités, puis analyser la cause de l'écart." },
+        { "id": "c", "text": "Préparer une demande de changement pour relever le plafond carbone des structures fixé par le contrat." },
+        { "id": "d", "text": "Transmettre le rapport d'audit au sponsor et lui demander de fixer l'ordre de traitement des écarts." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Analyser avant d'agir est la bonne démarche pour les écarts administratifs, mais pas quand des personnes restent exposées à un danger grave : on sécurise d'abord.",
+        "c": "Relever le plafond revient à changer l'exigence pour masquer l'écart ; ce n'est de toute façon pas la non-conformité la plus grave du tableau.",
+        "d": "Fixer les priorités de traitement relève du chef de projet ; renvoyer le sujet au sponsor retarde la mise en sécurité des intervenants."
+      },
+      "explanation": "Le tableau montre trois écarts, mais leurs conséquences ne se valent pas. Trois intervenants travaillent sous tension sans habilitation valide : le risque d'électrocution est immédiat et l'inspection du travail peut arrêter tout le chantier. La santé et la sécurité des personnes passent en premier : le chef de projet fait retirer ces intervenants des travaux concernés jusqu'à leur habilitation, puis fait analyser la cause (formation, contrôle d'accès des sous-traitants) et suit l'action corrective (corrective action) prévue par le plan. Les bordereaux manquants et l'écart de 6 % sur le bilan carbone sont réels et doivent être traités ensuite, avec une analyse des causes racines (root cause analysis) et un plan de mise en conformité, sans modifier l'exigence contractuelle. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Non-conformité qui met des personnes en danger : sécuriser d'abord, analyser la cause ensuite.",
+      "tags": ["conformite", "durabilite"]
+    },
+    {
+      "id": "BUS-T02-0102",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [4, 7],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet d'une équipe Scrum qui développe la plateforme de devoirs en ligne du réseau scolaire Arboris. Chaque exigence de conformité (protection des données des élèves, accessibilité numérique) doit être vérifiée par la déléguée à la protection des données avant la mise en production, prévue après le sprint 8. D'après le graphique, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "line",
+        "title": "Exigences de conformité (cumul en fin de sprint)",
+        "xLabel": "Sprint",
+        "yLabel": "Exigences",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "series": [
+          { "name": "Identifiées", "values": [10, 14, 19, 24, 30, 36], "style": "dashed" },
+          { "name": "Vérifiées conformes", "values": [6, 10, 13, 15, 17, 18] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Maintenir l'organisation actuelle, car le nombre d'exigences vérifiées progresse à chaque sprint depuis le début." },
+        { "id": "b", "text": "Demander au Product Owner de prioriser dès le prochain sprint des éléments de backlog pour vérifier les exigences en attente." },
+        { "id": "c", "text": "Analyser avec l'équipe et la déléguée pourquoi la vérification décroche, puis l'intégrer à la Definition of Done." },
+        { "id": "d", "text": "Informer le sponsor que la mise en production prévue après le sprint 8 est compromise et lui proposer un report." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le nombre vérifié progresse, mais de moins en moins (+4, puis +1 au sprint 6) alors que les exigences identifiées accélèrent : à ce rythme, la mise en production ne sera pas conforme.",
+        "b": "Résorber le stock est utile, mais sans traiter la cause, l'écart se reformera dès les sprints suivants : c'est soigner le symptôme.",
+        "d": "Le problème est encore traitable par l'équipe avec deux sprints de marge : escalader et proposer un report est prématuré."
+      },
+      "explanation": "Les exigences identifiées passent de 10 à 36, les exigences vérifiées de 6 à 18 : la part vérifiée tombe de 71 % au sprint 2 à 50 % au sprint 6, et chaque sprint en vérifie moins que le précédent. L'écart qui se creuse sprint après sprint révèle une cause dans la façon de travailler : la vérification reste un travail à part, sollicité tardivement. La réponse la plus PMI est d'en analyser la cause avec l'équipe et la déléguée, puis d'intégrer la vérification au travail courant, par exemple en l'inscrivant dans la définition de terminé (Definition of Done), pour que chaque incrément soit conforme. Prioriser un lot de vérification avec le Product Owner peut compléter cette action, mais seul il traite le stock sans arrêter sa formation. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Mesurer la part d'exigences vérifiées ; si l'écart se creuse, traiter la cause en intégrant la vérification à la Definition of Done.",
+      "tags": ["conformite", "metriques-agiles"]
+    },
+    {
+      "id": "BUS-T02-0103",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [3, 5],
+      "approach": "hybrid",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet du nouvel entrepôt automatisé de Velloria Distribution. Le bâtiment suit des phases prédictives avec revues de phase (phase gates), et le logiciel de pilotage est développé en sprints. L'équipe a estimé quatre risques de non-conformité. Données clients : des développeurs collent des fichiers clients dans un assistant d'IA public non validé (probabilité 50 %, amende possible de 500 k€). Désenfumage : défaut du système (probabilité 5 %, refus d'ouverture du site par la commission de sécurité). Bruit nocturne : engins au-delà du seuil de nuit (probabilité 60 %, avertissement de la mairie sans amende). Rapport carbone : remis en retard au client (probabilité 25 %, pénalité contractuelle de 50 k€). Glissez chaque risque dans la case qui lui correspond selon les échelles de la matrice.",
+      "chart": {
+        "kind": "pi_matrix",
+        "title": "Matrice probabilité/impact des risques de non-conformité",
+        "probabilities": ["Faible (< 10 %)", "Moyenne (10-40 %)", "Forte (> 40 %)"],
+        "impacts": ["Mineur (< 20 k€)", "Modéré (20-200 k€)", "Majeur (> 200 k€)"],
+        "items": [],
+        "note": "Tout arrêt ou refus d'ouverture de l'activité est classé « Majeur », quel que soit son coût."
+      },
+      "targets": [
+        { "id": "f-mod", "label": "Faible / Modéré", "ref": { "kind": "cell", "p": 0, "i": 1 } },
+        { "id": "f-maj", "label": "Faible / Majeur", "ref": { "kind": "cell", "p": 0, "i": 2 } },
+        { "id": "m-min", "label": "Moyenne / Mineur", "ref": { "kind": "cell", "p": 1, "i": 0 } },
+        { "id": "m-mod", "label": "Moyenne / Modéré", "ref": { "kind": "cell", "p": 1, "i": 1 } },
+        { "id": "m-maj", "label": "Moyenne / Majeur", "ref": { "kind": "cell", "p": 1, "i": 2 } },
+        { "id": "fo-min", "label": "Forte / Mineur", "ref": { "kind": "cell", "p": 2, "i": 0 } },
+        { "id": "fo-mod", "label": "Forte / Modéré", "ref": { "kind": "cell", "p": 2, "i": 1 } },
+        { "id": "fo-maj", "label": "Forte / Majeur", "ref": { "kind": "cell", "p": 2, "i": 2 } }
+      ],
+      "tokens": [
+        { "id": "ia", "text": "Données clients dans l'IA" },
+        { "id": "fumee", "text": "Désenfumage défaillant" },
+        { "id": "bruit", "text": "Bruit nocturne" },
+        { "id": "carbone", "text": "Rapport carbone tardif" }
+      ],
+      "correct": { "ia": "fo-maj", "fumee": "f-maj", "bruit": "fo-min", "carbone": "m-mod" },
+      "distractorRationale": {
+        "fumee": "La probabilité est faible, mais un refus d'ouverture arrête l'activité : la note de la matrice le classe « Majeur », même sans amende.",
+        "bruit": "60 % dépasse le seuil de 40 % : la probabilité est forte, même si l'impact (un avertissement sans amende) reste mineur.",
+        "ia": "Avec 50 % de probabilité et 500 k€ d'amende possible, ce risque dépasse les deux seuils : il va dans la case la plus critique."
+      },
+      "explanation": "Les échelles de la matrice probabilité/impact (probability and impact matrix) donnent un seul placement par risque. Données clients : 50 % (> 40 %) et 500 k€ (> 200 k€), donc Forte / Majeur. Désenfumage : 5 % (< 10 %), mais un refus d'ouverture est un arrêt d'activité, donc Faible / Majeur. Bruit nocturne : 60 % et un avertissement sans amende, donc Forte / Mineur. Rapport carbone : 25 % et 50 k€, donc Moyenne / Modéré. Analyser les conséquences du non-respect, c'est compter l'amende, mais aussi l'arrêt de l'activité ou la perte de confiance. Le risque lié à l'outil d'IA, dans la case la plus critique, appelle une réponse sans attendre : cesser de saisir des données clients dans un outil non validé et associer le délégué à la protection des données. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Évaluer un risque de non-conformité avec les échelles définies : un arrêt d'activité pèse autant qu'une forte amende.",
+      "tags": ["conformite", "ia", "durabilite"]
+    },
+    {
+      "id": "BUS-T02-0104",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [1, 5, 6],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 1,
+      "stem": "Complétez la note du chef de projet. Chez Nordline Télécom, une équipe Scrum veut utiliser, dès le prochain sprint, un outil d'IA qui transcrit et résume les appels enregistrés du service client. Le Product Owner y voit un gain de temps important pour l'équipe.",
+      "template": "Avant toute utilisation sur des appels réels, l'équipe doit {{d1}}. Ne pas le faire exposerait l'entreprise à {{d2}}. Pour vérifier la conformité de chaque incrément, l'équipe ajoute {{d3}}.",
+      "blanks": [
+        {
+          "id": "d1",
+          "options": [
+            "tester l'outil sur quelques appels réels pour juger de son intérêt",
+            "faire valider l'outil et mener une analyse d'impact (DPIA) avec le DPO",
+            "laisser chaque développeur choisir les données qu'il y saisit"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "d2",
+          "options": [
+            "un simple ralentissement de la vélocité de l'équipe",
+            "des risques négligeables, les enregistrements restant internes",
+            "des sanctions financières et une perte de confiance des clients"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "d3",
+          "options": [
+            "un critère de conformité des données personnelles à la Definition of Done",
+            "une revue de conformité unique par le sponsor en fin de projet",
+            "une ligne au registre des risques, sans propriétaire"
+          ],
+          "correct": 0
+        }
+      ],
+      "distractorRationale": {
+        "d1": "Tester sur quelques appels réels, c'est déjà traiter des données personnelles avec un outil non validé : la conformité se confirme avant l'usage.",
+        "d2": "Des données traitées sans base légale ni validation restent une non-conformité, même sans fuite hors de l'entreprise.",
+        "d3": "Une revue unique en fin de projet détecte les écarts trop tard ; un risque sans propriétaire n'est suivi par personne."
+      },
+      "explanation": "Les appels enregistrés contiennent des données personnelles (voix, identité, parfois coordonnées bancaires). Avant de les confier à un nouvel outil d'IA, l'équipe confirme les exigences applicables : outil validé par l'organisation et analyse d'impact relative à la protection des données (DPIA) menée avec le délégué à la protection des données (DPO). Le non-respect expose l'entreprise à des sanctions financières, à une éventuelle suspension du traitement et à une perte de confiance des clients. Pour mesurer la conformité en continu, l'équipe l'inscrit dans la Definition of Done : chaque incrément est vérifié, au lieu d'un contrôle tardif. Le Product Owner décide de la valeur et des priorités, mais il ne peut pas lever une exigence légale. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Données personnelles dans un outil d'IA : valider l'outil et mener la DPIA avant l'usage, puis vérifier via la Definition of Done.",
+      "tags": ["conformite", "ia", "securite-it"]
+    }
+  ]
+}

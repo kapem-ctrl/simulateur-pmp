@@ -46,6 +46,8 @@ export interface PracticeFilter {
   type?: QuestionType
   difficulty?: 1 | 2 | 3
   status?: PracticeStatus
+  /** Questions agiles et hybrides, ou balisées Scrum, Kanban, métriques agiles, backlog, SAFe. */
+  agileFocus?: boolean
 }
 
 export interface QuestionFlag {

@@ -1,0 +1,152 @@
+{
+  "domain": "process",
+  "task": 3,
+  "questions": [
+    {
+      "id": "PRO-T03-0101",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [5, 4],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez, selon une approche prédictive, le déploiement d'un logiciel de gestion d'entrepôt dans les trois entrepôts d'un distributeur alimentaire. Lyon a démarré en T1 et Nantes en T3 ; Lille est prévu en T5. D'après le graphique, qui compare les économies prévues par le plan de gestion des bénéfices (benefits management plan) et les économies mesurées, que devez-vous faire ?",
+      "chart": {
+        "kind": "line",
+        "title": "Économies trimestrielles (k€)",
+        "xLabel": "Trimestre",
+        "yLabel": "k€",
+        "x": ["T1", "T2", "T3", "T4", "T5", "T6"],
+        "series": [
+          { "name": "Mesuré", "values": [38, 46, 52, 55, null, null] },
+          { "name": "Prévu", "values": [40, 45, 90, 95, 140, 150], "style": "dashed" }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Les économies restent proches du plan : poursuivre le déploiement de Lille selon les références de base." },
+        { "id": "b", "text": "Signaler l'écart au comité de pilotage et lui demander de décider s'il faut maintenir le déploiement de Lille." },
+        { "id": "c", "text": "L'écart naît au démarrage de Nantes : en chercher la cause avec le responsable du bénéfice avant Lille." },
+        { "id": "d", "text": "Renforcer la formation des équipes de Lyon, premier site déployé, afin de combler l'écart avec le plan." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Les économies collent au plan en T1 et T2 seulement : depuis T3, elles restent environ 40 k€ sous la cible, ce qui n'a rien d'un écart mineur.",
+        "b": "Le comité doit être informé, mais lui demander de trancher sans connaître la cause de l'écart revient à escalader trop tôt : le chef de projet peut d'abord l'analyser.",
+        "d": "Lyon, seul site en service en T1 et T2, atteint ses objectifs : l'écart apparaît avec le démarrage de Nantes, pas avec le premier site."
+      },
+      "explanation": "Le graphique montre deux périodes. En T1 et T2, seul Lyon est en service et les économies mesurées suivent le plan (38 et 46 k€ pour 40 et 45 prévus). À partir de T3, le plan intègre Nantes et double presque (90 puis 95 k€), mais les économies mesurées plafonnent vers 52 à 55 k€ : le gain attendu de Nantes ne se concrétise pas. Le système de mesure des bénéfices joue ici son rôle d'alerte. Le chef de projet cherche la cause racine avec le responsable du bénéfice (benefit owner) de Nantes (adoption par les équipes, processus, paramétrage) avant de reproduire le même déploiement à Lille. Il met à jour le registre des bénéfices (benefits register), puis présente au comité de pilotage l'écart, sa cause et ses recommandations. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Écart de bénéfices : en chercher la cause avec le responsable du bénéfice avant de reproduire le déploiement.",
+      "tags": ["valeur"]
+    },
+    {
+      "id": "PRO-T03-0102",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui prépare le produit minimum viable (MVP) d'une application de prise de rendez-vous pour un réseau de cliniques vétérinaires. La Product Owner a fait noter la valeur métier de quatre fonctionnalités par les parties prenantes, et les développeurs en ont estimé l'effort. Règle convenue : forte valeur et faible effort, dans le MVP ; forte valeur et fort effort, à découper ; faible valeur et faible effort, à reporter ; faible valeur et fort effort, à écarter. Glissez chaque décision sur la fonctionnalité concernée.",
+      "chart": {
+        "kind": "bar",
+        "title": "Valeur métier et effort par fonctionnalité",
+        "xLabel": "Fonctionnalité",
+        "yLabel": "Score (1 à 20)",
+        "x": ["Rappels", "Fidélité", "Agenda", "Thème"],
+        "series": [
+          { "name": "Valeur métier", "values": [16, 4, 18, 3] },
+          { "name": "Effort", "values": [3, 16, 17, 2] }
+        ]
+      },
+      "targets": [
+        { "id": "rappels", "label": "Rappels", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "fidelite", "label": "Fidélité", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "agenda", "label": "Agenda", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "theme", "label": "Thème", "ref": { "kind": "x", "from": 3, "to": 3 } }
+      ],
+      "tokens": [
+        { "id": "mvp", "text": "Dans le MVP" },
+        { "id": "decouper", "text": "À découper" },
+        { "id": "reporter", "text": "À reporter" },
+        { "id": "ecarter", "text": "À écarter" }
+      ],
+      "correct": { "mvp": "rappels", "decouper": "agenda", "reporter": "theme", "ecarter": "fidelite" },
+      "distractorRationale": {
+        "decouper": "L'agenda a la plus forte valeur, mais aussi le plus fort effort : il ne va pas tel quel dans le MVP, on le découpe pour en livrer une première version.",
+        "reporter": "Le thème et la fidélité ont tous deux une faible valeur ; c'est l'effort qui les sépare : faible pour le thème (à reporter), fort pour la fidélité (à écarter)."
+      },
+      "explanation": "La règle croise les deux barres de chaque fonctionnalité. Les rappels (valeur 16, effort 3) sont un gain rapide : ils entrent tels quels dans le produit minimum viable (minimum viable product). L'agenda en ligne (valeur 18, effort 17) est indispensable mais lourd : on le découpe pour n'en livrer d'abord qu'une version simple, par exemple une seule clinique et un seul type de rendez-vous. Le thème graphique (3 et 2) peut attendre, et le programme de fidélité (4 et 16) coûte cher pour peu de valeur : il est écarté ou revu. Le MVP reste ainsi petit et centré sur la valeur, ce qui permet de recueillir vite les retours des utilisateurs. La Product Owner ordonne le backlog produit ; les estimations d'effort viennent des développeurs. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "MVP : garder la forte valeur à faible effort, découper la forte valeur à fort effort, écarter la faible valeur coûteuse.",
+      "tags": ["valeur", "backlog"]
+    },
+    {
+      "id": "PRO-T03-0103",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [3, 4],
+      "approach": "hybrid",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 3,
+      "stem": "Une mutuelle santé modernise son système d'information selon une approche hybride : la migration de l'infrastructure suit des phases prédictives, puis une équipe agile livre l'espace adhérent par releases trimestrielles. Le comité de gouvernance ne finance une release que si sa valeur attendue atteint au moins 1,5 fois son coût. Le Product Owner a estimé la valeur des six prochaines releases à partir du backlog ordonné. Cliquez sur la première release que le chef de projet doit signaler au comité comme ne remplissant plus ce critère.",
+      "chart": {
+        "kind": "line",
+        "title": "Valeur attendue et coût par release (k€)",
+        "xLabel": "Release",
+        "yLabel": "k€",
+        "x": ["R1", "R2", "R3", "R4", "R5", "R6"],
+        "series": [
+          { "name": "Valeur attendue", "values": [200, 190, 175, 120, 70, 30] },
+          { "name": "Coût", "values": [100, 100, 100, 100, 100, 100], "style": "dashed" }
+        ]
+      },
+      "zones": [
+        { "id": "r1", "label": "R1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "r2", "label": "R2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "r3", "label": "R3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "r4", "label": "R4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "r5", "label": "R5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "r6", "label": "R6", "ref": { "kind": "x", "from": 5, "to": 5 } }
+      ],
+      "correct": ["r4"],
+      "distractorRationale": {
+        "r3": "R3 vaut 175 k€, au-dessus du seuil de 150 k€ : elle reste finançable selon le critère du comité.",
+        "r5": "R5 est la première release dont la valeur passe sous son coût (70 k€ pour 100 k€), mais le critère de 1,5 fois le coût n'est déjà plus respecté en R4."
+      },
+      "explanation": "Chaque release coûte 100 k€ : le critère du comité impose donc une valeur attendue d'au moins 150 k€. R1, R2 et R3 (200, 190 et 175 k€) le respectent. R4 n'atteint que 120 k€ : elle couvre encore son coût, mais plus le seuil fixé par la gouvernance. C'est elle que le chef de projet signale, données à l'appui, pour que le comité décide : arrêter après R3, revoir le contenu de R4 avec le Product Owner ou réviser le critère. La baisse régulière de la courbe est normale : le backlog étant ordonné par la valeur, chaque release apporte moins que la précédente. S'arrêter quand la valeur marginale ne justifie plus l'investissement est une décision légitime de livraison axée sur la valeur (value-driven delivery). Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Valeur marginale en baisse : signaler à la gouvernance la première release qui ne respecte plus son critère de financement.",
+      "tags": ["valeur", "gouvernance"]
+    },
+    {
+      "id": "PRO-T03-0104",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 2,
+      "stem": "Vous dirigez, selon une approche prédictive, la rénovation d'un collège pour un conseil départemental. Les références de base sont approuvées et un comité de contrôle des changements (CCB) arbitre les modifications. Le département annonce une baisse de 12 % du budget du projet. Complétez la démarche du chef de projet.",
+      "template": "Les exigences réglementaires étant conservées, le chef de projet évalue avec les parties prenantes chaque exigence restante selon {{d1}}. Il propose de reporter les exigences qui {{d2}}, puis soumet cette proposition {{d3}}.",
+      "blanks": [
+        { "id": "d1", "options": ["son coût de réalisation", "l'ordre de son inscription au cahier des charges", "sa contribution aux bénéfices attendus", "le poids du service qui l'a demandée"], "correct": 2 },
+        { "id": "d2", "options": ["sont les plus coûteuses à réaliser", "apportent le moins de valeur au regard de leur coût", "ont été ajoutées en dernier au périmètre"], "correct": 1 },
+        { "id": "d3", "options": ["au comité de contrôle des changements", "directement à l'entreprise de travaux", "à l'équipe pour une application immédiate"], "correct": 0 }
+      ],
+      "distractorRationale": {
+        "d1": "Le coût, l'ordre d'inscription ou le poids du demandeur ne disent rien de la valeur que chaque exigence apporte au dossier d'affaires.",
+        "d2": "Reporter les exigences les plus coûteuses peut sacrifier les plus utiles : c'est le rapport entre valeur et coût qui guide le choix.",
+        "d3": "Transmettre la proposition à l'entreprise ou à l'équipe modifie la référence de base sans décision du CCB, ce qui contourne la maîtrise des changements."
+      },
+      "explanation": "Une baisse de budget en prédictif ne se traite pas par des coupes arbitraires. Les exigences réglementaires étant intouchables, le chef de projet évalue avec les parties prenantes la contribution de chaque exigence aux bénéfices attendus du dossier d'affaires (business case). Il propose de reporter celles qui offrent le moins de valeur pour leur coût : retirer d'office les plus chères pourrait sacrifier les plus utiles. Cette proposition modifie le périmètre et le coût de référence : elle passe donc par la maîtrise intégrée des changements (integrated change control), avec une analyse d'impact et une décision du CCB, avant la mise à jour des références de base et la communication aux parties prenantes. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Budget réduit en prédictif : prioriser les exigences par la valeur avec les parties prenantes, puis passer par le CCB.",
+      "tags": ["valeur", "gouvernance"]
+    }
+  ]
+}

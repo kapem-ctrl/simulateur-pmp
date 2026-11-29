@@ -1,0 +1,170 @@
+{
+  "domain": "business",
+  "task": 5,
+  "questions": [
+    {
+      "id": "BUS-T05-0101",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [5, 2],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez le déploiement d'un dossier patient informatisé à la clinique Saint-Aurèle, selon un plan de management de projet approuvé et des références de base (baselines). Avant la revue mensuelle avec le sponsor, vous relisez l'extrait du registre des risques (risk register) ci-dessus. D'après ce registre, quelle correction est la PLUS prioritaire ?",
+      "chart": {
+        "kind": "table",
+        "title": "Registre des risques — extrait",
+        "columns": ["ID", "Risque", "Score P × I", "Propriétaire", "Réponse prévue"],
+        "rows": [
+          ["R1", "Fuite de données de santé via les comptes des prestataires", "0,56", "Équipe projet", "Atténuer : authentification forte des prestataires"],
+          ["R2", "Retard de livraison des tablettes de soins", "0,20", "R. Okafor (achats)", "Accepter activement : réserve de 10 jours"],
+          ["R3", "Opportunité : subvention régionale à l'interopérabilité", "0,24", "M. Haddad (finances)", "Accepter : aucune action prévue"],
+          ["R4", "Indisponibilité des médecins pendant la recette", "0,09", "S. Ivanova (cheffe de service)", "Atténuer : recette en créneaux courts"]
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Remplacer l'acceptation de R3 par une stratégie d'amélioration pour accroître les chances d'obtenir la subvention." },
+        { "id": "b", "text": "Escalader R1 au sponsor, car une fuite de données de santé dépasse le cadre du projet." },
+        { "id": "c", "text": "Confier R1 à une personne nommée, chargée de suivre ses déclencheurs et de piloter sa réponse." },
+        { "id": "d", "text": "Remplacer la réserve de R2 par une atténuation : commander une partie des tablettes à un second fournisseur." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "R3 a un score plus faible (0,24) et l'acceptation reste une réponse admise pour une opportunité : l'améliorer peut attendre que la menace la plus forte soit prise en charge.",
+        "b": "R1 a déjà une réponse planifiée et rien n'indique qu'elle dépasse l'autorité du chef de projet : l'escalade ne règle pas l'absence de responsable.",
+        "d": "R2 a un score faible et une réponse cohérente, couverte par une réserve : changer de stratégie n'est pas la priorité."
+      },
+      "explanation": "Le registre montre que R1, la menace au score le plus élevé (0,56), a pour propriétaire « Équipe projet ». Une responsabilité collective n'est celle de personne : sans propriétaire du risque (risk owner) nommé, nul ne surveille les déclencheurs ni ne vérifie que l'authentification forte est réellement mise en place. Le chef de projet corrige donc d'abord ce point, avec la personne désignée, par exemple le responsable de la sécurité des systèmes d'information. Améliorer l'opportunité R3 serait utile, mais son score est plus faible et l'acceptation reste une réponse légitime pour une opportunité. R2 et R4 ont des réponses proportionnées à leur score. Enfin, rien n'indique que R1 dépasse l'autorité du projet : l'escalade n'est pas justifiée. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Chaque risque du registre a un propriétaire nommé, à commencer par les scores les plus forts.",
+      "tags": ["securite-it", "risk-responses"]
+    },
+    {
+      "id": "BUS-T05-0102",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [2, 6],
+      "approach": "hybrid",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 1,
+      "stem": "Une cheffe de projet dirige la construction d'un parc solaire pour Helionord : les travaux suivent des phases prédictives avec revues de phase (phase gates), et la plateforme de supervision est développée en sprints. Quatre risques viennent d'être identifiés : l'arrêt du chantier si une espèce protégée niche sur le site, le retard de la plateforme de supervision, le refus d'un lot de panneaux par l'audit bas carbone et l'indisponibilité de la filière de recyclage des déchets de chantier. Chaque étiquette indique la probabilité et le retard estimés. Glissez chaque risque dans la case de la matrice qui correspond aux échelles du plan de management des risques.",
+      "chart": {
+        "kind": "pi_matrix",
+        "title": "Parc solaire — matrice probabilité/impact",
+        "probabilities": ["Faible", "Moyenne", "Élevée"],
+        "impacts": ["Faible", "Moyen", "Fort"],
+        "items": [],
+        "note": "Échelles du plan : probabilité Faible < 30 %, Moyenne de 30 à 60 %, Élevée > 60 % ; impact (retard de mise en service) Faible < 1 semaine, Moyen de 1 à 4 semaines, Fort > 4 semaines."
+      },
+      "targets": [
+        { "id": "e-fort", "label": "Élevée / Fort", "ref": { "kind": "cell", "p": 2, "i": 2 } },
+        { "id": "e-moyen", "label": "Élevée / Moyen", "ref": { "kind": "cell", "p": 2, "i": 1 } },
+        { "id": "e-faible", "label": "Élevée / Faible", "ref": { "kind": "cell", "p": 2, "i": 0 } },
+        { "id": "m-fort", "label": "Moyenne / Fort", "ref": { "kind": "cell", "p": 1, "i": 2 } },
+        { "id": "m-moyen", "label": "Moyenne / Moyen", "ref": { "kind": "cell", "p": 1, "i": 1 } },
+        { "id": "m-faible", "label": "Moyenne / Faible", "ref": { "kind": "cell", "p": 1, "i": 0 } },
+        { "id": "f-fort", "label": "Faible / Fort", "ref": { "kind": "cell", "p": 0, "i": 2 } },
+        { "id": "f-moyen", "label": "Faible / Moyen", "ref": { "kind": "cell", "p": 0, "i": 1 } }
+      ],
+      "tokens": [
+        { "id": "espece", "text": "Espèce protégée : 70 %, 6 semaines" },
+        { "id": "supervision", "text": "Supervision : 45 %, 2 semaines" },
+        { "id": "carbone", "text": "Audit bas carbone : 20 %, 8 semaines" },
+        { "id": "recyclage", "text": "Recyclage des déchets : 80 %, 3 jours" }
+      ],
+      "correct": { "espece": "e-fort", "supervision": "m-moyen", "carbone": "f-fort", "recyclage": "e-faible" },
+      "distractorRationale": {
+        "carbone": "20 % reste sous le seuil de 30 % : la probabilité est faible, même si 8 semaines de retard donnent un impact fort.",
+        "recyclage": "80 % dépasse 60 % (probabilité élevée), mais 3 jours restent sous une semaine (impact faible) : l'inverser avec l'audit bas carbone revient à confondre les deux axes."
+      },
+      "explanation": "Chaque estimation se convertit avec les échelles du plan de management des risques. Espèce protégée : 70 % (plus de 60 %) et 6 semaines (plus de 4) donnent Élevée / Fort. Supervision : 45 % et 2 semaines donnent Moyenne / Moyen. Audit bas carbone : 20 % (moins de 30 %) mais 8 semaines donnent Faible / Fort. Recyclage : 80 % mais 3 jours donnent Élevée / Faible. Cette analyse qualitative des risques (qualitative risk analysis) place l'espèce protégée en tête : la cheffe de projet lui confirme un propriétaire et une réponse, par exemple un calendrier de travaux hors période de nidification. Les risques de durabilité suivent le même processus que les autres risques du registre. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Matrice P × I : appliquer les échelles du plan sans confondre probabilité et impact.",
+      "tags": ["durabilite"]
+    },
+    {
+      "id": "BUS-T05-0103",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [2, 4],
+      "approach": "predictive",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Vous dirigez la modernisation du système de contrôle-commande d'une usine de traitement d'eau pour un syndicat intercommunal, selon un plan de management de projet approuvé. Le plan de management des risques (risk management plan) fixe les échelles indiquées sous la matrice et classe les menaces selon leur score P × I. Cliquez sur la menace à traiter en priorité.",
+      "chart": {
+        "kind": "pi_matrix",
+        "title": "Usine de traitement d'eau — menaces",
+        "probabilities": ["Très faible", "Faible", "Moyenne", "Élevée", "Très élevée"],
+        "impacts": ["Très faible", "Faible", "Moyen", "Fort", "Très fort"],
+        "items": [
+          { "label": "R1 Intrusion", "p": 3, "i": 4 },
+          { "label": "R2 Pompes", "p": 4, "i": 3 },
+          { "label": "R3 Grève", "p": 2, "i": 4 },
+          { "label": "R4 Prix acier", "p": 4, "i": 2 },
+          { "label": "R5 Expert", "p": 1, "i": 3 },
+          { "label": "R6 Crue", "p": 3, "i": 1 }
+        ],
+        "note": "Échelles du plan : probabilité 0,1 / 0,3 / 0,5 / 0,7 / 0,9 ; impact 0,05 / 0,10 / 0,20 / 0,40 / 0,80 ; score = P × I."
+      },
+      "zones": [
+        { "id": "z1", "label": "R1", "ref": { "kind": "cell", "p": 3, "i": 4 } },
+        { "id": "z2", "label": "R2", "ref": { "kind": "cell", "p": 4, "i": 3 } },
+        { "id": "z3", "label": "R3", "ref": { "kind": "cell", "p": 2, "i": 4 } },
+        { "id": "z4", "label": "R4", "ref": { "kind": "cell", "p": 4, "i": 2 } },
+        { "id": "z5", "label": "R5", "ref": { "kind": "cell", "p": 1, "i": 3 } },
+        { "id": "z6", "label": "R6", "ref": { "kind": "cell", "p": 3, "i": 1 } }
+      ],
+      "correct": ["z1"],
+      "distractorRationale": {
+        "z2": "R2 a la probabilité la plus forte, mais son score (0,9 × 0,4 = 0,36) reste inférieur à celui de R1.",
+        "z3": "R3 a l'impact maximal, mais sa probabilité moyenne donne 0,5 × 0,8 = 0,40, moins que R1.",
+        "z4": "Une probabilité très élevée ne suffit pas : 0,9 × 0,2 = 0,18."
+      },
+      "explanation": "Le plan pondère l'impact (de 0,05 à 0,80) plus fortement que la probabilité (de 0,1 à 0,9). R1, l'intrusion informatique dans le contrôle-commande, obtient 0,7 × 0,8 = 0,56, le score le plus élevé. Suivent R3 (0,5 × 0,8 = 0,40), R2 (0,9 × 0,4 = 0,36), R4 (0,18), R5 (0,12) et R6 (0,07). Même si R2 a la plus forte probabilité, c'est R1 que le chef de projet traite en priorité : il confirme son propriétaire et planifie une réponse proportionnée, par exemple la segmentation du réseau industriel, inscrite au registre des risques (risk register). Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Prioriser par le score P × I défini dans le plan, pas par la seule probabilité.",
+      "tags": ["securite-it"]
+    },
+    {
+      "id": "BUS-T05-0104",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [6],
+      "approach": "agile",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Linéa, une enseigne de prêt-à-porter, et vous accompagnez l'équipe Scrum qui développe son application de vente en ligne. Lors d'une revue des risques, le Product Owner et les développeurs passent en revue les réponses prévues pour plusieurs menaces et opportunités. Associez chaque stratégie de réponse à la situation qui l'illustre.",
+      "left": [
+        { "id": "eviter", "text": "Éviter (avoid)" },
+        { "id": "transferer", "text": "Transférer (transfer)" },
+        { "id": "attenuer", "text": "Atténuer (mitigate)" },
+        { "id": "accepter", "text": "Accepter activement (active acceptance)" },
+        { "id": "exploiter", "text": "Exploiter (exploit)" },
+        { "id": "partager", "text": "Partager (share)" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Une aide régionale récompense les applications écoconçues : le Product Owner place ces stories en tête du backlog pour l'obtenir à coup sûr." },
+        { "id": "r2", "text": "Un scan automatique des vulnérabilités entre dans la Definition of Done pour réduire la probabilité qu'une faille atteigne la production." },
+        { "id": "r3", "text": "Un transporteur, mieux placé pour lancer la livraison à vélo, co-développe ce service avec l'enseigne et en partage les revenus." },
+        { "id": "r4", "text": "La story qui stockait les numéros de carte est retirée du backlog au profit du paiement tokenisé de la banque : la menace n'a plus de cause." },
+        { "id": "r5", "text": "Un retard possible des traductions est jugé mineur : rien ne change dans le plan, mais deux jours de marge sont réservés sur la release." },
+        { "id": "r6", "text": "L'enseigne souscrit une assurance cyber qui prendrait en charge les frais d'une éventuelle fuite de données clients." }
+      ],
+      "correct": { "eviter": "r4", "transferer": "r6", "attenuer": "r2", "accepter": "r5", "exploiter": "r1", "partager": "r3" },
+      "distractorRationale": {
+        "eviter": "Retirer la story supprime la cause de la menace : on l'évite, on ne se contente pas d'en réduire la probabilité.",
+        "transferer": "L'assurance ne réduit ni la probabilité ni la cause de la fuite : elle reporte l'impact financier sur l'assureur.",
+        "accepter": "La marge de deux jours ne change ni la probabilité ni l'impact du retard : c'est une réserve, donc une acceptation active, pas une atténuation.",
+        "exploiter": "Placer les stories en tête pour obtenir l'aide à coup sûr rend l'opportunité certaine : c'est exploiter, alors que partager suppose un tiers."
+      },
+      "explanation": "Pour une menace, éviter supprime la cause (la story qui stockait les numéros de carte disparaît), transférer reporte l'impact financier sur un tiers (l'assurance cyber), atténuer réduit la probabilité ou l'impact (le scan ajouté à la Definition of Done) et accepter activement prévoit une réserve pour aléas (contingency reserve) sans changer le plan (les deux jours de marge). Pour une opportunité, exploiter la rend certaine (les stories d'écoconception passent en tête pour obtenir l'aide à coup sûr) et partager associe un tiers mieux placé pour la saisir, contre une part des gains (le transporteur). En agile, ces réponses se traduisent dans le backlog produit, priorisé par le Product Owner, et dans la Definition of Done. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Menace : éviter, transférer, atténuer, accepter ; opportunité : exploiter, partager, améliorer, accepter.",
+      "tags": ["risk-responses", "securite-it", "durabilite"]
+    }
+  ]
+}

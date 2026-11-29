@@ -1,0 +1,179 @@
+{
+  "domain": "business",
+  "task": 8,
+  "questions": [
+    {
+      "id": "BUS-T08-0101",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez chez Kerylis le lancement d'une gamme de shampoings solides. Les emballages et la production suivent un plan prédictif, avec références de base (baselines) et CCB ; le site de vente est développé en itérations par une Product Owner. Un décret vient de paraître : tout produit mis sur le marché après son entrée en vigueur devra porter, imprimé sur l'emballage, un QR code d'information sur le tri. D'après l'échéancier ci-dessus, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "gantt",
+        "title": "Lancement de la gamme — échéancier",
+        "unit": "semaines",
+        "today": 10,
+        "tasks": [
+          { "id": "T1", "name": "Formulation des produits", "start": 0, "duration": 8, "progress": 100 },
+          { "id": "T2", "name": "Design des emballages", "start": 6, "duration": 6, "progress": 60, "critical": true },
+          { "id": "T3", "name": "Fabrication des emballages", "start": 12, "duration": 6, "deps": ["T2"], "critical": true },
+          { "id": "T4", "name": "Production en série", "start": 18, "duration": 8, "deps": ["T3"], "critical": true },
+          { "id": "T5", "name": "Site de vente (itérations)", "start": 4, "duration": 22, "progress": 25 },
+          { "id": "T6", "name": "Entrée en vigueur du décret", "start": 24, "duration": 0, "milestone": true },
+          { "id": "T7", "name": "Mise sur le marché", "start": 28, "duration": 0, "deps": ["T4"], "milestone": true, "critical": true }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Demander au studio de design d'ajouter le QR code sans attendre, car la fabrication des emballages démarre dans deux semaines." },
+        { "id": "b", "text": "Proposer au CCB d'avancer la mise sur le marché avant l'entrée en vigueur du décret en compressant la production." },
+        { "id": "c", "text": "Analyser l'impact du décret sur le design des emballages, puis soumettre une demande de changement au CCB." },
+        { "id": "d", "text": "Conclure que le décret ne concerne pas la gamme, puisque la production en série démarre avant son entrée en vigueur." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Agir vite est tentant, mais faire modifier le design sans analyse ni décision revient à changer la référence de base du périmètre hors processus. Les deux semaines qui restent avant la fabrication suffisent pour une analyse d'impact et une décision rapide du CCB.",
+        "b": "Proposer une solution avant d'avoir analysé l'impact inverse l'ordre des actions. De plus, la production en série se termine en semaine 26, après l'entrée en vigueur : il faudrait gagner plusieurs semaines sur le chemin critique, et les lots suivants resteraient soumis au décret.",
+        "d": "Le critère du décret est la date de mise sur le marché, pas celle de la production : l'échéancier place le lancement en semaine 28, après l'entrée en vigueur en semaine 24."
+      },
+      "explanation": "La bonne réponse est c. L'échéancier montre que la mise sur le marché (semaine 28) intervient après l'entrée en vigueur du décret (semaine 24) : la gamme est concernée, même si la production démarre avant. La tâche la plus exposée est le design des emballages, en cours, car leur fabrication commence en semaine 12, soit dans deux semaines. Le chef de projet passe donc le texte en revue avec l'expertise réglementaire, mesure son impact sur le périmètre, le coût et l'échéancier, puis soumet une demande de changement (change request) au CCB, conformément à la maîtrise intégrée des changements (Perform Integrated Change Control). L'urgence ne justifie pas de modifier seul la baseline (a) : deux semaines laissent le temps d'une décision rapide. Avancer le lancement (b) n'est ni réaliste au vu du chemin critique ni suffisant pour les lots suivants. Côté itératif, la Product Owner pourra ensuite réordonner le backlog si le site doit relayer l'information. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Échéance réglementaire : repérer la tâche exposée la plus proche, analyser l'impact, puis demande de changement au CCB.",
+      "tags": ["env-externe", "conformite"]
+    },
+    {
+      "id": "BUS-T08-0102",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Movéa et accompagnez l'équipe Scrum qui développe une application de covoiturage domicile-travail. Avant l'affinage du backlog (backlog refinement), vous préparez pour la Product Owner, Aiyana, le tableau de veille ci-dessus. D'après ce tableau, quelle est la MEILLEURE interprétation à lui présenter ?",
+      "chart": {
+        "kind": "table",
+        "title": "Veille sur l'environnement externe (extrait)",
+        "columns": ["Changement externe", "Domaine", "Impact sur le produit", "Échéance", "Fiabilité"],
+        "rows": [
+          ["Fin de l'API de géolocalisation v2 de l'éditeur du système mobile", "Technologie", "Élevé : calcul des trajets impossible", "6 semaines", "Annonce officielle"],
+          ["Taxe sur les commissions des plateformes", "Réglementation", "Élevé : modèle tarifaire à revoir", "4 semaines", "Rumeur de presse"],
+          ["Loi sur l'accessibilité des services numériques", "Réglementation", "Élevé : tous les écrans", "11 mois", "Texte publié"],
+          ["Covoiturage gratuit lancé par un concurrent", "Marché", "Moyen : départs de clients possibles", "Déjà effectif", "Constaté"]
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "La taxe sur les commissions est la plus urgente : son échéance est la plus proche et son impact tarifaire est élevé." },
+        { "id": "b", "text": "La fin de l'API v2 est la plus urgente : elle est confirmée, proche et bloquante ; la taxe reste à vérifier." },
+        { "id": "c", "text": "La loi sur l'accessibilité passe en premier, car une obligation réglementaire publiée prime toujours sur la technique." },
+        { "id": "d", "text": "L'offre gratuite du concurrent passe en premier, car elle est déjà effective et menace la valeur du produit." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "L'échéance est la plus proche, mais l'information n'est qu'une rumeur de presse : on la vérifie et on la surveille avant de réordonner le backlog sur cette base.",
+        "c": "Le texte est publié et son impact est élevé, mais l'échéance à onze mois laisse le temps de planifier ce travail. Aucune catégorie de changement ne prime par principe : on croise impact, échéance et fiabilité.",
+        "d": "L'offre du concurrent mérite d'être évaluée, mais son impact est moyen, alors que la fin de l'API rendrait l'application inutilisable dans six semaines."
+      },
+      "explanation": "La bonne réponse est b. Un tableau de veille se lit en croisant l'impact, l'échéance et la fiabilité de l'information. Le retrait de l'API v2 est officiel, proche (six semaines) et bloquant : sans géolocalisation, l'application ne calcule plus les trajets, ce qui justifie d'en évaluer sans délai l'impact sur le backlog produit (product backlog). La taxe a l'échéance la plus courte, mais ce n'est qu'une rumeur : on la vérifie et on la surveille avant de réordonner le travail. La loi sur l'accessibilité est certaine et importante, mais son échéance lointaine permet de la planifier dans la feuille de route (roadmap). L'offre du concurrent, d'impact moyen, entre dans l'arbitrage de valeur sans primer sur un risque bloquant. Le chef de projet apporte cette analyse ; c'est la Product Owner qui décide de l'ordre du backlog lors de l'affinage. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Tableau de veille : croiser impact, échéance et fiabilité avant de réordonner le backlog.",
+      "tags": ["env-externe", "backlog"]
+    },
+    {
+      "id": "BUS-T08-0103",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la construction d'une station d'épuration pour un syndicat intercommunal. La référence de base des coûts (cost baseline) repose sur le prix de l'acier inoxydable relevé en janvier. Le plan de management des coûts prévoit que, dès que l'écart mensuel avec ce prix dépasse le seuil de réévaluation (ligne en pointillés), vous réévaluez l'estimation à terminaison et préparez si nécessaire une demande de changement pour le CCB. Nous sommes fin août. Cliquez sur le mois où cette réévaluation devait être déclenchée.",
+      "chart": {
+        "kind": "line",
+        "title": "Prix de l'inox : écart avec le prix de référence",
+        "xLabel": "Mois",
+        "yLabel": "Écart (%)",
+        "x": ["Jan", "Fév", "Mars", "Avr", "Mai", "Juin", "Juil", "Août"],
+        "series": [
+          { "name": "Écart constaté", "values": [0, 4, 11, 8, 13, 18, 22, 19] },
+          { "name": "Seuil de réévaluation", "values": [15, 15, 15, 15, 15, 15, 15, 15], "style": "dashed" }
+        ]
+      },
+      "zones": [
+        { "id": "jan", "label": "Jan", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "fev", "label": "Fév", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "mars", "label": "Mars", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "avr", "label": "Avr", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "mai", "label": "Mai", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "juin", "label": "Juin", "ref": { "kind": "x", "from": 5, "to": 5 } },
+        { "id": "juil", "label": "Juil", "ref": { "kind": "x", "from": 6, "to": 6 } },
+        { "id": "aout", "label": "Août", "ref": { "kind": "x", "from": 7, "to": 7 } }
+      ],
+      "correct": ["juin"],
+      "distractorRationale": {
+        "mars": "Mars connaît la plus forte hausse sur un mois (de 4 % à 11 %), mais l'écart reste sous le seuil de 15 %.",
+        "mai": "En mai, l'écart (13 %) se rapproche du seuil sans le dépasser : c'est un signal à surveiller, pas encore le déclencheur.",
+        "juil": "Juillet marque le pic (22 %), mais le seuil était déjà franchi en juin : attendre juillet retarde la réaction d'un mois."
+      },
+      "explanation": "La bonne réponse est juin. L'écart avec le prix de référence passe de 13 % en mai à 18 % en juin : c'est le premier mois où il dépasse le seuil de réévaluation de 15 %. Le plan de management des coûts a fait de ce seuil un déclencheur (trigger) : le chef de projet suit l'évolution du marché des matières premières en continu et, dès le franchissement, réévalue l'estimation à terminaison (EAC). Si l'écart dépasse ce que couvre la réserve pour aléas (contingency reserve), il prépare une demande de changement pour le CCB. La plus forte hausse mensuelle (mars) ou le pic (juillet) ne sont pas les bons repères : seul compte le premier dépassement du seuil convenu. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Seuil de réévaluation franchi : réévaluer l'EAC dès le premier dépassement, sans attendre le pic.",
+      "tags": ["env-externe", "evm"]
+    },
+    {
+      "id": "BUS-T08-0104",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Lingora, une startup d'apprentissage des langues, et accompagnez une équipe Scrum aux sprints de deux semaines. Le fournisseur du modèle d'IA de traduction intégré à l'application annonce que son tarif triplera dans deux mois. Le sprint en cours se termine dans six jours et le backlog produit ne prévoit rien à ce sujet. Complétez la démarche.",
+      "template": "Vous {{d1}}. Le Product Owner {{d2}}. Pour repérer plus tôt ce type de changement, l'équipe Scrum {{d3}}.",
+      "blanks": [
+        {
+          "id": "d1",
+          "options": [
+            "demandez aux développeurs de remplacer le modèle d'IA avant la fin du sprint en cours",
+            "partagez l'annonce avec le Product Owner, avec une estimation de son impact sur les coûts",
+            "attendez la première facture au nouveau tarif pour mesurer l'impact réel sur le budget",
+            "escaladez au sponsor pour obtenir une rallonge du budget d'exploitation du produit"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "d2",
+          "options": [
+            "impose aux développeurs d'ajouter la migration au sprint en cours, à la place d'une story prévue",
+            "gèle le backlog produit jusqu'à ce que le fournisseur confirme son nouveau tarif",
+            "compare la valeur des options (autre fournisseur, renégociation, usage limité) et réordonne le backlog"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "d3",
+          "options": [
+            "examine à chaque revue de sprint, avec les parties prenantes, ce qui a changé dans l'environnement",
+            "confie la veille externe à un audit annuel réalisé par la direction financière",
+            "consacre chaque Daily Scrum à une analyse complète de l'environnement externe"
+          ],
+          "correct": 0
+        }
+      ],
+      "distractorRationale": {
+        "d1": "Remplacer le modèle sans le Product Owner contourne le cadre Scrum, attendre la facture fait perdre deux mois de préparation, et escalader au sponsor est prématuré tant que le PO n'a pas évalué les options.",
+        "d2": "Imposer du travail en cours de sprint retire aux développeurs la gestion du Sprint Backlog ; geler le backlog revient à ignorer un changement déjà annoncé.",
+        "d3": "Un audit annuel est trop espacé pour une analyse continue, et le Daily Scrum sert aux développeurs à inspecter la progression vers l'objectif de sprint, pas à analyser l'environnement."
+      },
+      "explanation": "Le chef de projet ne subit pas le changement externe et ne décide pas seul : il partage l'annonce avec le Product Owner, avec une première estimation de son impact sur les coûts d'exploitation (d1). Le Product Owner, responsable de la valeur et de l'ordre du backlog produit (product backlog), compare les options et réordonne le backlog ; les développeurs intégreront ensuite le travail retenu dans un prochain sprint (d2). Enfin, la revue de sprint (Sprint Review) est le moment prévu par Scrum pour examiner avec les parties prenantes ce qui a changé dans l'environnement : en faire un rendez-vous systématique transforme une veille ponctuelle en analyse continue, utile notamment face à la dépendance envers un fournisseur d'IA (d3). Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Changement externe en agile : informer le PO, qui réordonne le backlog ; revoir l'environnement à chaque Sprint Review.",
+      "tags": ["env-externe", "backlog", "ia"]
+    }
+  ]
+}

@@ -81,6 +81,11 @@ export function Practice({ initialFilter }: { initialFilter?: PracticeFilter }) 
                 <option value="single">QCM réponse unique</option>
                 <option value="multiple">Réponses multiples</option>
                 <option value="case">Étude de cas</option>
+                <option value="graphic">Graphique</option>
+                <option value="matching">Appariement</option>
+                <option value="enhanced_matching">Appariement amélioré</option>
+                <option value="hotspot">Pointer-cliquer</option>
+                <option value="dropdown">Liste déroulante</option>
               </select>
             </label>
             <label className="field">

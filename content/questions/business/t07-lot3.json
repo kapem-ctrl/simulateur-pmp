@@ -1,0 +1,164 @@
+{
+  "domain": "business",
+  "task": 7,
+  "questions": [
+    {
+      "id": "BUS-T07-0101",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Hélioval Énergie. Une équipe Scrum livre par sprints un assistant d'IA générative qui rédige des brouillons de réponses aux clients. Les conseillers des centres de Brévannes et de Kermadec ont été formés en même temps et utilisent la même version. À Brévannes, ils sont évalués sur leur délai de traitement ; à Kermadec, sur un score de personnalisation des réponses. D'après le graphique, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "line",
+        "title": "Conseillers utilisant l'assistant d'IA",
+        "xLabel": "Mois après le lancement",
+        "yLabel": "% des conseillers",
+        "x": ["M1", "M2", "M3", "M4", "M5", "M6"],
+        "series": [
+          { "name": "Brévannes", "values": [12, 29, 47, 61, 70, 77] },
+          { "name": "Kermadec", "values": [11, 19, 22, 21, 23, 22] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Prolonger à Brévannes l'accompagnement de proximité afin de consolider la dynamique d'usage déjà engagée." },
+        { "id": "b", "text": "Faire présenter par des conseillers de Brévannes leurs gains de temps à leurs collègues de Kermadec." },
+        { "id": "c", "text": "Examiner avec la direction de Kermadec l'effet de son critère d'évaluation sur l'usage, et proposer de l'ajuster." },
+        { "id": "d", "text": "Demander au directeur du service client d'inscrire un taux d'usage minimal dans les objectifs annuels de Kermadec." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le graphique montre que l'usage décolle déjà à Brévannes (77 % en M6) : renforcer l'accompagnement là où tout va bien ne traite pas le plateau de Kermadec.",
+        "b": "Défendable, mais le témoignage des pairs ne lève pas un frein structurel : à Kermadec, le critère d'évaluation continuerait de décourager l'usage des brouillons.",
+        "d": "Imposer un taux d'usage relève du contrôle : il entrerait en conflit avec le critère de personnalisation et produirait une adhésion de façade sans traiter la cause."
+      },
+      "explanation": "Le graphique montre deux trajectoires opposées : Brévannes passe de 12 % à 77 % d'utilisateurs, tandis que Kermadec plafonne autour de 22 % dès le troisième mois. Les deux centres ont reçu la même formation et la même version : l'écart ne vient ni de l'outil ni des compétences, mais du contexte local. Le détail décisif est le système d'évaluation : à Kermadec, reprendre un brouillon proposé par l'IA peut sembler pénaliser le score de personnalisation. Le chef de projet vérifie cette hypothèse avec la direction du site, qui détient ce critère, et propose de l'aligner sur le changement, condition d'un renforcement (reinforcement) durable. Faire témoigner des pairs est une bonne pratique d'accompagnement, mais elle ne supprime pas l'obstacle : les conseillers resteraient évalués contre l'usage de l'outil. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Adoption inégale à formation égale : chercher le frein local (critères d'évaluation, culture) avant de multiplier les actions de persuasion.",
+      "tags": ["ia", "changement-org", "leadership"]
+    },
+    {
+      "id": "BUS-T07-0102",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Tessandre Industries, qui remplace son progiciel de gestion intégré (ERP). Le plan de management du projet prévoit la bascule simultanée de cinq services dans six semaines, et le plan d'accompagnement du changement fixe un seuil de préparation de 60 % de répondants favorables. Le graphique présente l'enquête de préparation au changement (change readiness) menée cette semaine. Quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Enquête de préparation au changement",
+        "xLabel": "Service",
+        "yLabel": "% de répondants favorables",
+        "x": ["Achats", "Production", "Qualité", "Finance", "Logistique"],
+        "series": [
+          { "name": "Compréhension", "values": [74, 82, 69, 88, 71] },
+          { "name": "Adhésion", "values": [68, 31, 64, 79, 66] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Multiplier en Production les réunions d'information sur les objectifs et les bénéfices attendus de l'ERP." },
+        { "id": "b", "text": "Rencontrer l'encadrement et des opérateurs de Production pour comprendre les raisons de leur faible adhésion." },
+        { "id": "c", "text": "Demander au directeur industriel de rappeler aux équipes de Production que la date de bascule reste ferme." },
+        { "id": "d", "text": "Soumettre au comité de contrôle des changements (CCB) un report de trois mois de la bascule de Production." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le graphique montre que Production comprend déjà très bien le projet (82 %) : davantage d'information ne traite pas le déficit d'adhésion.",
+        "c": "Rappeler que la date est ferme est une pression hiérarchique : elle obtient une conformité de façade et durcit la résistance au lieu d'en chercher les causes.",
+        "d": "Le report est demandé avant toute analyse des causes : rien n'indique encore qu'un délai de trois mois résoudrait le problème d'adhésion."
+      },
+      "explanation": "L'enquête distingue deux dimensions. Dans quatre services, la compréhension et l'adhésion dépassent le seuil de 60 %. En Production, la compréhension est même la plus haute après la Finance (82 %), mais l'adhésion tombe à 31 % : les équipes savent ce qui change et pourquoi, sans y adhérer. C'est un signal de résistance au changement, dont le chef de projet cherche d'abord les causes (crainte d'une baisse de cadence, charge de saisie, souvenir d'un déploiement difficile) en rencontrant l'encadrement et des opérateurs, avant d'ajuster le plan d'accompagnement. Multiplier les réunions d'information répond à un déficit de compréhension qui n'existe pas. Demander un report au CCB est prématuré : une demande de changement pourra venir, si nécessaire, après l'analyse d'impact. Rappeler que la date est ferme relève de la contrainte. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Enquête de préparation : compréhension faible, on informe ; adhésion faible, on comprend d'abord les résistances.",
+      "tags": ["changement-org"]
+    },
+    {
+      "id": "BUS-T07-0103",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Maisons Belcourt, une enseigne de bricolage qui déploie une application de gestion des stocks auprès de 300 vendeurs. Le projet est hybride : vagues de déploiement planifiées avec jalons, fonctionnalités livrées en itérations mensuelles. Une vague pilote a lieu en M1, puis l'application est étendue à tous les magasins. Placez chaque action d'accompagnement sur le mois où la situation du graphique la justifie le mieux.",
+      "chart": {
+        "kind": "line",
+        "title": "Adoption de l'application de stocks",
+        "xLabel": "Mois",
+        "yLabel": "Nombre",
+        "x": ["M1", "M2", "M3", "M4", "M5", "M6"],
+        "series": [
+          { "name": "Utilisateurs actifs", "values": [20, 70, 130, 110, 190, 260] },
+          { "name": "Demandes d'assistance", "values": [12, 45, 90, 40, 30, 15] },
+          { "name": "Cible d'utilisateurs", "values": [240, 240, 240, 240, 240, 240], "style": "dashed" }
+        ]
+      },
+      "targets": [
+        { "id": "m1", "label": "M1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "m2", "label": "M2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "m3", "label": "M3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "m4", "label": "M4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "m5", "label": "M5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "m6", "label": "M6", "ref": { "kind": "x", "from": 5, "to": 5 } }
+      ],
+      "tokens": [
+        { "id": "pilote", "text": "Recueillir les retours des premiers utilisateurs avant d'élargir" },
+        { "id": "assistance", "text": "Renforcer l'assistance de proximité pour absorber le pic de demandes" },
+        { "id": "recul", "text": "Analyser avec les vendeurs les causes du recul de l'usage" },
+        { "id": "retrait", "text": "Retirer l'ancien outil et transférer le support à l'exploitation" }
+      ],
+      "correct": { "pilote": "m1", "assistance": "m3", "recul": "m4", "retrait": "m6" },
+      "distractorRationale": {
+        "assistance": "Les demandes augmentent dès M2 (45), mais leur pic (90) est atteint en M3 : c'est ce mois-là que l'appui de proximité doit absorber l'afflux.",
+        "recul": "M4 est le seul mois où les utilisateurs actifs diminuent (de 130 à 110) : on en comprend les causes avec les vendeurs avant de corriger.",
+        "retrait": "En M5, 190 vendeurs seulement sont actifs, sous la cible de 240 : retirer l'ancien outil serait prématuré. La cible n'est dépassée qu'en M6."
+      },
+      "explanation": "Chaque action répond à un signal précis de la courbe d'adoption. En M1, la vague pilote (20 utilisateurs) sert à recueillir des retours avant l'extension. En M3, les demandes d'assistance atteignent leur pic (90) : on renforce l'appui de proximité pour éviter que la frustration ne s'installe. En M4, l'usage recule pour la seule fois (de 130 à 110) : on en analyse les causes avec les vendeurs avant d'ajuster, par exemple dans l'itération suivante. En M6 seulement, la cible de 240 utilisateurs est dépassée (260) et les demandes sont au plus bas : on peut retirer l'ancien outil et transférer le support à l'exploitation (transition to operations). Le retirer plus tôt forcerait l'usage avant que le changement soit ancré. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Accompagner selon la courbe d'adoption : retours du pilote, appui au pic de demandes, analyse du recul, retrait de l'ancien outil une fois la cible atteinte.",
+      "tags": ["changement-org", "transition"]
+    },
+    {
+      "id": "BUS-T07-0104",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Vous dirigez, selon une approche prédictive, le déploiement d'un logiciel de gestion de la maintenance pour la Régie des eaux du Val d'Ysse. Le plan de management et les références de base (baselines) sont approuvés. La direction générale annonce une réorganisation. Associez chaque effet de cette réorganisation sur le projet à l'action la plus appropriée du chef de projet.",
+      "left": [
+        { "id": "gel", "text": "Gel des budgets de projets pendant un trimestre" },
+        { "id": "experte", "text": "Ingénieure clé rattachée à une autre direction" },
+        { "id": "benef", "text": "Service bénéficiaire scindé en deux entités" },
+        { "id": "site", "text": "Techniciens regroupés sur un nouveau site" },
+        { "id": "equipe", "text": "Inquiétude de l'équipe face aux annonces" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Écouter les membres de l'équipe et partager régulièrement les informations confirmées" },
+        { "id": "r2", "text": "Identifier qui portera désormais les bénéfices et mettre à jour le registre des parties prenantes" },
+        { "id": "r3", "text": "Évaluer l'impact sur le coût et le délai, puis présenter des options au comité de contrôle des changements (CCB)" },
+        { "id": "r4", "text": "Revoir le calendrier et l'organisation des formations des futurs utilisateurs" },
+        { "id": "r5", "text": "Négocier avec son nouveau responsable hiérarchique sa disponibilité pour le projet" }
+      ],
+      "correct": { "gel": "r3", "experte": "r5", "benef": "r2", "site": "r4", "equipe": "r1" },
+      "distractorRationale": {
+        "gel": "Un gel budgétaire menace les références de base des coûts et du délai : il passe par l'analyse d'impact et la maîtrise intégrée des changements.",
+        "benef": "La scission change le propriétaire des bénéfices : il faut l'identifier pour préserver la justification du projet, pas seulement revoir les formations.",
+        "experte": "La disponibilité d'une ressource rattachée à une autre direction se négocie d'abord avec son nouveau responsable hiérarchique."
+      },
+      "explanation": "Une réorganisation touche le projet de plusieurs façons et chaque effet appelle une action précise. Le gel budgétaire menace les références de base des coûts et du délai : le chef de projet en évalue l'impact et présente des options au CCB, selon la maîtrise intégrée des changements. L'ingénieure rattachée à une autre direction reste une ressource possible : sa disponibilité se négocie avec son nouveau responsable hiérarchique. La scission du service bénéficiaire impose d'identifier le nouveau propriétaire des bénéfices et de mettre à jour le registre des parties prenantes (stakeholder register). Le regroupement des techniciens modifie l'organisation des formations. Enfin, l'inquiétude de l'équipe appelle de l'écoute et une communication fondée sur des informations confirmées plutôt que sur des rumeurs. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Réorganisation : traiter chaque effet par le bon levier (CCB, négociation des ressources, parties prenantes, formation, communication).",
+      "tags": ["changement-org", "gouvernance"]
+    }
+  ]
+}

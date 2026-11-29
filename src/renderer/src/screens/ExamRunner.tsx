@@ -6,9 +6,9 @@ import { api, formatDuration } from '../api'
 import { Calculator } from '../components/Calculator'
 import { CasePanel } from '../components/CasePanel'
 import { Dialog } from '../components/Dialog'
-import { Exhibit } from '../components/Exhibit'
 import { HighlightText, type HighlightHandle } from '../components/HighlightText'
-import { OptionList, toggleChoice } from '../components/OptionList'
+import { AnswerInput } from '../components/AnswerInput'
+import { toggleChoice } from '../components/OptionList'
 import { BreakScreen, IntroScreen, ReviewScreen, SurveyScreen, TutorialScreen } from './exam/parts'
 
 const SAVE_EVERY_MS = 5_000
@@ -300,19 +300,15 @@ export function ExamRunner({ initial }: { initial: ExamState }) {
                 ) : (
                   <>
                     <HighlightText ref={stem} className="stem" text={q.stem} ranges={itemState.highlights} />
-                    {q.chart && <Exhibit data={q.chart} />}
-                    {q.interaction === 'single' || q.interaction === 'multiple' ? (
-                      <OptionList
-                        question={q}
-                        order={item.optionOrder ?? q.options.map((o) => o.id)}
-                        response={itemState.response}
-                        struck={itemState.struck}
-                        onChange={(r) => dispatch({ type: 'answer', response: r })}
-                        onToggleStrike={(id) => dispatch({ type: 'toggleStrike', optionId: id })}
-                      />
-                    ) : (
-                      <p className="banner banner-warn">Ce type de question sera disponible au lot 3.</p>
-                    )}
+                    <AnswerInput
+                      key={q.id}
+                      question={q}
+                      order={item.optionOrder}
+                      response={itemState.response}
+                      struck={itemState.struck}
+                      onChange={(r) => dispatch({ type: 'answer', response: r })}
+                      onToggleStrike={(id) => dispatch({ type: 'toggleStrike', optionId: id })}
+                    />
                   </>
                 )}
               </div>

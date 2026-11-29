@@ -4,10 +4,10 @@ import { isCorrect } from '@shared/scoring'
 import type { CaseStudy, Question, Response } from '@shared/schema'
 import { api } from '../api'
 import { CasePanel } from './CasePanel'
-import { Exhibit } from './Exhibit'
 import { Explanation } from './Explanation'
 import { FlagDialog } from './FlagDialog'
-import { OptionList, toggleChoice } from './OptionList'
+import { AnswerInput } from './AnswerInput'
+import { toggleChoice } from './OptionList'
 
 interface Props {
   /** Question suivante, en excluant celles déjà vues dans la série. */
@@ -123,10 +123,7 @@ export function Drill({ fetchNext, record, emptyState, onScore }: Props) {
           {DOMAINS[q.domain].fr} · tâche {q.task}
         </h2>
         <div className="stem">{q.stem}</div>
-        {q.chart && <Exhibit data={q.chart} />}
-        {(q.interaction === 'single' || q.interaction === 'multiple') && (
-          <OptionList question={q} order={q.options.map((o) => o.id)} response={response} onChange={checked ? undefined : setResponse} reveal={checked} />
-        )}
+        <AnswerInput key={q.id} question={q} response={response} onChange={checked ? undefined : setResponse} reveal={checked} />
         {checked && (
           <div className={`verdict-banner banner ${ok ? 'banner-ok' : 'banner-bad'}`} role="status" style={{ marginTop: '1rem' }}>
             {ok ? '✓ Bonne réponse.' : '✗ Réponse incorrecte.'}

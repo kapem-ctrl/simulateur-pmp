@@ -1,18 +1,45 @@
 {
-  "palier": 150,
-  "comment": "Cibles du palier en cours. bank:validate signale en erreur tout écart hors tolérance. Paliers suivants : 600 puis 1500.",
+  "palier": 250,
+  "comment": "Cibles du palier en cours. bank:validate signale en erreur tout écart hors tolérance. Paliers : 150 (lot 1), 250 (lot 3), 600 puis 1500 (lot 4).",
   "targets": {
-    "total": 150,
-    "minPerTask": 4,
+    "total": 250,
+    "minPerTask": 8,
     "minCases": 8,
-    "domainShare": { "people": 0.33, "process": 0.41, "business": 0.26 },
+    "domainShare": {
+      "people": 0.33,
+      "process": 0.41,
+      "business": 0.26
+    },
     "domainTolerance": 0.04,
     "predictiveShare": 0.4,
     "predictiveTolerance": 0.06,
-    "difficultyShare": { "1": 0.2, "2": 0.5, "3": 0.3 },
+    "difficultyShare": {
+      "1": 0.2,
+      "2": 0.5,
+      "3": 0.3
+    },
     "difficultyTolerance": 0.08,
     "answerPositionTolerance": 0.1,
-    "lengthRankMax": 0.4
+    "lengthRankMax": 0.4,
+    "typeMin": {
+      "graphic": 35,
+      "matching": 12,
+      "enhanced_matching": 12,
+      "hotspot": 12,
+      "dropdown": 12
+    }
   },
-  "renderableExhibitKinds": ["table", "dashboard"]
+  "renderableExhibitKinds": [
+    "table",
+    "dashboard",
+    "burndown",
+    "burnup",
+    "scurve",
+    "cfd",
+    "line",
+    "bar",
+    "pi_matrix",
+    "gantt",
+    "kanban"
+  ]
 }

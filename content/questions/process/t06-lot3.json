@@ -1,0 +1,160 @@
+{
+  "domain": "process",
+  "task": 6,
+  "questions": [
+    {
+      "id": "PRO-T06-0101",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la construction d'une station d'épuration, gérée selon un plan de management prédictif. Le contrat impose la date de mise en service, sous peine de lourdes pénalités, et le sponsor exige que tout retard soit rattrapé. D'après le graphique de valeur acquise cumulée arrêté à fin M6, quelle estimation à l'achèvement (EAC, estimate at completion) devez-vous présenter au comité de pilotage ?",
+      "chart": {
+        "kind": "scurve",
+        "title": "Station d'épuration — valeurs cumulées (k€)",
+        "xLabel": "Mois",
+        "yLabel": "k€",
+        "x": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M10"],
+        "series": [
+          { "name": "PV", "values": [100, 250, 450, 700, 950, 1200, 1450, 1700, 1900, 2000] },
+          { "name": "EV", "values": [100, 230, 400, 600, 800, 1000, null, null, null, null] },
+          { "name": "AC", "values": [105, 270, 480, 720, 960, 1250, null, null, null, null] }
+        ],
+        "note": "Données arrêtées à fin M6. Budget à l'achèvement (BAC) : 2 000 k€."
+      },
+      "options": [
+        { "id": "a", "text": "2 250 k€, car l'écart est ponctuel : le travail restant sera réalisé au coût prévu au budget." },
+        { "id": "b", "text": "2 500 k€, car l'efficacité des coûts constatée depuis plusieurs mois devrait se maintenir." },
+        { "id": "c", "text": "2 750 k€, car l'efficacité des coûts et le rattrapage imposé du retard pèseront sur le reste." },
+        { "id": "d", "text": "2 000 k€, car la réserve de management absorbera l'écart, sans qu'il faille revoir la prévision." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La formule AC + (BAC − EV) suppose un écart ponctuel ; or l'AC s'éloigne de l'EV chaque mois depuis M2 : la sous-performance des coûts est durable.",
+        "b": "BAC / CPI ne reflète que la tendance des coûts ; elle sous-estime le coût final quand le retard visible (EV sous PV) doit être rattrapé pour tenir une date imposée.",
+        "d": "La réserve de management est hors de la référence de base et sa mobilisation relève de la gouvernance ; annoncer 2 000 k€ masquerait au comité un dépassement certain."
+      },
+      "explanation": "À fin M6, le graphique donne PV = 1 200 k€, EV = 1 000 k€ et AC = 1 250 k€ : CPI = 1 000 / 1 250 = 0,80 et SPI = 1 000 / 1 200 ≈ 0,83. L'écart n'est pas ponctuel : le CPI reste proche de 0,83 de M3 à M5 puis se dégrade, ce qui écarte AC + (BAC − EV). BAC / CPI (2 500 k€) conviendrait si seule la tendance des coûts comptait ; mais la date de mise en service est imposée et le retard doit être rattrapé, ce qui alourdira le coût du travail restant (renforts, heures supplémentaires). On retient donc la formule qui combine les deux indices : EAC = AC + (BAC − EV) / (CPI × SPI) = 1 250 + 1 000 / (0,80 × 5/6) = 1 250 + 1 500 = 2 750 k€, soit un écart à l'achèvement (VAC, variance at completion) de −750 k€. Le chef de projet présente cette prévision honnête, ses hypothèses et des options de décision au comité de pilotage. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Coût et délai pèsent tous deux (date imposée à tenir) : EAC = AC + (BAC − EV) / (CPI × SPI).",
+      "tags": ["evm", "estimation"]
+    },
+    {
+      "id": "PRO-T06-0102",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [6],
+      "approach": "hybrid",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 2,
+      "stem": "Une cheffe de projet pilote le déploiement d'une billettique pour un réseau de tramways selon une approche hybride : l'installation des valideurs suit des phases prédictives, l'application mobile est développée en itérations. Le graphique présente la valeur planifiée (PV), la valeur acquise (EV) et le coût réel (AC) cumulés de la partie prédictive. Glissez chaque statut sur le mois qu'il décrit (un mois reste sans étiquette).",
+      "chart": {
+        "kind": "scurve",
+        "title": "Installation des valideurs — valeurs cumulées (k€)",
+        "xLabel": "Mois",
+        "yLabel": "k€",
+        "x": ["M1", "M2", "M3", "M4", "M5", "M6"],
+        "series": [
+          { "name": "PV", "values": [60, 140, 240, 360, 480, 600] },
+          { "name": "EV", "values": [60, 170, 210, 320, 500, null] },
+          { "name": "AC", "values": [60, 150, 190, 350, 540, null] }
+        ],
+        "note": "Données arrêtées à fin M5."
+      },
+      "targets": [
+        { "id": "m1", "label": "M1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "m2", "label": "M2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "m3", "label": "M3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "m4", "label": "M4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "m5", "label": "M5", "ref": { "kind": "x", "from": 4, "to": 4 } }
+      ],
+      "tokens": [
+        { "id": "avance-eco", "text": "En avance, sous le budget" },
+        { "id": "retard-eco", "text": "En retard, sous le budget" },
+        { "id": "retard-surcout", "text": "En retard, en dépassement" },
+        { "id": "avance-surcout", "text": "En avance, en dépassement" }
+      ],
+      "correct": { "avance-eco": "m2", "retard-eco": "m3", "retard-surcout": "m4", "avance-surcout": "m5" },
+      "distractorRationale": {
+        "retard-surcout": "En M4, l'AC (350) reste sous la PV (360), mais il dépasse l'EV (320) : le coût se juge en comparant EV et AC, pas AC et PV.",
+        "avance-eco": "En M2, l'AC (150) dépasse la PV (140), mais il reste sous l'EV (170) : le projet est bien sous le budget.",
+        "avance-surcout": "En M5, l'EV (500) dépasse la PV (480) mais reste sous l'AC (540) : l'avance a été regagnée au prix d'un surcoût."
+      },
+      "explanation": "Le délai se lit en comparant EV et PV (SPI = EV / PV), le coût en comparant EV et AC (CPI = EV / AC), jamais AC et PV. M1 est exactement conforme au plan. M2 : EV 170 au-dessus de PV 140 et de AC 150 (SPI 1,21 ; CPI 1,13). M3 : EV 210 sous PV 240 mais au-dessus de AC 190 (SPI 0,875 ; CPI 1,11). M4 : EV 320 sous PV 360 et sous AC 350 (SPI 0,89 ; CPI 0,91). M5 : EV 500 au-dessus de PV 480 mais sous AC 540 (SPI 1,04 ; CPI 0,93) : l'avance a été regagnée au prix d'un surcoût, comme lors d'une compression de l'échéancier par ajout de ressources (crashing). Dans un projet hybride, ces indicateurs de la partie prédictive alimentent les rapports à la gouvernance, à côté des métriques agiles de l'application. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Délai : comparer EV et PV ; coût : comparer EV et AC, jamais AC et PV.",
+      "tags": ["evm"]
+    },
+    {
+      "id": "PRO-T06-0103",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [3, 5],
+      "approach": "agile",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet d'une plateforme de télémédecine développée en Scrum. La release est financée pour 12 sprints, sur la base d'un coût d'équipe de 50 k€ par sprint. Le graphique montre le coût réel des huit premiers sprints. Cliquez sur le sprint à partir duquel l'écart de coût devient durable et doit être intégré à la prévision présentée au Product Owner et au sponsor.",
+      "chart": {
+        "kind": "bar",
+        "title": "Télémédecine — coût réel par sprint (k€)",
+        "xLabel": "Sprint",
+        "yLabel": "k€",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Coût réel", "values": [50, 49, 78, 51, 50, 62, 63, 62] }
+        ],
+        "note": "Coût prévu : 50 k€ par sprint."
+      },
+      "zones": [
+        { "id": "s1", "label": "S1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "s2", "label": "S2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "s3", "label": "S3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "s4", "label": "S4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "s5", "label": "S5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "s6", "label": "S6", "ref": { "kind": "x", "from": 5, "to": 5 } },
+        { "id": "s7", "label": "S7", "ref": { "kind": "x", "from": 6, "to": 6 } },
+        { "id": "s8", "label": "S8", "ref": { "kind": "x", "from": 7, "to": 7 } }
+      ],
+      "correct": ["s6"],
+      "distractorRationale": {
+        "s3": "Le pic de S3 (78 k€) est isolé : S4 et S5 reviennent au coût prévu. Cet écart ponctuel, déjà compté dans le coût réel, ne change pas le coût des sprints restants.",
+        "s7": "S7 confirme le nouveau palier de coût, mais l'écart durable a commencé dès S6."
+      },
+      "explanation": "Avec une équipe stable, le coût par sprint est quasi fixe : c'est l'indicateur de suivi des dépenses le plus simple en agile. Le pic de S3 (78 k€) est ponctuel, puisque S4 et S5 reviennent à 50 k€. À partir de S6, en revanche, chaque sprint coûte environ 62 k€, soit 12 k€ de plus que prévu : un nouveau palier s'est installé (renfort permanent, hausse d'un tarif). Le chef de projet l'intègre à la prévision : les quatre sprints restants coûteraient environ 4 × 62 = 248 k€ au lieu de 200 k€. Il partage cette prévision avec le Product Owner (PO) et le sponsor, qui arbitrent le backlog ou le financement. Distinguer un écart ponctuel d'un écart durable relève du même raisonnement que le choix de l'estimation à l'achèvement (EAC, estimate at completion). Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Coût par sprint : un pic isolé est ponctuel ; un nouveau palier est durable et modifie la prévision.",
+      "tags": ["metriques-agiles", "estimation"]
+    },
+    {
+      "id": "PRO-T06-0104",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [2, 7],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 1,
+      "stem": "Une startup de logistique développe en Scrum une application de suivi des livraisons. Le budget validé par le comité d'investissement comprend une réserve pour aléas (contingency reserve) de 40 k€, calculée pour les risques du registre, dont le changement annoncé de l'interface de paiement d'un partenaire. Le comité détient en outre une réserve de management (management reserve). Ce changement d'interface survient et représente 25 k€ de travail supplémentaire. Complétez l'analyse du chef de projet.",
+      "template": "Le surcoût de 25 k€ est couvert par {{d1}}, car il découle d'un risque {{d2}}. Le chef de projet {{d3}}.",
+      "blanks": [
+        { "id": "d1", "options": ["la réserve de management", "un financement complémentaire du comité", "la réserve pour aléas"], "correct": 2 },
+        { "id": "d2", "options": ["identifié et chiffré lors de la planification", "non identifié (inconnu inconnu)", "transféré par contrat au partenaire"], "correct": 0 },
+        { "id": "d3", "options": ["demande au comité de débloquer la réserve de management", "fait inscrire le travail au backlog produit avec le Product Owner et met à jour le registre des risques", "demande aux développeurs d'absorber le travail dans le sprint en cours sans le signaler"], "correct": 1 }
+      ],
+      "distractorRationale": {
+        "d1": "La réserve de management couvre les événements non identifiés et relève du comité ; ici, le risque était prévu et la réserve pour aléas de 40 k€ suffit.",
+        "d2": "Le scénario indique que ce changement figurait au registre : ce n'est ni un inconnu inconnu ni un risque transféré au partenaire.",
+        "d3": "Solliciter la réserve de management est inutile pour un risque identifié, et absorber le travail en silence masque l'écart et contourne le Product Owner."
+      },
+      "explanation": "Le changement d'interface figurait au registre des risques (risk register) et la réserve pour aléas a été calculée pour lui : c'est un inconnu connu. Quand il survient, il devient un point à traiter (issue), et le chef de projet utilise la réserve pour aléas (25 k€ sur 40 k€) dans le cadre de son autorité, sans solliciter le comité. La réserve de management, hors de la référence de base, est destinée aux inconnus inconnus et sa mobilisation relève de la gouvernance. En Scrum, le travail supplémentaire passe par le backlog produit : le Product Owner l'ordonne selon la valeur et les développeurs l'intègrent à leur planification. Le chef de projet met à jour le registre des risques et le suivi de la réserve restante (15 k€), puis informe les parties prenantes. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Risque du registre qui survient : réserve pour aléas, puis mise à jour du registre et du backlog produit.",
+      "tags": ["risk-responses", "backlog"]
+    }
+  ]
+}

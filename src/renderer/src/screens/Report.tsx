@@ -6,10 +6,9 @@ import { BAND_LABEL, readiness, READY_PCT, type ExamHistoryEntry, type ScoreLine
 import { useApp } from '../App'
 import { api, formatDate, formatDuration, pct } from '../api'
 import { CasePanel } from '../components/CasePanel'
-import { Exhibit } from '../components/Exhibit'
 import { Explanation } from '../components/Explanation'
 import { FlagDialog } from '../components/FlagDialog'
-import { OptionList } from '../components/OptionList'
+import { AnswerInput } from '../components/AnswerInput'
 
 const TYPE_LABEL: Record<string, string> = {
   single: 'QCM réponse unique',
@@ -315,10 +314,7 @@ function Correction({ rec, questions, cases }: { rec: ExamRecord; questions: Map
           ) : (
             <section className="card">
               <div className="stem">{q.stem}</div>
-              {q.chart && <Exhibit data={q.chart} />}
-              {(q.interaction === 'single' || q.interaction === 'multiple') && (
-                <OptionList question={q} order={item.optionOrder ?? q.options.map((o) => o.id)} response={st.response} reveal />
-              )}
+              <AnswerInput key={q.id} question={q} order={item.optionOrder} response={st.response} reveal />
               <Explanation question={q} order={item.optionOrder} />
               <div className="row" style={{ marginTop: '1rem' }}>
                 <span className="spacer" />

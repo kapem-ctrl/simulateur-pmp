@@ -1,0 +1,185 @@
+{
+  "domain": "business",
+  "task": 4,
+  "questions": [
+    {
+      "id": "BUS-T04-0101",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [2, 3, 5],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la réhabilitation d'une station d'épuration de Val-Sorel Agglomération, une collectivité fictive. Le projet suit une approche prédictive avec des références de base (baselines) approuvées. Votre délégation couvre les dépenses imprévues jusqu'à 40 000 € sur la réserve pour aléas (contingency reserve) ; au-delà, la décision revient au sponsor. Vous préparez la réunion d'avancement à partir de l'extrait ci-dessus du journal des points à traiter (issue log). Quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "table",
+        "title": "Journal des points à traiter (extrait au 28/05)",
+        "columns": ["ID", "Point à traiter", "Origine", "Impact estimé", "Responsable", "Statut"],
+        "rows": [
+          ["P-12", "Vannes motorisées livrées avec 3 semaines de retard", "Risque R-04 réalisé", "Chemin critique ; surcoût 18 k€", "Aurélien (achats)", "Plan de contingence en cours, livraison de secours le 03/06"],
+          ["P-14", "Fissures dans le bassin 2, découvertes au vidage", "Non identifié", "Chemin critique ; reprise estimée à 120 k€", "Non attribué", "Ouvert depuis 4 jours"],
+          ["P-15", "Plaintes de riverains sur le bruit du chantier", "Partie prenante", "Modéré", "Chef de projet", "Réunion publique le 10/06"],
+          ["P-16", "Badges d'accès d'un sous-traitant expirés", "Non identifié", "Faible", "Inès (sécurité du site)", "Renouvellement prévu le 31/05"]
+        ],
+        "note": "Le surcoût de P-12 est imputé sur la réserve pour aléas."
+      },
+      "options": [
+        { "id": "a", "text": "Engager la réserve pour aléas afin de lancer dès cette semaine la reprise du bassin 2 et de protéger le chemin critique." },
+        { "id": "b", "text": "Escalader P-14 au sponsor dès aujourd'hui pour qu'il désigne un responsable et choisisse lui-même la solution de reprise." },
+        { "id": "c", "text": "Nommer un responsable pour P-14, analyser avec lui les options de reprise et leurs effets, puis conseiller le sponsor." },
+        { "id": "d", "text": "Retirer P-12 du journal, puisque le risque R-04 et sa réponse sont déjà suivis dans le registre des risques (risk register)." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La reprise, estimée à 120 k€, dépasse votre délégation de 40 k€, et la réserve pour aléas couvre les risques identifiés, pas un événement imprévu comme P-14.",
+        "b": "L'escalade se justifie au-delà de 40 k€, mais elle vient après l'analyse : désigner le responsable et préparer les options est le travail du chef de projet, pas celui du sponsor.",
+        "d": "Un risque qui se réalise devient un point à traiter : P-12 reste au journal, avec son responsable et son statut, jusqu'à sa résolution complète."
+      },
+      "explanation": "P-14 est le point le plus critique et le moins maîtrisé : il touche le chemin critique, n'a ni responsable ni échéance, et reste ouvert depuis quatre jours. Le premier geste de gestion des points à traiter est donc de lui attribuer un responsable, puis d'analyser avec l'équipe et les experts les options de reprise, y compris une éventuelle solution de contournement (workaround). Le détail décisif est le seuil d'autorité : la reprise, estimée à 120 k€, dépasse votre délégation de 40 k€ et découle d'un événement non identifié, qui ne relève pas de la réserve pour aléas. Le chef de projet se présente donc devant le sponsor avec une analyse et une recommandation, au besoin sous forme de demande de changement, au lieu de lui transmettre le problème brut. P-12, lui, est un risque réalisé : il reste suivi au journal jusqu'à sa résolution. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Point à traiter sans responsable : l'attribuer et l'analyser ; au-delà du seuil d'autorité, escalader avec une recommandation.",
+      "tags": ["risk-responses", "escalade"]
+    },
+    {
+      "id": "BUS-T04-0102",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [1, 4],
+      "approach": "hybrid",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 2,
+      "stem": "Vous dirigez le déploiement hybride d'un logiciel de gestion des stocks pour Ottenwald, un brasseur fictif : les phases et le jalon de mise en service sont pilotés en prédictif, et l'équipe développe en flux Kanban. En huit semaines, un obstacle a bloqué les tests puis a été levé, et une demande de changement approuvée par le comité de contrôle des changements (CCB) a ajouté des fonctionnalités. Glissez chaque événement sur la semaine où il apparaît dans le diagramme de flux cumulé (CFD).",
+      "chart": {
+        "kind": "cfd",
+        "title": "Flux de l'équipe — cartes par état",
+        "xLabel": "Semaine",
+        "yLabel": "Cartes",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Terminé", "values": [2, 5, 5, 5, 5, 13, 16, 19] },
+          { "name": "En test", "values": [2, 2, 5, 8, 9, 2, 2, 2] },
+          { "name": "En cours", "values": [4, 4, 4, 4, 5, 5, 5, 5] },
+          { "name": "À faire", "values": [22, 19, 16, 13, 21, 20, 17, 14] }
+        ]
+      },
+      "targets": [
+        { "id": "s1", "label": "S1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "s2", "label": "S2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "s3", "label": "S3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "s4", "label": "S4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "s5", "label": "S5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "s6", "label": "S6", "ref": { "kind": "x", "from": 5, "to": 5 } },
+        { "id": "s7", "label": "S7", "ref": { "kind": "x", "from": 6, "to": 6 } },
+        { "id": "s8", "label": "S8", "ref": { "kind": "x", "from": 7, "to": 7 } }
+      ],
+      "tokens": [
+        { "id": "blocage", "text": "Début du blocage en test" },
+        { "id": "ajout", "text": "Ajout du changement approuvé" },
+        { "id": "levee", "text": "Levée de l'obstacle" }
+      ],
+      "correct": { "blocage": "s3", "ajout": "s5", "levee": "s6" },
+      "distractorRationale": {
+        "blocage": "La bande En test est la plus large en S5, mais le blocage commence dès S3, première semaine où la bande Terminé cesse de monter.",
+        "ajout": "L'élargissement de la bande En test (S3 à S5) n'est pas un ajout de travail : seul le haut du diagramme, le total des cartes, signale un ajout, et il ne saute qu'en S5.",
+        "levee": "En S7, le flux est déjà revenu à la normale ; c'est en S6 que la bande Terminé fait un bond et que la file En test se vide."
+      },
+      "explanation": "Dans un diagramme de flux cumulé (cumulative flow diagram), chaque bande représente les cartes d'un état. De S2 à S5, la bande Terminé reste à 5 cartes alors que la bande En test passe de 2 à 9 : les cartes entrent en test sans en sortir, le blocage commence donc en S3. En S5, le haut du diagramme passe de 30 à 40 cartes : c'est l'ajout des fonctionnalités approuvées par le CCB. En S6, Terminé bondit de 5 à 13 et la file En test retombe à 2 : l'obstacle est levé. Savoir lire ces signaux permet au chef de projet d'évaluer l'impact d'un obstacle sur le flux, et donc sur le jalon de mise en service, puis de vérifier qu'il est réellement levé. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "CFD : une bande qui s'élargit au-dessus d'un Terminé plat signale un blocage ; un saut du haut signale un ajout de travail.",
+      "tags": ["kanban", "metriques-agiles"]
+    },
+    {
+      "id": "BUS-T04-0103",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui fait évoluer le site marchand de Maison Kerlan, un distributeur fictif. L'équipe visualise son travail sur un tableau Kanban avec des limites de travail en cours (WIP limits). Depuis une semaine, aucune carte n'a été livrée et le délai de traversée (lead time) s'allonge. D'après le tableau, cliquez sur la colonne qui bloque le flux et où l'équipe doit concentrer son effort en priorité.",
+      "chart": {
+        "kind": "kanban",
+        "title": "Tableau de l'équipe Kerlan — semaine 22",
+        "columns": [
+          { "name": "À faire", "cards": ["K-52 Panier", "K-53 Avis", "K-54 Filtres"] },
+          { "name": "Développement", "wip": 4, "cards": ["K-44 à tester", "K-45 à tester", "K-46 à tester", "K-47 en cours", "K-48 en cours", "K-49 en cours"] },
+          { "name": "Test", "wip": 3, "cards": ["K-41 BLOQUÉE", "K-42 BLOQUÉE", "K-43 BLOQUÉE"] },
+          { "name": "Déploiement", "wip": 2, "cards": [] },
+          { "name": "Terminé", "cards": ["K-37", "K-38", "K-39", "K-40"] }
+        ],
+        "note": "BLOQUÉE : en attente d'un environnement de recette depuis 6 jours. « à tester » : développement fini, carte en attente d'une place en Test."
+      },
+      "zones": [
+        { "id": "afaire", "label": "À faire", "ref": { "kind": "column", "index": 0 } },
+        { "id": "dev", "label": "Développement", "ref": { "kind": "column", "index": 1 } },
+        { "id": "test", "label": "Test", "ref": { "kind": "column", "index": 2 } },
+        { "id": "deploy", "label": "Déploiement", "ref": { "kind": "column", "index": 3 } },
+        { "id": "termine", "label": "Terminé", "ref": { "kind": "column", "index": 4 } }
+      ],
+      "correct": ["test"],
+      "distractorRationale": {
+        "dev": "La limite de WIP y est dépassée, mais c'est une conséquence : trois cartes finies attendent une place en Test, et l'équipe continue d'en démarrer de nouvelles.",
+        "deploy": "Déploiement est vide parce qu'il n'est plus alimenté : c'est l'effet du blocage en amont, pas sa cause.",
+        "afaire": "La file d'attente À faire est courte et sans limite de WIP : elle ne freine pas le flux."
+      },
+      "explanation": "Le goulot d'étranglement (bottleneck) est la colonne Test : elle a atteint sa limite de WIP avec trois cartes bloquées, si bien que plus rien n'en sort. En aval, Déploiement est vide, car il n'est plus alimenté ; en amont, Développement dépasse sa limite parce que les développeurs continuent de démarrer du travail que Test ne peut pas absorber. La limite dépassée attire l'œil, mais elle n'est qu'un symptôme. Le Scrum Master rend l'obstacle visible, aide l'équipe à le traiter en priorité, par exemple en mobilisant plusieurs membres sur le déblocage du test plutôt qu'en lançant de nouvelles cartes, et intervient lui-même si la cause, ici l'environnement de recette, dépasse l'équipe. C'est le principe Kanban : arrêter de commencer, commencer à finir (stop starting, start finishing). Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Kanban : le goulot est la colonne où le travail s'arrête, pas celle qui déborde en amont.",
+      "tags": ["kanban", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T04-0104",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [3, 4],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe la plateforme de réservation en ligne de Valmonte Thermes, un groupe thermal fictif. Au Daily Scrum, Lina, développeuse, explique que son ancien responsable hiérarchique lui confie chaque jour des tickets de support sur une application historique : sa story n'avance plus depuis trois jours. Deux collègues veulent aussitôt en débattre. Complétez la conduite à tenir.",
+      "template": "Le Scrum Master {{d1}}. Comme cet obstacle (impediment) dépasse ce que les développeurs peuvent régler eux-mêmes, il {{d2}}. Enfin, il {{d3}}.",
+      "blanks": [
+        {
+          "id": "d1",
+          "options": [
+            "ouvre le débat sur-le-champ avec toute l'équipe pour trouver une solution",
+            "laisse le Daily Scrum se terminer dans sa boîte de temps (timebox) et propose d'en parler juste après",
+            "demande au Product Owner de retirer la story de Lina du sprint en cours"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "d2",
+          "options": [
+            "répartit lui-même le travail de Lina entre les autres développeurs",
+            "demande à Lina de refuser seule les tickets de son ancien responsable",
+            "rencontre l'ancien responsable de Lina pour convenir d'un autre circuit pour ces demandes de support",
+            "signale le comportement de ce responsable au service des ressources humaines"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "d3",
+          "options": [
+            "suit l'obstacle de façon visible jusqu'à ce que Lina confirme qu'il est levé",
+            "considère l'obstacle levé dès la fin de son entretien avec le responsable",
+            "attend la rétrospective pour vérifier si les sollicitations ont cessé"
+          ],
+          "correct": 0
+        }
+      ],
+      "distractorRationale": {
+        "d1": "Transformer le Daily Scrum en séance de résolution dépasse sa boîte de temps et mobilise toute l'équipe ; retirer la story est prématuré tant que l'obstacle n'a pas été traité.",
+        "d2": "Redistribuer le travail ou laisser Lina gérer seule son ancien responsable ne supprime pas la cause ; saisir les ressources humaines est une escalade prématurée, sans dialogue préalable.",
+        "d3": "Un entretien ne prouve pas que l'obstacle est levé, et attendre la rétrospective laisse le sprint se dégrader : le suivi se fait en continu."
+      },
+      "explanation": "Le Daily Scrum est un événement de 15 minutes des développeurs (Developers) pour inspecter leur progression vers l'objectif de sprint (Sprint Goal) ; le Scrum Master veille à ce qu'il respecte sa boîte de temps, et la discussion détaillée a lieu juste après avec les personnes concernées. Les sollicitations de l'ancien responsable sont un obstacle organisationnel que l'équipe ne peut pas lever seule : en leader-serviteur (servant leader), le Scrum Master va voir ce responsable pour convenir d'un autre circuit pour les demandes de support, dans un esprit de collaboration et non de sanction. Enfin, il garde l'obstacle visible et vérifie avec Lina qu'il est réellement levé, au lieu de le croire réglé après un simple entretien. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Obstacle organisationnel : le Scrum Master le traite après le Daily Scrum, auprès de sa source, et le suit jusqu'à sa levée effective.",
+      "tags": ["scrum-roles", "leadership"]
+    }
+  ]
+}

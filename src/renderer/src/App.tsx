@@ -2,7 +2,9 @@ import { createContext, useCallback, useContext, useEffect, useState } from 'rea
 import { DEFAULT_SETTINGS, type AppInfo, type AppSettings, type PracticeFilter } from '@shared/api'
 import type { ExamState } from '@shared/examEngine'
 import { api } from './api'
+import { AgileMode } from './screens/AgileMode'
 import { Dashboard } from './screens/Dashboard'
+import { EvmSeries } from './screens/EvmSeries'
 import { ExamRunner } from './screens/ExamRunner'
 import { Home } from './screens/Home'
 import { History } from './screens/History'
@@ -18,6 +20,8 @@ export type Route =
   | { name: 'practice'; filter?: PracticeFilter }
   | { name: 'dashboard' }
   | { name: 'review' }
+  | { name: 'evm' }
+  | { name: 'agile' }
   | { name: 'history' }
   | { name: 'settings' }
 
@@ -93,6 +97,8 @@ export function App() {
       {route.name === 'practice' && <Practice initialFilter={route.filter} />}
       {route.name === 'dashboard' && <Dashboard />}
       {route.name === 'review' && <ReviewErrors />}
+      {route.name === 'evm' && <EvmSeries />}
+      {route.name === 'agile' && <AgileMode />}
       {route.name === 'history' && <History />}
       {route.name === 'settings' && <Settings />}
     </AppContext.Provider>

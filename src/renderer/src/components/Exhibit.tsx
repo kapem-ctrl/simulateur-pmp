@@ -1,9 +1,11 @@
 import type { Exhibit as ExhibitData } from '@shared/schema'
+import { isSvgExhibit, QuestionChart } from '../charts/QuestionChart'
 
 const STATUS_LABEL = { ok: 'conforme', warn: 'à surveiller', bad: 'critique' } as const
 
 /** Pièce jointe d'une question ou d'une étude de cas (tableau, tableau de bord). */
 export function Exhibit({ data }: { data: ExhibitData }) {
+  if (isSvgExhibit(data)) return <QuestionChart data={data} />
   return (
     <figure className="exhibit" style={{ margin: '1rem 0' }}>
       <figcaption className="exhibit-title">{data.title}</figcaption>
@@ -43,9 +45,6 @@ export function Exhibit({ data }: { data: ExhibitData }) {
               </div>
             ))}
           </div>
-        )}
-        {data.kind !== 'table' && data.kind !== 'dashboard' && (
-          <p className="muted">Ce type de graphique sera affiché à partir du lot 3.</p>
         )}
         {data.note && <p className="small muted" style={{ marginTop: '0.5rem' }}>{data.note}</p>}
       </div>

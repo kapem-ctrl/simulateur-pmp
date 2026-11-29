@@ -1,0 +1,158 @@
+{
+  "domain": "business",
+  "task": 3,
+  "questions": [
+    {
+      "id": "BUS-T03-0101",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez le projet hybride de refonte de la billetterie d'un réseau de musées. Le plan de gouvernance confie au Product Owner (PO) les changements sans effet sur un jalon de phase ni sur le budget : il les arbitre dans le backlog produit. Les autres passent par le comité de contrôle des changements (CCB), qui se réunit chaque mois. D'après le journal des changements (change log) ci-dessus, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "table",
+        "title": "Journal des changements — refonte de la billetterie (extrait)",
+        "columns": ["ID", "Demande", "Impact estimé", "Circuit", "Statut"],
+        "rows": [
+          ["DC-11", "Paiement sans contact aux caisses", "+22 k€ ; jalon J2 décalé de 2 sem.", "CCB", "Approuvée ; références de base mises à jour"],
+          ["DC-12", "Tarif famille dans l'application", "Aucun jalon ; 5 points", "PO", "Planifiée à l'itération 6"],
+          ["DC-13", "Billet combiné avec un partenaire", "+35 k€", "CCB", "Soumise il y a 1 sem. ; en attente de séance"],
+          ["DC-14", "Échange de la story « avis visiteurs » contre « liste d'attente », de même taille", "Aucun jalon ; budget inchangé", "CCB", "Reportée 2 fois par le CCB, jugée mineure ; en attente depuis 6 sem."],
+          ["DC-15", "Nouvelle police des bornes", "Aucun jalon ; 1 point", "PO", "Refusée ; demandeur informé"]
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Demander au CCB d'inscrire DC-14 en tête de l'ordre du jour de sa prochaine séance afin d'obtenir enfin une décision." },
+        { "id": "b", "text": "Réorienter DC-14 vers le PO, qui peut l'arbitrer dans le backlog selon les seuils de gouvernance, et en informer le demandeur." },
+        { "id": "c", "text": "Alerter le sponsor sur les reports successifs du CCB et lui demander de trancher lui-même DC-13 et DC-14 sans attendre." },
+        { "id": "d", "text": "Laisser les développeurs remplacer la story dès l'itération en cours, l'échange étant de même taille et sans effet sur le jalon." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Relancer le CCB respecte la forme du processus, mais maintient dans un circuit lent une demande qui, d'après les seuils de gouvernance, ne relève pas de lui ; le CCB l'a d'ailleurs reportée parce qu'il la juge mineure.",
+        "c": "Escalader au sponsor est prématuré : DC-13 suit normalement son cours et le problème de DC-14 se règle en appliquant la gouvernance existante.",
+        "d": "Les développeurs ne décident pas du contenu du backlog : l'échange de stories reste une décision du PO, même sans effet sur le jalon."
+      },
+      "explanation": "Le plan de gouvernance de ce projet hybride délègue au PO les changements sans effet sur un jalon de phase ni sur le budget. DC-14 échange deux stories de même taille, sans toucher au jalon ni au budget : elle a été orientée vers le mauvais circuit, et le CCB l'a reportée deux fois en la jugeant mineure. La meilleure action applique la gouvernance adaptée au projet (tailoring) : le PO arbitre la demande dans le backlog produit (product backlog), et le demandeur apprend le nouveau circuit et le statut de sa demande. Relancer le CCB semble rigoureux, mais prolonge l'attente pour une décision qui n'est pas de son ressort. Les autres lignes sont cohérentes : DC-11 et DC-13 touchent un jalon ou le budget et relèvent bien du CCB, tandis que DC-12 et DC-15 ont été traitées par le PO. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "En hybride, chaque demande suit le circuit fixé par les seuils de gouvernance : le PO pour le backlog, le CCB au-delà.",
+      "tags": ["gouvernance", "backlog", "tailoring"]
+    },
+    {
+      "id": "BUS-T03-0102",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous accompagnez une équipe Scrum qui développe l'application de fidélité d'une chaîne de jardineries. Le premier incrément a été mis à la disposition de cinq magasins pilotes fin mars. Inquiet du graphique ci-dessus, le directeur commercial parle de dérive du périmètre (scope creep). D'après le graphique, quelle est la MEILLEURE interprétation ?",
+      "chart": {
+        "kind": "line",
+        "title": "Demandes reçues par mois",
+        "xLabel": "Mois",
+        "yLabel": "Nombre de demandes",
+        "x": ["Janv.", "Févr.", "Mars", "Avril", "Mai", "Juin"],
+        "series": [
+          { "name": "Demandes d'évolution", "values": [6, 7, 6, 19, 27, 24] },
+          { "name": "Défauts signalés", "values": [2, 3, 2, 3, 4, 3] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Le pic révèle un problème de qualité de l'incrément : l'équipe doit renforcer sa définition de terminé (Definition of Done)." },
+        { "id": "b", "text": "Le périmètre dérive : le PO doit geler le backlog produit jusqu'à la fin de la release et reporter les nouvelles demandes." },
+        { "id": "c", "text": "C'est le retour d'usage du premier incrément : le PO affine ces demandes et les ordonne par valeur dans le backlog." },
+        { "id": "d", "text": "Le volume justifie un comité de contrôle des changements (CCB) chargé de filtrer les demandes avant qu'elles n'atteignent le PO." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Les défauts signalés restent stables (2 à 4 par mois) : seules les demandes d'évolution augmentent, ce qui n'indique pas un problème de qualité.",
+        "b": "En agile, le changement est le bienvenu : geler le backlog priverait le produit du retour des utilisateurs, qui est justement le but de la livraison incrémentale.",
+        "d": "Un CCB ajoute une couche de gouvernance prédictive inadaptée : c'est le PO qui arbitre les demandes au moyen du backlog produit."
+      },
+      "explanation": "Le graphique montre deux séries bien distinctes : les demandes d'évolution sont multipliées par trois à quatre à partir d'avril, juste après la mise à disposition du premier incrément, alors que les défauts signalés restent stables, entre 2 et 4 par mois. Ce n'est donc ni un problème de qualité ni une dérive incontrôlée : c'est le retour d'usage que la livraison incrémentale cherche à provoquer. En agile, un changement entre dans le backlog produit (product backlog) : le Product Owner (PO) affine ces demandes avec les parties prenantes, les ordonne par valeur et rend leur statut visible, ce qui répond aussi à l'inquiétude du directeur commercial. Geler le backlog ou ajouter un CCB priverait le produit de cette valeur. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Agile : un afflux de demandes après un incrément est un retour d'usage que le PO ordonne par valeur dans le backlog.",
+      "tags": ["backlog", "valeur"]
+    },
+    {
+      "id": "BUS-T03-0103",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la rénovation énergétique de douze écoles d'une métropole, en approche prédictive. Chaque demande de changement fait l'objet d'une analyse d'impact, puis d'une décision du comité de contrôle des changements (CCB), qui se réunit chaque semaine. Les demandeurs se plaignent d'attendre près d'un mois une décision. D'après le tableau Kanban, cliquez sur l'étape du processus où se trouve le goulot d'étranglement.",
+      "chart": {
+        "kind": "kanban",
+        "title": "Traitement des demandes de changement",
+        "columns": [
+          { "name": "Soumises", "cards": ["DC-64 · 9 j", "DC-65 · 6 j", "DC-66 · 4 j", "DC-67 · 1 j"] },
+          { "name": "Analyse d'impact", "wip": 3, "cards": ["DC-57 · 24 j", "DC-58 · 20 j", "DC-63 · 2 j"] },
+          { "name": "Décision CCB", "wip": 4, "cards": ["DC-61 · 5 j", "DC-62 · 2 j"] },
+          { "name": "Mise en œuvre", "wip": 4, "cards": ["DC-53 · 15 j", "DC-55 · 11 j", "DC-56 · 7 j"] },
+          { "name": "Clôturées", "cards": ["DC-50", "DC-51", "DC-52", "DC-54", "DC-59", "DC-60"] }
+        ],
+        "note": "j = jours passés dans l'étape actuelle"
+      },
+      "zones": [
+        { "id": "soumises", "label": "Soumises", "ref": { "kind": "column", "index": 0 } },
+        { "id": "analyse", "label": "Analyse d'impact", "ref": { "kind": "column", "index": 1 } },
+        { "id": "ccb", "label": "Décision CCB", "ref": { "kind": "column", "index": 2 } },
+        { "id": "oeuvre", "label": "Mise en œuvre", "ref": { "kind": "column", "index": 3 } },
+        { "id": "cloturees", "label": "Clôturées", "ref": { "kind": "column", "index": 4 } }
+      ],
+      "correct": ["analyse"],
+      "distractorRationale": {
+        "soumises": "La file « Soumises » s'allonge parce que l'analyse d'impact, pleine, ne peut plus prendre de demandes : c'est un symptôme en amont, pas le goulot.",
+        "ccb": "Le CCB, qui se réunit chaque semaine, ne garde aucune demande plus de 5 jours, et sa colonne n'atteint pas sa limite de WIP.",
+        "oeuvre": "Les demandes en mise en œuvre sont déjà décidées : leur durée n'explique pas l'attente de la décision."
+      },
+      "explanation": "Le goulot se repère à la fois au remplissage d'une étape et à l'âge de ses cartes. L'analyse d'impact (impact analysis) est à sa limite de WIP (3 cartes), et deux demandes y stagnent depuis 20 et 24 jours : l'étape ne libère presque plus de place. Les cartes qui attendent dans « Soumises » en sont la conséquence, tandis que le CCB, qui se réunit chaque semaine, ne garde aucune demande plus de 5 jours. La mise en œuvre, elle, porte sur des demandes déjà décidées. Le chef de projet agit donc sur l'analyse d'impact : il cherche avec les analystes la cause des blocages (expertise indisponible, données manquantes, demandes trop vagues), sans supprimer cette étape, indispensable à une décision éclairée du comité de contrôle des changements. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Goulot d'un flux : l'étape pleine où les cartes vieillissent, pas la file qui s'allonge en amont.",
+      "tags": ["kanban", "gouvernance"]
+    },
+    {
+      "id": "BUS-T03-0104",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 2, 4],
+      "approach": "predictive",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la construction d'une station de traitement des eaux usées, en approche prédictive. Associez chaque étape de la maîtrise intégrée des changements (integrated change control) à ce qui s'y passe.",
+      "left": [
+        { "id": "soumission", "text": "Soumission de la demande" },
+        { "id": "analyse", "text": "Analyse d'impact" },
+        { "id": "decision", "text": "Décision" },
+        { "id": "maj", "text": "Mise à jour des plans" },
+        { "id": "communication", "text": "Communication" }
+      ],
+      "right": [
+        { "id": "r1", "text": "L'instance désignée approuve, rejette ou reporte la demande, dans les limites fixées par la gouvernance." },
+        { "id": "r2", "text": "Le demandeur et les parties prenantes concernées sont informés du statut de la demande et de ses suites." },
+        { "id": "r3", "text": "La demande est formalisée par écrit et inscrite au journal des changements (change log)." },
+        { "id": "r4", "text": "Le plan de management et les références de base intègrent le changement approuvé." },
+        { "id": "r5", "text": "Les effets sur le périmètre, les coûts, les délais, la qualité et les risques sont évalués, avec les options possibles." }
+      ],
+      "correct": { "soumission": "r3", "analyse": "r5", "decision": "r1", "maj": "r4", "communication": "r2" },
+      "distractorRationale": {
+        "analyse": "L'analyse d'impact évalue les effets et les options, mais ne tranche pas : la décision revient au CCB ou au sponsor, selon les seuils.",
+        "maj": "La mise à jour des références de base suit la décision et ne porte que sur un changement approuvé.",
+        "communication": "La communication suit la décision, qu'elle soit favorable ou non : un demandeur dont la demande est rejetée doit aussi en être informé."
+      },
+      "explanation": "La maîtrise intégrée des changements suit un enchaînement précis. La demande est d'abord formalisée et inscrite au journal des changements, ce qui la rend traçable. Son impact est ensuite analysé sur toutes les contraintes, avec les options possibles. L'instance compétente, le comité de contrôle des changements (CCB) ou le sponsor selon les seuils de gouvernance, l'approuve, la rejette ou la reporte. Si elle est approuvée, le chef de projet met à jour le plan de management et les références de base (baselines), en conservant les versions antérieures. Enfin, la décision est communiquée au demandeur et aux parties prenantes concernées, y compris en cas de rejet, avec ses raisons et ses suites. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Maîtrise des changements : soumettre, analyser, décider, mettre à jour, communiquer.",
+      "tags": ["gouvernance"]
+    }
+  ]
+}

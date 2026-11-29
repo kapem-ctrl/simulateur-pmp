@@ -1,0 +1,165 @@
+{
+  "domain": "process",
+  "task": 8,
+  "questions": [
+    {
+      "id": "PRO-T08-0101",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [4, 8],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'application de prise de rendez-vous d'un réseau de cliniques vétérinaires. Le graphique montre, sur les six derniers sprints, les points engagés au Sprint Planning et les points terminés selon la définition de terminé (Definition of Done). Il reste 150 points dans le périmètre de la release, prévue dans 4 sprints. D'après le graphique, quelle conclusion partagez-vous avec le Product Owner ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Vélocité de l'équipe par sprint",
+        "xLabel": "Sprint",
+        "yLabel": "Points",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "series": [
+          { "name": "Engagé", "values": [38, 40, 42, 40, 41, 40] },
+          { "name": "Terminé", "values": [30, 28, 31, 29, 32, 30] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "La date tient : au rythme d'environ 40 points par sprint, les 150 points restants passent en 4 sprints." },
+        { "id": "b", "text": "La date tient à condition que les développeurs terminent enfin, à chaque sprint, tout ce qu'ils engagent." },
+        { "id": "c", "text": "Au rythme terminé, environ 30 points, il faut près de 5 sprints : le PO arbitre périmètre ou date." },
+        { "id": "d", "text": "Aucune prévision n'est fiable tant que l'écart entre engagé et terminé n'a pas été analysé en rétrospective." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Les points engagés ne sont pas une vélocité : seuls les points terminés selon la Definition of Done mesurent la capacité réelle. Prévoir sur 40 points promet une date que les données contredisent.",
+        "b": "Faire de l'engagement un objectif à tenir met l'équipe sous pression sans changer sa capacité observée ; le risque est de gonfler les estimations ou de sacrifier la qualité.",
+        "d": "Les points terminés sont stables (28 à 32) : ils suffisent pour prévoir dès maintenant. Analyser l'écart en rétrospective est utile, mais retenir la prévision prive le Product Owner d'une information dont il a besoin."
+      },
+      "explanation": "Le graphique distingue les points engagés au Sprint Planning (environ 40) et les points réellement terminés (28 à 32, environ 30). Seuls ces derniers forment la vélocité (velocity) utilisable pour une prévision fondée sur les données historiques. Avec 150 points restants, il faut près de 5 sprints (entre 150/32 et 150/28), alors que 4 sprints ne livrent qu'environ 112 à 128 points : le périmètre actuel ne tient pas à la date prévue. Le Scrum Master rend cet écart transparent au Product Owner, qui arbitre : prioriser le backlog pour livrer le plus de valeur dans les 4 sprints, ou décaler la release. L'écart régulier d'environ 10 points entre engagé et terminé mérite aussi d'être examiné par l'équipe en rétrospective, sans retarder la prévision. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Prévoir une release avec la vélocité terminée (Definition of Done), pas avec les points engagés.",
+      "tags": ["metriques-agiles", "estimation"]
+    },
+    {
+      "id": "PRO-T08-0102",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [7, 1],
+      "approach": "hybrid",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 3,
+      "stem": "Une chef de projet dirige le déploiement d'un logiciel de caisse dans 40 jardineries. Le logiciel est développé en itérations de 2 semaines à durée fixe (timebox), que l'équipe ne raccourcira pas ; l'achat, la pose des terminaux et le déploiement suivent un plan prédictif. Le comité de pilotage demande d'avancer la bascule finale. Trois options de compression des délais (crashing) sont chiffrées, chacune raccourcissant une tâche de 2 semaines : une seconde équipe de pose, des renforts pour le déploiement, un second formateur. D'après le Gantt, glissez sur chaque tâche le gain obtenu sur la bascule si cette option est retenue seule.",
+      "chart": {
+        "kind": "gantt",
+        "title": "Déploiement du logiciel de caisse",
+        "unit": "semaines",
+        "tasks": [
+          { "id": "T1", "name": "Cadrage et contrats", "start": 0, "duration": 2, "critical": true },
+          { "id": "T2", "name": "Itération 1", "start": 2, "duration": 2, "deps": ["T1"] },
+          { "id": "T3", "name": "Itération 2", "start": 4, "duration": 2, "deps": ["T2"] },
+          { "id": "T4", "name": "Itération 3", "start": 6, "duration": 2, "deps": ["T3"] },
+          { "id": "T5", "name": "Achat des terminaux", "start": 2, "duration": 4, "deps": ["T1"], "critical": true },
+          { "id": "T6", "name": "Pose des terminaux", "start": 6, "duration": 3, "deps": ["T5"], "critical": true },
+          { "id": "T7", "name": "Recette magasin pilote", "start": 9, "duration": 2, "deps": ["T4", "T6"], "critical": true },
+          { "id": "T8", "name": "Formation des caissiers", "start": 8, "duration": 3, "deps": ["T4"] },
+          { "id": "T9", "name": "Déploiement des magasins", "start": 11, "duration": 3, "deps": ["T7"], "critical": true },
+          { "id": "M", "name": "Bascule finale", "start": 14, "duration": 0, "deps": ["T9", "T8"], "milestone": true, "critical": true }
+        ]
+      },
+      "targets": [
+        { "id": "pose", "label": "Pose des terminaux", "ref": { "kind": "task", "id": "T6" } },
+        { "id": "formation", "label": "Formation des caissiers", "ref": { "kind": "task", "id": "T8" } },
+        { "id": "deploiement", "label": "Déploiement des magasins", "ref": { "kind": "task", "id": "T9" } }
+      ],
+      "tokens": [
+        { "id": "g2", "text": "Gain de 2 semaines" },
+        { "id": "g1", "text": "Gain d'une semaine seulement" },
+        { "id": "g0", "text": "Aucun gain sur la bascule" }
+      ],
+      "correct": { "g2": "deploiement", "g1": "pose", "g0": "formation" },
+      "distractorRationale": {
+        "g2": "Placer le gain entier sur la pose oublie la chaîne des itérations : elle n'a qu'une semaine de marge et impose le début de la recette dès que la pose gagne plus d'une semaine.",
+        "g0": "La formation dure 3 semaines et finit tard, mais elle a 3 semaines de marge totale avant la bascule : la raccourcir ne change pas la date de fin."
+      },
+      "explanation": "Le chemin critique (critical path) passe par le cadrage, l'achat et la pose des terminaux, la recette puis le déploiement : 2 + 4 + 3 + 2 + 3 = 14 semaines. La chaîne des itérations se termine en semaine 8, une semaine avant la recette : c'est un chemin quasi critique (near-critical path) avec 1 semaine de marge. Raccourcir la pose de 2 semaines ne fait donc gagner qu'une semaine : au-delà, ce sont les itérations, à durée fixe, qui fixent le début de la recette. Le déploiement, en fin de chemin critique, n'a pas de chemin parallèle limitant, car la formation a 3 semaines de marge : le gain est entier. La formation n'est pas critique : la raccourcir coûte sans rien gagner. Avant de payer une compression, le chef de projet vérifie le gain réel sur la date de fin, surveille les chemins quasi critiques et compare le coût par semaine gagnée. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Compression : seul le chemin critique compte, et le gain s'arrête quand un chemin quasi critique devient critique.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T08-0103",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [8, 7],
+      "approach": "predictive",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour l'installation d'une nouvelle ligne d'embouteillage dans une coopérative cidricole. L'échéancier de référence (schedule baseline) est approuvé. Le Gantt montre les dépendances et l'avancement réel à la fin de la semaine 7 (ligne « aujourd'hui »). Cliquez sur la tâche dont le retard menace la date de mise en service.",
+      "chart": {
+        "kind": "gantt",
+        "title": "Nouvelle ligne d'embouteillage",
+        "unit": "semaines",
+        "tasks": [
+          { "id": "T1", "name": "Études d'implantation", "start": 0, "duration": 2, "progress": 100 },
+          { "id": "T2", "name": "Fabrication des machines", "start": 2, "duration": 8, "deps": ["T1"], "progress": 50 },
+          { "id": "T3", "name": "Génie civil du local", "start": 2, "duration": 3, "deps": ["T1"], "progress": 100 },
+          { "id": "T4", "name": "Réseaux électriques", "start": 5, "duration": 2, "deps": ["T3"], "progress": 0 },
+          { "id": "T5", "name": "Modes opératoires", "start": 5, "duration": 4, "deps": ["T3"], "progress": 75 },
+          { "id": "T6", "name": "Montage de la ligne", "start": 10, "duration": 3, "deps": ["T2", "T4"], "progress": 0 },
+          { "id": "T7", "name": "Essais et réglages", "start": 13, "duration": 2, "deps": ["T6", "T5"], "progress": 0 },
+          { "id": "M", "name": "Mise en service", "start": 15, "duration": 0, "deps": ["T7"], "milestone": true }
+        ],
+        "today": 7
+      },
+      "zones": [
+        { "id": "t1", "label": "Études d'implantation", "ref": { "kind": "task", "id": "T1" } },
+        { "id": "t2", "label": "Fabrication des machines", "ref": { "kind": "task", "id": "T2" } },
+        { "id": "t3", "label": "Génie civil du local", "ref": { "kind": "task", "id": "T3" } },
+        { "id": "t4", "label": "Réseaux électriques", "ref": { "kind": "task", "id": "T4" } },
+        { "id": "t5", "label": "Modes opératoires", "ref": { "kind": "task", "id": "T5" } },
+        { "id": "t6", "label": "Montage de la ligne", "ref": { "kind": "task", "id": "T6" } },
+        { "id": "t7", "label": "Essais et réglages", "ref": { "kind": "task", "id": "T7" } },
+        { "id": "m", "label": "Mise en service", "ref": { "kind": "task", "id": "M" } }
+      ],
+      "correct": ["t2"],
+      "distractorRationale": {
+        "t4": "Les réseaux électriques n'ont pas démarré alors qu'ils devraient être finis : 2 semaines de retard, mais 3 semaines de marge totale avant le montage. La mise en service n'est pas touchée.",
+        "t5": "Les modes opératoires sont à 75 % pour 50 % prévus : la tâche est en avance, et elle a 4 semaines de marge.",
+        "t6": "Le montage n'a pas commencé, ce qui est normal : il ne démarre qu'en semaine 10.",
+        "m": "Le jalon subit le retard d'une tâche amont ; il n'en est pas la cause."
+      },
+      "explanation": "Le chemin critique (critical path) est Études d'implantation, Fabrication des machines, Montage, Essais, puis Mise en service : 2 + 8 + 3 + 2 = 15 semaines. La branche génie civil puis réseaux électriques finit en semaine 7, alors que le montage ne peut démarrer qu'en semaine 10 : 3 semaines de marge totale (total float). Les modes opératoires ont 4 semaines de marge. À la fin de la semaine 7, la fabrication devrait être réalisée à 5/8, soit environ 62 % ; elle n'est qu'à 50 %, soit 4 semaines de travail sur 5 prévues : une semaine de retard sur une tâche critique, qui décale d'autant la mise en service si rien n'est fait. Les réseaux électriques ont 2 semaines de retard, mais restent dans leur marge. Le chef de projet analyse donc l'écart de la fabrication avec le fournisseur (analyse des écarts, variance analysis) et étudie les options de rattrapage avant toute demande de changement sur la référence de base. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Un retard menace la fin s'il touche le chemin critique, ou s'il dépasse la marge totale d'une tâche non critique.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T08-0104",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [3, 4],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 1,
+      "stem": "Une ONG fait développer sa plateforme de dons en ligne par une équipe Scrum. Complétez la description de la façon dont l'équipe estime son travail et prépare la prévision de release.",
+      "template": "Pendant l'affinage du backlog (backlog refinement), les développeurs comparent chaque nouvelle story à une story de référence déjà réalisée : c'est une estimation {{d1}}. Quand les cartes du planning poker divergent fortement, par exemple 3 et 13, les développeurs {{d2}}. Pour la prévision de release, le travail restant en points est ensuite rapporté à {{d3}}.",
+      "blanks": [
+        { "id": "d1", "options": ["ascendante, en heures", "relative, en points d'effort", "paramétrique, en jours-homme"], "correct": 1 },
+        { "id": "d2", "options": ["retiennent la moyenne des cartes", "laissent le Product Owner trancher", "expliquent leurs écarts, puis votent à nouveau", "retiennent la carte du plus expérimenté"], "correct": 2 },
+        { "id": "d3", "options": ["la vélocité observée de l'équipe", "la capacité théorique en heures", "la vélocité d'une autre équipe"], "correct": 0 }
+      ],
+      "distractorRationale": {
+        "d1": "L'estimation ascendante en heures et l'estimation paramétrique ne comparent pas les stories entre elles : la comparaison à une story connue est le principe de l'estimation relative.",
+        "d2": "La moyenne, la carte du plus expérimenté ou l'arbitrage du Product Owner masquent l'écart de compréhension : c'est la discussion entre les cartes extrêmes qui fait émerger les hypothèses cachées.",
+        "d3": "L'échelle de points est propre à chaque équipe : seule sa vélocité observée convertit les points en sprints, pas une capacité théorique en heures ni la vélocité d'une autre équipe."
+      },
+      "explanation": "L'estimation relative compare la taille d'une story (effort, complexité, incertitude) à celle d'une story de référence, en points d'effort (story points), au lieu de prédire des heures. Au planning poker, chaque développeur montre sa carte en même temps ; si les cartes divergent fortement, les auteurs des estimations extrêmes expliquent leur raisonnement, l'équipe clarifie la story, puis vote à nouveau jusqu'à converger. Le Product Owner répond aux questions sur le besoin, mais ce sont les développeurs qui estiment. Comme l'échelle de points est propre à chaque équipe, la prévision de release (release planning) rapporte le travail restant à la vélocité observée de cette même équipe sur ses derniers sprints. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Points d'effort : comparer à une référence, discuter les écarts, prévoir avec la vélocité de la même équipe.",
+      "tags": ["estimation"]
+    }
+  ]
+}

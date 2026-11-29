@@ -1,0 +1,169 @@
+{
+  "domain": "process",
+  "task": 10,
+  "questions": [
+    {
+      "id": "PRO-T10-0101",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [4],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour le remplacement de la billettique d'un réseau de bus régional, piloté selon un plan de management du projet approuvé. La présidente du syndicat de transport, sponsor du projet, veut annoncer la clôture au conseil syndical du 30 juin. Le tableau ci-dessus présente la liste de contrôle de clôture (closure checklist) au 20 juin. Quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "table",
+        "title": "Liste de contrôle de clôture au 20 juin",
+        "columns": ["Élément", "Responsable", "Statut", "Commentaire"],
+        "rows": [
+          ["Acceptation formelle des livrables", "Sponsor", "Fait", "Procès-verbal signé le 12 juin, sans réserve"],
+          ["Transfert à l'exploitation", "Responsable d'exploitation", "Fait", "Procédures et supervision validées"],
+          ["Contrat de l'intégrateur (prix forfaitaire)", "Chef de projet et achats", "Ouvert", "Réclamation de 18 k€ pour travaux supplémentaires, non instruite"],
+          ["Retours d'expérience (lessons learned)", "Chef de projet", "Planifié", "Atelier final le 25 juin"],
+          ["Libération des ressources", "Managers fonctionnels", "Planifié", "Départs échelonnés du 26 au 28 juin"],
+          ["Clôture financière et archivage", "Contrôle de gestion", "À faire", "Après solde de tous les contrats"]
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Avancer l'atelier de retours d'expérience au 21 juin afin de pouvoir archiver le dossier du projet plus tôt." },
+        { "id": "b", "text": "Annoncer la clôture le 30 juin comme prévu, puis confier la réclamation au service des achats." },
+        { "id": "c", "text": "Traiter la réclamation avec l'intégrateur selon les clauses du contrat, puis clore celui-ci par écrit." },
+        { "id": "d", "text": "Régler les 18 k€ réclamés par l'intégrateur pour solder rapidement le contrat et tenir la date du 30 juin." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "L'atelier est déjà prévu avant le 30 juin et ne touche pas l'élément bloquant : avancer les retours d'expérience ne solde pas le contrat ouvert.",
+        "b": "Annoncer une clôture avec un contrat ouvert est inexact, et la clôture financière dépend justement de ce solde. La réclamation se traite avant, sous la responsabilité du chef de projet.",
+        "d": "Payer une réclamation non instruite revient à accepter sans analyse un surcoût peut-être injustifié. La date annoncée ne justifie pas de renoncer à l'examen contractuel."
+      },
+      "explanation": "La bonne réponse est c. La liste de contrôle montre que l'acceptation formelle est signée sans réserve et que le transfert à l'exploitation est fait. Le seul élément ouvert qui conditionne la suite est le contrat de l'intégrateur : une réclamation (claim) n'a pas encore été instruite, et la clôture financière attend le solde de tous les contrats. En prédictif, le chef de projet clôt chaque contrat avant la clôture administrative : il analyse la réclamation avec les achats, la négocie avec l'intégrateur selon les clauses du contrat à prix forfaitaire (firm fixed price), recourt si besoin à un mode alternatif de règlement des différends, puis obtient la confirmation écrite de la fin des obligations réciproques. Il informe aussi la présidente de l'effet possible sur la date du 30 juin, plutôt que d'annoncer une clôture incomplète. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Pas de clôture du projet avec un contrat ouvert : traiter les réclamations, puis clore le contrat par écrit.",
+      "tags": ["contrats"]
+    },
+    {
+      "id": "PRO-T10-0102",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet, en leader-serviteur, d'une équipe agile qui gère son flux avec un tableau Kanban pour la plateforme de dons en ligne d'une ONG. À la fin du mois, le financement s'arrête et l'équipe informatique de l'ONG reprendra l'exploitation. La Product Owner propose que l'équipe tire dès maintenant les éléments du haut du backlog, pour livrer le plus de valeur possible. D'après le tableau ci-dessus, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "kanban",
+        "title": "Plateforme de dons, dix jours avant la fin",
+        "columns": [
+          { "name": "Backlog (ordonné)", "cards": ["Thème graphique personnalisé", "Export des dons vers tableur", "Badge de fidélité donateur"] },
+          { "name": "En cours", "wip": 3, "cards": ["Migration des donateurs", "Runbook pour l'équipe IT", "Formation de l'équipe IT"] },
+          { "name": "Terminé", "cards": ["Don en ligne sécurisé", "Reçus fiscaux automatiques", "Tableau de bord campagnes", "Dons mensuels récurrents"] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Montrer à la PO que le travail en cours conditionne la reprise par l'équipe IT, et le finir avant d'en tirer d'autre." },
+        { "id": "b", "text": "Laisser l'équipe tirer les éléments du backlog dès maintenant, puisque l'ordre des priorités relève de la Product Owner." },
+        { "id": "c", "text": "Proposer à l'équipe de relever la limite de WIP jusqu'à la fin du mois pour mener de front transition et fonctionnalités." },
+        { "id": "d", "text": "Demander au sponsor de prolonger le financement d'un mois afin que tout le backlog soit livré avant la clôture." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "La Product Owner ordonne le backlog, mais tirer de nouveaux éléments alors que la colonne En cours est à sa limite dépasse le WIP et retarde la transition, condition de la clôture.",
+        "c": "Relever la limite de WIP disperse l'équipe entre transition et nouvelles fonctionnalités, au risque de ne finir ni l'une ni les autres avant l'arrêt du financement.",
+        "d": "Escalade prématurée : la question se règle par la priorisation avec la Product Owner. La fin du financement est une contrainte connue, et rien n'indique que les éléments restants justifient une prolongation."
+      },
+      "explanation": "La bonne réponse est a. Le tableau montre une colonne En cours à sa limite de WIP (3 cartes pour une limite de 3), occupée par trois éléments de transition : migration des donateurs, procédures d'exploitation (runbook) et formation de l'équipe IT. Or la reprise par l'équipe informatique est la condition de la clôture. Tirer de nouveaux éléments dépasserait la limite de WIP et diluerait l'effort alors que la préparation à la transition (transition readiness) n'est pas acquise : en Kanban, on finit avant de commencer (stop starting, start finishing). La Product Owner reste responsable de l'ordre du backlog ; le chef de projet, en leader-serviteur, lui apporte l'information qui lui manque, puis elle décide des éléments restants, par exemple en les confiant au backlog de l'équipe IT. Respecter son rôle (option b) semble juste, mais sa décision doit tenir compte de ce que montre le tableau. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Fin de projet agile : finir d'abord le travail de transition en cours ; la PO arbitre ensuite le reste du backlog.",
+      "tags": ["kanban", "transition", "backlog"]
+    },
+    {
+      "id": "PRO-T10-0103",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [1],
+      "approach": "hybrid",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Une cheffe de projet, Ngozi Adeyemi, conduit le déploiement d'un dossier patient informatisé dans trois cliniques. Le projet est hybride : des phases prédictives séparées par des revues de phase (phase gates) et un logiciel livré par itérations. Le diagramme de Gantt présente les activités de clôture en semaine 6. Cliquez sur l'activité en cours dont le retard bloque la suite de la clôture.",
+      "chart": {
+        "kind": "gantt",
+        "title": "Activités de clôture du projet",
+        "unit": "Semaines",
+        "tasks": [
+          { "id": "T1", "name": "Dernier incrément", "start": 0, "duration": 2, "progress": 100 },
+          { "id": "T2", "name": "Recette métier (UAT)", "start": 2, "duration": 2, "deps": ["T1"], "progress": 100 },
+          { "id": "T3", "name": "Levée des réserves", "start": 4, "duration": 1, "deps": ["T2"], "progress": 40 },
+          { "id": "J1", "name": "PV d'acceptation", "start": 5, "duration": 0, "deps": ["T3"], "milestone": true },
+          { "id": "T4", "name": "Formation du support", "start": 2, "duration": 3, "deps": ["T1"], "progress": 100 },
+          { "id": "T5", "name": "Transfert au support", "start": 5, "duration": 2, "deps": ["T4", "J1"], "progress": 0 },
+          { "id": "T6", "name": "Solde des contrats", "start": 4, "duration": 3, "deps": ["T2"], "progress": 70 },
+          { "id": "T7", "name": "Retours d'expérience", "start": 5, "duration": 3, "progress": 40 },
+          { "id": "T8", "name": "Rapport final", "start": 8, "duration": 1, "deps": ["T5", "T6", "T7"], "progress": 0 },
+          { "id": "J2", "name": "Clôture du projet", "start": 9, "duration": 0, "deps": ["T8"], "milestone": true }
+        ],
+        "today": 6
+      },
+      "zones": [
+        { "id": "t1", "label": "T1 Dernier incrément", "ref": { "kind": "task", "id": "T1" } },
+        { "id": "t2", "label": "T2 Recette métier (UAT)", "ref": { "kind": "task", "id": "T2" } },
+        { "id": "t3", "label": "T3 Levée des réserves", "ref": { "kind": "task", "id": "T3" } },
+        { "id": "j1", "label": "J1 PV d'acceptation", "ref": { "kind": "task", "id": "J1" } },
+        { "id": "t4", "label": "T4 Formation du support", "ref": { "kind": "task", "id": "T4" } },
+        { "id": "t5", "label": "T5 Transfert au support", "ref": { "kind": "task", "id": "T5" } },
+        { "id": "t6", "label": "T6 Solde des contrats", "ref": { "kind": "task", "id": "T6" } },
+        { "id": "t7", "label": "T7 Retours d'expérience", "ref": { "kind": "task", "id": "T7" } },
+        { "id": "t8", "label": "T8 Rapport final", "ref": { "kind": "task", "id": "T8" } },
+        { "id": "j2", "label": "J2 Clôture du projet", "ref": { "kind": "task", "id": "J2" } }
+      ],
+      "correct": ["t3"],
+      "distractorRationale": {
+        "t5": "Le transfert n'a pas démarré parce qu'il attend le PV d'acceptation : il subit le retard, il n'en est pas l'origine, et il n'est pas en cours.",
+        "j1": "Le jalon du PV ne peut pas être franchi tant que les réserves ne sont pas levées : c'est une conséquence du retard, pas une activité en cours.",
+        "t6": "Le solde des contrats est à 70 % aux deux tiers de sa durée : il avance au rythme prévu.",
+        "t7": "Les retours d'expérience sont à 40 % au tiers de leur durée : ils sont dans les temps."
+      },
+      "explanation": "La bonne réponse est T3. En semaine 6, la levée des réserves, qui devait s'achever en semaine 5, n'est réalisée qu'à 40 %. Le jalon du procès-verbal d'acceptation en dépend : tant que les réserves ne sont pas levées, les cliniques ne peuvent pas prononcer l'acceptation formelle (formal acceptance) des livrables. Le transfert au support attend ce jalon, puis le rapport final et la clôture attendent le transfert. Les autres activités en cours, le solde des contrats et les retours d'expérience, avancent au rythme prévu. La cheffe de projet concentre donc son action sur cet obstacle : elle analyse avec l'équipe et les responsables métier la cause du retard (anomalies complexes, testeurs indisponibles), ajuste le plan si nécessaire et informe la gouvernance de l'effet sur la date de clôture. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Clôture qui patine : remonter les dépendances jusqu'à l'activité en retard qui conditionne l'acceptation formelle.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "PRO-T10-0104",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [1, 3, 4],
+      "approach": "agile",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Une équipe Scrum termine le dernier sprint d'une application de prise de rendez-vous pour un réseau de pharmacies. Associez chaque activité de clôture à son objectif principal.",
+      "left": [
+        { "id": "revue", "text": "Revue finale du produit avec les parties prenantes" },
+        { "id": "retro", "text": "Rétrospective finale de l'équipe" },
+        { "id": "passation", "text": "Passation à l'équipe d'exploitation" },
+        { "id": "contrat", "text": "Clôture du contrat du prestataire de tests" },
+        { "id": "rex", "text": "Publication des retours d'expérience (lessons learned)" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Confirmer par écrit la fin des engagements réciproques et régler le solde" },
+        { "id": "r2", "text": "Mettre les enseignements du projet à la disposition des futurs projets de l'organisation" },
+        { "id": "r3", "text": "Faire approuver par les parties prenantes l'achèvement du produit livré" },
+        { "id": "r4", "text": "Donner à l'équipe qui reprend le produit les moyens de l'exploiter et de le supporter" },
+        { "id": "r5", "text": "Examiner les pratiques et la collaboration de l'équipe sur l'ensemble du projet" }
+      ],
+      "correct": { "revue": "r3", "retro": "r5", "passation": "r4", "contrat": "r1", "rex": "r2" },
+      "distractorRationale": {
+        "retro": "La rétrospective sert d'abord à l'équipe elle-même ; ce sont les retours d'expérience publiés qui profitent aux autres projets.",
+        "rex": "Publier les retours d'expérience ne revient pas à examiner le fonctionnement de l'équipe : c'est capitaliser pour l'organisation.",
+        "revue": "La revue finale vise l'approbation du produit par les parties prenantes, pas la préparation de l'équipe d'exploitation."
+      },
+      "explanation": "Chaque activité de clôture répond à un objectif distinct. La revue finale du produit sert à obtenir l'approbation des parties prenantes sur l'achèvement. La rétrospective finale examine les pratiques et la collaboration de l'équipe ; ses conclusions alimentent les retours d'expérience (lessons learned), publiés dans les actifs organisationnels (OPA) pour servir aux futurs projets. La passation à l'équipe d'exploitation valide la préparation à la transition : procédures, formation et support. La clôture du contrat confirme par écrit la fin des engagements réciproques et règle le solde, après traitement des éventuelles réclamations. En agile, ces activités ne disparaissent pas : elles sont rendues visibles dans le backlog produit et planifiées avec le Product Owner. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Clôture : approuver le produit, transférer l'exploitation, solder les contrats, capitaliser les leçons.",
+      "tags": ["transition", "contrats"]
+    }
+  ]
+}

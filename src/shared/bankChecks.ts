@@ -1,5 +1,6 @@
 import { DOMAIN_CODE, getTask, type DomainId } from './eco'
-import { LOT1_EXHIBIT_KINDS, type Exhibit, type Question } from './schema'
+import { overlaps, refError, regionFor } from './chartLayout'
+import { LOT1_EXHIBIT_KINDS, SVG_CHART_KINDS, type Exhibit, type Question, type Zone } from './schema'
 
 export interface Issue {
   level: 'error' | 'warning'
@@ -131,13 +132,37 @@ export function checkQuestion(
     }
   }
 
-  if (q.interaction === 'matching') {
-    const left = new Set(q.left.map((l) => l.id))
-    const right = new Set(q.right.map((r) => r.id))
-    if (Object.keys(q.correct).sort().join() !== [...left].sort().join()) err('matching : chaque élément de gauche doit avoir une correspondance')
-    Object.values(q.correct).forEach((r) => {
-      if (!right.has(r)) err(`matching : cible « ${r} » inconnue`)
+  const checkZones = (zones: Zone[], what: string) => {
+    if (!q.chart) return
+    if (!(SVG_CHART_KINDS as readonly string[]).includes(q.chart.kind)) {
+      err(`${what} : le graphique doit être de type ${SVG_CHART_KINDS.join(', ')} (reçu « ${q.chart.kind} »)`)
+      return
+    }
+    const ids = zones.map((z) => z.id)
+    if (new Set(ids).size !== ids.length) err(`${what} : ids de zone en double`)
+    const rects = zones.map((z) => {
+      const e = refError(q.chart!, z.ref)
+      if (e) err(`${what} « ${z.id} » : ${e}`)
+      return e ? null : regionFor(q.chart!, z.ref)
     })
+    for (let a = 0; a < rects.length; a++) {
+      for (let b = a + 1; b < rects.length; b++) {
+        if (rects[a] && rects[b] && overlaps(rects[a]!, rects[b]!)) err(`${what} : les zones « ${ids[a]} » et « ${ids[b]} » se chevauchent`)
+      }
+    }
+  }
+
+  if (q.interaction === 'matching') {
+    const left = q.left.map((l) => l.id)
+    const right = q.right.map((r) => r.id)
+    if (new Set(left).size !== left.length || new Set(right).size !== right.length) err('matching : ids en double')
+    if (left.length !== right.length) err(`matching : ${left.length} éléments pour ${right.length} descriptions (il en faut autant)`)
+    if (Object.keys(q.correct).sort().join() !== [...left].sort().join()) err('matching : chaque élément de gauche doit avoir une correspondance')
+    const targets = Object.values(q.correct)
+    targets.forEach((r) => {
+      if (!right.includes(r)) err(`matching : description « ${r} » inconnue`)
+    })
+    if (new Set(targets).size !== targets.length) err('matching : deux éléments pointent vers la même description')
   }
 
   if (q.interaction === 'dropdown') {
@@ -146,28 +171,43 @@ export function checkQuestion(
     if (tokens.sort().join() !== [...blankIds].sort().join()) err('dropdown : les {{id}} du gabarit ne correspondent pas aux blanks')
     q.blanks.forEach((b) => {
       if (b.correct >= b.options.length) err(`dropdown : bonne réponse hors liste pour ${b.id}`)
+      if (new Set(b.options.map((o) => o.toLowerCase())).size !== b.options.length) err(`dropdown : options en double pour ${b.id}`)
     })
   }
 
   if (q.interaction === 'hotspot') {
+    checkZones(q.zones, 'hotspot')
     const zoneIds = new Set(q.zones.map((z) => z.id))
     q.correct.forEach((c) => {
       if (!zoneIds.has(c)) err(`hotspot : zone « ${c} » inconnue`)
     })
+    if (new Set(q.correct).size !== q.correct.length) err('hotspot : bonne zone en double')
+    if (q.correct.length >= q.zones.length) err('hotspot : toutes les zones ne peuvent pas être bonnes')
   }
 
   if (q.interaction === 'enhanced_matching') {
+    checkZones(q.targets, 'enhanced_matching')
     const targets = new Set(q.targets.map((t) => t.id))
-    Object.values(q.correct).forEach((t) => {
-      if (!targets.has(t)) err(`enhanced_matching : cible « ${t} » inconnue`)
+    const tokens = q.tokens.map((t) => t.id)
+    if (new Set(tokens).size !== tokens.length) err("enhanced_matching : ids d'étiquette en double")
+    if (tokens.length > targets.size) err("enhanced_matching : plus d'étiquettes que d'emplacements")
+    if (Object.keys(q.correct).sort().join() !== [...tokens].sort().join()) err('enhanced_matching : chaque étiquette doit avoir un emplacement dans correct')
+    const used = Object.values(q.correct)
+    used.forEach((t) => {
+      if (!targets.has(t)) err(`enhanced_matching : emplacement « ${t} » inconnu`)
     })
+    if (new Set(used).size !== used.length) err('enhanced_matching : deux étiquettes vont au même emplacement')
+  }
+
+  if (['matching', 'dropdown', 'hotspot', 'enhanced_matching'].includes(q.interaction) && !q.distractorRationale) {
+    warn('distractorRationale absent : expliquez les erreurs les plus probables')
   }
 
   // Style
   const words = wordCount(q.stem)
-  if (!opts.caseId && q.type !== 'graphic' && (words < 40 || words > 170)) {
-    warn(`énoncé de ${words} mots (60 à 150 visés)`)
-  }
+  const classic = q.type === 'single' || q.type === 'multiple'
+  if (!opts.caseId && classic && (words < 40 || words > 170)) warn(`énoncé de ${words} mots (60 à 150 visés)`)
+  if (!opts.caseId && !classic && (words < 15 || words > 170)) warn(`énoncé de ${words} mots (15 à 150 visés pour ce type)`)
   if (!/\(.+\)/.test(q.explanation + q.stem)) {
     warn('aucun terme anglais entre parenthèses dans l\'énoncé ni dans l\'explication')
   }

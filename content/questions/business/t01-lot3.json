@@ -1,0 +1,173 @@
+{
+  "domain": "business",
+  "task": 1,
+  "questions": [
+    {
+      "id": "BUS-T01-0101",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous pilotez, selon un plan prédictif, la construction d'une station d'épuration de 12 M€ pour la communauté de communes fictive du Val-Sorel. Le mois dernier, vous avez approuvé dans votre délégation un surcoût prévu de 180 k€ et un glissement de 4 jours ouvrés. Aujourd'hui, une pompe doit être remplacée par un modèle plus cher : 120 k€ et 5 jours ouvrés de plus. D'après le tableau, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "table",
+        "title": "Plan de gouvernance — seuils de tolérance (tolerances) et escalade",
+        "columns": ["Niveau de décision", "Écart de coût cumulé prévu", "Écart de délai cumulé prévu", "Voie d'escalade"],
+        "rows": [
+          ["Chef de projet", "≤ 2 % du budget", "≤ 10 jours ouvrés", "Décide et consigne au journal des décisions"],
+          ["Sponsor", "> 2 % et ≤ 5 %", "11 à 20 jours ouvrés", "Saisi par le chef de projet, avec analyse d'impact et options"],
+          ["Comité de pilotage", "> 5 %", "> 20 jours ouvrés", "Saisi par le sponsor, en séance mensuelle ou extraordinaire"]
+        ],
+        "note": "Écarts mesurés à l'achèvement, tous événements cumulés. Si un seul critère dépasse un seuil, la décision revient au niveau correspondant."
+      },
+      "options": [
+        { "id": "a", "text": "Approuver vous-même le nouveau modèle de pompe, puisque ce surcoût de 1 % reste sous votre seuil, puis le consigner." },
+        { "id": "b", "text": "Saisir directement le comité de pilotage, car le projet cumule désormais deux écarts de coût et deux écarts de délai." },
+        { "id": "c", "text": "Soumettre au sponsor une analyse d'impact et des options, car l'écart de coût cumulé prévu dépasse votre seuil." },
+        { "id": "d", "text": "Sortir les aménagements paysagers du périmètre pour ramener l'écart de coût cumulé prévu sous votre seuil de 2 %." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Pris isolément, le surcoût de 1 % est sous le seuil, mais le plan mesure l'écart cumulé : 300 k€, soit 2,5 % du budget, dépassent votre délégation.",
+        "b": "Le délai cumulé (9 jours) reste dans votre délégation et le coût cumulé (2,5 %) n'atteint pas 5 % : le comité n'est pas compétent, et c'est le sponsor qui le saisit.",
+        "d": "Retirer des travaux du périmètre pour rester sous le seuil masque l'écart et modifie la référence de base sans décision de l'instance compétente."
+      },
+      "explanation": "La bonne réponse est c. La note du tableau précise que les seuils s'appliquent à l'écart cumulé prévu à l'achèvement. Le surcoût de la pompe (120 k€, soit 1 % de 12 M€) paraît modeste, mais il s'ajoute aux 180 k€ déjà approuvés : 300 k€, soit 2,5 % du budget, au-dessus de votre seuil de 2 % et en dessous des 5 % qui relèvent du comité. Côté délai, 4 + 5 = 9 jours ouvrés restent dans votre délégation. Un seul critère suffisant à faire remonter la décision, elle revient au sponsor, que vous saisissez par la voie d'escalade (escalation path) prévue, avec une analyse d'impact et des options. Des seuils de gouvernance clairs servent précisément à escalader au bon niveau : ni trop bas, en décidant hors de son autorité, ni trop haut, en contournant le sponsor. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Tolérances : comparer l'écart cumulé prévu, pas l'événement isolé, puis escalader au niveau atteint.",
+      "tags": ["escalade", "gouvernance"]
+    },
+    {
+      "id": "BUS-T01-0102",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez un projet hybride pour la banque fictive Altavia : la phase de conformité réglementaire suit un plan prédictif, tandis que l'application d'ouverture de compte en ligne est développée en sprints avec un Product Owner. Le pilote est ouvert depuis deux mois aux clients de trois régions. Le comité de pilotage décidera du déploiement national à la prochaine revue de phase (phase gate). D'après le tableau de bord, quelle est la MEILLEURE recommandation ?",
+      "chart": {
+        "kind": "dashboard",
+        "title": "Tableau de bord de gouvernance — fin du pilote (mois 2)",
+        "tiles": [
+          { "label": "Indice de performance des coûts (CPI)", "value": "1,03", "status": "ok" },
+          { "label": "Indice de performance des délais (SPI)", "value": "1,01", "status": "ok" },
+          { "label": "Jalon réglementaire (audit de conformité)", "value": "Validé", "status": "ok" },
+          { "label": "Vélocité (moyenne des 3 derniers sprints)", "value": "38 points, stable", "status": "ok" },
+          { "label": "Comptes ouverts entièrement en ligne", "value": "17 %", "status": "bad", "note": "Cible de réussite : 45 %" },
+          { "label": "Abandon en cours de parcours", "value": "58 %", "status": "bad", "note": "Cible de réussite : moins de 30 %" },
+          { "label": "Satisfaction des clients pilotes", "value": "3,3 / 5", "status": "warn", "note": "Cible de réussite : 4 / 5" }
+        ],
+        "note": "Métriques de réussite validées par le comité de pilotage au lancement : comptes ouverts en ligne, abandon et satisfaction."
+      },
+      "options": [
+        { "id": "a", "text": "Recommander le déploiement national, puisque le coût, le délai, la vélocité et le jalon réglementaire sont au vert." },
+        { "id": "b", "text": "Exposer au comité l'écart aux métriques de réussite, avec une analyse des abandons menée avec le Product Owner." },
+        { "id": "c", "text": "Proposer au comité d'abaisser la cible de comptes ouverts en ligne à 20 %, plus réaliste au vu du pilote." },
+        { "id": "d", "text": "Renforcer l'équipe de développement pour livrer plus vite les fonctionnalités restantes avant le déploiement." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Coût, délai et vélocité mesurent la performance de livraison ; les métriques de réussite fixées par le comité, liées aux bénéfices, sont loin de leur cible.",
+        "c": "Abaisser une cible avant d'en comprendre la cause revient à adapter la mesure au résultat : la métrique perd sa valeur de référence pour la décision.",
+        "d": "Livrer davantage ne traite pas la cause des abandons, qui n'est pas encore analysée, et engage des moyens sans décision du comité."
+      },
+      "explanation": "La bonne réponse est b. Les indicateurs de performance du projet (CPI, SPI, vélocité, jalon réglementaire) sont au vert : le projet livre ce qui était prévu, dans le budget et les délais. Mais les métriques de réussite (success metrics) validées par le comité, liées aux bénéfices attendus, sont loin de leur cible : 17 % de comptes ouverts en ligne pour 45 % visés, 58 % d'abandon pour moins de 30 % visés. Un projet dans les clous n'est pas pour autant un succès : sa réussite se juge sur la valeur obtenue. Le chef de projet présente donc honnêtement cet écart avant la revue de phase, en s'appuyant sur une analyse des causes d'abandon menée avec le Product Owner, qui pourra réordonner le backlog produit. Le comité décidera alors en connaissance de cause : déployer, prolonger le pilote ou réorienter. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Coût et délai au vert, métriques de réussite au rouge : le projet n'est pas un succès, et la gouvernance doit le savoir.",
+      "tags": ["gouvernance", "valeur"]
+    },
+    {
+      "id": "BUS-T01-0103",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Vous établissez la structure de gouvernance du projet prédictif de construction d'un centre de dialyse pour le groupe hospitalier fictif Rives-de-Loue. Les références de base (baselines) du périmètre, de l'échéancier et des coûts seront approuvées avant le lancement des travaux. Associez chaque instance ou rôle à la décision qui lui revient.",
+      "left": [
+        { "id": "sponsor", "text": "Sponsor" },
+        { "id": "copil", "text": "Comité de pilotage (steering committee)" },
+        { "id": "pmo", "text": "PMO (project management office)" },
+        { "id": "ccb", "text": "Comité de contrôle des changements (CCB)" },
+        { "id": "cp", "text": "Chef de projet" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Approuver ou rejeter les demandes de changement touchant les références de base" },
+        { "id": "r2", "text": "Fournir les modèles, méthodes et standards de gestion de projet de l'organisation" },
+        { "id": "r3", "text": "Signer la charte du projet et nommer le chef de projet" },
+        { "id": "r4", "text": "Décider, à chaque revue de phase, de poursuivre, réorienter ou arrêter le projet" },
+        { "id": "r5", "text": "Engager les actions correctives qui restent dans ses seuils de tolérance" }
+      ],
+      "correct": { "sponsor": "r3", "copil": "r4", "pmo": "r2", "ccb": "r1", "cp": "r5" },
+      "distractorRationale": {
+        "ccb": "Le CCB statue sur les demandes de changement ; la décision de poursuivre ou d'arrêter le projet à une revue de phase revient au comité de pilotage.",
+        "pmo": "Le PMO fournit et entretient le cadre commun (OPA) ; il n'approuve ni la charte ni les changements du projet.",
+        "sponsor": "Le sponsor autorise le projet en signant sa charte ; les arbitrages des revues de phase relèvent du comité de pilotage, dont il fait souvent partie."
+      },
+      "explanation": "Une gouvernance claire dit qui décide de quoi. Le sponsor autorise le projet en signant la charte (project charter) et nomme le chef de projet. Le comité de pilotage tranche aux revues de phase (phase gates) : poursuivre, réorienter ou arrêter. Le PMO fournit et entretient les actifs organisationnels (OPA) : modèles, méthodes et standards. Le CCB examine les demandes de changement qui touchent les références de base. Le chef de projet, enfin, agit seul tant que l'écart reste dans ses seuils de tolérance ; au-delà, il escalade par la voie prévue. Inscrire cette répartition dans le plan de gouvernance évite à la fois les décisions prises hors de son autorité et les escalades inutiles. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Sponsor : charte ; comité : revues de phase ; CCB : changements ; PMO : standards ; chef de projet : dans ses tolérances.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "BUS-T01-0104",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [1],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 2,
+      "stem": "Une équipe Scrum de la mutuelle fictive Horizane développe une application de téléconsultation. La politique interne de protection des données de la mutuelle interdit de saisir des données de santé réelles dans un outil d'intelligence artificielle (IA) externe non homologué. À deux jours de la revue de sprint (Sprint Review), un développeur propose de coller des extraits de dossiers d'adhérents dans un assistant IA public pour générer plus vite des jeux de test. Complétez l'analyse.",
+      "template": "Cette politique interne fait partie des {{d1}} qui encadrent le projet. Le Scrum Master {{d2}}. Si l'équipe juge la règle trop contraignante, elle {{d3}}.",
+      "blanks": [
+        {
+          "id": "d1",
+          "options": [
+            "critères d'acceptation des user stories",
+            "accords de travail (working agreements) de l'équipe",
+            "actifs organisationnels (OPA)",
+            "facteurs environnementaux de l'entreprise (EEF)"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "d2",
+          "options": [
+            "laisse les développeurs décider, puisqu'ils sont autogérés",
+            "rappelle la règle et aide l'équipe à générer des données de test fictives",
+            "interdit à l'équipe tout outil d'IA jusqu'à la fin du projet",
+            "signale aussitôt le développeur au délégué à la protection des données"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "d3",
+          "options": [
+            "demande une dérogation au propriétaire de la politique, par la voie prévue",
+            "peut l'écarter pour ce sprint avec l'accord du Product Owner",
+            "décide d'une exception lors de la rétrospective de sprint",
+            "attend le retour d'expérience de fin de projet pour en parler"
+          ],
+          "correct": 0
+        }
+      ],
+      "distractorRationale": {
+        "d1": "Les accords de travail sont fixés par l'équipe et les EEF désignent des conditions comme la culture ou la réglementation ; une politique écrite de l'organisation relève des OPA.",
+        "d2": "L'autogestion porte sur la manière de travailler à l'intérieur des règles de l'organisation ; signaler le développeur ou interdire toute IA serait une réaction disproportionnée à une simple proposition.",
+        "d3": "Ni le Product Owner ni l'équipe n'ont autorité sur une politique de l'organisation : seule une dérogation accordée par son propriétaire peut l'assouplir."
+      },
+      "explanation": "Une politique de protection des données est une règle de l'organisation : elle fait partie des actifs organisationnels (OPA) qui encadrent le projet, même agile. L'autogestion des développeurs porte sur la manière de réaliser le travail, à l'intérieur de ces règles ; elle ne permet pas de les écarter. Le Scrum Master, garant du cadre et facilitateur, rappelle la règle sans blâmer et aide l'équipe à atteindre son objectif autrement, par exemple avec des données de test synthétiques (synthetic data). Le code de déontologie du PMI impose aussi de protéger les informations confidentielles confiées au projet. Si la règle freine réellement l'équipe, la voie légitime est une demande de dérogation à son propriétaire, par le circuit prévu par la gouvernance, et non un contournement décidé en équipe ou par le Product Owner. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Une politique de l'organisation (OPA) s'impose à l'équipe agile ; on demande une dérogation, on ne la contourne pas.",
+      "tags": ["ia", "ethique", "securite-it", "gouvernance"]
+    }
+  ]
+}

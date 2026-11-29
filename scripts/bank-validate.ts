@@ -72,6 +72,11 @@ if (!fileFilter) {
     if (c < T.minPerTask) global('error', `tâche ${k} : ${c} question(s), minimum ${T.minPerTask}`)
   }
 
+  for (const [type, min] of Object.entries((T.typeMin ?? {}) as Record<string, number>)) {
+    const c = qs.filter((q) => q.type === type).length
+    if (c < min) global('error', `type ${type} : ${c} question(s), minimum ${min}`)
+  }
+
   if (bank.cases.length < T.minCases) global('error', `${bank.cases.length} études de cas, minimum ${T.minCases}`)
 
   // Équilibre des positions (QCM unique à 4 options)

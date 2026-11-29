@@ -1,0 +1,174 @@
+{
+  "domain": "process",
+  "task": 9,
+  "questions": [
+    {
+      "id": "PRO-T09-0201",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [1, 7],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la construction d'une usine de traitement d'eau potable, pilotée avec des références de base (baselines) approuvées. Le bureau des projets (PMO) fournit un assistant d'IA qui a généré le tableau de bord mensuel ci-dessus, à présenter demain au comité de pilotage. D'après ce tableau, quelle est la MEILLEURE action du chef de projet ?",
+      "chart": {
+        "kind": "dashboard",
+        "title": "Tableau de bord mensuel généré par l'assistant d'IA",
+        "tiles": [
+          { "label": "Budget à l'achèvement (BAC)", "value": "12,0 M€" },
+          { "label": "Valeur planifiée (PV)", "value": "8,0 M€" },
+          { "label": "Valeur acquise (EV)", "value": "7,2 M€" },
+          { "label": "Coût réel (AC)", "value": "8,6 M€" },
+          { "label": "Indice de performance des coûts (CPI)", "value": "1,00", "status": "ok" },
+          { "label": "Indice de performance des délais (SPI)", "value": "0,90", "status": "warn" },
+          { "label": "Estimation à terminaison (EAC)", "value": "12,0 M€", "status": "ok", "note": "Calcul : BAC / CPI" },
+          { "label": "Statut global", "value": "Orange", "status": "warn", "note": "Synthèse de l'IA : retard modéré, budget tenu" }
+        ],
+        "note": "Indicateurs calculés automatiquement à partir de l'échéancier, de la mesure d'avancement et de la comptabilité."
+      },
+      "options": [
+        { "id": "a", "text": "Présenter le tableau tel quel : le statut orange signale déjà au comité le seul écart notable, le retard." },
+        { "id": "b", "text": "Recalculer le CPI et l'EAC à partir des sources, corriger le statut, puis signaler l'erreur au PMO." },
+        { "id": "c", "text": "Corriger le CPI, puis demander au comité une hausse du budget pour couvrir l'écart prévu à terminaison." },
+        { "id": "d", "text": "Présenter le tableau en précisant qu'il a été généré par l'IA et que ses chiffres restent à confirmer." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le statut orange ne parle que du retard : le CPI erroné masque un surcoût que le comité doit connaître pour décider.",
+        "c": "Corriger le CPI est juste, mais demander un budget supplémentaire avant d'analyser la cause du surcoût et les actions correctives revient à agir avant d'analyser.",
+        "d": "Prévenir que l'IA peut se tromper ne suffit pas : le chef de projet voit lui-même l'erreur et doit la corriger avant de diffuser."
+      },
+      "explanation": "Le tableau est incohérent : avec une valeur acquise (EV) de 7,2 M€ pour un coût réel (AC) de 8,6 M€, l'indice de performance des coûts (CPI = EV/AC) vaut environ 0,84, et non 1,00. L'estimation à terminaison (EAC = BAC/CPI) avoisine donc 14,3 M€ : le « budget tenu » de la synthèse est faux, et le projet est à la fois en retard et en surcoût. Le chef de projet reste responsable des informations qu'il communique, même produites par une IA : il vérifie les calculs à partir des sources, corrige les indicateurs et le statut avant le comité, puis signale l'erreur au PMO pour que l'outil soit fiabilisé. Demander tout de suite une hausse de budget serait prématuré : il faut d'abord analyser la cause du surcoût et les options, puis passer par la maîtrise intégrée des changements. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Tableau de bord IA : recalculer à partir des sources avant de diffuser ; le PM répond des chiffres.",
+      "tags": ["ia", "evm"]
+    },
+    {
+      "id": "PRO-T09-0202",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [2, 5],
+      "approach": "agile",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 2,
+      "stem": "Une équipe agile fait évoluer le portail client d'un fournisseur d'énergie et pilote son flux avec la méthode Kanban. En préparant la revue hebdomadaire du flux, vous analysez le tableau ci-dessus. Glissez chaque constat sur la colonne qu'il décrit.",
+      "chart": {
+        "kind": "kanban",
+        "title": "Portail client — tableau Kanban du lundi",
+        "columns": [
+          { "name": "À faire", "wip": 6, "cards": ["Alerte conso", "Export CSV", "Chat client", "Relevé photo"] },
+          { "name": "Développement", "wip": 3, "cards": ["Paiement 3x", "Profil", "Mode sombre"] },
+          { "name": "Attente revue", "cards": ["Facture PDF", "Parrainage", "Mot de passe", "Notifs SMS", "Accessibilité"] },
+          { "name": "Revue", "wip": 2, "cards": ["Index compteur", "Échéancier", "Résiliation"] },
+          { "name": "Recette", "wip": 2, "cards": [] },
+          { "name": "Terminé", "cards": ["Connexion SSO", "Adresse"] }
+        ],
+        "note": "Le chiffre de chaque colonne est sa limite de travail en cours (WIP)."
+      },
+      "targets": [
+        { "id": "afaire", "label": "À faire", "ref": { "kind": "column", "index": 0 } },
+        { "id": "dev", "label": "Développement", "ref": { "kind": "column", "index": 1 } },
+        { "id": "attente", "label": "Attente revue", "ref": { "kind": "column", "index": 2 } },
+        { "id": "revue", "label": "Revue", "ref": { "kind": "column", "index": 3 } },
+        { "id": "recette", "label": "Recette", "ref": { "kind": "column", "index": 4 } },
+        { "id": "termine", "label": "Terminé", "ref": { "kind": "column", "index": 5 } }
+      ],
+      "tokens": [
+        { "id": "depasse", "text": "Limite de WIP dépassée" },
+        { "id": "file", "text": "File d'attente non plafonnée" },
+        { "id": "famine", "text": "Étape privée de travail" },
+        { "id": "pleine", "text": "Étape remplie jusqu'à sa limite" }
+      ],
+      "correct": { "depasse": "revue", "file": "attente", "famine": "recette", "pleine": "dev" },
+      "distractorRationale": {
+        "depasse": "« Attente revue » contient le plus de cartes, mais elle n'a pas de limite : c'est « Revue », avec 3 cartes pour une limite de 2, qui dépasse la sienne.",
+        "famine": "« Recette » est la seule étape de travail vide alors qu'elle accepte 2 cartes. « À faire » et « Terminé » ne sont pas des étapes de réalisation.",
+        "pleine": "« Développement » porte 3 cartes pour une limite de 3, alors que « À faire » (4 sur 6) garde de la marge."
+      },
+      "explanation": "« Revue » porte 3 cartes pour une limite de travail en cours (WIP limit) de 2 : sa limite est dépassée. Juste avant, « Attente revue » n'a aucune limite et accumule 5 cartes : cette file d'attente non plafonnée masque le goulot d'étranglement (bottleneck). En aval, « Recette » est vide malgré une limite de 2 : l'étape est privée de travail (starvation). « Développement » est rempli jusqu'à sa limite (3 sur 3) et continue d'alimenter la file. Le flux est donc bloqué à la revue de code. L'équipe gagnerait à arrêter de commencer pour commencer à finir (stop starting, start finishing), par exemple en revoyant le code en priorité, et à plafonner la colonne d'attente. Ces décisions reviennent à l'équipe, lors de la revue du flux. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Kanban : une colonne sans limite de WIP cache le goulot, et l'étape en aval se vide.",
+      "tags": ["kanban", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T09-0203",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [5, 6],
+      "approach": "hybrid",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 2,
+      "stem": "Une cheffe de projet modernise la billetterie d'un réseau de transport régional en approche hybride : des jalons contractuels prédictifs encadrent un développement continu suivi en Kanban. Pour la revue de phase (phase gate), elle analyse le diagramme de flux cumulé (CFD) ci-dessus. Cliquez sur la première semaine où un goulot d'étranglement (bottleneck) apparaît dans le flux.",
+      "chart": {
+        "kind": "cfd",
+        "title": "Billetterie — flux des fonctionnalités",
+        "xLabel": "Semaine",
+        "yLabel": "Cartes",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Terminé", "values": [1, 5, 9, 13, 14, 15, 16, 17] },
+          { "name": "En test", "values": [2, 2, 2, 2, 5, 8, 11, 14] },
+          { "name": "En cours", "values": [3, 3, 3, 3, 3, 3, 3, 3] },
+          { "name": "À faire", "values": [10, 10, 10, 10, 10, 10, 16, 15] }
+        ]
+      },
+      "zones": [
+        { "id": "s1", "label": "S1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "s2", "label": "S2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "s3", "label": "S3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "s4", "label": "S4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "s5", "label": "S5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "s6", "label": "S6", "ref": { "kind": "x", "from": 5, "to": 5 } },
+        { "id": "s7", "label": "S7", "ref": { "kind": "x", "from": 6, "to": 6 } },
+        { "id": "s8", "label": "S8", "ref": { "kind": "x", "from": 7, "to": 7 } }
+      ],
+      "correct": ["s5"],
+      "distractorRationale": {
+        "s4": "Jusqu'en S4, les bandes gardent la même largeur et « Terminé » gagne 4 cartes par semaine : le flux est stable.",
+        "s7": "En S7, c'est la bande « À faire » qui s'élargit : de nouvelles demandes arrivent, ce qui n'est pas un goulot.",
+        "s8": "En S8, la bande « En test » est la plus large, mais le goulot est apparu trois semaines plus tôt."
+      },
+      "explanation": "De S1 à S4, le flux est stable : 2 cartes en test et 4 cartes terminées de plus chaque semaine. À partir de S5, la bande « En test » s'élargit (2, puis 5, 8, 11 et 14 cartes) tandis que « Terminé » ne gagne plus qu'une carte par semaine : le travail entre en test plus vite qu'il n'en sort. Le goulot d'étranglement se situe au test et apparaît en S5. Le travail en cours qui s'accumule allonge le temps de cycle (cycle time) et réduit le débit (throughput), ce qui menace le prochain jalon. La cheffe de projet en analyse la cause avec l'équipe (capacité de test, environnement), envisage une limite de WIP sur le test et communique l'impact à la revue de phase. L'élargissement de « À faire » en S7 traduit seulement l'arrivée de nouvelles demandes. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "CFD : une bande qui s'élargit pendant que « Terminé » s'aplatit signale le goulot.",
+      "tags": ["kanban", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T09-0204",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [1, 3],
+      "approach": "predictive",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la rénovation énergétique d'un lycée, pilotée avec un plan de management du projet et des références de base approuvées. En rapprochant les données du rapport d'avancement mensuel, vous relevez plusieurs écarts. Associez chaque écart à la source de référence qui permet de le trancher.",
+      "left": [
+        { "id": "budget", "text": "Le budget affiché a augmenté de 80 k€ depuis le mois dernier" },
+        { "id": "cout", "text": "Le coût réel ne correspond pas aux factures reçues" },
+        { "id": "livrable", "text": "Le client ne reconnaît pas un livrable cité dans le rapport" },
+        { "id": "probleme", "text": "Un problème signalé le mois dernier a disparu du rapport" },
+        { "id": "avancement", "text": "Un lot passe de 40 % à 90 % d'avancement sans justification" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Journal des changements (change log) et décisions du CCB" },
+        { "id": "r2", "text": "Données comptables arrêtées à la même date d'état" },
+        { "id": "r3", "text": "Structure de découpage du projet (WBS) et son dictionnaire" },
+        { "id": "r4", "text": "Journal des points à traiter (issue log)" },
+        { "id": "r5", "text": "Règles de mesure de l'avancement du plan de management des coûts" }
+      ],
+      "correct": { "budget": "r1", "cout": "r2", "livrable": "r3", "probleme": "r4", "avancement": "r5" },
+      "distractorRationale": {
+        "budget": "Une hausse du budget ne s'explique pas par la comptabilité : elle doit provenir d'un changement approuvé, tracé dans le journal des changements.",
+        "avancement": "Le dictionnaire de la WBS décrit le contenu du livrable ; ce sont les règles de mesure (0/100, 50/50, jalons pondérés) qui justifient le pourcentage déclaré."
+      },
+      "explanation": "Réconcilier les données, c'est rattacher chaque chiffre du rapport à sa source de référence. Une hausse du budget doit correspondre à un changement approuvé par le comité de contrôle des changements (CCB) et inscrit au journal des changements. Le coût réel se vérifie dans les données comptables arrêtées à la même date d'état que l'avancement. Un livrable contesté se compare à la référence de base du périmètre : la WBS et son dictionnaire (WBS dictionary). Un problème ne disparaît pas du rapport : il reste au journal des points à traiter jusqu'à sa résolution documentée. Enfin, un pourcentage d'avancement n'est crédible que s'il applique les règles de mesure de la valeur acquise (earned value) définies dans le plan de management des coûts. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Réconcilier : rattacher chaque chiffre du rapport à sa source de référence.",
+      "tags": ["evm", "gouvernance"]
+    }
+  ]
+}

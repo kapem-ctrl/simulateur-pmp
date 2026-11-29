@@ -1,0 +1,164 @@
+{
+  "domain": "people",
+  "task": 3,
+  "questions": [
+    {
+      "id": "PEO-T03-0101",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [2, 6],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous reprenez au mois 7 la direction du projet de modernisation de la signalisation du tramway de Valmont, mené en approche prédictive avec des références de base (baselines) approuvées. Le tableau de bord de l'équipe d'ingénierie suit trois indicateurs mensuels, présentés dans le graphique ci-dessus. D'après ce graphique, sur quel levier devez-vous agir en PRIORITÉ ?",
+      "chart": {
+        "kind": "line",
+        "title": "Équipe d'ingénierie — indicateurs mensuels",
+        "xLabel": "Mois",
+        "yLabel": "Valeur",
+        "x": ["M1", "M2", "M3", "M4", "M5", "M6", "M7"],
+        "series": [
+          { "name": "Moral (sur 10)", "values": [8, 8, 7.8, 6.9, 6.1, 5.4, 4.9] },
+          { "name": "Décisions soumises au CP", "values": [3, 3, 9, 12, 14, 15, 16] },
+          { "name": "Heures sup. (h/sem.)", "values": [2, 2, 2, 3, 6, 8, 9] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Les heures supplémentaires : négocier un renfort temporaire avec les responsables fonctionnels pour alléger la charge." },
+        { "id": "b", "text": "Le moral : lancer dès ce mois-ci un programme de reconnaissance, avec primes et événements d'équipe." },
+        { "id": "c", "text": "Les décisions soumises au CP : définir avec l'équipe celles qu'elle peut désormais trancher seule." },
+        { "id": "d", "text": "Le moral : signaler la tendance aux RH et leur demander un plan d'accompagnement de l'équipe." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Défendable, car la charge est aujourd'hui la plus forte, mais les heures supplémentaires n'augmentent qu'en M5, après la hausse des décisions soumises au CP : un renfort traiterait une conséquence et laisserait le goulot intact.",
+        "b": "Primes et événements traitent le symptôme : tant que l'équipe doit attendre un arbitrage pour avancer, la cause de la baisse du moral demeure.",
+        "d": "Escalade prématurée : le chef de projet détient le levier principal, la délégation des décisions, et ne l'a pas encore utilisé."
+      },
+      "explanation": "La bonne réponse est c. Le graphique permet de dater les phénomènes : les décisions soumises au chef de projet triplent dès M3, le moral décroche à partir de M4 et les heures supplémentaires n'augmentent qu'à partir de M5. La surcharge est donc surtout une conséquence : des ingénieurs qui attendent un arbitrage perdent du temps, puis le rattrapent en heures supplémentaires. Traiter la cause racine (root cause), c'est redonner de l'autonomie à l'équipe : définir avec elle les décisions qu'elle prend seule et les seuils au-delà desquels elle vous consulte, en adoptant un style de leadership plus délégatif (delegating). Le renfort soulagerait la charge sans supprimer le goulot ; les primes et l'escalade aux RH ne touchent pas la cause. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Moral en baisse : repérez l'indicateur qui a bougé en premier ; si c'est la centralisation des décisions, déléguez dans des seuils clairs.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T03-0102",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "enhanced_matching",
+      "interaction": "enhanced_matching",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'application de réservation de Thalassa Voyages. Le graphique compare, pour chaque sprint, les points prévus au Sprint Planning et les points réellement terminés. Glissez chaque situation sur le sprint qu'elle explique.",
+      "chart": {
+        "kind": "bar",
+        "title": "Vélocité par sprint",
+        "xLabel": "Sprint",
+        "yLabel": "Points",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "series": [
+          { "name": "Prévu au Sprint Planning", "values": [30, 46, 31, 30, 18, 32] },
+          { "name": "Terminé", "values": [29, 27, 30, 11, 18, 38] }
+        ]
+      },
+      "targets": [
+        { "id": "s1", "label": "S1", "ref": { "kind": "x", "from": 0, "to": 0 } },
+        { "id": "s2", "label": "S2", "ref": { "kind": "x", "from": 1, "to": 1 } },
+        { "id": "s3", "label": "S3", "ref": { "kind": "x", "from": 2, "to": 2 } },
+        { "id": "s4", "label": "S4", "ref": { "kind": "x", "from": 3, "to": 3 } },
+        { "id": "s5", "label": "S5", "ref": { "kind": "x", "from": 4, "to": 4 } },
+        { "id": "s6", "label": "S6", "ref": { "kind": "x", "from": 5, "to": 5 } }
+      ],
+      "tokens": [
+        { "id": "impose", "text": "Volume imposé par un manager au Sprint Planning" },
+        { "id": "obstacle", "text": "Environnement de test bloqué en milieu de sprint" },
+        { "id": "capacite", "text": "Absences connues, prévision ajustée par l'équipe" },
+        { "id": "gain", "text": "Gain après l'automatisation des tests décidée par l'équipe" }
+      ],
+      "correct": { "impose": "s2", "obstacle": "s4", "capacite": "s5", "gain": "s6" },
+      "distractorRationale": {
+        "obstacle": "Un obstacle surgi en cours de sprint ne modifie pas la prévision : en S4, le prévu reste normal (30) mais le terminé s'effondre (11). En S5, c'est la prévision elle-même qui baisse.",
+        "capacite": "Des absences connues à l'avance conduisent les développeurs à prévoir moins : seul S5 montre un prévu réduit (18), tenu à 100 %.",
+        "impose": "Seul S2 affiche une prévision très supérieure à l'habitude (46 contre environ 30) alors que le terminé reste normal : l'écart vient du volume imposé, pas d'une baisse de performance."
+      },
+      "explanation": "Chaque situation laisse une signature différente. En S2, la prévision bondit à 46 points pour une vélocité habituelle d'environ 30, et l'équipe en termine 27, comme d'habitude : le volume a été imposé. En S4, la prévision est normale mais le terminé chute à 11 : un obstacle est survenu en cours de sprint, et le Scrum Master aide l'équipe à le lever. En S5, prévu et terminé baissent ensemble à 18 : les développeurs ont ajusté leur prévision à leur capacité, comme le fait une équipe autogérée (self-managing). En S6, le terminé dépasse la prévision : le gain vient d'une pratique choisie par l'équipe, à valoriser en rétrospective. Le Scrum Master protège ce fonctionnement en rappelant que la prévision appartient aux développeurs. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Au Sprint Planning, les développeurs fixent la prévision selon leur capacité ; un volume imposé gonfle le prévu sans augmenter le terminé.",
+      "tags": ["metriques-agiles", "scrum-roles"]
+    },
+    {
+      "id": "PEO-T03-0103",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [7],
+      "approach": "predictive",
+      "type": "hotspot",
+      "interaction": "hotspot",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la qualification d'une ligne de conditionnement chez Pharmalis, en approche prédictive avec un plan de management approuvé. L'équipe suit ses dossiers de qualification d'installation (QI) et opérationnelle (QO) sur un tableau Kanban ; chaque carte indique la personne responsable de l'étape en cours. Cliquez sur la colonne qui révèle un manque de rôles et de responsabilités clairs.",
+      "chart": {
+        "kind": "kanban",
+        "title": "Dossiers de qualification",
+        "columns": [
+          { "name": "À lancer", "cards": ["QI étiqueteuse · Lina", "QO trieuse · Kenji"] },
+          { "name": "Rédaction", "wip": 3, "cards": ["Protocole QO · Lina", "Plan QI · Tariq", "Analyse risques · Kenji", "Procédure CIP · Sofia"] },
+          { "name": "Exécution", "wip": 3, "cards": ["QI encartonneuse · Tariq", "QO pesée · Sofia"] },
+          { "name": "Revue qualité", "wip": 2, "cards": ["QI convoyeur · non attribué", "QO étuve · non attribué"] },
+          { "name": "Approuvé", "cards": ["QI balance · Kenji", "QI imprimante · Lina"] }
+        ]
+      },
+      "zones": [
+        { "id": "lancer", "label": "À lancer", "ref": { "kind": "column", "index": 0 } },
+        { "id": "redaction", "label": "Rédaction", "ref": { "kind": "column", "index": 1 } },
+        { "id": "execution", "label": "Exécution", "ref": { "kind": "column", "index": 2 } },
+        { "id": "revue", "label": "Revue qualité", "ref": { "kind": "column", "index": 3 } },
+        { "id": "approuve", "label": "Approuvé", "ref": { "kind": "column", "index": 4 } }
+      ],
+      "correct": ["revue"],
+      "distractorRationale": {
+        "redaction": "Cette colonne dépasse sa limite de travail en cours (4 cartes pour 3) : c'est un problème de flux, et chaque carte y a bien un responsable.",
+        "lancer": "Les dossiers à lancer ont déjà une personne désignée : rien n'y signale de flou sur les rôles."
+      },
+      "explanation": "Dans la colonne Revue qualité, les deux dossiers n'ont aucun responsable : personne n'est chargé de les faire avancer, et ils risquent d'y stagner sans que quiconque s'en inquiète. Le chef de projet clarifie avec l'équipe et le service qualité qui assure cette revue, met à jour la matrice des responsabilités (responsibility assignment matrix, RACI) et communique la décision. La colonne Rédaction dépasse sa limite de travail en cours (WIP limit) : c'est un problème de flux, que l'équipe traite en terminant les dossiers avant d'en commencer d'autres, mais chaque carte y a un responsable. Les autres colonnes ne montrent aucune anomalie de rôle. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Une étape en cours sans responsable signale un rôle non attribué : clarifiez-le avec l'équipe et mettez à jour la RACI.",
+      "tags": ["kanban"]
+    },
+    {
+      "id": "PEO-T03-0104",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [7],
+      "approach": "hybrid",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 2,
+      "stem": "Le projet hybride de Lumen Retail déploie de nouvelles caisses dans 80 magasins par phases prédictives, tandis qu'une équipe Scrum développe le logiciel de caisse en sprints. Associez chaque rôle à la responsabilité qui lui revient.",
+      "left": [
+        { "id": "po", "text": "Product Owner" },
+        { "id": "sm", "text": "Scrum Master" },
+        { "id": "dev", "text": "Développeurs (Developers)" },
+        { "id": "cp", "text": "Chef de projet" },
+        { "id": "sponsor", "text": "Sponsor" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Tester leur travail et garantir sa conformité à la définition de terminé (Definition of Done)" },
+        { "id": "r2", "text": "Coordonner les jalons de phase, le budget global et les dépendances avec les magasins" },
+        { "id": "r3", "text": "Ordonner le backlog produit et accepter les items au regard de leurs critères d'acceptation" },
+        { "id": "r4", "text": "Financer le projet, porter ses bénéfices et trancher au-delà des seuils de tolérance" },
+        { "id": "r5", "text": "Faire respecter le cadre Scrum, coacher l'équipe et l'aider à lever ses obstacles" }
+      ],
+      "correct": { "po": "r3", "sm": "r5", "dev": "r1", "cp": "r2", "sponsor": "r4" },
+      "distractorRationale": {
+        "po": "Le Product Owner n'est pas un testeur QA : il ordonne le backlog et accepte les items selon leurs critères d'acceptation ; les tests reviennent aux développeurs, via la Definition of Done.",
+        "sm": "Le Scrum Master ne pilote ni les jalons ni le budget : il sert l'équipe en faisant respecter le cadre et en l'aidant à lever ses obstacles.",
+        "sponsor": "Le sponsor ne coordonne pas le quotidien du déploiement : il finance, porte les bénéfices et arbitre ce qui dépasse les seuils du chef de projet."
+      },
+      "explanation": "Dans un projet hybride, chaque rôle garde une responsabilité distincte. Le Product Owner décide du « quoi » : il ordonne le backlog produit et accepte ou refuse un item selon ses critères d'acceptation, sans devenir le testeur de l'équipe. Les développeurs décident du « comment » et répondent de la qualité : ils testent leur travail et respectent la définition de terminé (Definition of Done). Le Scrum Master fait respecter le cadre, coache et aide à lever les obstacles. Le chef de projet coordonne la partie prédictive : jalons de phase, budget global, dépendances avec les magasins. Le sponsor finance, porte les bénéfices et tranche ce qui dépasse les seuils de tolérance. Des rôles clairs évitent les doublons et les trous de responsabilité. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "PO = quoi, priorité et acceptation ; Developers = comment et qualité via la DoD ; SM = cadre et obstacles ; CP = jalons et coordination.",
+      "tags": ["scrum-roles"]
+    }
+  ]
+}

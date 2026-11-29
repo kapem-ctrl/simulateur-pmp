@@ -1,0 +1,144 @@
+{
+  "domain": "people",
+  "task": 2,
+  "questions": [
+    {
+      "id": "PEO-T02-0101",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master chez Médivane, dont l'équipe, répartie entre Nantes et Montréal, développe une plateforme de téléconsultation. À chaque rétrospective, les développeurs notent anonymement le climat d'équipe. À la rétrospective du sprint 4, un vote majoritaire a fixé un nouvel horaire pour l'affinage du backlog (backlog refinement). Au sprint 6, une développeuse a rejoint l'équipe à Nantes ; un collègue attribue les tensions actuelles à son arrivée. D'après le graphique, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "line",
+        "title": "Climat d'équipe noté en rétrospective",
+        "xLabel": "Sprint",
+        "yLabel": "Note moyenne (sur 5)",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Nantes", "values": [4.2, 4.1, 4.3, 4.2, 4.1, 4.0, 4.1, 4.0] },
+          { "name": "Montréal", "values": [4.1, 4.2, 4.0, 4.1, 3.4, 2.9, 2.6, 2.3] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Accompagner la nouvelle développeuse dans son intégration, puisque les tensions semblent liées à son arrivée." },
+        { "id": "b", "text": "Continuer à suivre l'indicateur sans intervenir, car la moyenne des deux sites reste supérieure à 3 sur 5." },
+        { "id": "c", "text": "Analyser avec les développeurs de Montréal, puis avec toute l'équipe, ce qui a changé depuis le sprint 5." },
+        { "id": "d", "text": "Signaler la baisse au responsable du site de Montréal pour qu'il traite la démotivation de ses développeurs." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le graphique contredit cette hypothèse : la baisse commence au sprint 5, avant son arrivée, et elle épargne le site de Nantes, où elle travaille.",
+        "b": "La moyenne masque l'essentiel : le climat à Montréal chute depuis le sprint 5 jusqu'à 2,3. Attendre laisse le conflit s'installer.",
+        "d": "Escalade prématurée : le Scrum Master n'a pas encore analysé la situation avec l'équipe, et parler de démotivation présume déjà la cause."
+      },
+      "explanation": "Le graphique apporte deux faits décisifs. La baisse ne touche que le site de Montréal (de 4,1 à 2,3), et elle commence au sprint 5, juste après la décision d'horaire prise à la majorité, donc avant l'arrivée de la nouvelle développeuse, qui travaille d'ailleurs à Nantes. L'explication avancée par le collègue ne tient pas. Avant de traiter un conflit, on en identifie la source et on en analyse le contexte : dans une équipe répartie (distributed team), une décision majoritaire peut faire peser la contrainte sur un seul site. En leader-serviteur, le Scrum Master écoute d'abord les développeurs concernés dans un cadre sûr, puis aide toute l'équipe à revoir son accord de travail (working agreement), par exemple avec un horaire tournant, pour aboutir à une solution collaborative. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Baisse du climat : chercher où et quand elle commence avant d'en désigner la cause.",
+      "tags": ["leadership", "metriques-agiles"]
+    },
+    {
+      "id": "PEO-T02-0102",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [1, 3],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Aubrelis Mutuelle, qui modernise son système d'information : la migration des données suit des phases prédictives et le portail adhérents est développé par itérations. Le sponsor vous a délégué l'arbitrage des priorités entre les équipes, dans le respect des références de base (baselines). Avant le comité de pilotage, vous relisez le journal des désaccords ci-dessus. D'après ce journal, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "table",
+        "title": "Journal des désaccords (extrait)",
+        "columns": ["N°", "Semaine", "Parties", "Objet", "Traitement", "Suite"],
+        "rows": [
+          ["D1", 3, "Portail / Migration", "Partage de l'environnement de test", "Collaboration : planning commun", "Clos, sans récidive"],
+          ["D2", 5, "Architecte / PO du portail", "Choix de l'outil d'authentification", "Compromis", "Clos"],
+          ["D3", 6, "Portail / Migration", "Priorité des correctifs de données", "Apaisement par le chef de projet", "Rouvert en semaine 8"],
+          ["D4", 8, "Portail / Migration", "Priorité des correctifs de données", "Report à la réunion suivante", "Rouvert en semaine 10"],
+          ["D5", 10, "Portail / Migration", "Priorité des correctifs de données", "Arbitrage imposé par le chef de projet", "Contesté, ouvert"]
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Réunir les deux équipes pour analyser la cause du désaccord récurrent et convenir d'une règle de priorisation." },
+        { "id": "b", "text": "Proposer que chaque équipe obtienne la priorité sur les correctifs en alternance, une semaine sur deux." },
+        { "id": "c", "text": "Confirmer l'arbitrage de la semaine 10 et rappeler aux équipes la règle de base sur le respect des décisions." },
+        { "id": "d", "text": "Soumettre le désaccord sur les correctifs au sponsor, puisque trois traitements successifs ont échoué." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le compromis a convenu à une décision ponctuelle comme D2 ; face à un désaccord récurrent, il ne traite pas la cause et laisse chaque équipe insatisfaite une semaine sur deux.",
+        "c": "Le journal montre que l'arbitrage imposé en semaine 10 est contesté : réimposer la décision prolonge une logique de contrainte qui a déjà échoué.",
+        "d": "Escalade prématurée : le sponsor a délégué cet arbitrage au chef de projet, et la collaboration, qui a réglé D1, n'a jamais été tentée sur ce sujet."
+      },
+      "explanation": "Le journal révèle un schéma : le même objet, la priorité des correctifs de données, oppose les mêmes équipes trois fois de suite (D3 à D5). Il a été traité par l'apaisement (smooth/accommodate), puis par un report, qui relève de l'évitement (withdraw/avoid), enfin par la contrainte (force/direct). Ces techniques font baisser la tension sans traiter la cause, d'où la récidive. La seule technique jamais essayée sur ce sujet est la collaboration (collaborate/problem solve), qui a pourtant réglé durablement D1. Le chef de projet réunit donc les deux équipes, fait émerger la source probable (l'absence de critères de priorisation communs aux phases prédictives et aux itérations) et fait convenir d'une règle partagée. L'escalade serait prématurée : le sponsor a délégué cet arbitrage et les leviers du chef de projet ne sont pas épuisés. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Conflit qui revient malgré apaisement, report ou contrainte : collaborer sur la cause avant d'escalader.",
+      "tags": ["leadership", "escalade"]
+    },
+    {
+      "id": "PEO-T02-0103",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [2, 3],
+      "approach": "predictive",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 2,
+      "stem": "Vous dirigez la réhabilitation d'un viaduc ferroviaire pour la régie Ferlonia, selon un plan de management du projet approuvé. Associez chaque technique de résolution des conflits à la situation de chantier où elle est la plus adaptée.",
+      "left": [
+        { "id": "collab", "text": "Collaborer / résoudre le problème (collaborate/problem solve)" },
+        { "id": "compromis", "text": "Faire un compromis / concilier (compromise/reconcile)" },
+        { "id": "apaiser", "text": "Apaiser / s'adapter (smooth/accommodate)" },
+        { "id": "forcer", "text": "Forcer / diriger (force/direct)" },
+        { "id": "retrait", "text": "Se retirer / éviter (withdraw/avoid)" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Deux ingénieurs divergent sur la méthode de renforcement des piles ; le choix engage l'ouvrage pour des décennies et la décision n'est attendue que dans trois semaines." },
+        { "id": "r2", "text": "Deux chefs d'équipe réclament la même grue cette semaine ; aucune solution ne les contente pleinement, mais chacun peut céder une partie de ses créneaux." },
+        { "id": "r3", "text": "Un conducteur de travaux tient à un autre format de compte rendu hebdomadaire ; l'enjeu est mineur et la relation avec lui compte davantage." },
+        { "id": "r4", "text": "L'inspection ferroviaire impose de fermer une voie dès ce soir ; un sous-traitant conteste, mais l'obligation légale ne laisse aucune marge." },
+        { "id": "r5", "text": "Une réunion dégénère en échanges très vifs ; la décision peut attendre quarante-huit heures, le temps que les esprits se calment." }
+      ],
+      "correct": { "collab": "r1", "compromis": "r2", "apaiser": "r3", "forcer": "r4", "retrait": "r5" },
+      "distractorRationale": {
+        "apaiser": "L'apaisement convient lorsque l'enjeu est mineur et la relation prioritaire ; reporter une discussion devenue trop vive relève plutôt du retrait.",
+        "compromis": "Le compromis donne à chacun une satisfaction partielle sur un enjeu limité, comme le partage de la grue ; un choix technique durable appelle la collaboration.",
+        "forcer": "La contrainte ne se justifie que lorsqu'une obligation légale ou de sécurité ne laisse aucune marge ; elle ne convient ni à un choix technique ni à un désaccord mineur."
+      },
+      "explanation": "La collaboration (collaborate/problem solve) est la technique de référence, car elle traite la cause et produit une solution durable ; elle demande du temps et de l'engagement, ce que permet le choix de la méthode de renforcement. Les autres techniques se choisissent selon le contexte du conflit : le compromis (compromise/reconcile) lorsque chacun peut céder une partie sur un enjeu limité ; l'apaisement (smooth/accommodate) lorsque l'enjeu est mineur et la relation prioritaire ; la contrainte (force/direct) lorsqu'une obligation légale ou de sécurité ne laisse aucune marge de discussion ; le retrait (withdraw/avoid), à titre temporaire, quand l'émotion empêche tout échange utile et que la décision peut attendre. Le chef de projet analyse donc l'enjeu, l'urgence, la relation et la marge de négociation avant de choisir sa technique. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Collaborer par défaut ; forcer seulement sans marge légale ou de sécurité ; se retirer seulement pour un temps.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T02-0104",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [4, 5, 6],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 1,
+      "stem": "Une équipe Scrum vient d'être constituée chez Verdélis, un réseau d'épiceries biologiques, pour développer une application de commande en ligne. Deux experts du service logistique participeront régulièrement aux séances d'affinage du backlog. Complétez la démarche de la Scrum Master, Ngozi, pour instaurer des règles de base (ground rules) respectées par tous.",
+      "template": "Ngozi anime une séance au cours de laquelle {{d1}} l'accord de travail (working agreement). Elle veille ensuite à ce que cet accord soit {{d2}}. Quand, quelques sprints plus tard, plusieurs règles ne sont plus appliquées par l'équipe, elle {{d3}}.",
+      "blanks": [
+        { "id": "d1", "options": ["elle présente à l'équipe", "le responsable informatique dicte", "les membres de l'équipe Scrum rédigent ensemble", "les experts logistiques fixent"], "correct": 2 },
+        { "id": "d2", "options": ["conservé par la Scrum Master seule", "visible de tous et présenté aux experts logistiques", "réservé aux développeurs, sans être communiqué aux experts"], "correct": 1 },
+        { "id": "d3", "options": ["invite l'équipe à revoir l'accord en rétrospective", "signale les membres concernés à leur hiérarchie", "durcit seule les règles et les affiche de nouveau", "attend que le Product Owner intervienne"], "correct": 0 }
+      ],
+      "distractorRationale": {
+        "d1": "Un accord présenté ou dicté par d'autres n'obtient qu'une adhésion de façade : il est respecté parce que l'équipe l'a construit elle-même.",
+        "d2": "Les experts logistiques participent à l'affinage : ils doivent connaître les règles qu'ils sont censés respecter, et un accord caché ne guide personne.",
+        "d3": "Une dérive collective appelle une révision collective ; l'escalade hiérarchique ou un durcissement unilatéral relèvent du contrôle et de la sanction, et l'attente laisse la dérive s'installer."
+      },
+      "explanation": "Des règles de base sont respectées lorsque ceux qui doivent les appliquer les ont construites : la Scrum Master facilite leur rédaction par l'équipe Scrum (Product Owner, développeurs et elle-même) dans l'accord de travail (working agreement). Elle les rend visibles et les communique aux parties prenantes externes qui participent aux événements, ici les experts logistiques présents à l'affinage du backlog. Lorsque l'équipe dans son ensemble cesse d'appliquer certaines règles, la rétrospective (Sprint Retrospective) est le lieu pour en comprendre la raison et adapter l'accord : une règle peut être devenue inutile ou irréaliste. Cette démarche collaborative entretient l'adhésion, alors que le contrôle, la sanction ou l'attente l'érodent. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Règles de base : construites par l'équipe, visibles de tous, externes compris, et revues en rétrospective quand l'équipe s'en écarte.",
+      "tags": ["leadership", "scrum-roles"]
+    }
+  ]
+}

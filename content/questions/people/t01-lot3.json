@@ -1,0 +1,147 @@
+{
+  "domain": "people",
+  "task": 1,
+  "questions": [
+    {
+      "id": "PEO-T01-0101",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [4],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Kestrel Pharma, laboratoire fictif qui installe une nouvelle ligne de conditionnement selon un plan de management du projet (project management plan) approuvé. Trois mois après la diffusion de la vision du projet, une enquête mesure, par groupe, la part des personnes capables de la reformuler correctement. D'après le tableau, quelle est la MEILLEURE analyse de la situation ?",
+      "chart": {
+        "kind": "table",
+        "title": "Enquête de compréhension de la vision (mois 3)",
+        "columns": ["Groupe", "Présent à l'atelier de vision", "Canal d'information", "Ancienneté moyenne", "Vision reformulée correctement"],
+        "rows": [
+          ["Direction de site", "Oui", "Atelier", "12 ans", "92 %"],
+          ["Assurance qualité", "Oui", "Atelier", "4 ans", "88 %"],
+          ["Maintenance", "Non", "Réunion d'équipe avec questions-réponses", "3 ans", "81 %"],
+          ["Conditionnement (jour)", "Non", "Courriel du responsable", "11 ans", "38 %"],
+          ["Conditionnement (nuit)", "Non", "Courriel du responsable", "5 ans", "34 %"],
+          ["Logistique", "Non", "Courriel et affichage", "9 ans", "41 %"]
+        ],
+        "note": "Enquête anonyme, 214 répondants."
+      },
+      "options": [
+        { "id": "a", "text": "L'ancienneté explique les écarts : prévoir pour les nouveaux arrivants un module d'intégration consacré à la vision." },
+        { "id": "b", "text": "L'absence à l'atelier explique les écarts : refaire l'atelier de vision avec tous les groupes qui n'y ont pas participé." },
+        { "id": "c", "text": "Le canal explique les écarts : organiser des échanges directs avec les groupes informés seulement par écrit." },
+        { "id": "d", "text": "La formulation de la vision explique les écarts : la réécrire avec la direction de site, puis la faire valider par le sponsor." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le tableau contredit cette lecture : le conditionnement de jour (11 ans d'ancienneté) n'atteint que 38 %, alors que la maintenance (3 ans) atteint 81 %.",
+        "b": "La maintenance n'a pas assisté à l'atelier et atteint pourtant 81 % : l'absence à l'atelier n'est pas le facteur commun des groupes en difficulté.",
+        "d": "Les groupes présents à l'atelier reformulent la vision à 88 % et plus : quand elle est expliquée, elle est comprise, donc sa formulation n'est pas en cause."
+      },
+      "explanation": "La bonne réponse est c. Pour trouver la cause profonde (root cause) d'une vision mal comprise, le chef de projet cherche le facteur commun aux groupes en difficulté et vérifie qu'il est absent chez les autres. Ici, les trois groupes sous 45 % n'ont reçu la vision que par écrit (courriel, affichage), quelle que soit leur ancienneté. La maintenance, absente de l'atelier mais informée lors d'une réunion avec questions-réponses, atteint 81 % : ce n'est donc pas l'atelier qui fait la différence, mais la possibilité d'échanger. Le chef de projet organise avec ces groupes des échanges directs (réunions d'équipe, passages sur la ligne avec leurs responsables), puis ajuste le plan de management des communications pour la suite. Refaire l'atelier pour tous ou réécrire la vision mobiliserait des efforts sur des causes que les données écartent. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Vision mal comprise : trouver le facteur commun aux groupes en difficulté avant de choisir le remède.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T01-0102",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [1],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une chef de projet, Thandiwe, dirige pour Lumeo Rail, opérateur ferroviaire fictif, un projet hybride : l'installation d'écrans en gare suit des phases prédictives avec revues de phase (phase gates), et l'application voyageurs est développée en sprints. Avant la revue de la phase 2, elle mesure l'accord de trois groupes avec les quatre objectifs de la vision. D'après le graphique, quelle est la MEILLEURE prochaine étape ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Accord avec les objectifs de la vision (%)",
+        "xLabel": "Objectif de la vision",
+        "yLabel": "% d'accord",
+        "x": ["Temps réel", "Accessible", "Coût", "Papier"],
+        "series": [
+          { "name": "Comité de pilotage", "values": [95, 90, 85, 90] },
+          { "name": "Agents de gare", "values": [90, 85, 80, 30] },
+          { "name": "Associations d'usagers", "values": [92, 88, 70, 35] }
+        ],
+        "note": "Temps réel : information voyageurs en temps réel ; Accessible : accès des malvoyants ; Coût : budget de 6 M€ tenu ; Papier : suppression des affiches papier en gare."
+      },
+      "options": [
+        { "id": "a", "text": "Réunir les agents de gare et les associations d'usagers sur l'objectif « Papier » pour comprendre leurs réserves et bâtir un accord." },
+        { "id": "b", "text": "Passer la revue de phase comme prévu, puisque trois objectifs sur quatre font consensus et que le comité de pilotage soutient les quatre." },
+        { "id": "c", "text": "Demander au sponsor de confirmer l'objectif « Papier », soutenu à 90 % par le comité de pilotage, et de l'annoncer à tous les groupes." },
+        { "id": "d", "text": "Faciliter un échange avec les associations d'usagers sur l'objectif « Coût », celui qu'elles soutiennent le moins selon l'enquête." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Deux groupes sur trois rejettent l'objectif « Papier » (30 et 35 %) : passer la revue en l'ignorant laisserait une vision que ne partagent pas ceux qui la vivront au quotidien.",
+        "c": "Faire imposer l'objectif par le sponsor obtient au mieux une conformité, pas une adhésion ; la chef de projet peut d'abord faciliter elle-même le dialogue avec les groupes concernés.",
+        "d": "Les associations d'usagers soutiennent l'objectif « Coût » à 70 %, mais l'objectif « Papier » à 35 % seulement : c'est lui qui concentre le désaccord."
+      },
+      "explanation": "La bonne réponse est a. Le graphique en barres montre un accord élevé des trois groupes sur trois objectifs, mais un écart net sur la suppression des affiches papier : 90 % au comité de pilotage contre 30 % chez les agents de gare et 35 % dans les associations d'usagers. Le comité croit donc la vision partagée alors que ceux qui accueillent les voyageurs ne l'acceptent pas. Garantir une vision partagée avec les principales parties prenantes, c'est traiter ce désaccord avant la revue de phase (phase gate) : la chef de projet réunit les groupes concernés, comprend leurs réserves (voyageurs sans smartphone, pannes d'écran) et construit avec le comité un objectif accepté par tous, par exemple une suppression progressive. Le résultat est ensuite présenté à la revue de phase, puis décliné dans les plans des phases prédictives et dans le backlog de l'application. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Désaccord localisé sur un objectif : dialoguer avec les groupes concernés avant la revue de phase, sans imposer.",
+      "tags": ["leadership", "gouvernance"]
+    },
+    {
+      "id": "PEO-T01-0103",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [1, 2, 4],
+      "approach": "predictive",
+      "type": "matching",
+      "interaction": "matching",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour la construction d'un centre de tri des déchets commandé par la communauté de communes fictive du Val d'Ornel, en approche prédictive. Associez chaque élément à sa contribution principale à une vision commune du projet.",
+      "left": [
+        { "id": "charte", "text": "Charte du projet (project charter)" },
+        { "id": "rentab", "text": "Analyse de rentabilité (business case)" },
+        { "id": "registre", "text": "Registre des parties prenantes (stakeholder register)" },
+        { "id": "comm", "text": "Plan de management des communications" },
+        { "id": "ishikawa", "text": "Diagramme d'Ishikawa (cause-and-effect diagram)" }
+      ],
+      "right": [
+        { "id": "r1", "text": "Structure la recherche de la cause profonde d'une vision mal comprise" },
+        { "id": "r2", "text": "Officialise la finalité et les objectifs de haut niveau, avec l'autorisation du sponsor" },
+        { "id": "r3", "text": "Prévoit quel message sur la vision atteint quel public, quand et par quel canal" },
+        { "id": "r4", "text": "Justifie l'investissement par les bénéfices attendus pour la collectivité" },
+        { "id": "r5", "text": "Recense les personnes dont l'adhésion est nécessaire et leurs attentes" }
+      ],
+      "correct": { "charte": "r2", "rentab": "r4", "registre": "r5", "comm": "r3", "ishikawa": "r1" },
+      "distractorRationale": {
+        "rentab": "L'analyse de rentabilité justifie la valeur de l'investissement ; c'est la charte qui officialise la finalité et autorise le projet.",
+        "registre": "Le registre identifie qui doit partager la vision ; c'est le plan de management des communications qui organise ensuite les messages vers ces personnes."
+      },
+      "explanation": "La charte du projet (project charter) officialise la finalité et les objectifs de haut niveau, avec l'autorisation du sponsor : c'est le point de départ de la vision commune. L'analyse de rentabilité (business case) en donne la raison d'être en exposant les bénéfices attendus. Le registre des parties prenantes indique avec qui la vision doit être partagée et quelles attentes concilier, et le plan de management des communications organise la promotion de la vision auprès de chaque public. Enfin, quand la vision est mal comprise, le diagramme d'Ishikawa aide à classer les causes possibles (message, canal, personnes, processus) pour trouver la cause profonde au lieu de répéter le même message. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Charte = finalité autorisée ; business case = bénéfices ; registre = qui aligner ; plan de communication = comment promouvoir.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "PEO-T01-0104",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [2, 4],
+      "approach": "agile",
+      "type": "dropdown",
+      "interaction": "dropdown",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe la plateforme d'enseignement à distance de l'Académie Orizon, réseau d'écoles fictif. En revue de sprint (Sprint Review), la directrice pédagogique et le responsable informatique jugent l'incrément « hors sujet », pour des raisons opposées. Le seul énoncé de direction affiché dans le backlog produit, rédigé il y a six mois, est : « Moderniser l'enseignement à distance ». Complétez l'analyse.",
+      "template": "L'engagement qui fixe la direction à long terme du produit est {{d1}}, et c'est {{d2}} qui doit le formuler et le communiquer. Les deux parties prenantes l'interprètent à l'opposé : la cause la plus probable est {{d3}}.",
+      "blanks": [
+        { "id": "d1", "options": ["l'objectif de sprint (Sprint Goal)", "l'objectif de produit (Product Goal)", "la définition de terminé (Definition of Done)", "le backlog de sprint (Sprint Backlog)"], "correct": 1 },
+        { "id": "d2", "options": ["le Scrum Master", "les développeurs", "le Product Owner", "la directrice pédagogique"], "correct": 2 },
+        { "id": "d3", "options": ["une vélocité trop faible des développeurs", "une Definition of Done incomplète", "des sprints trop courts pour montrer la valeur", "un objectif trop vague, sans résultat mesurable"], "correct": 3 }
+      ],
+      "distractorRationale": {
+        "d1": "L'objectif de sprint ne porte que sur un sprint ; la direction à long terme est donnée par l'objectif de produit, engagement du backlog produit.",
+        "d2": "Le Scrum Master aide le Product Owner à formuler l'objectif de produit, mais la responsabilité de le définir et de le communiquer revient au Product Owner.",
+        "d3": "La vélocité, la Definition of Done ou la durée des sprints touchent au rythme et à la qualité de la livraison, pas à la façon dont chacun comprend la finalité du produit."
+      },
+      "explanation": "Selon le Scrum Guide 2020, l'objectif de produit (Product Goal) est l'engagement du backlog produit : il décrit l'état futur visé et donne sa direction à l'équipe Scrum. Le Product Owner est responsable de le formuler et de le communiquer explicitement. Ici, deux parties prenantes clés rejettent le même incrément pour des raisons opposées : chacune a projeté ses propres attentes sur une formule si générale qu'elle autorise toutes les lectures. La cause profonde n'est donc pas le rythme de l'équipe, mais un objectif sans résultat mesurable ni limites explicites. En leader-serviteur (servant leader), le Scrum Master aide le Product Owner à le reformuler avec ces parties prenantes, par exemple autour d'un indicateur de réussite commun, puis à s'en servir pour ordonner le backlog. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Product Goal vague = lectures divergentes : le Product Owner le reformule avec un résultat mesurable.",
+      "tags": ["scrum-roles", "backlog"]
+    }
+  ]
+}
