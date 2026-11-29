@@ -58,6 +58,7 @@ export class Store {
           continue
         }
         if (prev) {
+          this.db.prepare(`UPDATE question_flags SET status = 'resolved', resolved_at = ? WHERE question_id = ? AND status = 'open'`).run(ts, q.id)
           history.run(prev.id, prev.version, prev.hash, prev.json, ts)
           report.updated++
         } else report.imported++
@@ -204,7 +205,7 @@ export class Store {
     const mode = state.blueprint.mode
     tx(this.db, () => {
       const row = this.db.prepare('SELECT status FROM exam_sessions WHERE id = ?').get(state.sessionId) as { status: string } | undefined
-      if (row?.status === 'finished') return
+      if (row?.status !== 'in_progress') return
       const ins = this.db.prepare(
         'INSERT INTO attempts (question_id, session_id, mode, response, correct, time_ms, flagged, pretest, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)'
       )

@@ -11,6 +11,8 @@ interface Props {
 export function Dialog({ title, children, actions, onClose }: Props) {
   const ref = useRef<HTMLDivElement>(null)
   const titleId = useId()
+  const closeRef = useRef(onClose)
+  closeRef.current = onClose
 
   useEffect(() => {
     const previous = document.activeElement as HTMLElement | null
@@ -23,7 +25,7 @@ export function Dialog({ title, children, actions, onClose }: Props) {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         e.stopPropagation()
-        onClose()
+        closeRef.current()
       }
       if (e.key === 'Tab') {
         const f = focusables()
@@ -44,7 +46,7 @@ export function Dialog({ title, children, actions, onClose }: Props) {
       document.removeEventListener('keydown', onKey, true)
       previous?.focus?.()
     }
-  }, [onClose])
+  }, [])
 
   return (
     <div className="dialog-backdrop" onMouseDown={(e) => e.target === e.currentTarget && onClose()}>

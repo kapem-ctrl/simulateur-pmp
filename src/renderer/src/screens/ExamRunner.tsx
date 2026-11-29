@@ -83,7 +83,8 @@ export function ExamRunner({ initial }: { initial: ExamState }) {
     let last = performance.now()
     const id = window.setInterval(() => {
       const t = performance.now()
-      const delta = t - last
+      // Un écart anormal (veille, hibernation) n'est pas décompté
+      const delta = Math.min(t - last, 2_000)
       last = t
       const ph = stateRef.current.phase
       if (ph === 'question' || ph === 'review' || ph === 'break') dispatchRaw({ type: 'tick', ms: delta * scale, now: new Date().toISOString() })
