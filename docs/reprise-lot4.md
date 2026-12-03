@@ -164,7 +164,7 @@ Claude s'en charge.
 Objectif : environ **900 questions de plus**, soit au moins 40 questions par tâche et au moins 60 études de cas. Respecte aussi les parts des domaines : Humain 33 %, Processus 41 %, Environnement commercial 26 %. L'Environnement commercial est déjà à 29 %, la tolérance maximale est de 30 %, il reçoit donc moins de questions.
 
 **Configuration.** Au début du lot, passe `content/bank.config.json` aux valeurs suivantes :
-- `palier` 1500, `targets.total` 1500, `minPerTask` 40, `minCases` 60 ;
+- `palier` 1500, `targets.total` 1500, `minPerTask` 40, `minCases` 60, `domainTolerance` 0.04 ;
 - `typeMin` : graphic 140, matching 40, enhanced_matching 40, hotspot 40, dropdown 40, multiple 175, case 230.
 
 **Questions par tâche.** Crée un nouveau fichier `content/questions/<domaine>/tNN-lot4b.json` pour chacune des 26 tâches, avec les ids `XXX-TNN-0401` et suivants.

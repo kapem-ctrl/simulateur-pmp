@@ -58,7 +58,7 @@
     },
     {
       "id": "PEO-T03-0303",
-      "version": 1,
+      "version": 2,
       "domain": "people",
       "task": 3,
       "enablers": [7, 4],
@@ -72,7 +72,7 @@
         { "id": "b", "text": "Piloter le budget, le contrat avec l'intégrateur et la préparation de la revue de phase." },
         { "id": "c", "text": "Arbitrer l'ordre du backlog produit lorsque le Product Owner hésite entre deux demandes des services." },
         { "id": "d", "text": "Représenter l'équipe devant le comité de pilotage, en y portant ses risques, ses besoins et ses résultats." },
-        { "id": "e", "text": "Cesser de recueillir l'avancement au Daily Scrum et suivre le projet à partir du burndown et des incréments." },
+        { "id": "e", "text": "Suivre l'avancement à partir du burndown et des incréments, et laisser le Daily Scrum aux seuls développeurs." },
         { "id": "f", "text": "Animer les rétrospectives afin d'en reporter les décisions dans le registre des enseignements du projet." }
       ],
       "selectCount": 3,

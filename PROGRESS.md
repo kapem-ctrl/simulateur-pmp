@@ -2,7 +2,20 @@
 
 Fichier de reprise : ce qui est fait, ce qui reste, les décisions prises. Le cahier des charges d'origine est dans `docs/Prompt_ClaudeCode_Simulateur_PMP.md`, et le plan validé est résumé ci-dessous.
 
-## État au 29/11/2026 : lots 1, 2 et 3 terminés
+## État au 03/12/2026 : lots 1, 2, 3 et 4a terminés (version 0.4.0)
+
+### Fait (lot 4a — palier 600)
+
+- **624 questions** valides, dont **24 études de cas** (96 questions) : 0 erreur, 0 alerte.
+- 26 nouveaux fichiers `tNN-lot4a.json` (11 à 14 questions par tâche) et 16 nouveaux cas, CASE-009 à CASE-024 : tramway, logistique avec IA, mutuelle, musée, e-learning, batteries, services municipaux, jeu mobile, biomasse, dispositif médical, covoiturage, datacenter, assistant IA télécom, pont, concessions automobiles, festival.
+- Questions plus exigeantes (`STYLE_GUIDE.md`, section 14) :
+  - difficulté 21 / 45 / 34 % ;
+  - points faibles surpondérés : rôles Scrum et obstacles en business t04, réponses aux risques en business t05, interprétation EVM en process t06 et dans plusieurs cas.
+- Types : 314 QCM uniques, 84 à réponses multiples, 66 graphiques, 16 de chaque type interactif, 96 questions de cas. Environ 39 % de questions prédictives.
+- Rang de longueur de la bonne réponse sur toute la banque : 26 / 25 / 24 / 26 %.
+- **Tolérance de domaine** portée à 4,5 % pour ce palier : le business est à 30,1 %. Le tirage d'examen impose de toute façon 56 / 70 / 44 questions notées par domaine. Le lot 4b revient à 4 %.
+- `AGENTS.md` et `docs/reprise-lot4.md` : consignes pour qu'un autre modèle (ChatGPT/Codex) rédige le lot 4b à partir du dépôt GitHub privé `kapem-ctrl/simulateur-pmp`.
+- `bank:blind-export --match` accepte plusieurs motifs séparés par des virgules.
 
 ### Fait (lot 1 — moteur d'examen + 152 questions)
 
@@ -107,6 +120,7 @@ Fichier de reprise : ce qui est fait, ce qui reste, les décisions prises. Le ca
 | Correction | — | Longueurs rééquilibrées : rang de longueur de la bonne réponse à 25 / 26 / 25 / 24 %. Contrôle ajouté au validateur (aucun rang au-delà de 40 %). |
 | 2 | 1/152 (0,7 %) | PEO-T04-0003 jugée ambiguë (options a et c) : option a reformulée. |
 | Lot 3 (104 nouvelles questions, 5 types) | 1/104 (1,0 %) | PEO-T05-0102 : bonne réponse correcte mais formulation ambiguë, reformulée. Rang de longueur de la bonne réponse sur toute la banque : 22 / 27 / 23 / 28 %. |
+| Lot 4a (368 nouvelles questions, dont 64 de cas ; 9 relecteurs Sonnet) | 2/368 (0,5 %) | PEO-T03-0303 : option e reformulée (« Cesser de… » prêtait à confusion). CASE-014-Q2 conservée : le choix de l'EAC avec CPI × SPI est justifié par le rattrapage du retard en heures supplémentaires, décidé par le sponsor, et c'est un point faible visé. |
 
 **Point de vigilance :** un taux de désaccord aussi bas signifie que les questions sont sans ambiguïté, mais peut-être plus faciles que le vrai examen. Au lot 4, il faudra durcir les difficiles (deux options défendables, une seule « plus PMI ») et mesurer à nouveau.
 
@@ -128,8 +142,8 @@ Fichier de reprise : ce qui est fait, ce qui reste, les décisions prises. Le ca
 
 ## Reste à faire
 
-- **Lot 4a (palier 600), en cours sur la branche `lot4a` :** 550 questions valides et 18 cas au 3 décembre 2026. Il manque 50 questions réparties sur 9 tâches, plus 6 études de cas. La liste précise est dans `docs/reprise-lot4.md`. La rédaction peut être confiée à un autre modèle (consignes dans `AGENTS.md`). La relecture à l'aveugle, les tests et l'installeur 0.4.0 suivent.
-- **Lot 4b (palier 1 500) :** répartition par tâche et configuration dans `docs/reprise-lot4.md`. Au moins 40 questions par tâche et au moins 60 cas. Durcir la difficulté.
+- **Lot 4b (palier 1 500), sur une branche `lot4b` créée à partir de `lot4a` :** répartition par tâche, types et configuration dans `docs/reprise-lot4.md`. Au moins 40 questions par tâche et au moins 60 cas. La rédaction peut être confiée à ChatGPT/Codex (consignes dans `AGENTS.md`). Relecture à l'aveugle ensuite par un modèle différent du rédacteur.
+- **Point de vigilance difficulté :** même avec les questions durcies du lot 4a, le relecteur Sonnet trouve la bonne réponse dans 99,5 % des cas. Pour mesurer la vraie difficulté, comparer avec tes propres scores aux examens blancs.
 - **Passes d'interface :** à refaire sur les nouveaux écrans des lots 3 et 4. Idée notée : n'afficher le bouton « barrer » d'une option qu'au survol ou au focus, pour alléger l'écran.
 - **Journal d'erreurs :** `docs/Journal_erreurs_PMP.md` est absent. Le déposer pour affiner la surpondération des points faibles.
 - **Bascule FR/EN :** le champ `en` est prévu dans le schéma, mais pas encore de contenu.
