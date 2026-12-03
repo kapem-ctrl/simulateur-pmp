@@ -1,10 +1,17 @@
 # Reprise du lot 4 — ce qui reste à rédiger
 
-État au 3 décembre 2026. La banque compte **550 questions valides et 18 études de cas**. Toutes les questions déjà écrites passent le validateur. Les seules erreurs restantes de `npm run bank:validate` sont les quotas du palier 600 : il manque des questions, aucune n'est fausse.
+**État au 3 décembre 2026 (soir).**
+
+- **La rédaction du lot 4a est terminée.** La banque compte 624 questions et 24 études de cas, toutes valides.
+- La seule erreur restante de `npm run bank:validate` concerne le domaine business : il est à 30,1 %, pour un maximum de 30 %. Le lot 4b corrige ce point, car il donne moins de questions au business.
+- La relecture à l'aveugle du lot 4a, les tests et l'installeur 0.4.0 sont faits par Claude.
+- **Prochaine étape pour un autre modèle : le lot 4b**, en bas de ce fichier. Ne touche pas aux fichiers `*-lot4a.json` ni aux cas CASE-009 à CASE-024, que Claude corrige en parallèle.
 
 Avant de commencer, lis `AGENTS.md`, puis `docs/generation-lot4.md` et `content/STYLE_GUIDE.md` en entier.
 
-## Lot 4a (palier 600) — branche `lot4a`
+## Lot 4a (palier 600) — branche `lot4a` — TERMINÉ (rédaction)
+
+La suite de cette section est gardée pour mémoire.
 
 ### 1. Compléter 9 fichiers de questions (50 questions)
 
@@ -152,7 +159,7 @@ Règles :
 
 Claude s'en charge.
 
-## Lot 4b (palier 1 500) — branche `lot4b`, après la fusion du lot 4a
+## Lot 4b (palier 1 500) — branche `lot4b`, créée à partir de `lot4a`
 
 Objectif : environ **900 questions de plus**, soit au moins 40 questions par tâche et au moins 60 études de cas. Respecte aussi les parts des domaines : Humain 33 %, Processus 41 %, Environnement commercial 26 %. L'Environnement commercial est déjà à 29 %, la tolérance maximale est de 30 %, il reçoit donc moins de questions.
 

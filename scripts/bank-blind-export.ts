@@ -1,5 +1,5 @@
 /**
- * npm run bank:blind-export [-- --match lot3 | --ids id1,id2 | --file questions/process/t05.json]
+ * npm run bank:blind-export [-- --match lot3,CASE-009 | --ids id1,id2 | --file questions/process/t05.json]
  *
  * Écrit dans content/.review/blind/ les questions SANS corrigé ni explication,
  * pour qu'un relecteur distinct y réponde à l'aveugle. Un fichier par domaine + cases.json.
@@ -16,7 +16,8 @@ const args = process.argv.slice(2)
 const arg = (name: string) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined)
 const ids = arg('--ids') ? new Set(arg('--ids')!.split(',')) : null
 const fileFilter = arg('--file')?.replace(/\\/g, '/') ?? null
-const match = arg('--match') ?? null
+// --match accepte plusieurs motifs séparés par des virgules (un seul suffit)
+const matches = arg('--match')?.split(',') ?? null
 const contentDir = resolve(__dirname, '..', 'content')
 const config = JSON.parse(readFileSync(resolve(contentDir, 'bank.config.json'), 'utf-8'))
 const bank = loadBank(contentDir, { renderableKinds: config.renderableExhibitKinds })
@@ -77,7 +78,7 @@ for (const q of bank.questions) {
   const src = bank.sourceOf[q.id].replace(/\\/g, '/')
   if (ids && !ids.has(q.id)) continue
   if (fileFilter && src !== fileFilter) continue
-  if (match && !src.includes(match)) continue
+  if (matches && !matches.some((m) => src.includes(m))) continue
   const c = q.caseId ? caseById.get(q.caseId) : undefined
   const common = {
     id: q.id,
