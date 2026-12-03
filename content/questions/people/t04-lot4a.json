@@ -1,0 +1,319 @@
+{
+  "domain": "people",
+  "task": 4,
+  "questions": [
+    {
+      "id": "PEO-T04-0301",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour Métropole Avenir, qui prolonge une ligne de tramway de quatre kilomètres. Le plan de management du projet et ses références de base (baselines) sont approuvés, et les travaux préparatoires commencent dans six semaines. Lors d'une visite de terrain, le conducteur de travaux apprend que la place prévue pour la base vie du chantier accueille deux fois par semaine un marché de 80 commerçants ambulants, représentés par une association professionnelle. Ce groupe ne figure pas dans le registre des parties prenantes (stakeholder register). Son président a déjà demandé un rendez-vous au maire. Que doit faire le chef de projet en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Préparer une demande de changement pour déplacer la base vie sur un autre terrain avant le début des travaux préparatoires." },
+        { "id": "b", "text": "Inscrire l'association au registre et analyser son pouvoir, ses attentes et l'impact du chantier sur le marché." },
+        { "id": "c", "text": "Envoyer au président de l'association le calendrier des travaux et le plan de communication prévu pour les riverains." },
+        { "id": "d", "text": "Informer le sponsor et le maire de cet oubli afin qu'ils préparent ensemble la réponse au rendez-vous demandé." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Déplacer la base vie peut devenir la bonne réponse, mais proposer un changement avant d'avoir analysé les attentes et l'impact revient à choisir une solution sans connaître le problème.",
+        "c": "Communiquer est utile, mais envoyer un contenu conçu pour les riverains avant d'avoir analysé ce groupe risque de ne pas répondre à ses besoins réels.",
+        "d": "Le sponsor doit être tenu informé, mais lui confier la réponse est une escalade prématurée : identifier et analyser les parties prenantes relève du chef de projet."
+      },
+      "explanation": "Une partie prenante découverte en cours de projet suit le même chemin qu'au lancement : on l'identifie, on l'inscrit au registre des parties prenantes, puis on l'analyse (pouvoir, intérêt, attentes, impact du projet sur elle) avant de choisir une stratégie d'implication. Ici, les commerçants sont directement touchés par la base vie et disposent d'un relais politique : leur pouvoir n'est pas négligeable. Seule l'analyse permettra de savoir s'il faut déplacer la base vie, aménager les horaires ou compenser la gêne, et quel message adresser au maire. Proposer un changement ou envoyer des documents avant cette étape inverse l'ordre logique. Le registre est un document vivant : il se met à jour chaque fois qu'un acteur apparaît. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Partie prenante découverte tardivement : l'inscrire au registre et l'analyser avant de proposer une solution ou de communiquer.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T04-0302",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [4, 5],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe, en sprints de deux semaines, le nouvel outil de gestion des sinistres de la mutuelle Assurévia. Béatrice Lemoine, directrice du service indemnisation, l'utilisera avec ses 120 gestionnaires. Elle ne vient pas aux revues de sprint (Sprint Review), mais passe souvent dans l'open space pour demander aux développeurs des ajustements d'écran. Deux de ces demandes ont été intégrées en cours de sprint, et l'objectif de sprint (Sprint Goal) n'a pas été atteint. Le Product Owner, Farid, n'a découvert ces modifications qu'à la revue. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs d'estimer chaque demande de Béatrice et de l'ajouter au sprint backlog lorsque leur capacité le permet." },
+        { "id": "b", "text": "Rencontrer Béatrice pour classer ses demandes par priorité, puis remettre à Farid la liste ordonnée qui en résulte." },
+        { "id": "c", "text": "Aider Farid à convenir avec Béatrice de rendez-vous réguliers, en affinage et en revue, pour que ses demandes passent par le backlog." },
+        { "id": "d", "text": "Rappeler à Béatrice, avec l'appui du sponsor, que l'équipe n'acceptera plus de demandes adressées directement aux développeurs." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Les développeurs gèrent leur capacité, mais décider d'intégrer une demande contourne le Product Owner, seul responsable du contenu et de l'ordre du backlog produit.",
+        "b": "Prioriser les demandes métier est le rôle du Product Owner : le Scrum Master qui classe les demandes à sa place sort de son rôle.",
+        "d": "Le recours au sponsor et le ton d'interdiction risquent de braquer une partie prenante clé, alors que son implication est précisément ce qui manque."
+      },
+      "explanation": "Béatrice est une partie prenante essentielle : son service utilisera l'outil, et son retour a de la valeur. Le problème n'est pas son intérêt, mais le canal : ses demandes arrivent sans passer par le Product Owner, qui sert de pont entre les parties prenantes et l'équipe. Le Scrum Master aide donc Farid à l'impliquer là où son avis compte, aux séances d'affinage du backlog (backlog refinement) et aux revues de sprint, afin que ses besoins soient ordonnés avec les autres dans le backlog produit. Le sprint reste ainsi protégé, et Béatrice voit ses demandes prises en compte. Laisser les développeurs arbitrer seuls, ou classer soi-même les demandes, met la bonne action entre de mauvaises mains. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "En agile, les demandes des parties prenantes passent par le Product Owner et le backlog ; on les implique en affinage et en revue de sprint.",
+      "tags": ["scrum-roles", "backlog"]
+    },
+    {
+      "id": "PEO-T04-0303",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Lysandre Pharma pour la mise en service d'une nouvelle ligne de conditionnement. L'organisation est matricielle faible : vous n'avez aucune autorité hiérarchique sur les laboratoires. L'échéancier approuvé prévoit, dans trois semaines, deux semaines d'essais de validation qui exigent trois analystes du laboratoire de contrôle qualité. Son directeur, le Dr Oumar Sy, n'a pas répondu aux deux demandes de ressources saisies dans l'outil de planification, et il a confié à un collègue que « ce projet passe toujours avant nos lots de routine ». Vous ne l'avez encore jamais rencontré en tête-à-tête. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Rencontrer le Dr Sy pour comprendre ses contraintes de charge et bâtir avec lui un calendrier d'essais compatible avec ses lots." },
+        { "id": "b", "text": "Demander au sponsor d'arbitrer l'affectation des analystes, puisque vous n'avez aucune autorité sur le laboratoire de contrôle qualité." },
+        { "id": "c", "text": "Soumettre une demande de changement pour décaler les essais à une période où le laboratoire sera moins chargé." },
+        { "id": "d", "text": "Faire préciser dans la matrice RACI que le laboratoire exécute les essais, puis diffuser cette matrice à tous les directeurs." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "L'arbitrage du sponsor peut devenir nécessaire en matrice faible, mais il est prématuré tant que le chef de projet n'a pas discuté directement avec le Dr Sy.",
+        "c": "Décaler les essais touche la référence de base de l'échéancier ; proposer ce changement avant d'avoir compris les contraintes du laboratoire est la bonne procédure au mauvais moment.",
+        "d": "Formaliser les responsabilités ne crée pas l'adhésion : un document diffusé sans échange risque de renforcer le sentiment que le projet impose ses priorités."
+      },
+      "explanation": "Sans autorité hiérarchique, le chef de projet agit par influence : il instaure la confiance en écoutant, en comprenant les intérêts de l'autre et en cherchant une solution qui serve les deux parties. La remarque du Dr Sy révèle une frustration (le projet bouscule ses lots de routine) et non un refus de principe. Les demandes ont transité seulement par un outil : la première chose à faire est une rencontre directe pour comprendre sa charge et négocier un calendrier réaliste. Trois semaines laissent le temps de ce dialogue. Si l'échange échoue, l'escalade au sponsor ou une demande de changement deviendront légitimes ; avant, elles court-circuitent la relation et risquent de durcir la résistance. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Influence sans autorité : rencontrer la personne, comprendre ses intérêts et négocier avant d'escalader.",
+      "tags": ["leadership", "escalade"]
+    },
+    {
+      "id": "PEO-T04-0304",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [1, 2, 4],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 3,
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Ferromat, équipementier automobile, pour l'installation de cellules robotisées sur la ligne d'emboutissage. Le projet supprimera l'équipe de nuit et modifiera les postes de 60 opérateurs. Le plan de management du projet est en cours d'élaboration. Une rumeur de licenciements circule déjà dans l'usine, et la déléguée syndicale, Nadia Ferhat, demande des explications. La DRH vous rappelle que le comité social et économique (CSE) doit être consulté avant toute décision de réorganisation, faute de quoi le projet peut être suspendu. Le CSE ne figure pas encore dans le registre des parties prenantes. Quelles sont les TROIS meilleures actions ? (Choisissez 3 réponses.)",
+      "options": [
+        { "id": "a", "text": "Inscrire le CSE et les organisations syndicales au registre, avec leur rôle légal, leurs attentes et leur niveau d'implication actuel." },
+        { "id": "b", "text": "Intégrer avec la DRH la procédure de consultation du CSE dans l'échéancier et le plan d'implication, avant les décisions d'organisation." },
+        { "id": "c", "text": "Rencontrer rapidement la déléguée syndicale avec la DRH pour présenter les objectifs du projet et entendre les inquiétudes des opérateurs." },
+        { "id": "d", "text": "Attendre que la conception des postes soit figée avant d'informer les représentants du personnel, pour ne pas alimenter la rumeur." },
+        { "id": "e", "text": "Confier à la DRH l'ensemble des échanges avec les syndicats, le projet se limitant aux aspects techniques de l'installation." },
+        { "id": "f", "text": "Diffuser aux opérateurs une foire aux questions détaillée qui remplace la réunion demandée par la déléguée syndicale." }
+      ],
+      "correct": ["a", "b", "c"],
+      "distractorRationale": {
+        "d": "Attendre que tout soit figé viole l'obligation de consulter avant de décider et laisse la rumeur s'installer : c'est l'inverse d'une implication proactive.",
+        "e": "La DRH est un partenaire indispensable, mais l'implication des représentants du personnel fait partie du projet : le chef de projet ne peut pas s'en décharger entièrement.",
+        "f": "Une foire aux questions peut compléter l'échange, mais elle ne remplace pas le dialogue demandé par une partie prenante influente et inquiète."
+      },
+      "explanation": "Les représentants du personnel sont ici des parties prenantes à la fois légales et influentes : sans consultation du CSE, le projet peut être suspendu. Le chef de projet les inscrit donc au registre des parties prenantes avec leur rôle et leurs attentes, il intègre la consultation obligatoire dans l'échéancier et le plan d'implication des parties prenantes (stakeholder engagement plan) avec la DRH, et il ouvre le dialogue sans attendre pour répondre à la rumeur. Ces trois actions couvrent l'identification, l'analyse et l'exécution de l'implication. Retarder l'information, se décharger sur la DRH ou remplacer l'échange par un document écrit laisse grandir la défiance et expose le projet à un blocage juridique et social. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Parties prenantes syndicales ou légales : les identifier tôt, planifier leur consultation obligatoire et dialoguer avant de décider.",
+      "tags": ["changement-org", "conformite"]
+    },
+    {
+      "id": "PEO-T04-0305",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [1, 5],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une équipe Scrum développe, en sprints de deux semaines, une application de suivi des devoirs pour les 40 collèges du réseau Horizon Éducation. Le Product Owner, Ravi, a construit le backlog produit avec les principaux et les enseignants. À la troisième revue de sprint (Sprint Review), une enseignante rapporte que des associations de parents d'élèves s'inquiètent : l'application enverra des notifications aux familles en soirée, et personne ne les a consultées. Ravi vous demande, en tant que Scrum Master, ce qu'il convient de faire. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Terminer la première version prévue, puis interroger les parents par un questionnaire en ligne afin de préparer la version suivante." },
+        { "id": "b", "text": "Ajouter au sprint en cours des stories de réglage des notifications pour rassurer les familles avant la prochaine revue." },
+        { "id": "c", "text": "Demander aux principaux de recueillir les inquiétudes des parents et de transmettre leurs propositions aux développeurs." },
+        { "id": "d", "text": "Aider Ravi à identifier des représentants des parents, à analyser leurs attentes et à les inviter aux prochaines revues." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Attendre la fin de la version pour consulter les parents prive l'équipe d'un retour précoce, alors que l'agilité vise justement à l'obtenir tôt.",
+        "b": "Modifier le sprint en cours sans passer par le Product Owner et sans connaître les attentes réelles des parents traite le symptôme au mauvais endroit.",
+        "c": "Passer par des intermédiaires filtre l'information, et transmettre directement aux développeurs contourne le Product Owner."
+      },
+      "explanation": "Les familles sont des parties prenantes directement touchées par le produit, mais elles n'avaient pas été identifiées. Le Product Owner, pont entre les parties prenantes et l'équipe, doit les intégrer : identifier des représentants, comprendre leurs attentes (horaires des notifications, contenu, droit à la déconnexion), puis les associer aux prochaines revues de sprint, où ils verront le produit et donneront un retour. Ce retour alimentera le backlog produit, que Ravi ordonnera en fonction de la valeur. Le Scrum Master l'accompagne dans cette démarche sans décider à sa place. Reporter la consultation ou modifier le sprint en cours ne règle ni l'oubli ni l'alignement des besoins sur les objectifs. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Agile : une partie prenante oubliée s'identifie et s'implique dès que possible, en revue de sprint, via le Product Owner.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "PEO-T04-0306",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [3],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Cardionix, qui développe un logiciel d'analyse d'électrocardiogrammes soumis au marquage CE. La conception suit des revues de phase (phase gates) prédictives imposées par le système qualité, et le logiciel est développé en itérations de trois semaines. Par souci de transparence, vous envoyez à l'auditeur de l'organisme notifié l'enregistrement vidéo de chaque démonstration d'itération. Il répond qu'il n'a pas le temps de les visionner, qu'il attend des preuves traçables reliant les exigences aux tests, et que l'audit de la phase suivante pourrait être retardé. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Convenir avec l'auditeur du contenu, du format et du calendrier des preuves attendues à chaque revue de phase, puis adapter les livrables." },
+        { "id": "b", "text": "L'inviter aux démonstrations d'itération en direct, plus interactives que les vidéos, pour qu'il puisse poser ses questions." },
+        { "id": "c", "text": "Abandonner les itérations et revenir à un développement entièrement prédictif afin de produire la documentation exigée." },
+        { "id": "d", "text": "Confier au directeur qualité la relation avec l'organisme notifié et retirer l'auditeur de la liste de diffusion du projet." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Une démonstration en direct reste un format de démonstration : elle ne fournit pas les preuves traçables dont l'auditeur a besoin.",
+        "c": "Le problème vient du format de communication, pas de l'approche : renoncer aux itérations est une réaction disproportionnée.",
+        "d": "Le directeur qualité peut appuyer la relation, mais retirer l'auditeur de la diffusion sans comprendre ses besoins ne règle pas le risque sur l'audit."
+      },
+      "explanation": "Une partie prenante réglementaire a des besoins d'information précis : des preuves formelles et traçables, au moment des revues de phase. Le chef de projet doit analyser ces besoins et adapter la communication en conséquence : contenu, format, fréquence et canal. Ici, il convient avec l'auditeur des éléments attendus (matrice de traçabilité, rapports de vérification) et du calendrier, puis il fait produire ces preuves au fil des itérations pour les présenter aux jalons. Les itérations restent un mode de travail interne pertinent. Envoyer davantage de démonstrations, même en direct, répond au besoin de l'équipe de montrer son travail, pas à celui de l'auditeur. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Partie prenante réglementaire : adapter le contenu, le format et le moment de la communication à ses besoins de preuve.",
+      "tags": ["conformite", "tailoring"]
+    },
+    {
+      "id": "PEO-T04-0307",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la région Val-d'Ormont, qui construit un réseau de pistes cyclables interurbaines. Le plan d'implication des parties prenantes (stakeholder engagement plan), élaboré il y a dix mois, prévoit un rapport mensuel au vice-président chargé des mobilités, fervent défenseur du projet. Après les élections régionales, une nouvelle majorité a pris ses fonctions ; vous continuez d'adresser le rapport à l'ancien cabinet, comme le prévoit le plan. Trois mois plus tard, la nouvelle vice-présidente annonce en séance publique un audit complet du projet, dont elle affirme avoir appris l'existence par la presse. Quelle est la cause la plus probable de cette situation ?",
+      "options": [
+        { "id": "a", "text": "Le rapport mensuel ne contenait pas assez d'indicateurs financiers pour une élue arrivée en cours de projet." },
+        { "id": "b", "text": "Le sponsor n'a pas présenté le projet à la nouvelle majorité lors de la passation entre les deux équipes d'élus." },
+        { "id": "c", "text": "Le plan de communication privilégiait un rapport écrit plutôt que des réunions en présentiel avec les élus." },
+        { "id": "d", "text": "Le registre et l'analyse des parties prenantes n'ont pas été réévalués à la suite du changement de majorité." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le contenu du rapport importe peu si la nouvelle élue ne le reçoit pas : le problème est en amont, dans l'identification des destinataires.",
+        "b": "Le sponsor aurait pu aider, mais tenir à jour les parties prenantes et leur implication relève du chef de projet ; cette explication reporte la responsabilité ailleurs.",
+        "c": "Le canal écrit peut être discuté, mais il fonctionnait avec l'ancien élu : c'est le destinataire, et non le format, qui était devenu obsolète."
+      },
+      "explanation": "Le registre des parties prenantes (stakeholder register) et le plan d'implication sont des documents vivants. Un événement de l'environnement externe, comme des élections, modifie les acteurs, leurs positions et leur pouvoir : il doit déclencher une nouvelle identification et une nouvelle analyse. Ici, le chef de projet a appliqué un plan devenu obsolète : la nouvelle vice-présidente, qui détient désormais un pouvoir élevé sur le projet, n'a jamais été identifiée ni approchée, et son niveau d'implication est passé d'inconnu à réfractaire. Il aurait fallu, dès le changement de majorité, mettre à jour le registre, rencontrer les nouveaux élus pour comprendre leurs priorités et adapter le plan d'implication. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Changement dans l'environnement (élections, réorganisation) : réévaluer le registre et l'analyse des parties prenantes, ne pas dérouler un plan obsolète.",
+      "tags": ["env-externe", "gouvernance"]
+    },
+    {
+      "id": "PEO-T04-0308",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [5, 6],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master chez Convoya, une start-up qui développe un outil d'optimisation des tournées de livraison. L'objectif de produit (Product Goal) est de réduire de 15 % les kilomètres parcourus. Les responsables d'exploitation, qui financent le produit, demandent au Product Owner, Lucas, un module d'IA qui noterait chaque chauffeur selon son style de conduite. Les représentants des 300 chauffeurs, consultés lors d'un test, y voient une surveillance individuelle et menacent de ne plus utiliser l'outil. Lucas hésite à placer ce module en tête du backlog produit et vous demande conseil. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Laisser Lucas placer le module en tête du backlog, puisque le Product Owner ordonne le backlog et que l'exploitation finance le produit." },
+        { "id": "b", "text": "Proposer de livrer le module pendant un sprint à des chauffeurs volontaires, afin de mesurer leur acceptation réelle." },
+        { "id": "c", "text": "Faciliter une séance où Lucas confronte les attentes de l'exploitation et des chauffeurs à l'objectif de produit." },
+        { "id": "d", "text": "Suggérer à Lucas de faire trancher le directeur général, puisque les attentes des deux groupes semblent incompatibles." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Lucas décide bien de l'ordre du backlog, mais suivre le financeur sans rapprocher les besoins de l'objectif de produit risque de faire rejeter l'outil par ses utilisateurs.",
+        "b": "Expérimenter est une bonne pratique agile, mais déployer un outil de notation individuelle avant d'avoir compris le besoin et traité la crainte de surveillance aggrave la défiance.",
+        "d": "Faire arbitrer la direction est prématuré : les deux groupes n'ont pas encore discuté ensemble du besoin réel."
+      },
+      "explanation": "Le Product Owner décide de l'ordre du backlog, mais il doit aligner les attentes des parties prenantes sur les objectifs du produit. Or la notation individuelle des chauffeurs ne sert pas directement l'objectif de produit (réduire les kilomètres) et menace l'adoption par les utilisateurs principaux. Le Scrum Master aide Lucas à réunir les deux groupes : l'exploitation explique le besoin derrière sa demande (consommation, sinistres), les chauffeurs expriment leur crainte, et l'on cherche une option compatible avec l'objectif, par exemple des indicateurs agrégés et anonymisés. Cette démarche crée la confiance et traite aussi l'enjeu éthique d'un outil d'IA qui évalue des personnes. Lucas ordonnera ensuite le backlog en connaissance de cause. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Attentes opposées : rapprocher les parties prenantes de l'objectif de produit avant d'ordonner le backlog.",
+      "tags": ["ia", "ethique", "scrum-roles"]
+    },
+    {
+      "id": "PEO-T04-0309",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [3, 6],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Maréo, une chaîne de 90 supermarchés, pour le déploiement de caisses en libre-service. Le déploiement suit un plan par vagues avec jalons, et le paramétrage est ajusté en itérations de deux semaines dans trois magasins pilotes. Les directeurs de magasin ne dépendent pas de vous et plusieurs freinent le projet : ils craignent une hausse des vols et l'inquiétude de leurs hôtesses de caisse. Le directeur commercial vous propose de faire signer par le PDG une note qui rend le déploiement obligatoire dès la première vague. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rencontrer quelques directeurs réticents pour comprendre précisément leurs craintes et ce qui les aiderait à soutenir le déploiement." },
+        { "id": "b", "text": "Associer un directeur respecté aux itérations pilotes, puis partager avec ses pairs les résultats mesurés sur les vols et l'attente en caisse." },
+        { "id": "c", "text": "Faire signer la note du PDG pour lever les blocages avant la première vague, puis traiter les craintes au fil du déploiement." },
+        { "id": "d", "text": "Proposer à la DRH d'intégrer le taux d'utilisation des caisses en libre-service aux objectifs annuels des directeurs." },
+        { "id": "e", "text": "Enrichir le rapport d'avancement mensuel envoyé aux directeurs avec des données détaillées sur les gains attendus." }
+      ],
+      "correct": ["a", "b"],
+      "distractorRationale": {
+        "c": "Une note du PDG obtiendrait une conformité de façade, pas l'adhésion : les directeurs pourraient appliquer le dispositif a minima, ce qui compromettrait les bénéfices.",
+        "d": "Lier la prime à l'usage relève de la contrainte, pas de l'influence ; décidé avant d'avoir compris les craintes, ce levier peut aussi provoquer des contournements.",
+        "e": "Plus de données dans un rapport écrit ne répond pas aux craintes concrètes des directeurs : c'est la même communication à sens unique, en plus long."
+      },
+      "explanation": "Les directeurs de magasin sont des parties prenantes influentes sur lesquelles le chef de projet n'a aucune autorité. Pour les faire passer de réticents à favorables, il s'appuie sur l'influence : écouter d'abord leurs craintes réelles (vols, emploi des caissières), puis apporter des preuves crédibles venant de leurs pairs. L'approche hybride s'y prête : les itérations pilotes produisent des résultats mesurés, et un directeur respecté qui y participe devient un relais naturel auprès des autres. La note du PDG est tentante, car elle lève les blocages à court terme, mais elle impose sans convaincre et risque une adoption minimale qui réduirait les bénéfices. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Influencer sans autorité : écouter les craintes, puis convaincre par des pairs et des résultats mesurés plutôt que par une injonction.",
+      "tags": ["changement-org", "leadership"]
+    },
+    {
+      "id": "PEO-T04-0310",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour l'ONG Puits du Sahel, qui construit des points d'eau dans quinze villages. Le plan de management du projet est approuvé. Votre registre des parties prenantes (stakeholder register) contient, pour chaque acteur, une évaluation de son influence et des remarques sur ses positions, par exemple « chef coutumier opposé au tracé, proche du préfet ». Un bénévole propose de publier le registre complet sur l'espace partagé ouvert aux bailleurs, aux autorités locales et aux comités villageois, au nom de la transparence. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Accepter la publication intégrale, car la transparence envers toutes les parties prenantes renforce la confiance dans le projet." },
+        { "id": "b", "text": "Garder en accès restreint l'analyse des positions et de l'influence, et partager avec tous les rôles, les contacts et le calendrier." },
+        { "id": "c", "text": "Retirer du registre les remarques sur les positions des acteurs, afin de pouvoir le publier sans risque de conflit." },
+        { "id": "d", "text": "Demander au directeur de l'ONG de décider seul de la diffusion, puisque le registre engage la réputation de l'organisation." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La transparence porte sur le projet, pas sur les jugements portés sur les personnes : publier ces remarques blesserait des acteurs clés et détruirait la confiance.",
+        "c": "Supprimer l'analyse priverait l'équipe d'informations nécessaires pour impliquer chaque acteur ; il faut en restreindre l'accès, pas l'effacer.",
+        "d": "La gestion du registre relève du chef de projet ; le directeur n'a pas à trancher une question que les bonnes pratiques règlent déjà."
+      },
+      "explanation": "Le registre des parties prenantes contient souvent des informations sensibles : évaluation du pouvoir, de l'influence, des positions, voire des tensions entre acteurs. Ces éléments servent à bâtir la stratégie d'implication, mais leur diffusion large pourrait offenser les personnes concernées et compromettre la relation de confiance. Le chef de projet distingue donc ce qui peut être partagé (rôles, contacts, calendrier des échanges) de l'analyse, réservée à l'équipe qui en a besoin. Il reste transparent sur le projet lui-même, son avancement et ses décisions. Cette prudence relève aussi du respect dû à chacun, au sens du code de déontologie. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Registre des parties prenantes : partager les informations utiles, mais protéger l'analyse sensible des positions et de l'influence.",
+      "tags": ["ethique"]
+    },
+    {
+      "id": "PEO-T04-0311",
+      "version": 1,
+      "domain": "people",
+      "task": 4,
+      "enablers": [2, 4],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe, en sprints de deux semaines, le portail de commande de la coopérative laitière Prés d'Argent. Le graphique ci-dessus montre, pour chaque sprint, le nombre de représentants métier présents à la revue de sprint (Sprint Review) et le nombre de demandes de modification reçues après chaque livraison. Quelle est la MEILLEURE interprétation ?",
+      "chart": {
+        "kind": "line",
+        "title": "Revue de sprint et demandes après livraison",
+        "xLabel": "Sprint",
+        "yLabel": "Nombre",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Présents à la revue", "values": [9, 8, 8, 6, 4, 3, 2, 2] },
+          { "name": "Demandes après livraison", "values": [2, 2, 3, 4, 7, 9, 11, 12] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "La qualité se dégrade depuis S4 : l'équipe doit renforcer sa définition de terminé (Definition of Done)." },
+        { "id": "b", "text": "Les métiers se désengagent : le sponsor doit rendre obligatoire la présence de leurs représentants à la revue." },
+        { "id": "c", "text": "Les demandes tardives perturbent l'équipe : le Product Owner doit refuser les modifications après livraison." },
+        { "id": "d", "text": "Les métiers réagissent après livraison, plus en revue : il faut comprendre pourquoi ils ne viennent plus." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le graphique ne montre pas de défauts mais des demandes de modification : elles traduisent un retour tardif sur le besoin, pas un problème de qualité.",
+        "b": "Imposer la présence ne règle pas la cause du désengagement (horaire, format, intérêt de la revue) et ferait venir des participants passifs.",
+        "c": "Refuser les retours irait contre l'agilité : le problème n'est pas qu'ils existent, mais qu'ils arrivent trop tard."
+      },
+      "explanation": "Les deux courbes évoluent en miroir : à partir de S4, la présence des métiers à la revue de sprint chute tandis que les demandes de modification après livraison augmentent. Le retour des parties prenantes, qui devrait arriver pendant la revue, arrive désormais après livraison, quand il coûte plus cher. La revue de sprint est l'événement d'implication des parties prenantes en Scrum : le Scrum Master et le Product Owner doivent comprendre pourquoi les métiers ne viennent plus (horaire pendant la collecte du lait, démonstration trop technique, avis non pris en compte), puis adapter la revue, par exemple avec des ateliers où chacun manipule le produit. Imposer la présence ou refuser les retours traiterait le symptôme. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Présence en revue qui chute et retours tardifs qui montent : comprendre la cause du désengagement et adapter la revue de sprint.",
+      "tags": ["metriques-agiles", "scrum-roles"]
+    }
+  ]
+}

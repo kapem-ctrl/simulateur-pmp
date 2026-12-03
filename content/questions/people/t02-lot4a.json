@@ -1,0 +1,168 @@
+{
+  "domain": "people",
+  "task": 2,
+  "questions": [
+    {
+      "id": "PEO-T02-0301",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [2, 3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la construction d'une résidence de logements sociaux de l'office public Habitalis, avec un échéancier de référence (schedule baseline) approuvé. Pendant les deux prochaines semaines, l'unique grue du chantier est réclamée à plein temps par le charpentier et par l'entreprise de façades, dont les tâches ont toutes deux une marge nulle. Hier, vous les avez réunis pour chercher une solution qui satisfasse pleinement chacun : aucune seconde grue n'est louable et aucun réordonnancement n'est possible. Les deux chefs d'équipe, de même poids contractuel, restent courtois mais campent sur leur position. Le planning de demain matin doit être affiché ce soir. Quelle est la MEILLEURE approche ?",
+      "options": [
+        { "id": "a", "text": "Reprendre ce soir l'atelier de résolution de problème avec les deux chefs d'équipe pour trouver une option qui couvre tout le besoin de chacun." },
+        { "id": "b", "text": "Attribuer la grue au charpentier, dont l'ouvrage conditionne la mise hors d'eau, et demander aux façadiers de s'adapter." },
+        { "id": "c", "text": "Proposer un partage de la grue par demi-journées, accepté par chacun, et analyser son effet sur l'échéancier." },
+        { "id": "d", "text": "Soumettre l'arbitrage au sponsor de l'office, puisque les deux entreprises ont le même poids contractuel et que le jalon est menacé." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La collaboration a déjà été tentée hier et l'énoncé établit qu'aucune solution pleinement satisfaisante n'existe ; relancer l'atelier ce soir ne produira pas de planning à temps.",
+        "b": "Imposer la priorité d'une entreprise sur l'autre alors que les deux tâches sont critiques et que les parties ont un poids égal crée un perdant sans justification d'urgence ou de sécurité.",
+        "d": "Le partage d'une ressource de chantier relève de l'autorité du chef de projet ; l'escalade est prématurée tant qu'un accord est encore atteignable entre les parties."
+      },
+      "explanation": "Le contexte réunit toutes les conditions du compromis (compromise/reconcile) : la collaboration (collaborate/problem solve) a été tentée et aucune solution gagnant-gagnant n'existe, les deux parties ont un pouvoir égal, l'enjeu est temporaire (deux semaines) et une décision est nécessaire ce soir. Partager la grue par demi-journées donne à chacun une satisfaction partielle mais acceptable, et préserve la relation entre deux entreprises qui travailleront encore ensemble. Comme les deux tâches sont sur le chemin critique, le chef de projet doit ensuite analyser l'effet du partage sur l'échéancier et, si le jalon glisse, suivre la maîtrise intégrée des changements. Forcer serait réservé à une urgence ou à une question non négociable, et l'escalade n'est pas justifiée tant que le chef de projet peut obtenir un accord. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Collaboration épuisée, pouvoir égal, décision rapide sur un enjeu temporaire : compromis.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T02-0302",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [1, 2, 3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le portail de déclaration de sinistres de l'assureur Calvéa. Depuis deux Sprint Planning, la Product Owner, Inès, conteste les prévisions des développeurs : elle juge leur vélocité de 28 points « trop prudente » et réclame un engagement de 40 points. Les développeurs se sentent soupçonnés et deux d'entre eux ne participent plus à l'affinage du backlog (backlog refinement). En aparté, Inès vous confie qu'une nouvelle obligation réglementaire impose la mise en service de la déclaration en ligne d'ici quatre mois, ce qu'elle n'a pas encore expliqué à l'équipe. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Faciliter une séance où Inès expose l'échéance réglementaire et où les développeurs proposent comment découper le périmètre pour la tenir." },
+        { "id": "b", "text": "Rappeler en privé à Inès que la capacité du sprint relève des développeurs, puis la laisser revoir ses attentes avant le prochain Sprint Planning." },
+        { "id": "c", "text": "Proposer aux développeurs un engagement de 34 points pour ce sprint, à mi-chemin entre leur vélocité et la demande d'Inès." },
+        { "id": "d", "text": "Signaler au sponsor que l'échéance réglementaire paraît incompatible avec la vélocité, pour qu'il revoie la date avec le régulateur." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le rappel est juste sur le fond, mais il traite le symptôme : la source du conflit est l'échéance réglementaire que l'équipe ignore, et rien ne la met sur la table.",
+        "c": "Un compromis chiffré proposé par le Scrum Master empiète sur la prérogative des développeurs, qui fixent eux-mêmes leur capacité, et ne traite pas la cause du désaccord.",
+        "d": "Escalade prématurée : l'équipe n'a même pas encore étudié comment tenir l'échéance, par exemple en découpant le périmètre ; une date réglementaire n'est d'ailleurs pas négociable par le sponsor."
+      },
+      "explanation": "Analyser le contexte révèle la source du conflit : une asymétrie d'information. Inès subit une contrainte réglementaire que les développeurs ignorent, et ceux-ci interprètent sa pression comme de la défiance. La meilleure réponse est la collaboration (collaborate/problem solve) : le Scrum Master facilite une séance où la Product Owner partage la contrainte (le « quoi » et le « pourquoi ») et où les développeurs proposent comment y répondre (découpage, MVP, priorisation du backlog), sans renoncer à leur capacité réelle. Rappeler les rôles à Inès est une bonne pratique, mais seul, cela laisse intacte la cause du conflit et l'objectif réglementaire sans plan. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Conflit PO-développeurs sur la capacité : mettre la contrainte réelle sur la table et laisser l'équipe proposer comment y répondre.",
+      "tags": ["scrum-roles", "conformite"]
+    },
+    {
+      "id": "PEO-T02-0303",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [3, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la rénovation d'une aile du centre hospitalier de Valmont, qui reste ouvert aux patients. Le plan de management du projet impose un permis de feu (hot work permit) avant toute soudure près des réseaux de gaz médicaux. Hier, constatant qu'une équipe du sous-traitant soudait sans permis à proximité d'une canalisation d'oxygène, vous avez fait arrêter ces travaux sur-le-champ, malgré les protestations de son chef d'équipe, Dragan. Ce matin, la zone est sécurisée, mais Dragan reproche publiquement à la coordinatrice sécurité de « bloquer le chantier pour un formulaire », et l'équipe se divise. Que devez-vous faire MAINTENANT ?",
+      "options": [
+        { "id": "a", "text": "Maintenir l'arrêt des soudures jusqu'à la fin de la semaine pour marquer la gravité de l'écart et laisser la tension retomber." },
+        { "id": "b", "text": "Demander au service achats de mettre le sous-traitant en demeure, puis de préparer son remplacement par une autre entreprise." },
+        { "id": "c", "text": "Rappeler par écrit à toute l'équipe l'obligation du permis de feu et clore le sujet, la décision d'arrêt étant justifiée." },
+        { "id": "d", "text": "Réunir Dragan et la coordinatrice pour comprendre pourquoi le permis a été contourné et convenir des conditions de reprise." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Prolonger l'arrêt sans traiter le désaccord relève de l'évitement : la tension retombe peut-être, mais la cause du contournement reste inconnue et le retard s'accumule.",
+        "b": "Sanctionner contractuellement avant d'avoir compris la cause de l'écart est disproportionné et durcit le conflit ; la mise en demeure ne se justifierait qu'en cas de récidive avérée.",
+        "c": "Le rappel écrit prolonge la logique de contrainte, utile hier en urgence mais inadaptée aujourd'hui : le conflit entre Dragan et la coordinatrice reste entier."
+      },
+      "explanation": "Hier, le danger était imminent : forcer (force/direct) en arrêtant les soudures était la bonne technique, car la sécurité des patients n'était pas négociable. Une fois la zone sécurisée, la contrainte n'a plus lieu d'être la technique principale. Il faut désormais rectifier la violation de la règle et traiter le conflit qu'elle a révélé : réunir les deux protagonistes, comprendre pourquoi le permis a été contourné (délai d'obtention, pression sur l'échéancier, méconnaissance de la règle) et convenir ensemble des conditions de reprise. Cette collaboration (collaborate/problem solve) traite la cause, réaffirme la règle sans humilier et restaure la coopération. Les sanctions ne viendraient qu'en cas de récidive. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Forcer pour stopper un danger, puis collaborer pour traiter la cause une fois la situation sécurisée.",
+      "tags": ["leadership", "contrats"]
+    },
+    {
+      "id": "PEO-T02-0304",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [5, 6],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe répartie entre Lyon, Dakar et Bucarest, qui développe une plateforme d'apprentissage en ligne pour le réseau scolaire Edunova. L'accord de travail (working agreement) de l'équipe prévoit que toute décision technique est consignée dans le canal commun, et non en messages privés. Depuis trois sprints, Bogdan, développeur à Bucarest, règle régulièrement des choix d'architecture en messages privés avec un collègue. Deux développeurs de Dakar ont découvert l'une de ces décisions en revue de code et s'en sont plaints vivement dans le canal. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Rappeler à toute l'équipe, au prochain Daily Scrum, la règle de l'accord de travail sur les décisions techniques." },
+        { "id": "b", "text": "Échanger en privé avec Bogdan pour comprendre pourquoi il contourne la règle et lui montrer l'effet produit sur l'équipe." },
+        { "id": "c", "text": "Inscrire le sujet à la prochaine rétrospective pour que l'équipe fixe une conséquence en cas de nouvelle violation." },
+        { "id": "d", "text": "Informer le responsable hiérarchique de Bogdan que ses pratiques nuisent à la collaboration de l'équipe répartie." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un rappel collectif vise une seule personne sans la nommer, ne révèle pas la cause du contournement et peut être vécu comme un reproche public.",
+        "c": "La rétrospective peut ensuite servir à revoir l'accord, mais commencer par fixer une sanction place l'équipe dans le contrôle plutôt que dans la compréhension.",
+        "d": "Escalade prématurée : le Scrum Master n'a pas encore parlé à Bogdan, et la hiérarchie n'a pas à arbitrer le fonctionnement d'une équipe autogérée."
+      },
+      "explanation": "Face à une violation répétée d'une règle de base (ground rule), la première étape est de parler en privé à la personne concernée : comprendre pourquoi elle contourne l'accord (fuseau horaire, urgence, règle jugée trop lourde) et lui faire mesurer l'effet sur ses collègues. Cet échange respecte la personne, révèle une éventuelle cause systémique et prépare, si nécessaire, une révision de l'accord de travail en rétrospective. Le rappel public, la sanction ou l'escalade viendraient trop tôt et abîmeraient la confiance dans une équipe répartie, déjà fragilisée par la distance. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Règle de base enfreinte : d'abord un échange privé avec la personne, ensuite seulement l'équipe ou l'escalade.",
+      "tags": ["scrum-roles", "leadership"]
+    },
+    {
+      "id": "PEO-T02-0305",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [1, 2, 3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master chez Marquise Mode, une enseigne de prêt-à-porter qui développe son application d'achat avec une seule équipe Scrum : cinq développeurs à Paris et quatre développeurs d'un prestataire à Hô Chi Minh-Ville. Les Parisiens accusent leurs collègues vietnamiens de « tout accepter en Sprint Planning, puis de ne pas livrer ». En entretien individuel, ces derniers vous expliquent qu'ils jugent impoli de contredire en réunion un collègue plus ancien et qu'ils signalent leurs difficultés à leur chef de projet chez le prestataire. Les reproches deviennent personnels dans le canal d'équipe. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Organiser pour toute l'équipe, au cours du trimestre, une formation à la communication interculturelle animée par un intervenant externe." },
+        { "id": "b", "text": "Demander au chef de projet du prestataire de transmettre chaque jour à l'équipe les difficultés que ses développeurs lui remontent." },
+        { "id": "c", "text": "Faciliter un atelier où l'équipe convient de moyens d'exprimer un désaccord ou un obstacle, comme un vote anonyme." },
+        { "id": "d", "text": "Confier aux développeurs parisiens la validation des estimations de leurs collègues avant chaque Sprint Planning." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La formation est une bonne pratique, mais elle est générique et tardive : elle ne donne pas à l'équipe, dès maintenant, un moyen concret d'exprimer un désaccord.",
+        "b": "Passer par le chef de projet du prestataire renforce la hiérarchie qui bloque l'expression directe et prive l'équipe Scrum de la transparence entre ses membres.",
+        "d": "Placer une partie de l'équipe sous le contrôle de l'autre crée deux classes de développeurs, contredit l'autogestion et aggrave le conflit."
+      },
+      "explanation": "L'analyse du contexte montre que le conflit ne vient pas de la mauvaise volonté, mais d'une différence culturelle : pour les développeurs vietnamiens, contredire en public un aîné est impoli, si bien que leurs réserves n'atteignent jamais l'équipe. La meilleure action traite cette cause, ici et maintenant : le Scrum Master facilite un atelier où l'équipe convient elle-même de canaux sûrs pour exprimer un désaccord ou un obstacle (vote anonyme de confiance, fil écrit avant le Sprint Planning, tour de table structuré) et les inscrit dans son accord de travail (working agreement). La formation interculturelle est utile, mais elle ne règle pas à temps le problème concret. Le recours à la hiérarchie du prestataire ou au contrôle par les Parisiens renforcerait le déséquilibre. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Conflit d'origine culturelle : traiter la cause par des règles d'expression co-construites, pas par la hiérarchie ou le contrôle.",
+      "tags": ["leadership", "changement-org"]
+    },
+    {
+      "id": "PEO-T02-0306",
+      "version": 1,
+      "domain": "people",
+      "task": 2,
+      "enablers": [2, 3],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une cheffe de projet, Amina, conduit la dématérialisation des demandes d'aides sociales du conseil départemental de Haute-Lorne : les phases et leurs revues (phase gates) sont prédictives, le portail usager est développé par itérations. En revue de phase, les directeurs de l'action sociale et des systèmes d'information s'opposent avec virulence sur la propriété des données des usagers ; le ton monte et l'un d'eux menace de quitter la salle. Le service juridique rendra jeudi un avis qui précisera qui est responsable du traitement au sens du RGPD. Les autres points de l'ordre du jour ne dépendent pas de ce sujet. Quelle est la MEILLEURE réponse d'Amina ?",
+      "options": [
+        { "id": "a", "text": "Poursuivre l'échange en séance en aidant les deux directeurs à formuler leurs intérêts pour bâtir une solution commune." },
+        { "id": "b", "text": "Proposer que chaque direction gère une partie des données en attendant l'avis, afin de sortir de la séance avec un accord." },
+        { "id": "c", "text": "Trancher en faveur des systèmes d'information, qui hébergeront les données, pour ne pas retarder la revue de phase." },
+        { "id": "d", "text": "Suspendre ce point, poursuivre l'ordre du jour et fixer une séance dédiée dès réception de l'avis juridique." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La collaboration sera la bonne technique, mais pas maintenant : les émotions sont trop vives et l'information décisive, l'avis juridique, n'est pas encore disponible.",
+        "b": "Ce compromis provisoire risque de contredire l'avis attendu jeudi et de créer une répartition des données non conforme, qu'il faudrait ensuite défaire.",
+        "c": "Imposer une décision sur un sujet juridique avant l'avis du service compétent est risqué et humilie l'une des directions ; rien ne justifie ici de forcer."
+      },
+      "explanation": "L'évitement (withdraw/avoid) est en général une technique de court terme, mais il est adapté ici, à condition d'être temporaire et organisé : les émotions sont trop vives pour un échange constructif, l'avis juridique qui conditionne la réponse arrive jeudi et le reste de la revue de phase peut avancer sans ce point. Amina suspend donc le sujet, poursuit l'ordre du jour et fixe une séance dédiée dès réception de l'avis. Elle pourra alors faciliter une vraie collaboration (collaborate/problem solve) sur une base apaisée et documentée. Poursuivre à chaud, forcer ou trouver un compromis maintenant reviendrait à décider avant de disposer de l'information réglementaire. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Émotions vives et information décisive attendue : reporter le point, avec une date, puis collaborer.",
+      "tags": ["conformite", "gouvernance"]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "domain": "business",
+  "task": 6,
+  "questions": [
+    {
+      "id": "BUS-T06-0301",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe Scrum qui développe la plateforme de collecte de dons d'une ONG humanitaire. Depuis trois sprints, les rétrospectives (Sprint Retrospective) sont brèves et silencieuses : les développeurs disent que « tout va bien », alors que la vélocité baisse et que deux d'entre eux se sont plaints en privé d'un déploiement mal préparé. Vous apprenez que la responsable du pôle numérique, qui mène les entretiens annuels des développeurs, assiste aux rétrospectives depuis trois sprints et y prend des notes. Elle dit vouloir « comprendre comment l'équipe s'améliore ». Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Rencontrer la responsable en privé, lui expliquer à quoi sert la rétrospective pour l'équipe et lui proposer un autre moyen de suivre les améliorations." },
+        { "id": "b", "text": "Proposer à l'équipe un outil de rétrospective anonyme en ligne, pour que chacun puisse s'exprimer malgré la présence de la responsable." },
+        { "id": "c", "text": "Signaler au Product Owner que les rétrospectives ne produisent plus rien et lui demander de choisir les sujets d'amélioration du sprint." },
+        { "id": "d", "text": "Remplacer pendant deux sprints la rétrospective par des entretiens individuels avec chaque développeur pour recueillir ses difficultés." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "L'anonymat traite le symptôme et laisse en place la cause : une personne qui évalue l'équipe observe un moment conçu pour qu'elle parle franchement. Dans une petite équipe, l'anonymat est d'ailleurs fragile.",
+        "c": "La rétrospective appartient à l'équipe Scrum, qui choisit elle-même ses améliorations ; le Product Owner décide du quoi et de la priorité du produit, pas de la façon de travailler.",
+        "d": "Des entretiens individuels suppriment l'inspection collective de la façon de travailler et ne règlent pas la présence de la responsable, qui empêchera toujours l'équipe de parler à la reprise."
+      },
+      "explanation": "La bonne réponse est a. Le silence de l'équipe a une cause probable, visible dans l'énoncé : la personne qui conduit les entretiens annuels assiste aux rétrospectives et prend des notes. Sans sécurité psychologique (psychological safety), les développeurs taisent les problèmes et les retours d'expérience (lessons learned) ne remontent plus. En leader-serviteur, le Scrum Master protège l'équipe et commence par parler en privé à la personne concernée, sans la blâmer : il lui explique que la rétrospective sert à l'équipe à inspecter sa façon de travailler, et lui propose de suivre les actions d'amélioration et leurs effets autrement, par exemple à la Sprint Review ou sur un tableau visible. La rétrospective peut alors redevenir le moteur de l'amélioration continue. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Rétrospective silencieuse : chercher d'abord ce qui empêche l'équipe de parler franchement (sécurité psychologique).",
+      "tags": ["leadership", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T06-0302",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une équipe Scrum développe le dossier patient informatisé d'un réseau de cliniques. Ses rétrospectives sont animées : chacune se termine par une liste de six à huit actions d'amélioration, consignées dans un compte rendu partagé. Pourtant, au bilan du quatrième sprint, le Scrum Master constate qu'aucune action n'a été menée à terme. Les développeurs expliquent qu'au Sprint Planning, toute leur capacité est consacrée aux user stories et que les actions « passent après ». Les mêmes problèmes d'environnement de test reviennent à chaque rétrospective. Quelle est la MEILLEURE réponse du Scrum Master ?",
+      "options": [
+        { "id": "a", "text": "Tenir un registre des actions avec un responsable et une échéance pour chacune, et présenter leur avancement aux parties prenantes à chaque Sprint Review." },
+        { "id": "b", "text": "Aider l'équipe à retenir une ou deux actions prioritaires par rétrospective et à les inscrire au Sprint Backlog dès le Sprint Planning suivant." },
+        { "id": "c", "text": "Demander au Product Owner d'ajouter les actions au backlog produit et de les classer parmi les user stories selon leur valeur pour les cliniques." },
+        { "id": "d", "text": "Répartir lui-même les actions entre les développeurs selon leurs compétences, puis faire le point sur leur avancement à chaque Daily Scrum." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un registre et un suivi rendent les actions visibles, mais ne leur donnent aucune capacité : la cause indiquée par les développeurs, une capacité entièrement prise par les user stories, reste entière, et huit actions par sprint restent trop nombreuses.",
+        "c": "Les actions portent sur la façon de travailler de l'équipe, qui en décide ; les mettre en concurrence avec les fonctions dans le backlog produit les condamne à passer encore après.",
+        "d": "Les développeurs sont autogérés et répartissent eux-mêmes le travail ; le Scrum Master qui distribue les tâches et contrôle chaque jour sort de son rôle de coach."
+      },
+      "explanation": "La bonne réponse est b. Le détail décisif est la cause donnée par les développeurs : au Sprint Planning, aucune capacité n'est réservée aux améliorations. Le Scrum Guide 2020 prévoit que les améliorations les plus utiles retenues en rétrospective puissent être ajoutées au Sprint Backlog du sprint suivant : elles deviennent alors du travail planifié, au même titre que les user stories. Limiter le nombre d'actions à une ou deux, les plus utiles, comme l'environnement de test qui revient sans cesse, les rend réalisables. Un registre de suivi est une bonne pratique, mais il mesure l'échec sans le corriger. Le Scrum Master coache l'équipe pour qu'elle s'approprie ce fonctionnement ; il ne distribue pas lui-même le travail. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Actions de rétrospective : peu nombreuses et inscrites au Sprint Backlog, sinon elles passent toujours après.",
+      "tags": ["scrum-roles", "backlog"]
+    },
+    {
+      "id": "BUS-T06-0303",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour l'amélioration des six lignes de conditionnement d'une usine agroalimentaire, menée selon un plan de management approuvé. L'objectif du projet est de ramener le taux de barquettes rebutées de 4 % à 2 %, afin de réduire le gaspillage de matière. L'équipe applique le cycle PDCA (Plan-Do-Check-Act) : après l'analyse des causes, un nouveau réglage des soudeuses a été testé pendant quatre semaines sur la ligne 1. Les mesures montrent un taux de rebut stable à 1,6 %, sans effet sur la cadence. Quelle est la prochaine étape selon le cycle PDCA ?",
+      "options": [
+        { "id": "a", "text": "Lancer une nouvelle analyse des causes pour comprendre les 1,6 % de rebuts restants avant d'étendre le nouveau réglage." },
+        { "id": "b", "text": "Répéter l'essai pendant quatre semaines sur une deuxième ligne afin de confirmer les résultats obtenus sur la ligne 1." },
+        { "id": "c", "text": "Standardiser le réglage : mettre à jour les modes opératoires, former les équipes et l'appliquer aux cinq autres lignes." },
+        { "id": "d", "text": "Présenter les résultats au comité de direction de l'usine et lui demander s'il faut généraliser le réglage aux autres lignes." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Chercher à réduire encore le rebut relève d'un cycle PDCA suivant ; l'objectif de 2 % est atteint et il faut d'abord ancrer le gain sur toutes les lignes.",
+        "b": "L'étape « Check » a déjà confirmé le résultat sur quatre semaines, de façon stable et sans effet sur la cadence : refaire l'essai retarde le bénéfice sans apporter d'information nouvelle.",
+        "d": "Le déploiement sur les six lignes fait partie du périmètre approuvé du projet ; solliciter la direction pour une décision qui relève du plan est une escalade inutile."
+      },
+      "explanation": "La bonne réponse est c. Le cycle PDCA (roue de Deming) enchaîne quatre étapes : planifier (analyser les causes et choisir une solution), faire (la tester à petite échelle), vérifier (mesurer le résultat par rapport à l'objectif) et agir. Ici, l'étape « Check » est concluante : le taux de rebut est stable à 1,6 %, sous l'objectif de 2 %, sans effet négatif sur la cadence. L'étape « Act » consiste alors à standardiser la solution : mettre à jour les modes opératoires, former les opérateurs et l'étendre aux autres lignes, comme le prévoit le périmètre du projet. Ce n'est qu'ensuite qu'un nouveau cycle peut viser une réduction supplémentaire, en partant de ce nouveau standard. Le gain réduit aussi le gaspillage de matière. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "PDCA : quand « Check » confirme l'objectif, « Act » consiste à standardiser et à généraliser ; le cycle suivant vient ensuite.",
+      "tags": ["durabilite"]
+    },
+    {
+      "id": "BUS-T06-0304",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une équipe agile développe, en sprints de deux semaines, l'application de préparation de commandes d'un prestataire logistique. Six mois après la mise en service, la Product Owner partage les statistiques d'usage : 40 % des fonctions livrées ne sont jamais utilisées par les préparateurs, alors qu'elles ont représenté près d'un tiers de l'effort de l'équipe. Ces fonctions avaient été demandées par le siège lors du cadrage, sans consultation des entrepôts. À la rétrospective, l'équipe se demande comment éviter que cela se reproduise. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Renforcer l'automatisation des tests pour livrer plus vite les fonctions restantes et compenser l'effort perdu." },
+        { "id": "b", "text": "Demander au Scrum Master de retirer du backlog produit les fonctions semblables encore en attente de développement." },
+        { "id": "c", "text": "Suivre la vélocité sprint par sprint afin de vérifier que l'effort consacré aux fonctions inutiles diminue bien." },
+        { "id": "d", "text": "Avec la Product Owner, faire valider les besoins par des préparateurs dès l'affinage et livrer d'abord des versions réduites." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Livrer plus vite des fonctions dont l'utilité n'est pas vérifiée accélère le gaspillage au lieu de le réduire : la cause est l'absence des utilisateurs dans la définition du besoin, pas la vitesse de test.",
+        "b": "Retirer des éléments du backlog produit est une décision de priorité qui revient à la Product Owner, pas au Scrum Master ; et cela ne change pas la façon dont les besoins sont recueillis.",
+        "c": "La vélocité mesure le volume de travail livré, pas son utilité : elle ne dirait rien de la part de fonctions inutilisées."
+      },
+      "explanation": "La bonne réponse est d. En Lean, les fonctions développées mais jamais utilisées sont la forme la plus coûteuse de gaspillage (waste) en logiciel : de la surproduction. La cause apparaît dans l'énoncé : les besoins ont été définis par le siège, sans les utilisateurs réels. La meilleure amélioration agit sur cette cause : la Product Owner, qui décide du contenu du backlog, associe des préparateurs à l'affinage (backlog refinement) pour valider chaque besoin, et l'équipe livre d'abord une version réduite de chaque fonction pour vérifier son usage avant de l'enrichir. L'équipe tire ainsi parti de ses retours d'expérience et améliore son processus de recueil du besoin, ce qui maximise la valeur livrée. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Premier gaspillage en logiciel : les fonctions inutiles. On le réduit en validant tôt avec les vrais utilisateurs.",
+      "tags": ["valeur", "backlog"]
+    },
+    {
+      "id": "BUS-T06-0305",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez un projet hybride dans un laboratoire pharmaceutique : le déploiement d'un système de gestion des données de laboratoire suit des phases prédictives et une qualification réglementaire, tandis que les modules sont développés en itérations de trois semaines. En rétrospective, l'équipe constate que la double vérification manuelle des scripts de migration, imposée par une procédure opératoire standard (SOP) validée, est devenue redondante avec les tests automatisés et coûte deux jours par itération. Les développeurs proposent de la supprimer dès l'itération suivante. Toute modification d'une SOP doit être approuvée par l'assurance qualité. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Préparer avec l'équipe une demande de modification de la SOP, étayée par les résultats des tests, et l'appliquer jusqu'à la décision." },
+        { "id": "b", "text": "Laisser l'équipe supprimer la vérification à titre d'expérience pendant une itération, puis présenter les résultats obtenus à l'assurance qualité." },
+        { "id": "c", "text": "Conserver la vérification sans changement, car une procédure validée ne peut pas être remise en cause tant que le projet est en cours." },
+        { "id": "d", "text": "Signaler la redondance au sponsor et lui demander d'obtenir de la direction qualité une dérogation valable pour toute la durée du projet." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Expérimenter est une bonne pratique agile, mais pas sur une étape imposée par une procédure validée : la supprimer sans l'accord de l'assurance qualité serait un écart réglementaire, quels que soient les résultats.",
+        "c": "Une procédure validée peut évoluer par son circuit de modification ; renoncer à l'amélioration gaspille deux jours par itération et décourage l'équipe de proposer des progrès.",
+        "d": "Le chef de projet et l'équipe peuvent saisir directement l'assurance qualité par la procédure prévue ; passer par le sponsor pour obtenir une dérogation est une escalade prématurée."
+      },
+      "explanation": "La bonne réponse est a. L'amélioration proposée est légitime : une étape redondante est un gaspillage. Mais le détail décisif est dans l'énoncé : la vérification est imposée par une SOP validée, dont toute modification doit être approuvée par l'assurance qualité. Dans un environnement réglementé, l'amélioration continue passe donc par le circuit de modification du processus : l'équipe documente la redondance avec des preuves, ici les résultats des tests automatisés, et soumet la demande. En attendant la décision, la règle en vigueur continue de s'appliquer. L'expérimentation libre, naturelle en agile, ne vaut pas pour une exigence de conformité. Une fois la SOP modifiée, le processus d'amélioration est à jour pour tous les projets qui l'appliquent. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Une amélioration qui touche un processus validé suit son circuit d'approbation ; on applique la règle en vigueur en attendant.",
+      "tags": ["conformite", "tailoring"]
+    },
+    {
+      "id": "BUS-T06-0306",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet du déploiement de la fibre optique dans deux départements pour un opérateur de télécommunications, mené selon un plan prédictif en deux phases. La phase 1 (zone nord) s'achève avec cinq semaines de retard : les autorisations de voirie ont été demandées commune par commune, au fil des travaux, et les équipes ont souvent attendu. La revue de fin de phase (phase gate), où le comité autorisera la phase 2 sur la base de son plan, a lieu dans trois semaines. La séance de retours d'expérience avec l'équipe et les sous-traitants vient de se tenir. Que devez-vous faire ensuite ?",
+      "options": [
+        { "id": "a", "text": "Consigner les enseignements dans le registre des retours d'expérience et les transmettre au PMO à la clôture, pour les projets futurs." },
+        { "id": "b", "text": "Demander dès maintenant aux sous-traitants de déposer les autorisations de la zone sud, afin que la phase 2 démarre sans attente." },
+        { "id": "c", "text": "Demander au comité de reporter la revue de fin de phase pour mener une analyse approfondie de toutes les causes du retard." },
+        { "id": "d", "text": "Intégrer les enseignements au plan proposé pour la phase 2, avec des demandes d'autorisation groupées en amont, et le soumettre à la revue." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Consigner les enseignements est utile, mais attendre la clôture pour les exploiter laisse la phase 2 répéter les mêmes erreurs : ils doivent servir dès la phase suivante du même projet.",
+        "b": "Faire travailler les sous-traitants sur la zone sud engage des ressources avant que le comité n'ait autorisé la phase 2 : c'est contourner la gouvernance de phase.",
+        "c": "La cause principale est déjà identifiée par la séance de retours d'expérience, et trois semaines suffisent pour ajuster le plan ; reporter la revue retarderait tout le projet sans nécessité."
+      },
+      "explanation": "La bonne réponse est d. En prédictif, la transition entre deux phases est le moment naturel pour appliquer les retours d'expérience (lessons learned) : la revue de fin de phase autorise la phase suivante sur la base de son plan. Le chef de projet doit donc traduire les enseignements de la phase 1 en ajustements concrets du plan de la phase 2, ici des demandes d'autorisation de voirie groupées et anticipées, avec leurs effets sur l'échéancier, puis soumettre ce plan à l'approbation du comité. Il améliore ainsi le processus pendant le projet, et non seulement pour les projets futurs. Les sous-traitants ne commencent la zone sud qu'une fois la phase autorisée. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Prédictif : les enseignements d'une phase alimentent le plan de la suivante, soumis à la revue de fin de phase.",
+      "tags": ["gouvernance"]
+    }
+  ]
+}

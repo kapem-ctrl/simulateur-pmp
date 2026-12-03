@@ -1,0 +1,319 @@
+{
+  "domain": "process",
+  "task": 4,
+  "questions": [
+    {
+      "id": "PRO-T04-0301",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la rénovation énergétique d'un collège, menée selon une approche prédictive pour le conseil départemental. La matrice RACI (RACI chart) validée au lancement attribue un « A » à la fois à Solène Marchal, responsable du bureau d'études, et à Bruno Akel, chef de travaux, pour l'activité « approuver les plans d'exécution de l'isolation ». Les plans du lot isolation attendent depuis huit jours : chacun pense que la signature revient à l'autre. La pose de l'isolant, sur le chemin critique, doit commencer dans six jours, pendant les vacances scolaires. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Réunir Solène et Bruno pour convenir d'un seul responsable de l'approbation, obtenir sa signature, puis mettre à jour et diffuser la matrice RACI." },
+        { "id": "b", "text": "Présenter au sponsor l'impact du blocage sur le chemin critique et lui demander de désigner celui des deux qui approuvera désormais les plans." },
+        { "id": "c", "text": "Approuver vous-même les plans pour tenir le chemin critique, puis faire corriger la matrice RACI lors du prochain comité de pilotage." },
+        { "id": "d", "text": "Faire signer les plans par Solène et par Bruno, puis instaurer une double approbation pour tous les lots suivants afin de lever l'ambiguïté." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Escalade prématurée : les deux responsables peuvent clarifier leurs rôles entre eux avec l'aide du chef de projet, et six jours suffisent pour le faire. Le sponsor n'intervient qu'en cas de désaccord persistant.",
+        "c": "Le chef de projet n'a ni la compétence technique ni la responsabilité de l'approbation des plans d'exécution : il contournerait la matrice qu'il est censé faire respecter.",
+        "d": "Une double approbation perpétue le défaut de la matrice (deux « A » pour une même activité) et ajoute une étape de validation qui ralentira les lots suivants."
+      },
+      "explanation": "La bonne réponse est a. Dans une matrice RACI, chaque activité doit avoir un seul « A » (accountable) : la personne qui rend compte du résultat et donne l'approbation finale. Deux « A » diluent la responsabilité, et le blocage actuel en est la conséquence directe. Le chef de projet, en leader-serviteur, réunit les deux intéressés pour clarifier le rôle de chacun (par exemple un « A » pour la responsable du bureau d'études et un « C » pour le chef de travaux), obtient la signature qui débloque le chemin critique, puis met à jour la matrice dans le plan de management des ressources (resource management plan) et la communique aux parties prenantes concernées. L'escalade au sponsor ne se justifie qu'en cas de désaccord entre les deux responsables. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Matrice RACI : un seul « A » par activité ; une ambiguïté se règle d'abord avec les intéressés, puis la matrice est mise à jour et diffusée.",
+      "tags": ["gouvernance", "durabilite"]
+    },
+    {
+      "id": "PRO-T04-0302",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous planifiez, selon une approche prédictive, la modernisation d'une ligne d'embouteillage de la coopérative Vallanges. Les interventions ne peuvent avoir lieu que pendant l'arrêt annuel de l'usine (S5 et S6) ; prolonger l'arrêt entraînerait de lourdes pertes de production. L'équipe de maintenance interne compte cinq techniciens, dont deux seront en congés pendant l'arrêt. D'après l'histogramme des ressources (resource histogram), quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Techniciens de maintenance : charge et disponibilité",
+        "xLabel": "Semaine",
+        "yLabel": "Techniciens",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Charge prévue", "values": [2, 2, 3, 3, 8, 8, 2, 1] },
+          { "name": "Disponibilité", "values": [5, 5, 5, 5, 3, 3, 5, 5], "style": "dashed" }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Lisser la charge en avançant une partie des interventions de l'arrêt en S3 et S4, semaines où la disponibilité dépasse la charge prévue." },
+        { "id": "b", "text": "Planifier dès maintenant le recours à un prestataire pour couvrir le déficit de cinq techniciens en S5 et S6, en intégrant les délais d'achat." },
+        { "id": "c", "text": "Niveler la charge sur la disponibilité interne en étalant les interventions de S5 à S8, puis faire valider le nouvel échéancier par le sponsor." },
+        { "id": "d", "text": "Demander au responsable de la maintenance de reporter les congés des deux techniciens afin de disposer de toute l'équipe pendant l'arrêt." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La capacité libre de S3 et S4 est inutilisable : la ligne tourne encore et les interventions ne peuvent avoir lieu que pendant l'arrêt.",
+        "c": "Le nivellement prolongerait l'arrêt de l'usine jusqu'en S8, ce qui provoquerait les lourdes pertes de production que le scénario exclut.",
+        "d": "Même avec les cinq techniciens, il en manquerait trois chaque semaine de l'arrêt ; et reporter des congés relève du responsable fonctionnel, pas d'une demande qui ne résout pas le déficit."
+      },
+      "explanation": "La bonne réponse est b. L'histogramme montre une charge de 8 techniciens en S5 et S6 pour une disponibilité de 3, soit un déficit de 5 techniciens par semaine. Les deux techniques d'optimisation des ressources sont écartées par le contexte : le lissage (resource smoothing) déplacerait le travail vers des semaines où la ligne fonctionne, et le nivellement (resource leveling) prolongerait l'arrêt. Le déficit est donc structurel et ne peut être comblé qu'en acquérant des ressources externes. Comme l'histogramme est établi pendant la planification, le chef de projet peut lancer à temps l'approvisionnement (sélection d'un prestataire, contrat, habilitations, accueil sécurité) afin que les renforts soient disponibles dès le début de l'arrêt. Négocier le report des congés réduirait le déficit à 3 techniciens sans l'éliminer. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Histogramme : si le travail ne peut ni glisser ni s'allonger, le déficit se comble en acquérant des ressources, planifiées assez tôt.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T04-0303",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour Aquaterre, une ONG qui équipe 40 villages de forages à pompe solaire. Le projet suit une approche prédictive : l'échéancier de référence (schedule baseline) prévoit l'installation des pompes avant la saison des pluies, qui rend les pistes impraticables pendant quatre mois. Le fournisseur retenu annonce que le délai de livraison des pompes passe de 6 à 14 semaines en raison d'une pénurie mondiale de composants. L'équipe de forage et la foreuse louée sont mobilisées sur place jusqu'à la fin de la saison sèche. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Soumettre au comité de contrôle des changements (CCB) un décalage de huit semaines de l'échéancier de référence, avec le surcoût de location." },
+        { "id": "b", "text": "Résilier la commande et passer un nouveau marché auprès du fournisseur le plus rapide repéré par l'équipe achats, pour sauver la saison sèche." },
+        { "id": "c", "text": "Analyser avec l'acheteur l'impact du retard sur les installations et l'équipe de forage, et étudier des options comme une livraison partielle." },
+        { "id": "d", "text": "Restituer la foreuse et démobiliser l'équipe de forage jusqu'à l'arrivée des pompes pour éviter de payer une location inutile pendant l'attente." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La demande de changement est prématurée : sans analyse d'impact ni étude des options, le chef de projet ne sait pas encore si la baseline doit bouger, ni de combien.",
+        "b": "Résilier un contrat est une décision lourde qui relève de l'acheteur et du cadre contractuel ; elle est prise ici sans analyse, et un nouveau marché a lui aussi des délais.",
+        "d": "Les forages peuvent avancer sans les pompes ; démobiliser l'équipe gaspillerait la saison sèche, seule période où les pistes sont praticables."
+      },
+      "explanation": "La bonne réponse est c. Le retard d'un fournisseur sur une ressource physique est un écart à analyser avant toute décision. Le chef de projet évalue avec l'acheteur, qui gère la relation contractuelle, l'impact réel du retard : quels villages sont touchés, ce que l'équipe de forage peut continuer à réaliser, ce qu'il reste à installer avant la saison des pluies. Il étudie ensuite les options : livraison partielle des pompes disponibles, fournisseur alternatif déjà homologué, réordonnancement des villages selon l'accessibilité. Ce n'est qu'ensuite, si la référence de base est touchée, qu'il soumet une demande de changement au comité de contrôle des changements avec l'analyse et les options. La pénurie mondiale illustre l'influence de l'environnement externe sur la gestion des ressources physiques. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Retard d'approvisionnement : analyser l'impact et les options avec l'acheteur avant toute demande de changement ou décision contractuelle.",
+      "tags": ["env-externe", "contrats"]
+    },
+    {
+      "id": "PRO-T04-0304",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Votre société de services numériques a remporté un marché public pour moderniser le système de délivrance des titres d'une préfecture, un projet mené selon une approche prédictive. L'offre nommait Ingrid Halvorsen comme architecte sécurité, et ses références ont compté dans la notation ; le contrat prévoit que tout remplacement d'un expert nommé soit soumis à l'accord de l'acheteur. Deux semaines après la notification, Fatou Ndiaye, responsable du pôle architecture dont dépend Ingrid, veut l'affecter à un autre client et vous propose un architecte de niveau équivalent. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Accepter l'architecte proposé, dont le niveau est équivalent, et mettre à jour les affectations du plan de management des ressources." },
+        { "id": "b", "text": "Rappeler à Fatou qu'Ingrid est préaffectée par le contrat, que la remplacer exige l'accord de l'acheteur, et chercher avec elle à la maintenir." },
+        { "id": "c", "text": "Soumettre à l'acheteur le profil de l'architecte proposé par Fatou et lui demander son accord écrit pour le remplacement d'Ingrid." },
+        { "id": "d", "text": "Demander au directeur général d'imposer à Fatou le maintien d'Ingrid, en rappelant les pénalités que le contrat prévoit en cas de remplacement." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le contrat interdit tout remplacement d'un expert nommé sans l'accord de l'acheteur : un niveau équivalent ne suffit pas, et la modification du plan serait une violation contractuelle.",
+        "c": "La démarche contractuelle est correcte, mais prématurée : le chef de projet n'a pas encore cherché avec Fatou à honorer l'engagement pris dans l'offre, et il risque d'affaiblir la confiance de l'acheteur.",
+        "d": "Escalade prématurée : le chef de projet n'a pas encore discuté avec la responsable fonctionnelle, qui ignore peut-être la clause du contrat."
+      },
+      "explanation": "La bonne réponse est b. Quand une personne est nommée dans une offre ou un contrat, son affectation est une préaffectation (pre-assignment) : elle est connue d'avance et constitue un engagement envers le client, ici évalué lors de la notation. Le chef de projet commence par en parler à la responsable fonctionnelle, qui contrôle les affectations de son pôle mais n'a peut-être pas mesuré la contrainte contractuelle. Il lui explique la clause et cherche avec elle une solution pour maintenir Ingrid. Si un remplacement s'avère inévitable, il passera par la procédure du contrat en soumettant un profil à l'accord de l'acheteur, ce qui fait de l'option c une étape ultérieure et non la première réponse. L'escalade à la direction n'est utile que si la négociation échoue. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Ressource nommée dans l'offre : c'est une préaffectation contractuelle ; on la défend d'abord auprès du responsable fonctionnel avant tout remplacement soumis au client.",
+      "tags": ["contrats", "securite-it"]
+    },
+    {
+      "id": "PRO-T04-0305",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [1],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "La banque en ligne Créditis lance une application de gestion budgétaire selon une approche agile, avec des sprints de deux semaines. Pour « maximiser l'utilisation des ressources », le bureau des projets (PMO) propose de constituer l'équipe avec huit spécialistes affectés chacun à 30 % au produit, le reste de leur temps étant réparti entre quatre autres projets. Vous êtes chef de projet et devez valider la planification des ressources de ce produit. Quelle est la MEILLEURE recommandation ?",
+      "options": [
+        { "id": "a", "text": "Accepter la proposition et calculer la capacité de chaque sprint en appliquant le taux de 30 % au temps de chacun des huit spécialistes." },
+        { "id": "b", "text": "Accepter la proposition en allongeant les sprints à quatre semaines, pour que chaque spécialiste puisse contribuer à chaque itération." },
+        { "id": "c", "text": "Demander au sponsor de rejeter la proposition du PMO et d'exiger que les huit spécialistes soient affectés à temps plein au produit." },
+        { "id": "d", "text": "Proposer une équipe plus réduite de membres dédiés au produit, en montrant au PMO le coût des changements de contexte sur la livraison." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le calcul est juste, mais il entérine un modèle où huit personnes partagées entre cinq projets perdent du temps en changements de contexte et coordonnent difficilement leur travail.",
+        "b": "Allonger les sprints retarde le retour d'information sans traiter la cause : la fragmentation des affectations reste la même.",
+        "c": "Escalade prématurée, et demande disproportionnée : le chef de projet n'a pas encore argumenté auprès du PMO, et huit personnes à temps plein ne sont pas forcément nécessaires."
+      },
+      "explanation": "La bonne réponse est d. En agile, les membres de l'équipe sont de préférence dédiés et stables : le multitâche entre plusieurs projets entraîne des pertes liées aux changements de contexte (context switching), allonge les délais et rend la vélocité peu prévisible. Une petite équipe pluridisciplinaire dédiée livre souvent davantage de valeur qu'une grande équipe éclatée, même si le taux d'occupation apparent est plus faible. Le chef de projet ne refuse pas la logique d'optimisation du PMO : il lui apporte des arguments sur le flux de valeur et propose une composition alternative. Il ne s'adresse au sponsor que si le désaccord persiste. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Agile : préférer une petite équipe dédiée à des spécialistes partagés ; on optimise le flux de valeur, pas le taux d'occupation.",
+      "tags": ["changement-org"]
+    },
+    {
+      "id": "PRO-T04-0306",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Lumiscola, éditeur d'une plateforme d'apprentissage en ligne, et accompagnez une équipe Scrum de six personnes : quatre développeurs, une testeuse et un spécialiste des données. Depuis trois sprints, plusieurs stories restent bloquées en test à la fin du sprint : Inès, la testeuse, est saturée, tandis que les développeurs commencent de nouvelles stories pour rester occupés. Le Product Owner vous suggère de demander un budget pour recruter une deuxième testeuse. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Lancer la demande de budget, puisque le goulot se situe en test et que la saturation d'Inès est confirmée depuis trois sprints." },
+        { "id": "b", "text": "Demander à Inès de tester en priorité les stories les plus importantes pour le Product Owner afin de maximiser la valeur livrée." },
+        { "id": "c", "text": "Faciliter avec l'équipe une réflexion sur le travail en essaim et le binômage avec Inès pour que les développeurs apprennent à tester." },
+        { "id": "d", "text": "Attribuer à chaque développeur un quota de stories à tester lui-même et suivre ce partage lors des Daily Scrums jusqu'à la fin du goulot." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Ajouter une ressource traite le symptôme avant d'avoir exploité la capacité existante : les développeurs démarrent du travail nouveau au lieu d'aider à terminer.",
+        "b": "Prioriser les tests limite les dégâts, mais le goulot demeure et les stories non testées continueront de s'accumuler.",
+        "d": "Le chef de projet imposerait la manière de travailler à une équipe autogérée et transformerait le Daily Scrum en point de contrôle."
+      },
+      "explanation": "La bonne réponse est c. Le symptôme décrit est classique : une compétence rare devient un goulot pendant que le reste de l'équipe commence du travail nouveau, ce qui augmente l'en-cours sans augmenter ce qui est terminé. La réponse agile consiste à finir avant de commencer : l'équipe s'organise en essaim (swarming) sur les stories bloquées, et les développeurs travaillent en binôme avec Inès pour acquérir des compétences en test. Ils développent ainsi des compétences en T (T-shaped skills) : une expertise principale complétée par des compétences d'appoint qui rendent l'équipe plus résiliente. Le chef de projet facilite cette réflexion, par exemple en rétrospective, sans imposer de solution. Un recrutement pourra être envisagé si le goulot persiste malgré ces ajustements. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Goulot sur une compétence : d'abord essaim et binômage pour développer des profils en T, ensuite seulement des ressources supplémentaires.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PRO-T04-0307",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une équipe Scrum de Medivex développe le logiciel d'un lecteur de glycémie connecté. Au milieu du sprint, le comité de direction décide que Léa, seule ingénieure données de l'équipe, rejoindra à partir de lundi, pour six semaines, la préparation d'une inspection de l'autorité sanitaire ; cette décision, liée à une obligation réglementaire, n'est pas négociable. Deux stories du sprint en cours et plusieurs éléments en tête du backlog produit (product backlog) dépendent de ses compétences. Vous êtes chef de projet et accompagnez l'équipe. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Partager la décision avec le Product Owner et les développeurs pour réévaluer l'objectif du sprint, et organiser un transfert de connaissances avec Léa." },
+        { "id": "b", "text": "Négocier avec le comité de direction un report du départ de Léa à la fin du sprint, afin de préserver l'objectif du sprint et la vélocité prévue de l'équipe." },
+        { "id": "c", "text": "Lancer le recrutement d'un ingénieur données en prestation pour remplacer Léa pendant ses six semaines d'absence et maintenir la capacité prévue de l'équipe." },
+        { "id": "d", "text": "Demander au Product Owner d'annuler le sprint en cours et de relancer une planification de sprint qui tienne compte de la capacité réduite de l'équipe." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Négocier le calendrier d'une ressource est souvent judicieux, mais l'énoncé précise que la décision est réglementaire et non négociable : la démarche ferait perdre un temps précieux.",
+        "c": "Un renfort externe peut devenir une option, mais le recrutement et l'intégration prendraient une bonne partie des six semaines ; il faut d'abord que l'équipe et le Product Owner mesurent l'impact et adaptent le plan.",
+        "d": "L'annulation d'un sprint relève du Product Owner et ne se justifie que si l'objectif du sprint devient obsolète ; ici, l'équipe peut peut-être encore l'atteindre en renégociant le périmètre."
+      },
+      "explanation": "La bonne réponse est a. Le retrait d'une ressource clé est imposé et non négociable : le levier du chef de projet n'est plus de l'éviter, mais d'aider l'équipe à s'adapter. Les développeurs évaluent ce qui reste atteignable dans le sprint et peuvent renégocier avec le Product Owner le périmètre de l'objectif du sprint (Sprint Goal) ; le Product Owner réordonne ensuite le backlog produit et met à jour la prévision en fonction de la capacité réduite. Les jours restants avant lundi servent à un transfert de connaissances avec Léa (documentation, binômage) pour limiter la dépendance. Un renfort externe pourra être étudié ensuite, une fois le besoin réel clarifié. Le contexte réglementaire rappelle que la conformité peut primer sur la capacité prévue d'un projet. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Ressource clé retirée sans recours : informer l'équipe et le PO pour adapter l'objectif et le backlog, et transférer les connaissances avant le départ.",
+      "tags": ["conformite", "scrum-roles"]
+    },
+    {
+      "id": "PRO-T04-0308",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Opalink, opérateur de télécommunications, développe son portail client avec une équipe Scrum stable de six développeurs, dont la vélocité est régulière depuis un an. Pour tenir une échéance commerciale dans quatre mois, la direction propose d'ajouter six développeurs expérimentés fournis par un prestataire. Le Product Owner vous demande, en tant que chef de projet, comment intégrer ces ressources sans compromettre la livraison de valeur. Quelles actions devez-vous recommander ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Intégrer les six nouveaux développeurs à l'équipe existante et prévoir une vélocité doublée dès le sprint qui suit leur arrivée." },
+        { "id": "b", "text": "Constituer une seconde équipe avec les nouveaux venus, renforcée par un ou deux membres actuels qui connaissent bien le produit." },
+        { "id": "c", "text": "Répartir vous-même les stories du backlog entre anciens et nouveaux développeurs en fonction de leurs spécialités respectives." },
+        { "id": "d", "text": "Suspendre les rétrospectives pendant la montée en charge pour consacrer davantage de temps de l'équipe au développement." },
+        { "id": "e", "text": "Anticiper une baisse temporaire de la vélocité pendant l'intégration et revoir la prévision de livraison avec le Product Owner." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Une équipe de douze personnes dépasse la taille recommandée et multiplie les canaux de communication ; la vélocité ne double pas mécaniquement, surtout au début.",
+        "c": "Les développeurs s'organisent eux-mêmes pour réaliser le travail ; le chef de projet qui distribue les stories contredit l'autogestion.",
+        "d": "Les rétrospectives sont précisément le moment où l'équipe ajuste sa façon de travailler pendant une période de changement ; les supprimer prive l'équipe de ce levier."
+      },
+      "explanation": "Les bonnes réponses sont b et e. Ajouter des personnes à une équipe stable ne fait pas croître la capacité proportionnellement : l'intégration mobilise les membres expérimentés, et la vélocité baisse souvent avant de remonter. Plutôt que d'agrandir l'équipe au-delà d'une taille efficace, on forme une seconde équipe, ensemencée par un ou deux membres qui connaissent le produit et transmettent le contexte, ce qui préserve la stabilité de la première équipe. La prévision de livraison doit ensuite intégrer cette baisse temporaire, ce que le chef de projet fait avec le Product Owner, responsable de la feuille de route. Dans les deux cas, on s'appuie sur les vélocités réellement observées (velocity) des équipes pour mettre à jour le plan. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Renforts en agile : créer une équipe de plus plutôt que grossir l'équipe stable, et prévoir une baisse temporaire de vélocité.",
+      "tags": ["estimation", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T04-0309",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Chez Transvia, une équipe Scrum stable de sept personnes développe l'application de suivi des livraisons. La direction vient d'acheter des licences d'un assistant de programmation fondé sur l'IA. S'appuyant sur une étude de l'éditeur qui annonce 40 % de productivité en plus, le directeur des opérations veut réduire l'équipe à quatre personnes dès le prochain trimestre et réaffecter les trois autres. Il vous demande, en tant que chef de projet, de confirmer que la feuille de route (roadmap) reste tenable. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Confirmer la réduction en recalculant la capacité de l'équipe de quatre personnes avec le gain de 40 % annoncé, puis informer le Product Owner." },
+        { "id": "b", "text": "Refuser la réduction en rappelant qu'une équipe agile doit rester stable et que les gains annoncés par un éditeur sont rarement transposables." },
+        { "id": "c", "text": "Laisser les développeurs décider du nombre de membres nécessaires, puisque l'équipe Scrum est autogérée et responsable de sa propre capacité." },
+        { "id": "d", "text": "Proposer de mesurer pendant quelques sprints la vélocité de l'équipe actuelle avec l'assistant, puis d'ajuster sa composition selon les données." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le plan reposerait sur une hypothèse non vérifiée, issue d'un éditeur qui a intérêt à l'optimisme ; si le gain réel est plus faible, la feuille de route sera compromise.",
+        "b": "La stabilité de l'équipe est un vrai principe, mais un refus de principe ignore un changement réel de l'environnement de travail et ferme la discussion au lieu de l'éclairer.",
+        "c": "L'équipe s'organise pour réaliser le travail, mais la composition des équipes et la réaffectation des personnes relèvent de l'organisation ; l'avis de l'équipe est utile, pas suffisant."
+      },
+      "explanation": "La bonne réponse est d. L'agilité repose sur l'empirisme : les décisions s'appuient sur des données observées plutôt que sur des promesses. Le chef de projet ne s'oppose ni à l'outil ni à l'optimisation des ressources ; il propose de mesurer l'effet réel de l'assistant sur la vélocité (velocity) de l'équipe stable pendant quelques sprints, en tenant compte des effets d'apprentissage et du temps consacré à la vérification humaine du code généré. La composition de l'équipe est ensuite ajustée avec le directeur sur la base de ces données, et la feuille de route est mise à jour avec le Product Owner. Cette approche accompagne aussi le changement organisationnel lié à l'outil, et permet de vérifier que son usage respecte les règles de confidentialité du code. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Gain de productivité annoncé (outil, IA) : le mesurer sur la vélocité réelle avant de modifier la composition de l'équipe.",
+      "tags": ["ia", "changement-org"]
+    },
+    {
+      "id": "PRO-T04-0310",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez chez Pharmalis la qualification d'une nouvelle ligne de conditionnement : l'installation et la qualification suivent des phases prédictives, le logiciel de traçabilité est développé par itérations. L'organisation est une matrice équilibrée (balanced matrix). Le plan de management des ressources affecte Karim, spécialiste de la validation, à 50 % au projet. Depuis un mois, sa responsable fonctionnelle, Hélène, lui confie des libérations de lots urgentes, et il ne consacre plus qu'environ 20 % de son temps au projet. Karim vous confie qu'il se sent tiraillé. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Demander à Karim de respecter l'affectation de 50 % prévue au plan et de refuser désormais les libérations de lots que lui confie Hélène." },
+        { "id": "b", "text": "Rencontrer Hélène pour comprendre ses contraintes et convenir d'une disponibilité fiable de Karim, par exemple des jours fixes au calendrier." },
+        { "id": "c", "text": "Présenter l'écart d'affectation au comité de pilotage et lui demander de rappeler à Hélène les engagements pris dans le plan des ressources." },
+        { "id": "d", "text": "Ramener à 20 % la disponibilité de Karim dans le plan, replanifier les activités de validation et en informer le comité de pilotage." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Karim serait placé au centre d'un conflit entre ses deux responsables : c'est au chef de projet de régler la question avec la responsable fonctionnelle, pas à la ressource.",
+        "c": "Escalade prématurée : le chef de projet n'a pas encore discuté avec Hélène, qui a peut-être des contraintes de production légitimes et une solution à proposer.",
+        "d": "Le chef de projet accepte passivement la perte de capacité sans chercher à comprendre ni à négocier, alors que l'affectation de 50 % avait été convenue."
+      },
+      "explanation": "La bonne réponse est b. Dans une organisation matricielle, la ressource a deux responsables : le chef de projet dirige son travail sur le projet, mais la responsable fonctionnelle (functional manager) garde l'autorité sur ses affectations et ses priorités de service. Quand la disponibilité réelle s'écarte du plan, le chef de projet en parle directement avec la responsable fonctionnelle, cherche à comprendre ses contraintes (ici, des libérations de lots soumises aux bonnes pratiques de fabrication) et négocie un arrangement fiable, comme des jours fixes inscrits au calendrier des ressources (resource calendar). Il protège ainsi Karim d'un conflit de loyauté. Si aucun accord n'est possible et que l'impact dépasse ses tolérances, il escalade au comité de pilotage avec une analyse d'impact. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Organisation matricielle : un écart d'affectation se négocie d'abord avec le responsable fonctionnel, jamais en mettant la ressource au milieu.",
+      "tags": ["escalade", "conformite"]
+    },
+    {
+      "id": "PRO-T04-0311",
+      "version": 1,
+      "domain": "process",
+      "task": 4,
+      "enablers": [1],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 3,
+      "difficulty": 1,
+      "stem": "Vous lancez le déploiement d'un nouveau système de caisse dans les 120 magasins de l'enseigne de prêt-à-porter Modalis. L'approche est hybride : le paramétrage avance par itérations avec une équipe agile dédiée, tandis que le déploiement suit des vagues de magasins planifiées et des jalons. Les utilisateurs clés sont des responsables de magasin très sollicités pendant les soldes. Vous rédigez le plan de management des ressources (resource management plan). Quels éléments devez-vous y prévoir ? (Choisissez 3 réponses.)",
+      "options": [
+        { "id": "a", "text": "Planifier l'approvisionnement et la livraison des terminaux de caisse en fonction du calendrier des vagues de déploiement." },
+        { "id": "b", "text": "Affecter nominativement chaque membre de l'équipe agile aux user stories du backlog pour les six prochains mois." },
+        { "id": "c", "text": "Tenir compte des périodes de soldes dans le calendrier des ressources pour planifier la disponibilité des utilisateurs clés." },
+        { "id": "d", "text": "Planifier l'équipe agile à 100 % d'occupation afin de réduire au maximum le coût de main-d'œuvre du paramétrage." },
+        { "id": "e", "text": "Reporter la définition des besoins en formation des caissiers à la clôture, une fois tous les magasins équipés." },
+        { "id": "f", "text": "Définir les rôles et responsabilités, ainsi que la manière d'arbitrer les conflits de ressources avec les magasins." }
+      ],
+      "correct": ["a", "c", "f"],
+      "distractorRationale": {
+        "b": "Dans la partie itérative, les développeurs choisissent et organisent le travail à chaque sprint ; une affectation nominative sur six mois contredit l'autogestion et sera vite obsolète.",
+        "d": "Une occupation à 100 % ne laisse aucune marge pour l'imprévu et l'amélioration, ralentit le flux et dégrade la prévisibilité de l'équipe.",
+        "e": "La formation des caissiers est nécessaire à chaque vague : ses besoins en formateurs, en temps et en supports doivent être planifiés dès maintenant, pas à la clôture."
+      },
+      "explanation": "Les bonnes réponses sont a, c et f. Le plan de management des ressources décrit comment les ressources humaines et physiques seront estimées, acquises, gérées et libérées. Ici, il doit couvrir les ressources physiques (les terminaux de caisse, dont la livraison doit suivre le calendrier des vagues), la disponibilité des personnes clés au regard de leurs contraintes (les soldes) dans le calendrier des ressources (resource calendar), ainsi que les rôles, les responsabilités et le mode d'arbitrage des conflits de ressources. Dans un projet hybride, la partie itérative est planifiée en capacité d'équipe dédiée et non par affectation nominative des tâches, et la charge de l'équipe doit rester soutenable. Domaine : Processus (Process), tâche 4 : Planifier et gérer les ressources.",
+      "rule": "Plan des ressources hybride : ressources physiques, calendriers des personnes clés et arbitrages pour le prédictif ; capacité d'une équipe dédiée pour l'itératif.",
+      "tags": ["tailoring"]
+    }
+  ]
+}

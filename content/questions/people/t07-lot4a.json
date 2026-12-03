@@ -1,0 +1,184 @@
+{
+  "domain": "people",
+  "task": 7,
+  "questions": [
+    {
+      "id": "PEO-T07-0301",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'un groupe scolaire en béton bas carbone, selon un plan de management prédictif approuvé. Le bâtiment A vient d'être achevé avec trois semaines de retard : le nouveau béton durcissait plus lentement par temps froid, et le chef de chantier, Dragan, a fini par trouver un réglage des cycles de chauffage et de décoffrage qui a résolu le problème. Le bâtiment B démarre dans dix jours avec une autre équipe du même sous-traitant, et deux mois d'hiver restent au planning. Le rapport de clôture, qui doit réunir les retours d'expérience, est prévu dans huit mois. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander à Dragan de rédiger une note détaillée sur son réglage, à joindre au rapport de clôture pour les futurs chantiers de l'entreprise." },
+        { "id": "b", "text": "Inscrire la solution au registre des retours d'expérience et la faire présenter par Dragan à l'équipe du bâtiment B avant son démarrage." },
+        { "id": "c", "text": "Ajouter au registre des risques le durcissement lent par temps froid, avec une réserve pour aléas de trois semaines sur le bâtiment B." },
+        { "id": "d", "text": "Proposer au sous-traitant d'affecter Dragan au bâtiment B à la place du chef de chantier prévu, pour qu'il y applique lui-même sa solution." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Documenter la solution est utile, mais la ranger dans le rapport de clôture la rend disponible dans huit mois, après l'hiver : l'équipe du bâtiment B en a besoin dans dix jours.",
+        "c": "Le risque est désormais connu et une parade existe : prévoir trois semaines de réserve revient à accepter un retard que le savoir acquis permet d'éviter.",
+        "d": "Le projet dépendrait encore d'une seule personne, et l'organisation des équipes relève du sous-traitant ; la connaissance ne serait pas transmise."
+      },
+      "explanation": "Les retours d'expérience (lessons learned) se recueillent tout au long du projet, et non seulement à la clôture. Le registre des retours d'expérience (lessons learned register) sert justement à appliquer sans attendre ce qui a été appris dans une phase aux phases suivantes du même projet. Ici, le détail décisif est le calendrier : le bâtiment B démarre dans dix jours et deux mois d'hiver restent à venir, alors que le rapport de clôture n'arrivera que dans huit mois. Le chef de projet consigne donc la solution maintenant et organise un échange direct entre Dragan et la nouvelle équipe, qui transmet aussi la part pratique du réglage. Le rapport de clôture reprendra ensuite cette leçon pour les actifs organisationnels (OPA). Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Retour d'expérience : le consigner et le transmettre dès qu'il sert à la phase suivante, sans attendre la clôture.",
+      "tags": ["durabilite"]
+    },
+    {
+      "id": "PEO-T07-0302",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master de l'une des cinq équipes Scrum qui développent une plateforme de paie en mode SaaS. En rétrospective, vos développeurs signalent qu'ils ont passé deux jours sur un problème de déploiement que l'équipe voisine avait résolu le mois précédent. Ce n'est pas la première fois : depuis six mois, les cinq équipes se heurtent aux mêmes difficultés d'infrastructure, chacune les résout seule, et les solutions restent dans la messagerie de chaque équipe. Plusieurs développeurs des autres équipes ont déjà dit vouloir échanger plus régulièrement sur ces sujets. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Proposer aux Product Owners d'ajouter à chaque backlog produit une story de documentation des solutions d'infrastructure trouvées pendant le sprint." },
+        { "id": "b", "text": "Organiser une rétrospective commune aux cinq équipes pour analyser ce dernier incident de déploiement et en tirer un plan d'action partagé." },
+        { "id": "c", "text": "Demander à la direction technique de désigner un architecte chargé de centraliser les solutions et de valider les pratiques des équipes." },
+        { "id": "d", "text": "Faciliter la création d'une communauté de pratique ouverte aux développeurs volontaires des cinq équipes, avec un espace commun." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Chaque équipe documenterait dans son coin : le savoir resterait cloisonné, et le Scrum Master orienterait le contenu des backlogs au lieu de traiter la cause.",
+        "b": "Bonne pratique pour un incident ponctuel, mais le problème se répète depuis six mois : une rétrospective isolée ne crée pas de lieu d'échange durable entre les équipes.",
+        "c": "Centraliser le savoir chez une seule personne crée un goulot d'étranglement et remplace l'échange entre pairs par un contrôle ; l'escalade n'est pas nécessaire."
+      },
+      "explanation": "Le problème n'est pas un incident isolé : depuis six mois, les mêmes difficultés sont résolues plusieurs fois parce que le savoir reste enfermé dans chaque équipe. Une communauté de pratique (community of practice) réunit, sur la base du volontariat, les personnes qui partagent un même domaine de compétence au-delà des frontières des équipes. Elle crée un environnement durable de partage, ce que demandent déjà des développeurs des autres équipes. Le Scrum Master facilite sa création sans la diriger : les membres choisissent leurs sujets et leur rythme, et l'espace commun rend les solutions retrouvables. La rétrospective commune est défendable, mais elle traite le dernier incident, pas la répétition. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Même problème résolu plusieurs fois par des équipes différentes : créer un lieu d'échange durable entre pairs (communauté de pratique).",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T07-0303",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la refonte du portail de demandes de permis de construire d'une métropole, selon un plan de management prédictif. À la clôture, dans six semaines, la maintenance sera confiée à Optivia, une entreprise retenue par appel d'offres. Le contrat prévoit une période de transfert des connaissances et exige qu'Optivia sache traiter seule les incidents courants avant la réception finale. Votre équipe a rédigé une documentation technique complète. Lors d'une première réunion, les ingénieurs d'Optivia ont posé des questions sur des contournements appliqués en production qui ne figurent nulle part. Quelle est la MEILLEURE approche pour ce transfert ?",
+      "options": [
+        { "id": "a", "text": "Faire suivre à Optivia les incidents réels aux côtés de votre équipe, puis les lui faire traiter sous supervision, en vérifiant le critère du contrat." },
+        { "id": "b", "text": "Compléter la documentation avec les contournements de production, la faire valider par votre équipe et la remettre à Optivia avant la réception." },
+        { "id": "c", "text": "Soumettre au sponsor une demande de changement qui maintient votre équipe trois mois en soutien d'Optivia après la réception finale." },
+        { "id": "d", "text": "Demander à Optivia de lister par écrit ses lacunes, puis organiser des sessions de formation en salle sur chacun des sujets relevés." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Défendable et utile, mais une documentation, même complétée, ne prouve pas qu'Optivia sait traiter seule les incidents : c'est pourtant le critère de réception du contrat.",
+        "c": "Prolonger l'équipe ajoute du coût et repousse le problème sans l'avoir tenté dans les six semaines prévues ; la demande de changement est prématurée.",
+        "d": "Optivia ne peut pas lister ce qu'elle ignore encore, et la formation en salle transmet mal les gestes et les contournements appris en production."
+      },
+      "explanation": "Le contrat ne demande pas une documentation : il exige qu'Optivia sache traiter seule les incidents courants avant la réception. C'est le détail décisif. Les contournements non documentés montrent aussi qu'une partie du savoir est tacite et ne se transmet bien que par la pratique. La meilleure approche combine l'observation (shadowing), où les ingénieurs d'Optivia suivent votre équipe sur les incidents réels, puis l'inversion des rôles (reverse shadowing), où ils traitent les incidents sous supervision. Cette dernière étape permet de vérifier, avant la réception, que le critère contractuel est atteint. Compléter la documentation reste nécessaire en parallèle, mais ne suffit pas à démontrer la capacité attendue. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Transfert vers un prestataire : observation, puis pratique supervisée, vérifiée contre le critère de réception du contrat.",
+      "tags": ["contrats", "transition"]
+    },
+    {
+      "id": "PEO-T07-0304",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Une chef de projet dirige l'industrialisation d'une nouvelle pièce de turbine dans une fonderie aéronautique. La qualification du procédé suit un plan prédictif avec des revues de phase (phase gates), tandis que le logiciel de suivi de production est développé par itérations. Hélène, fondeuse experte, part à la retraite dans quatre mois. Elle juge une coulée à la couleur du métal et ajuste les paramètres d'instinct ; elle reconnaît ne pas savoir expliquer ses choix par écrit. Jonas, son successeur désigné, maîtrise la théorie mais n'a jamais conduit seul une coulée de ce type. Quelles actions transmettront le mieux ce savoir ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Faire conduire à Jonas des coulées réelles aux côtés d'Hélène, d'abord en observation puis aux commandes, en commentant chaque ajustement." },
+        { "id": "b", "text": "Demander à Hélène de consacrer ses derniers mois à rédiger un manuel détaillé de ses réglages, relu ensuite par le service qualité." },
+        { "id": "c", "text": "Organiser des entretiens où Hélène raconte à Jonas les coulées difficiles qu'elle a vécues, ce qu'elle a observé et décidé, puis consigner ces récits." },
+        { "id": "d", "text": "Ajouter au backlog du logiciel une fonction qui enregistre les paramètres de chaque coulée, afin que Jonas puisse reproduire ceux d'Hélène." },
+        { "id": "e", "text": "Demander aux ressources humaines de proposer à Hélène un contrat de consultante après son départ, pour rester joignable en cas de difficulté." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Hélène dit elle-même ne pas savoir expliquer ses choix par écrit : un manuel capterait mal ce savoir tacite et occuperait le temps qu'elle pourrait passer avec Jonas.",
+        "d": "Les paramètres enregistrés montrent ce qu'Hélène fait, pas pourquoi elle le fait à partir de ce qu'elle observe ; Jonas ne saurait pas les adapter à une coulée différente.",
+        "e": "Cette option peut servir de filet de sécurité, mais elle prolonge la dépendance à Hélène au lieu de rendre Jonas autonome avant son départ."
+      },
+      "explanation": "Le savoir d'Hélène est tacite : il repose sur l'observation et le jugement, et elle ne sait pas le formuler par écrit. Ce type de connaissance se transmet surtout par la pratique partagée. Le compagnonnage (apprenticeship) fait travailler Jonas aux côtés d'Hélène sur des coulées réelles, d'abord en observant puis aux commandes, et les commentaires d'Hélène rendent explicites des choix qu'elle fait d'habitude sans y penser. Les récits d'expérience (storytelling) sur les coulées difficiles complètent cette pratique : ils transmettent les signaux d'alerte et les raisonnements liés à des situations rares que Jonas ne rencontrera peut-être pas en quatre mois. Les consigner crée en outre une trace pour l'entreprise. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Savoir tacite d'un expert qui part : pratique accompagnée et récits d'expérience, plutôt qu'un manuel ou un enregistrement de données.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T07-0305",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 3,
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'espace client d'une banque de détail. Pour réduire la dépendance à deux experts, les développeurs proposent d'alimenter une base de connaissances avec un assistant d'IA générative : il résumerait les tickets de support, les comptes rendus de revue et les discussions de l'équipe en fiches consultables. Les tickets contiennent des noms et des numéros de compte de clients. La banque met à disposition un assistant homologué, hébergé dans son infrastructure. Quelles conditions l'équipe doit-elle retenir ? (Choisissez 3 réponses.)",
+      "options": [
+        { "id": "a", "text": "Utiliser l'assistant homologué de la banque et masquer les données personnelles des clients avant de lui soumettre les tickets." },
+        { "id": "b", "text": "Faire relire chaque fiche par un développeur qui maîtrise le sujet avant publication, en indiquant sa source et sa date de vérification." },
+        { "id": "c", "text": "Publier les fiches générées sans relecture pendant les premiers sprints, puis corriger celles que les lecteurs signalent comme erronées." },
+        { "id": "d", "text": "Inscrire la mise à jour des fiches concernées dans la définition de terminé des stories qui modifient le comportement du produit." },
+        { "id": "e", "text": "Remplacer les sessions de binômage avec les deux experts par l'assistant, puisque leur savoir deviendra accessible à toute l'équipe." },
+        { "id": "f", "text": "Comparer d'abord l'assistant homologué à un assistant public plus performant, sur un échantillon de tickets réels anonymisés à la main." }
+      ],
+      "correct": ["a", "b", "d"],
+      "distractorRationale": {
+        "c": "Une fiche fausse diffuse une erreur à toute l'équipe et entame la confiance dans la base ; dans une banque, la vérification humaine doit précéder la publication.",
+        "e": "Les fiches transmettent le savoir explicite, pas le raisonnement des experts ; le binômage reste nécessaire pour la part tacite, et la dépendance ne serait pas réduite.",
+        "f": "Même anonymisés à la main, des tickets réels envoyés à un outil public non homologué exposent la banque à une fuite de données et contournent la politique de sécurité."
+      },
+      "explanation": "Une base de connaissances alimentée par l'IA n'est utile que si elle est sûre, exacte et tenue à jour. D'abord la confidentialité : les tickets contiennent des données personnelles, il faut donc utiliser l'outil homologué et masquer ces données avant tout traitement. Ensuite la vérification humaine : l'IA peut résumer de travers ou inventer, et un développeur compétent relit chaque fiche, dont la source et la date permettent de juger la fraîcheur. Enfin la mise à jour : en inscrivant l'actualisation des fiches dans la définition de terminé (Definition of Done), l'équipe empêche la base de dériver à chaque évolution du produit. L'outil ne remplace pas pour autant les échanges directs avec les experts. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Base de connaissances avec IA : outil homologué et données masquées, relecture humaine avant publication, mise à jour dans la Definition of Done.",
+      "tags": ["ia", "securite-it", "conformite"]
+    },
+    {
+      "id": "PEO-T07-0306",
+      "version": 1,
+      "domain": "people",
+      "task": 7,
+      "enablers": [1],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le site de vente en ligne d'une enseigne de bricolage. Amara, développeuse, était absente pendant les sprints 4 et 7. D'après le graphique, quelle est la MEILLEURE action à proposer à l'équipe ?",
+      "chart": {
+        "kind": "line",
+        "title": "Temps de cycle moyen des stories",
+        "xLabel": "Sprint",
+        "yLabel": "Jours",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Module paiement", "values": [3, 3, 4, 11, 3, 4, 12, 4] },
+          { "name": "Autres modules", "values": [4, 3, 4, 4, 3, 4, 4, 3] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Proposer à l'équipe de réestimer les stories du module paiement, dont la complexité semble sous-évaluée lors de la planification." },
+        { "id": "b", "text": "Suggérer au Product Owner de ne plus planifier de stories du module paiement pendant les absences prévues d'Amara." },
+        { "id": "c", "text": "Aider l'équipe à répartir la connaissance du module paiement, par exemple en travaillant en binôme avec Amara sur ce module." },
+        { "id": "d", "text": "Abaisser la limite de travail en cours du module paiement pour que l'équipe termine plus vite ses stories pendant les absences." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le temps de cycle du module paiement est normal (3 à 4 jours) quand Amara est présente : ce n'est pas l'estimation qui pose problème.",
+        "b": "Ce contournement masque la dépendance au lieu de la réduire, et il ne protège pas l'équipe d'une absence imprévue d'Amara.",
+        "d": "Une limite de travail en cours (WIP) plus basse aide à finir ce qui est commencé, mais ne donne à personne la connaissance qui manque."
+      },
+      "explanation": "Le graphique montre que le temps de cycle (cycle time) du module paiement est stable, entre 3 et 4 jours, sauf aux sprints 4 et 7, où il monte à 11 et 12 jours. Ce sont précisément les sprints d'absence d'Amara, alors que les autres modules ne varient pas. La connaissance de ce module est donc concentrée sur une seule personne (point de défaillance unique). La meilleure action consiste à répartir cette connaissance, par le binômage (pair programming) ou la rotation sur les stories du module. Le Scrum Master le propose à l'équipe, qui choisit elle-même comment s'organiser. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Ralentissement qui coïncide avec l'absence d'une personne : savoir concentré, à répartir par binômage ou rotation.",
+      "tags": ["metriques-agiles"]
+    }
+  ]
+}

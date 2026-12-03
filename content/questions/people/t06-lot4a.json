@@ -1,0 +1,318 @@
+{
+  "domain": "people",
+  "task": 6,
+  "questions": [
+    {
+      "id": "PEO-T06-0301",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet à la Banque Valmont pour la refonte du parcours d'ouverture de compte en ligne. Le projet suit une approche prédictive : la collecte des exigences est terminée, mais la référence de base du périmètre (scope baseline) n'est pas encore approuvée. Les études menées auprès des futurs clients, clients externes, montrent qu'ils attendent une ouverture de compte en moins de dix minutes. Le service conformité et le back-office, clients internes, exigent de leur côté une vérification manuelle des pièces d'identité, qui prend en moyenne 48 heures. Chaque groupe juge ses attentes non négociables, et le directeur marketing vous demande de « trancher en faveur du client ». Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Retenir l'exigence des clients externes, qui financent le produit, et demander au back-office d'adapter ses procédures après la mise en service." },
+        { "id": "b", "text": "Faire arbitrer le désaccord par le sponsor, en lui transmettant les deux positions telles que chaque groupe les a exprimées." },
+        { "id": "c", "text": "Réunir les deux groupes pour confronter leurs contraintes réelles et définir des exigences acceptables, avant d'approuver la baseline." },
+        { "id": "d", "text": "Consigner les deux attentes au registre des parties prenantes et laisser l'équipe technique proposer un compromis en conception détaillée." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le chef de projet n'a pas à sacrifier les attentes d'un client interne, surtout lorsqu'elles reposent sur des obligations de conformité : la solution risquerait d'être refusée ou non conforme.",
+        "b": "Recourir au sponsor peut devenir nécessaire, mais le faire avant d'avoir analysé les contraintes avec les deux groupes est une escalade prématurée, avec des positions brutes plutôt que des options.",
+        "d": "Approuver la baseline avec un conflit d'exigences non résolu reporte le problème : le compromis doit être trouvé avec les parties prenantes, pas laissé à l'équipe technique plus tard."
+      },
+      "explanation": "Les attentes des clients externes (rapidité) et des clients internes (contrôle des pièces d'identité) s'opposent, alors que la baseline du périmètre n'est pas encore approuvée : c'est le bon moment pour les concilier. Le chef de projet facilite un atelier commun où chaque groupe explique la contrainte qui fonde son attente : le besoin de conformité porte sur le contrôle d'identité, pas forcément sur un délai de 48 heures. Des solutions comme une vérification automatisée, avec contrôle manuel des seuls cas douteux, peuvent alors émerger. Les exigences retenues et leurs critères d'acceptation sont documentés dans la documentation des exigences (requirements documentation) avant l'approbation. Le sponsor n'intervient que si les groupes ne parviennent pas à s'accorder. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Attentes opposées entre clients interne et externe : faire expliciter les contraintes de chacun et les concilier avant la baseline.",
+      "tags": ["conformite"]
+    },
+    {
+      "id": "PEO-T06-0302",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe une plateforme de cours en ligne pour un réseau de lycées. Depuis trois sprints, la satisfaction des enseignants, mesurée après chaque version, baisse de 4,3 à 3,4 sur 5. Le Product Owner a confié les 600 commentaires libres à un outil d'IA générative, qui désigne « la lenteur de la plateforme » comme cause principale. Il prévoit de placer en tête du backlog produit plusieurs stories de performance lors du Sprint Planning, dans deux jours. Une développeuse remarque que les temps de réponse mesurés n'ont pas varié depuis six mois. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Aider le Product Owner à confronter la synthèse de l'outil à un échantillon de commentaires et à quelques enseignants avant de réordonner le backlog." },
+        { "id": "b", "text": "Laisser le Product Owner réordonner le backlog comme prévu, puisque la priorisation relève de sa responsabilité et que la satisfaction doit remonter." },
+        { "id": "c", "text": "Proposer de lancer une enquête plus détaillée auprès des enseignants et de garder les priorités actuelles jusqu'à ses résultats." },
+        { "id": "d", "text": "Demander aux développeurs d'ajouter au sprint une story d'optimisation, pour montrer aux enseignants que leurs remarques sont entendues." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "La priorisation appartient bien au Product Owner, mais le Scrum Master doit l'aider à décider sur des données fiables : ici, la conclusion de l'outil contredit les mesures de performance et n'a pas été vérifiée.",
+        "c": "Les 600 commentaires existent déjà : attendre une nouvelle enquête retarde la réponse à une satisfaction qui baisse depuis trois sprints.",
+        "d": "Le Scrum Master n'ajoute pas de travail au sprint : le contenu relève du Product Owner, et cette story répondrait à une cause non confirmée."
+      },
+      "explanation": "La satisfaction baisse et il faut y répondre, mais la cause avancée par l'outil d'IA est douteuse : les temps de réponse n'ont pas changé depuis six mois. Une synthèse produite par une IA doit faire l'objet d'une vérification humaine avant de fonder une décision. Le Scrum Master, qui accompagne le Product Owner dans la gestion du backlog, l'aide donc à relire un échantillon de commentaires et à interroger quelques enseignants avant le Sprint Planning. La décision de priorisation reste celle du Product Owner, mais elle portera sur la vraie cause de l'insatisfaction (une ergonomie, une fonction manquante, un changement d'usage) et non sur un symptôme mal interprété. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Satisfaction en baisse analysée par une IA : vérifier la cause avec de vrais retours avant de réordonner le backlog.",
+      "tags": ["ia", "backlog", "scrum-roles"]
+    },
+    {
+      "id": "PEO-T06-0303",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe, pour la direction qualité d'un laboratoire pharmaceutique, un outil de suivi des écarts de production. Pendant la Sprint Review, la responsable qualité d'un site, invitée comme partie prenante, découvre l'incrément et demande d'y ajouter un module de gestion des audits fournisseurs. Ce sujet ne figure ni dans le backlog produit ni dans l'objectif de produit (Product Goal). Elle insiste pour l'obtenir « dès le prochain sprint », et plusieurs participants l'approuvent. Le Product Owner est présent. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Expliquer que la demande sort du périmètre convenu et proposer à la responsable qualité de la porter dans un projet distinct." },
+        { "id": "b", "text": "Confirmer l'ajout au prochain sprint, car la demande émane d'une utilisatrice clé et reçoit le soutien de plusieurs participants." },
+        { "id": "c", "text": "Demander aux développeurs d'estimer le module en séance pour dire à la responsable qualité s'il tient dans le prochain sprint." },
+        { "id": "d", "text": "Accueillir la demande, la faire noter et inviter le Product Owner à l'évaluer avec elle au regard de l'objectif de produit." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le refus est prématuré : seul le Product Owner peut juger si la demande sert l'objectif de produit ou justifie de le faire évoluer.",
+        "b": "Le Scrum Master ne décide pas du contenu des sprints : promettre l'ajout contourne le Product Owner et crée une attente qui ne pourra peut-être pas être tenue.",
+        "c": "Estimer en pleine revue un besoin non affiné revient à prendre un engagement hâtif ; l'estimation vient après l'affinage, si le Product Owner retient la demande."
+      },
+      "explanation": "La Sprint Review sert justement à recueillir les réactions des parties prenantes et à adapter le backlog produit. La demande doit donc être accueillie, et non rejetée ou promise. Le Scrum Master veille à ce qu'elle soit notée et à ce que le Product Owner, responsable du quoi et de la priorité, l'évalue avec la responsable qualité : sert-elle l'objectif de produit, quelle valeur apporte-t-elle, faut-il faire évoluer cet objectif ou orienter la demande ailleurs ? La responsable qualité repart ainsi avec une attente claire sur la suite donnée à sa demande, sans engagement prématuré sur une date. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Demande hors périmètre en Sprint Review : l'accueillir et la confier au Product Owner, sans la promettre ni la refuser.",
+      "tags": ["backlog", "scrum-roles"]
+    },
+    {
+      "id": "PEO-T06-0304",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la construction d'une médiathèque intercommunale, menée selon une approche prédictive. L'échéancier de référence (schedule baseline) prévoit l'ouverture en septembre 2027. Lors d'une cérémonie, la présidente de la communauté de communes, sponsor du projet, annonce aux habitants une ouverture « avant l'été 2027 ». Votre analyse du chemin critique montre qu'avancer l'ouverture de trois mois exigerait des équipes supplémentaires, un surcoût d'environ 12 % et un risque accru sur les essais de sécurité incendie. Le lendemain, deux élus du conseil communautaire vous demandent si la nouvelle date est tenable. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Soumettre au comité de contrôle des changements (CCB) une demande de changement de l'échéancier, accompagnée de l'analyse d'impact." },
+        { "id": "b", "text": "Présenter à la sponsor l'analyse et les options chiffrées, puis convenir avec elle du message à donner aux élus et aux habitants." },
+        { "id": "c", "text": "Répondre aux élus que la date annoncée n'est pas tenable au vu de l'échéancier de référence, en leur remettant l'analyse du chemin critique." },
+        { "id": "d", "text": "Préparer un plan de chevauchement des tâches (fast tracking) pour rapprocher l'ouverture de la date annoncée." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La maîtrise des changements interviendra si la sponsor choisit de modifier l'échéancier, mais aucun choix n'a encore été fait : il faut d'abord qu'elle mesure le coût et le risque de sa promesse.",
+        "c": "Le fond est honnête, mais court-circuiter la sponsor face aux élus, sans lui avoir présenté l'analyse, fragilise la relation et ne propose aucune option.",
+        "d": "Le fast tracking est une option à présenter, pas une décision à prendre seul : il augmente le risque, notamment sur les essais de sécurité, et suppose l'accord de la sponsor."
+      },
+      "explanation": "L'attente irréaliste vient de la sponsor elle-même, qui a annoncé une date sans connaître ses conséquences. Le chef de projet doit gérer cette attente avec transparence, mais auprès de la bonne personne et dans le bon ordre : il présente à la sponsor l'analyse du chemin critique et des options chiffrées (maintenir septembre, avancer avec 12 % de surcoût et un risque accru, ouvrir partiellement, par exemple). Ils conviennent ensuite ensemble du message aux élus et aux habitants. Si la sponsor choisit d'avancer la date, la demande de changement suivra la maîtrise intégrée des changements. Répondre seul aux élus ou lancer une compression des délais reviendrait à décider à la place de la gouvernance. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Date irréaliste annoncée par le sponsor : lui présenter d'abord l'analyse et les options, puis aligner ensemble le message.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "PEO-T06-0305",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [2, 3],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez le déploiement d'un système d'information de laboratoire dans un groupe de cliniques. Le projet est hybride : la qualification réglementaire suit des phases prédictives avec jalons, et les interfaces avec les automates d'analyse sont développées en itérations de deux semaines. Les tests d'intégration révèlent un défaut chez un fournisseur d'automates, qui repousse de cinq semaines le jalon de qualification, au-delà de la tolérance de trois semaines fixée par la gouvernance. Le prochain comité de pilotage a lieu dans un mois. Le directeur des cliniques, très attaché à cette date, a demandé qu'on ne l'alerte « qu'avec une solution ». Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Informer dès cette semaine le sponsor et le directeur des faits, de l'impact et des pistes de rattrapage à l'étude." },
+        { "id": "b", "text": "Construire d'abord avec le fournisseur un plan de rattrapage complet, pour présenter au comité de pilotage le problème et sa solution." },
+        { "id": "c", "text": "Réorganiser les itérations pour avancer d'autres interfaces pendant la correction, afin de réduire le retard avant d'en rendre compte au comité." },
+        { "id": "d", "text": "Obtenir du fournisseur d'automates un engagement écrit sur une date de correction avant de communiquer le retard aux parties prenantes." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Préparer une solution est utile, mais l'écart dépasse déjà la tolérance : attendre un mois prive la gouvernance d'une décision qui lui revient et entretient une attente fausse.",
+        "c": "Réordonner les itérations peut limiter l'impact, mais ne dispense pas d'informer : le jalon réglementaire reste décalé au-delà de la tolérance.",
+        "d": "L'engagement du fournisseur est souhaitable, mais en faire une condition préalable retarde une information que les parties prenantes doivent recevoir maintenant."
+      },
+      "explanation": "Le retard de cinq semaines dépasse la tolérance de trois semaines fixée par la gouvernance : la décision ne relève plus du seul chef de projet. Malgré la préférence du directeur pour les « solutions », la transparence et l'honnêteté du code de déontologie imposent de l'informer, ainsi que le sponsor, dès que l'écart est connu, en présentant les faits, l'impact sur le jalon et les pistes de rattrapage étudiées. Le comité de pilotage recevra ensuite un plan complet. Dissimuler ou différer une mauvaise nouvelle entretient une attente fausse, réduit les options disponibles et abîme la confiance lorsque le retard finit par apparaître. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Mauvaise nouvelle hors tolérance : informer tôt, avec faits, impact et pistes, sans attendre d'avoir la solution complète.",
+      "tags": ["gouvernance", "ethique"]
+    },
+    {
+      "id": "PEO-T06-0306",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une équipe Scrum développe, pour un prestataire logistique, une application mobile de gestion des retours en entrepôt. La fonction de tri assisté a été livrée il y a un mois : elle respecte tous les critères d'acceptation rédigés par le Product Owner avec le responsable des opérations, et la définition de terminé (Definition of Done) a été appliquée. Pourtant, les données d'usage montrent que 8 % seulement des préparateurs l'utilisent ; les autres continuent de trier sur papier. Aucun préparateur n'a jamais assisté à une Sprint Review ni testé un incrément. Quelle est la cause la plus probable de cette situation ?",
+      "options": [
+        { "id": "a", "text": "La Definition of Done ne comporte pas assez de critères de qualité pour garantir le bon fonctionnement de la fonction en entrepôt." },
+        { "id": "b", "text": "Les préparateurs résistent au changement et ont besoin d'une formation plus poussée avant d'adopter l'application." },
+        { "id": "c", "text": "Les attentes des préparateurs, utilisateurs finaux, n'ont été ni recueillies ni vérifiées auprès d'eux en cours de développement." },
+        { "id": "d", "text": "Le Product Owner a priorisé cette fonction trop tôt, avant que l'équipe ait livré les fonctions de base dont elle dépend." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Rien n'indique un défaut de qualité : la fonction marche et respecte ses critères. Le problème est qu'elle ne correspond pas au besoin de ceux qui doivent l'utiliser.",
+        "b": "La résistance au changement est une hypothèse possible, mais l'énoncé montre surtout que les préparateurs n'ont jamais été associés : la formation traiterait un symptôme.",
+        "d": "Aucun élément de l'énoncé ne signale une dépendance non livrée ; la fonction est opérationnelle."
+      },
+      "explanation": "La fonction est conforme : critères d'acceptation respectés, Definition of Done appliquée. Mais ces critères ont été rédigés avec le responsable des opérations, sans les préparateurs, qui n'ont jamais vu un incrément. Le résultat répond donc aux attentes supposées des utilisateurs, pas à leurs attentes réelles, d'où une adoption de 8 %. Gérer les attentes des clients internes suppose de les identifier auprès des utilisateurs eux-mêmes, puis de vérifier régulièrement l'alignement, par exemple en invitant des préparateurs aux Sprint Reviews ou en les observant en entrepôt. Le Product Owner peut ensuite adapter le backlog produit à partir de ces retours. Une livraison conforme mais inutilisée n'apporte aucune valeur. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Livrable conforme mais inutilisé : les attentes des utilisateurs finaux n'ont pas été recueillies ni vérifiées auprès d'eux.",
+      "tags": ["valeur", "metriques-agiles"]
+    },
+    {
+      "id": "PEO-T06-0307",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Granit & Fils pour la construction d'un hôtel de 120 chambres, selon une approche prédictive. Le contrat fixe les exigences, dont l'emploi d'un béton bas carbone. Les jalons et le budget sont respectés. Pourtant, l'enquête mensuelle de satisfaction du client, un groupe hôtelier, est passée de 8 à 5 sur 10 en trois mois, avec des commentaires évoquant « un manque de visibilité sur les engagements environnementaux ». Votre plan de management des communications prévoit un rapport mensuel centré sur les délais et les coûts. Le chargé d'affaires de votre entreprise estime qu'il suffit d'ajouter une page sur le carbone à ce rapport. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Mettre à jour le plan de management des communications pour ajouter au rapport mensuel un suivi de l'empreinte carbone du chantier." },
+        { "id": "b", "text": "Rencontrer le représentant du client pour comprendre ce qu'il attend en matière d'information environnementale, et à quelles fins." },
+        { "id": "c", "text": "Soumettre une demande de changement pour intégrer au contrat un suivi carbone détaillé, puisque cette exigence ne figure pas au périmètre." },
+        { "id": "d", "text": "Signaler la baisse de satisfaction au directeur de votre entreprise, afin qu'il reprenne contact avec la direction du groupe hôtelier." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Adapter le rapport sera sans doute utile, mais le faire avant de connaître l'attente réelle du client revient à agir avant d'analyser : une page générique peut manquer sa cible (indicateurs, fréquence, usage pour le reporting ESG du groupe).",
+        "c": "Rien ne montre encore qu'il s'agit d'une nouvelle exigence de périmètre : le besoin peut se limiter à une information sur les engagements déjà contractuels. La demande de changement viendra si l'échange le confirme.",
+        "d": "Le chef de projet dispose des leviers pour traiter une attente de communication : solliciter sa direction à ce stade est une escalade prématurée."
+      },
+      "explanation": "La satisfaction du client baisse alors que les jalons et le budget sont tenus : l'écart porte sur ses attentes en matière d'information environnementale, pas sur la livraison. Deux réponses sont tentantes : enrichir le rapport, comme le propose le chargé d'affaires, ou ouvrir une demande de changement. Mais la cause n'est connue que par un commentaire d'enquête. Le chef de projet doit d'abord rencontrer le représentant du client pour comprendre ce qu'il attend précisément (quels indicateurs, à quelle fréquence, pour quel usage, par exemple son propre reporting ESG). Il pourra ensuite adapter le plan de management des communications ou, si un nouveau livrable est demandé, passer par la maîtrise intégrée des changements. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Satisfaction en baisse : comprendre l'attente réelle avec le client avant d'adapter le rapport ou le périmètre.",
+      "tags": ["durabilite"]
+    },
+    {
+      "id": "PEO-T06-0308",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [1, 3],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le programme de fidélité d'une chaîne de magasins de sport. Les clients, clients externes, utilisent l'application ; les vendeurs, clients internes, enregistrent les points en caisse et répondent aux questions des clients. Le Product Owner s'appuie uniquement sur les avis publiés dans les magasins d'applications, plutôt positifs. Les responsables de magasin signalent pourtant que les vendeurs perdent du temps en caisse et que les files d'attente s'allongent le samedi. Le Product Owner vous demande comment mieux prendre en compte les deux publics. Quelles actions devez-vous lui proposer ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Confier aux responsables de magasin la priorisation des stories qui concernent les vendeurs, puisqu'ils connaissent le mieux leurs besoins." },
+        { "id": "b", "text": "Inviter des vendeurs et quelques clients aux Sprint Reviews pour qu'ils essaient l'incrément et réagissent directement." },
+        { "id": "c", "text": "Traiter les remontées des vendeurs comme des demandes de changement, validées par un comité avant d'entrer dans le backlog produit." },
+        { "id": "d", "text": "Réserver une part fixe de la capacité de chaque sprint aux demandes des vendeurs, fixée par le Scrum Master pour garantir l'équilibre." },
+        { "id": "e", "text": "Suivre à chaque sprint un indicateur propre à chaque public, par exemple la note des clients et la durée d'enregistrement en caisse." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "La priorisation du backlog produit appartient au Product Owner : les responsables de magasin éclairent ses choix, ils ne les font pas à sa place.",
+        "c": "Un comité de validation est une logique prédictive qui alourdit le circuit : en agile, les retours entrent dans le backlog produit, où le Product Owner les ordonne.",
+        "d": "Le Scrum Master ne décide pas de la répartition du travail entre publics : c'est un arbitrage de valeur qui relève du Product Owner, et un quota fixe ignore l'importance réelle de chaque demande."
+      },
+      "explanation": "Le Product Owner ne voit qu'un public : les avis en ligne reflètent les clients externes, pas les vendeurs, dont l'expérience en caisse se dégrade. Pour identifier et suivre les attentes des deux publics, le Scrum Master lui propose d'abord d'inviter des représentants de chacun aux Sprint Reviews, où ils manipulent l'incrément et réagissent directement, ce qui fournit un retour rapide et concret. Il lui suggère ensuite de suivre un indicateur propre à chaque public, comme la note des clients et la durée d'enregistrement des points en caisse, pour détecter tôt une baisse de satisfaction de l'un ou de l'autre. Le Product Owner garde la décision sur l'ordre du backlog produit. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Clients internes et externes : les associer aux revues et suivre un indicateur de satisfaction pour chacun.",
+      "tags": ["backlog", "metriques-agiles"]
+    },
+    {
+      "id": "PEO-T06-0309",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe un logiciel de paie en ligne dans une jeune entreprise. Un client externe, qui représente 30 % du chiffre d'affaires, exige que la déclaration sociale automatisée soit disponible dans six semaines, soit trois sprints. D'après la vélocité moyenne de l'équipe, les éléments du backlog produit liés à cette fonction en demandent au moins cinq. Le directeur commercial a déjà laissé entendre au client que la date serait tenue. Le Product Owner, qui rencontre le client demain, vous demande conseil. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Proposer au Product Owner de renforcer l'équipe de deux développeurs pendant trois sprints pour tenir la date demandée par le client." },
+        { "id": "b", "text": "Recommander au Product Owner d'accepter la date et de suivre l'écart sur un burndown de release, en ajustant si le retard se confirme." },
+        { "id": "c", "text": "Conseiller au Product Owner de signaler le décalage au directeur commercial, pour que celui-ci revienne vers le client avec une nouvelle date." },
+        { "id": "d", "text": "Aider le Product Owner à présenter au client la prévision tirée de la vélocité et à définir avec lui ce qui peut être livré en trois sprints." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Ajouter des personnes à une équipe en cours de route ralentit souvent les premiers sprints (intégration, coordination) ; l'option ne repose sur aucune prévision et entretient une attente probablement intenable.",
+        "b": "Accepter une date que la vélocité contredit revient à différer une mauvaise nouvelle : le client découvrira l'écart plus tard, avec moins d'options.",
+        "c": "Informer le directeur commercial est utile, puisqu'il a fait la promesse, mais lui laisser le message prive le client d'un échange avec le Product Owner, seul à pouvoir arbitrer le contenu, et ne lui offre qu'une nouvelle date."
+      },
+      "explanation": "La date exigée est irréaliste au vu des données : trois sprints disponibles, au moins cinq nécessaires. Le Scrum Master aide le Product Owner, qui porte la relation avec les parties prenantes sur le produit, à gérer cette attente avec transparence lors de la rencontre de demain. Il s'appuie sur une prévision empirique, la vélocité, et propose au client un choix : quels éléments, par ordre de valeur, peuvent être livrés en trois sprints, et lesquels suivront. Cette approche fondée sur un périmètre ajustable à date fixe est typiquement agile. Le directeur commercial doit être informé, mais confier le message à celui qui ne décide pas du contenu ne réaligne pas les attentes. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Date irréaliste en agile : présenter la prévision fondée sur la vélocité et négocier le périmètre livrable avec le client.",
+      "tags": ["estimation", "scrum-roles"]
+    },
+    {
+      "id": "PEO-T06-0310",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [2, 3],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Turbinex, qui fabrique vingt boîtes de transmission pour une compagnie ferroviaire, client externe, dans le cadre d'un contrat à prix forfaitaire. Le projet suit une approche prédictive. Un fournisseur de pièces forgées, touché par de nouvelles restrictions d'exportation, annonce six semaines de retard. Votre analyse montre que la livraison des huit premières unités glissera de quatre semaines, mais que la date finale du contrat reste tenable. Le client n'est pas encore au courant, et votre directeur commercial préférerait « attendre de voir comment la situation évolue ». Quelles actions devez-vous mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Informer le client dès maintenant du retard partiel, de sa cause, de son impact et des mesures prévues, comme le prévoit le plan de communication." },
+        { "id": "b", "text": "Attendre que le fournisseur confirme sa nouvelle date avant d'informer le client, afin de lui transmettre une information définitive." },
+        { "id": "c", "text": "Proposer au client une remise commerciale sur les premières unités, afin de préserver sa satisfaction avant qu'il ne constate le retard." },
+        { "id": "d", "text": "Inscrire le retard au journal des points à traiter (issue log), mettre à jour le registre des risques et suivre le rattrapage avec le client." },
+        { "id": "e", "text": "Confier la relation avec le client au directeur commercial jusqu'à la résorption du retard, pour éviter de multiplier les interlocuteurs." }
+      ],
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "L'impact sur les huit premières unités est déjà établi : attendre une confirmation retarde une information dont le client a besoin pour organiser la mise en service de ses rames.",
+        "c": "Une remise n'est pas une réponse à un problème de délai et ne remplace pas l'information : chercher à acheter la satisfaction avant que le client découvre le retard manque de transparence.",
+        "e": "Le chef de projet reste responsable de la communication sur l'avancement ; s'effacer derrière un directeur commercial qui souhaite attendre revient à cautionner la rétention d'information."
+      },
+      "explanation": "Le retard du fournisseur s'est produit : ce n'est plus un risque, mais un point à traiter. Le chef de projet doit d'abord informer le client avec transparence, sans attendre : retard partiel sur les huit premières unités, cause externe, date finale maintenue et mesures de rattrapage. Une information précoce permet au client d'adapter ses propres plans et préserve la confiance, conformément à l'honnêteté exigée par le code de déontologie. Il inscrit ensuite le retard au journal des points à traiter, met à jour le registre des risques (le risque de retard supplémentaire et la dépendance aux restrictions d'exportation) et suit le rattrapage avec le client. La préférence du directeur commercial ne justifie pas de retenir l'information. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Mauvaise nouvelle connue : informer tôt le client avec faits et mesures, puis suivre le point à traiter de façon visible.",
+      "tags": ["env-externe", "ethique"]
+    },
+    {
+      "id": "PEO-T06-0311",
+      "version": 1,
+      "domain": "people",
+      "task": 6,
+      "enablers": [3],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez le déploiement de compteurs communicants chez un distributeur d'énergie. Le projet est hybride : la pose des compteurs suit un plan prédictif par vagues, et l'application mobile des techniciens est livrée par itérations, sous la responsabilité d'un Product Owner. La version 3 de l'application a été livrée fin mars ; le rythme de pose reste conforme au plan. D'après le graphique, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "line",
+        "title": "Satisfaction mensuelle (note sur 5)",
+        "xLabel": "Mois",
+        "yLabel": "Note",
+        "x": ["Janv", "Févr", "Mars", "Avr", "Mai", "Juin"],
+        "series": [
+          { "name": "Ménages (clients externes)", "values": [4.1, 4.2, 4.1, 4.2, 4.3, 4.2] },
+          { "name": "Techniciens (clients internes)", "values": [4.0, 3.9, 4.0, 3.1, 2.8, 2.6] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Poursuivre sans changement, puisque la moyenne des deux publics reste supérieure à 3,5 sur 5 sur l'ensemble du semestre." },
+        { "id": "b", "text": "Analyser avec les techniciens ce qui, dans la version livrée fin mars, ne répond pas à leurs attentes, et en informer le Product Owner." },
+        { "id": "c", "text": "Proposer au comité de pilotage d'étaler les vagues de pose, la baisse traduisant une pression excessive sur les techniciens." },
+        { "id": "d", "text": "Lancer une enquête complémentaire auprès des ménages, dont la satisfaction stagne depuis janvier malgré les nouvelles versions." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Une moyenne masque l'écart : la note des techniciens chute de 4,0 à 2,6 en trois mois, une tendance qui appelle une réponse.",
+        "c": "Le rythme de pose est conforme au plan et n'a pas changé ; la baisse commence en avril, juste après la version 3. Rien n'indique une pression liée au calendrier.",
+        "d": "La satisfaction des ménages est stable autour de 4,2 : ce n'est pas là que se trouve le signal."
+      },
+      "explanation": "Le graphique montre deux publics au comportement opposé : les ménages, clients externes, restent stables autour de 4,2, tandis que les techniciens, clients internes, passent de 4,0 en mars à 2,6 en juin. La rupture se produit en avril, juste après la livraison de la version 3, alors que le rythme de pose n'a pas changé. La cause la plus probable se trouve donc dans cette version de l'application. Le chef de projet répond à cette baisse en analysant avec les techniciens ce qui ne correspond plus à leurs attentes, puis transmet ces constats au Product Owner, qui pourra prioriser des corrections dans le backlog des prochaines itérations. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Suivre la satisfaction par public : une chute qui suit une livraison s'analyse avec les utilisateurs concernés.",
+      "tags": ["metriques-agiles"]
+    }
+  ]
+}

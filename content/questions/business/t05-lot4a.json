@@ -1,0 +1,401 @@
+{
+  "domain": "business",
+  "task": 5,
+  "questions": [
+    {
+      "id": "BUS-T05-0301",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [2, 4],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez la rénovation d'un poste de transformation électrique pour Volteria, un gestionnaire de réseau, selon un plan de management de projet approuvé. Le plan de management des risques (risk management plan) prévoit que les menaces dont le score probabilité × impact est inférieur à 0,05 sont placées sur une liste de surveillance (watchlist). Un technicien signale qu'un lot de capteurs de température pourrait arriver avec une semaine de retard. L'activité concernée dispose de quinze jours de marge totale et le score calculé est de 0,03. Le seul moyen de réduire ce risque serait une livraison express facturée 18 000 €, alors que l'impact estimé se limite à 4 000 € de remobilisation d'une équipe. Quelle est la MEILLEURE réponse à cette menace ?",
+      "options": [
+        { "id": "a", "text": "Atténuer la menace en commandant la livraison express, afin de sécuriser la date de mise en service du poste." },
+        { "id": "b", "text": "Accepter activement la menace en constituant une réserve pour aléas de 4 000 € dans la référence de base des coûts." },
+        { "id": "c", "text": "Transférer la menace en ajoutant au bon de commande des pénalités de retard à la charge du fournisseur." },
+        { "id": "d", "text": "Accepter passivement la menace et l'inscrire sur la liste de surveillance, sans réserve dédiée." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La réponse coûterait plus de quatre fois l'impact qu'elle évite, et le retard est absorbé par la marge totale : la date de mise en service n'est pas menacée.",
+        "b": "L'acceptation active est une bonne pratique pour les risques significatifs, mais le plan de management des risques place les scores inférieurs à 0,05 sur une liste de surveillance : une réserve dédiée n'est pas prévue pour ce niveau.",
+        "c": "Renégocier le bon de commande pour un risque de score 0,03 demande un effort disproportionné et ne réduit pas la probabilité du retard."
+      },
+      "explanation": "La menace a un score de 0,03, sous le seuil de 0,05 fixé par le plan de management des risques, et son retard d'une semaine est couvert par quinze jours de marge totale. La seule réponse de réduction coûterait 18 000 € pour éviter 4 000 € d'impact. Dans ce cas, l'acceptation passive est la réponse proportionnée : on ne prévoit ni action ni réserve, et le risque est placé sur la liste de surveillance pour être revu lors des revues des risques. Si sa probabilité ou son impact augmente, il sera réévalué. L'acceptation active, avec une réserve pour aléas (contingency reserve), conviendrait à une menace plus significative ou si le plan le demandait. Une réponse dont le coût dépasse l'impact évité détruit de la valeur. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Menace faible, sous le seuil du plan et moins chère à subir qu'à traiter : acceptation passive et liste de surveillance.",
+      "tags": ["risk-responses"]
+    },
+    {
+      "id": "BUS-T05-0302",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [1, 6],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous accompagnez une équipe Scrum qui développe chez Finoria, une néobanque, un service de paiement fractionné. Le régulateur ouvre un bac à sable réglementaire (regulatory sandbox) : parmi les dossiers déposés avant le 1er mars, il retiendra les dix plus solides, qui pourront lancer leur service six mois plus tôt. La sélection appartient au régulateur seul. Lors de l'affinage du backlog, le Product Owner et les développeurs constatent que le dossier exige un journal d'audit des décisions de crédit, prévu dans un sprint lointain. En avançant ces stories et en faisant relire le dossier par la conformité, l'équipe augmenterait nettement ses chances d'être retenue. Quelle réponse à cette opportunité est la plus appropriée ?",
+      "options": [
+        { "id": "a", "text": "Améliorer l'opportunité : le Product Owner remonte les stories du journal d'audit et le dossier est relu par la conformité." },
+        { "id": "b", "text": "Exploiter l'opportunité : le Product Owner réorganise le backlog produit afin de garantir que Finoria figure parmi les dix retenus." },
+        { "id": "c", "text": "Partager l'opportunité : déposer un dossier commun avec une autre fintech pour mutualiser l'effort de préparation et les gains." },
+        { "id": "d", "text": "Escalader l'opportunité : la transmettre à la direction de la conformité, qui décidera si le produit doit candidater au bac à sable." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Exploiter consiste à rendre l'opportunité certaine. Ici, la sélection dépend du régulateur seul : aucune réorganisation du backlog ne peut la garantir, seulement en augmenter la probabilité.",
+        "c": "Rien n'indique qu'un partenaire capterait mieux l'opportunité que Finoria ; un dossier commun partagerait aussi l'avance commerciale de six mois.",
+        "d": "L'opportunité relève du produit et l'équipe a les moyens d'agir : l'escalade n'est justifiée que si la décision dépasse l'autorité du projet."
+      },
+      "explanation": "La stratégie d'amélioration (enhance) vise à augmenter la probabilité ou l'impact d'une opportunité sans pouvoir la rendre certaine. C'est exactement la situation : le régulateur choisit seul, mais un dossier complet, avec le journal d'audit livré à temps et relu par la conformité, accroît nettement les chances d'être retenu. En agile, la réponse prend la forme de stories priorisées par le Product Owner dans le backlog produit, ce qui respecte son rôle sur le quoi et la priorité. Exploiter serait la bonne stratégie si l'équipe pouvait éliminer l'incertitude ; le détail « la sélection appartient au régulateur seul » l'exclut. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Opportunité dont l'issue dépend d'un tiers : on l'améliore (probabilité ou impact), on ne peut pas l'exploiter.",
+      "tags": ["risk-responses", "conformite", "backlog"]
+    },
+    {
+      "id": "BUS-T05-0303",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [6, 2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une cheffe de projet dirige la construction d'une plateforme logistique pour Transvia : le gros œuvre suit des phases prédictives avec revues de phase (phase gates), et le système de gestion d'entrepôt est développé en itérations. Dans le cadre de son plan climat, la région accorde une prime aux installations photovoltaïques en toiture de plus de 2 MWc. La toiture de Transvia ne permet d'atteindre que 1,4 MWc. L'exploitant de l'entrepôt voisin, dont la toiture est libre, propose de déposer une demande commune avec un seul raccordement au réseau, la prime et la production étant réparties au prorata des surfaces. Quelle réponse à cette opportunité est la MEILLEURE ?",
+      "options": [
+        { "id": "a", "text": "Exploiter l'opportunité : renforcer la charpente de Transvia pour atteindre seule le seuil de 2 MWc." },
+        { "id": "b", "text": "Partager l'opportunité : formaliser avec le voisin un accord de demande commune et de répartition des gains." },
+        { "id": "c", "text": "Améliorer l'opportunité : optimiser l'orientation des panneaux de Transvia pour accroître sa puissance installée." },
+        { "id": "d", "text": "Accepter l'opportunité : l'inscrire au registre des risques et candidater si la région abaisse un jour son seuil." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La toiture est limitée à 1,4 MWc : renforcer la charpente ne crée pas de surface supplémentaire et modifierait le gros œuvre avec un coût et un délai importants.",
+        "c": "Optimiser l'orientation peut gagner quelques pourcents, pas les 0,6 MWc manquants : la probabilité d'atteindre le seuil reste quasi nulle.",
+        "d": "Attendre une évolution hypothétique du seuil laisse passer une opportunité accessible dès maintenant grâce au voisin."
+      },
+      "explanation": "Le partage (share) consiste à confier tout ou partie d'une opportunité à un tiers mieux placé pour la saisir, en répartissant les bénéfices. Transvia ne peut pas atteindre seule le seuil de 2 MWc ; l'exploitant voisin dispose de la surface manquante et propose une demande commune. Un accord formel, qui précise la répartition de la prime, de la production et des coûts de raccordement, transforme une opportunité inaccessible en gain réel, au service des objectifs de durabilité de la région et du projet. La cheffe de projet inscrit la réponse et son propriétaire dans le registre des risques et l'intègre au plan de la phase concernée. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Opportunité qu'on ne peut saisir seul : la partager avec le tiers le mieux placé, par un accord de répartition des gains.",
+      "tags": ["risk-responses", "durabilite"]
+    },
+    {
+      "id": "BUS-T05-0304",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [3, 7],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la rénovation énergétique de la médiathèque d'une communauté de communes, avec un plan de management de projet approuvé et un budget de référence. En consultant les fournisseurs d'éclairage, vous apprenez qu'un marché groupé couvrant tous les bâtiments de la collectivité ferait baisser de 30 % le prix des luminaires LED, soit une économie estimée à 400 000 € pour l'ensemble du patrimoine. Votre projet ne porte que sur la médiathèque, et les achats des autres bâtiments relèvent du directeur du programme patrimoine. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Exploiter l'opportunité : lancer vous-même le marché groupé au nom de la collectivité pour garantir l'économie." },
+        { "id": "b", "text": "Accepter l'opportunité : la noter au registre des risques du projet, sans autre action puisqu'elle dépasse la médiathèque." },
+        { "id": "c", "text": "Escalader l'opportunité au directeur du programme, puis la noter comme escaladée au registre des risques du projet." },
+        { "id": "d", "text": "Améliorer l'opportunité : demander au CCB d'étendre le périmètre du projet à l'éclairage des autres bâtiments." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Les achats des autres bâtiments relèvent du directeur du programme : lancer le marché groupé dépasse l'autorité du chef de projet.",
+        "b": "L'acceptation laisse perdre une économie de 400 000 € alors qu'une personne habilitée peut la saisir ; il faut au moins l'en informer.",
+        "d": "Étendre le périmètre d'un projet de médiathèque à tout le patrimoine changerait sa nature : la décision appartient au niveau programme, pas au CCB du projet."
+      },
+      "explanation": "Une opportunité dont la portée ou la décision dépasse le projet doit être escaladée (escalate) à la personne qui a l'autorité de la saisir, ici le directeur du programme patrimoine, responsable des achats des autres bâtiments. Le chef de projet lui transmet les informations utiles (économie estimée, fournisseurs, calendrier), vérifie qu'il accepte de prendre en charge l'opportunité, puis la note comme escaladée dans le registre des risques du projet. Une fois escaladée, elle n'est plus suivie par le projet, mais la traçabilité demeure. Exploiter ou étendre le périmètre reviendrait à agir au-delà de son autorité. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Opportunité hors du périmètre ou de l'autorité du projet : l'escalader à son vrai propriétaire, puis la noter comme escaladée.",
+      "tags": ["risk-responses", "escalade", "gouvernance"]
+    },
+    {
+      "id": "BUS-T05-0305",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [1, 5],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe une application de téléconsultation pour le centre hospitalier de Valmont. Lors de l'affinage du backlog (backlog refinement), les développeurs expriment un doute : la bibliothèque de chiffrement de bout en bout retenue n'a jamais été testée avec le système d'identité de l'hôpital, et un échec obligerait à reprendre l'architecture de plusieurs fonctionnalités. Personne ne peut estimer les stories concernées tant que ce point n'est pas éclairci. Le responsable de la sécurité des systèmes d'information juge la menace sérieuse. Quelle est la MEILLEURE façon de traiter ce risque ?",
+      "options": [
+        { "id": "a", "text": "L'inscrire au registre des risques de l'équipe et le réexaminer lors de la prochaine rétrospective de sprint." },
+        { "id": "b", "text": "Reporter les stories de chiffrement à un sprint de durcissement (hardening sprint) prévu avant la mise en production." },
+        { "id": "c", "text": "Demander au responsable de la sécurité de désigner une bibliothèque déjà validée par l'hôpital, que l'équipe devra utiliser." },
+        { "id": "d", "text": "Proposer au Product Owner un spike limité dans le temps pour tester l'intégration, placé haut dans le backlog produit." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le registre est utile, mais il ne réduit pas l'incertitude : la rétrospective porte sur la façon de travailler, pas sur la levée d'un risque technique.",
+        "b": "Repousser la vérification en fin de projet maximise le coût d'un échec, qui obligerait à reprendre des fonctionnalités déjà livrées.",
+        "c": "Imposer une solution contourne l'autogestion des développeurs, qui décident du comment, et rien ne prouve qu'une autre bibliothèque convienne mieux."
+      },
+      "explanation": "En agile, un risque technique qui empêche d'estimer se traite tôt par un spike : une story d'exploration limitée dans le temps qui produit de la connaissance, par exemple un prototype d'intégration entre la bibliothèque de chiffrement et le système d'identité. C'est une réponse d'atténuation : elle réduit l'incertitude avant d'engager plusieurs fonctionnalités. Le Scrum Master ne l'impose pas ; il la propose au Product Owner, qui décide de sa priorité dans le backlog produit, ce qui intègre le risque à la gestion de la valeur (backlog ajusté aux risques, risk-adjusted backlog). Le résultat du spike permettra d'estimer les stories et de choisir, avec le responsable de la sécurité, la suite à donner. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Incertitude technique en agile : un spike limité dans le temps, priorisé par le PO, la réduit avant qu'elle coûte cher.",
+      "tags": ["risk-responses", "securite-it", "backlog"]
+    },
+    {
+      "id": "BUS-T05-0306",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous dirigez la construction d'un pont routier pour un département, selon un plan de management de projet approuvé. Pour atténuer le risque d'inondation du chantier lors des crues de printemps, l'équipe prévoit d'installer un batardeau et un pompage continu. L'ingénieure environnement fait remarquer que le rejet des eaux pompées pourrait troubler la rivière et contrevenir à l'autorisation environnementale du chantier, ce qui exposerait le département à une suspension des travaux. Que doit faire le chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Inscrire ce risque secondaire au registre, l'analyser et lui prévoir une réponse et un propriétaire avant de lancer le pompage." },
+        { "id": "b", "text": "Abandonner le batardeau et accepter passivement le risque d'inondation, pour ne pas créer de nouveau risque environnemental." },
+        { "id": "c", "text": "Lancer le pompage comme prévu, puis traiter le rejet comme un point à traiter (issue) si la rivière est effectivement troublée." },
+        { "id": "d", "text": "Transmettre le sujet au sponsor, la conformité environnementale relevant de la direction générale du département." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Renoncer à la réponse laisse entière la menace d'inondation, alors que le risque secondaire peut lui-même être traité, par exemple par un bassin de décantation.",
+        "c": "Attendre que le rejet se produise revient à subir un risque identifié et prévisible, au prix d'une possible suspension du chantier.",
+        "d": "Le chef de projet peut analyser et traiter ce risque avec l'ingénieure environnement : l'escalade est prématurée."
+      },
+      "explanation": "Un risque secondaire (secondary risk) est un risque créé par la mise en œuvre d'une réponse. Ici, le pompage qui atténue l'inondation crée un risque de non-conformité environnementale. Le bon réflexe est de l'inscrire au registre des risques, de l'analyser et de lui prévoir sa propre réponse (bassin de décantation, filtration, accord préalable de l'autorité) et un propriétaire, avant de déployer la réponse principale. On compare ainsi l'exposition totale des options. Abandonner la réponse principale ou attendre l'incident serait moins bon. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Une réponse qui crée un nouveau risque : ce risque secondaire est inscrit, analysé et traité avant de déployer la réponse.",
+      "tags": ["risk-responses", "durabilite", "conformite"]
+    },
+    {
+      "id": "BUS-T05-0307",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [2, 6],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une cheffe de projet dirige chez Mecanova, un équipementier automobile, l'installation d'une ligne d'usinage : les travaux et la mise en service suivent des phases prédictives, tandis que le logiciel de pilotage est développé en itérations. Face à la menace d'une casse de la broche principale lors des essais, elle a transféré le risque à un assureur, qui couvrira le remplacement de la pièce. L'analyse montre qu'il reste une franchise de 25 000 € et environ trois semaines d'arrêt, non couvertes par le contrat. Le plan de management des risques demande de traiter tout risque résiduel supérieur à 20 000 €. Que doit-elle faire ?",
+      "options": [
+        { "id": "a", "text": "Clore le risque dans le registre, puisque l'assurance prend désormais en charge le coût du remplacement de la broche." },
+        { "id": "b", "text": "Documenter le risque résiduel et l'accepter activement, avec une réserve pour aléas couvrant la franchise et l'arrêt." },
+        { "id": "c", "text": "Demander au sponsor d'augmenter la réserve de management (management reserve) pour couvrir la franchise et l'arrêt." },
+        { "id": "d", "text": "Résilier le contrat et rechercher un assureur qui accepte de couvrir aussi la franchise et les trois semaines d'arrêt." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le transfert ne fait pas disparaître le risque : la franchise et l'arrêt restent à la charge du projet et dépassent le seuil de 20 000 € fixé par le plan.",
+        "c": "La réserve de management couvre les inconnus inconnus et reste hors de la référence de base ; un risque résiduel identifié relève de la réserve pour aléas.",
+        "d": "Une couverture sans franchise serait beaucoup plus chère, voire introuvable, et changer d'assureur ne traite pas les trois semaines d'arrêt."
+      },
+      "explanation": "Le risque résiduel (residual risk) est ce qui reste après la mise en œuvre d'une réponse. Le transfert à l'assureur ne couvre ni la franchise ni l'arrêt de trois semaines, et ce reliquat dépasse le seuil de 20 000 € du plan de management des risques : il doit être documenté et traité. L'acceptation active, avec une réserve pour aléas (contingency reserve) dimensionnée sur la franchise et le coût de l'arrêt, est la réponse adaptée à un risque connu dont le reste ne peut être transféré à un coût raisonnable. La cheffe de projet peut la compléter par un plan de secours, par exemple une broche de rechange réservée chez le fabricant. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Après un transfert, le risque résiduel reste au projet : on le documente et on le couvre, souvent par une réserve pour aléas.",
+      "tags": ["risk-responses", "contrats"]
+    },
+    {
+      "id": "BUS-T05-0308",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [3, 6],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Modalys, une enseigne de mode, et vous accompagnez l'équipe agile qui refond le site de vente en ligne avant les soldes d'hiver. Le registre des risques associe à la menace « saturation du site » un déclencheur (trigger) : un temps de réponse supérieur à 2 secondes lors des tests de charge hebdomadaires. Sa propriétaire, la responsable de l'exploitation, dispose d'un plan de réponse : activer un réseau de diffusion de contenu (CDN) dont le contrat est déjà négocié. Ce matin, le tableau de bord de supervision, alimenté par un outil d'IA, affiche 2,6 secondes au test de charge, valeur confirmée par un ingénieur. Le site n'a subi aucune panne. Que doit-il se passer maintenant ?",
+      "options": [
+        { "id": "a", "text": "Inscrire la saturation au journal des points à traiter (issue log) et définir avec l'équipe une solution de contournement (workaround)." },
+        { "id": "b", "text": "Faire analyser par les développeurs la cause racine du ralentissement avant de décider s'il faut agir sur l'infrastructure." },
+        { "id": "c", "text": "La propriétaire du risque met en œuvre la réponse prévue en activant le CDN, et le Product Owner en est informé." },
+        { "id": "d", "text": "Attendre le test de charge de la semaine suivante pour confirmer la tendance avant d'engager la réponse prévue." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La menace ne s'est pas réalisée : le site n'a subi aucune panne. Le journal des points à traiter et la solution de contournement servent aux événements survenus, en particulier non planifiés.",
+        "b": "L'analyse de la cause racine est utile et peut se mener en parallèle, mais le déclencheur est atteint et une réponse a été planifiée pour ce cas : la reporter fait perdre l'intérêt du déclencheur.",
+        "d": "La valeur est déjà confirmée par un ingénieur et les soldes approchent : attendre une semaine de plus réduit le temps disponible pour la réponse."
+      },
+      "explanation": "Un déclencheur (trigger) est le signe avant-coureur convenu qui indique qu'un risque est sur le point de se produire et qu'il faut lancer la réponse planifiée, ici l'activation du CDN. Le temps de réponse de 2,6 secondes dépasse le seuil de 2 secondes et a été vérifié par un ingénieur : l'information de l'outil d'IA n'est donc pas prise telle quelle. Le propriétaire du risque (risk owner) est la personne chargée d'exécuter la réponse : la responsable de l'exploitation agit, et l'équipe informe le Product Owner, qui pourra ajuster les priorités du backlog si l'activation demande du travail. Tant que la menace ne s'est pas réalisée, elle reste un risque et non un point à traiter (issue). Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Déclencheur atteint : le propriétaire du risque lance la réponse planifiée, sans attendre que le risque se réalise.",
+      "tags": ["risk-responses", "ia"]
+    },
+    {
+      "id": "BUS-T05-0309",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [4, 7],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez la construction d'un bâtiment d'enseignement pour l'université de Lorvane, selon un plan de management de projet approuvé. Le plan de management des risques fixe votre seuil d'autorité : toute menace dont l'impact potentiel dépasse 100 000 € ou un mois de retard sur la rentrée est portée au comité de pilotage, qui décide de la réponse. Une étude de sol révèle un risque de cavité sous l'aile nord : probabilité estimée à 15 %, impact de 300 000 € et deux mois de retard. La valeur monétaire attendue (expected monetary value, EMV) est donc de 45 000 €, et la réserve pour aléas disponible s'élève à 80 000 €. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Présenter la menace au comité de pilotage avec son analyse et des options de réponse, puis appliquer sa décision." },
+        { "id": "b", "text": "Couvrir la menace par la réserve pour aléas, puisque son EMV de 45 000 € reste inférieure aux 80 000 € disponibles." },
+        { "id": "c", "text": "Faire réaliser des sondages complémentaires sous l'aile nord, puis choisir la réponse avec l'équipe selon leurs résultats." },
+        { "id": "d", "text": "Atténuer la menace en commandant un renforcement des fondations de l'aile nord, financé par la réserve pour aléas." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le seuil du plan porte sur l'impact potentiel, pas sur l'EMV : 300 000 € et deux mois de retard dépassent l'autorité du chef de projet. De plus, si la cavité est confirmée, la réserve ne couvrirait pas l'impact réel.",
+        "c": "Des sondages complémentaires peuvent figurer parmi les options proposées, mais le choix de la réponse appartient au comité de pilotage dès lors que le seuil est dépassé.",
+        "d": "L'atténuation est peut-être la bonne stratégie, mais engager un renforcement coûteux sur un risque qui dépasse votre seuil d'autorité contourne la gouvernance prévue."
+      },
+      "explanation": "L'appétence au risque et les seuils (risk thresholds) du plan de management des risques définissent qui décide. Ici, le seuil porte sur l'impact potentiel : 300 000 € et deux mois de retard dépassent largement les 100 000 € et le mois prévus. L'EMV de 45 000 € sert à dimensionner la réserve pour aléas, mais elle ne modifie pas le niveau de décision fixé par la gouvernance. Le chef de projet présente donc au comité de pilotage une analyse claire (probabilité, impact, EMV, réserve disponible) et des options de réponse, par exemple des sondages complémentaires, un renforcement des fondations ou une réserve accrue. Il communique ainsi le statut et l'impact du risque, puis applique la décision. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Le seuil d'autorité se lit sur l'impact défini par le plan, pas sur l'EMV : au-delà, on présente des options à l'instance qui décide.",
+      "tags": ["risk-responses", "escalade", "gouvernance"]
+    },
+    {
+      "id": "BUS-T05-0310",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet dans l'ONG Terres Partagées et vous accompagnez l'équipe Scrum qui développe une application de gestion des stocks pour des épiceries solidaires. L'objectif de produit (Product Goal) est de déployer l'application dans 40 épiceries avant l'hiver, et l'équipe est en retard sur cet objectif. Un éditeur annonce qu'il offrira une année de licence de cartographie aux applications associatives qui intègrent son module d'ici juin. La licence ferait économiser 3 000 € et l'intégration demanderait environ un sprint. Après analyse avec les développeurs, le Product Owner estime que ce sprint retarderait encore le déploiement. Quelle réponse à cette opportunité est la plus appropriée ?",
+      "options": [
+        { "id": "a", "text": "Améliorer l'opportunité : ajouter une story d'intégration au sprint en cours pour accroître les chances de tenir l'échéance de juin." },
+        { "id": "b", "text": "Exploiter l'opportunité : le Product Owner place l'intégration du module en tête du backlog produit pour obtenir la licence." },
+        { "id": "c", "text": "Accepter l'opportunité : la noter et en profiter si elle se présente, sans y consacrer de capacité de l'équipe." },
+        { "id": "d", "text": "Escalader l'opportunité : la soumettre au conseil d'administration, qui fixera sa place dans le backlog produit." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Ajouter une story au sprint en cours contourne le Product Owner et menace le Sprint Goal d'une équipe déjà en retard sur son objectif de produit.",
+        "b": "Exploiter rendrait le gain certain, mais au prix d'un sprint qui retarde le déploiement : le Product Owner a jugé que 3 000 € ne valent pas ce retard.",
+        "d": "L'ordre du backlog produit relève du Product Owner, et l'opportunité, modeste, ne dépasse pas l'autorité de l'équipe."
+      },
+      "explanation": "L'acceptation d'une opportunité consiste à ne pas la poursuivre activement, tout en restant prêt à en profiter si elle se présente. Elle convient quand le gain est faible au regard de l'effort ou qu'il entrerait en conflit avec un objectif plus important. Ici, l'économie de 3 000 € coûterait un sprint à une équipe déjà en retard sur son objectif de produit, et le Product Owner, qui arbitre la valeur, a conclu que ce sprint retarderait encore le déploiement auprès des bénéficiaires. Exploiter serait techniquement possible, mais détruirait plus de valeur qu'il n'en crée. L'opportunité est notée ; elle pourra être reconsidérée si l'éditeur prolonge son offre. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Opportunité modeste qui détournerait l'équipe d'un objectif plus important : on l'accepte, sans y consacrer de capacité.",
+      "tags": ["risk-responses", "valeur", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T05-0311",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [2, 7],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Fibrelis, un opérateur télécom, pour le déploiement de la fibre optique dans une vallée, selon un plan de management de projet approuvé. Le comité doit choisir entre deux tracés. Le tableau ci-dessus résume l'analyse quantitative des risques. D'après la valeur monétaire attendue (EMV), quel tracé devez-vous recommander ?",
+      "chart": {
+        "kind": "table",
+        "title": "Analyse quantitative des tracés",
+        "columns": ["Tracé", "Coût de base", "Événement", "Probabilité", "Impact sur le coût"],
+        "rows": [
+          ["A (aérien)", "300 k€", "Menace : dégâts d'intempéries", "50 %", "+100 k€"],
+          ["B (souterrain)", "360 k€", "Menace : roche non prévue", "10 %", "+50 k€"],
+          ["B (souterrain)", "(même coût)", "Opportunité : subvention à l'enfouissement", "30 %", "−80 k€"]
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Le tracé A, car son coût attendu de 350 k€ est inférieur aux 365 k€ du tracé B." },
+        { "id": "b", "text": "Le tracé B, car son coût attendu de 341 k€ est inférieur aux 350 k€ du tracé A." },
+        { "id": "c", "text": "Le tracé A, car son coût de base de 300 k€ est le plus faible des deux options." },
+        { "id": "d", "text": "Le tracé B, car sa menace est la moins probable, même avec un coût attendu de 365 k€." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Ce calcul oublie l'opportunité de subvention du tracé B : son EMV (30 % × −80 k€ = −24 k€) réduit le coût attendu de B à 341 k€.",
+        "c": "Le coût de base ignore les risques : avec une menace à 50 % de 100 k€, le tracé A coûte en moyenne 350 k€.",
+        "d": "Le choix se fait sur le coût attendu, pas sur la probabilité d'une seule menace ; de plus, 365 k€ néglige l'opportunité."
+      },
+      "explanation": "La valeur monétaire attendue (expected monetary value, EMV) d'un risque est sa probabilité multipliée par son impact, positive pour une menace qui ajoute un coût et négative pour une opportunité qui le réduit. Tracé A : 300 + 0,5 × 100 = 350 k€. Tracé B : 360 + 0,1 × 50 − 0,3 × 80 = 360 + 5 − 24 = 341 k€. Le tracé B a donc le coût attendu le plus faible, alors qu'il paraît plus cher si l'on ne regarde que le coût de base ou si l'on oublie l'opportunité. Le chef de projet présente ce calcul au comité, en précisant les hypothèses de probabilité, pour que la décision repose sur l'exposition réelle au risque. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Coût attendu = coût de base + EMV des menaces − EMV des opportunités : on n'oublie jamais les opportunités.",
+      "tags": ["risk-responses"]
+    },
+    {
+      "id": "BUS-T05-0312",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [3, 7],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 1,
+      "stem": "Vous dirigez pour les Laboratoires Senvia la construction d'un entrepôt de distribution de médicaments, selon un plan de management de projet approuvé. Un orage d'une violence inédite inonde une partie du chantier et endommage des armoires électriques livrées et réceptionnées la veille. Ce risque n'avait pas été identifié dans le registre des risques. Les travaux de second œuvre doivent reprendre dans trois jours. Quelles sont les deux MEILLEURES actions ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Mettre en place avec l'équipe une solution de contournement (workaround), par exemple des armoires de location, pour limiter l'arrêt." },
+        { "id": "b", "text": "Puiser dans la réserve pour aléas prévue pour les risques du registre afin de racheter les armoires endommagées." },
+        { "id": "c", "text": "Consigner l'événement dans le journal des points à traiter (issue log), avec un responsable et une échéance." },
+        { "id": "d", "text": "Reporter la date de fin dans la référence de base de l'échéancier pour absorber les trois jours d'arrêt." },
+        { "id": "e", "text": "Demander au fournisseur des armoires de supporter le coût, puisque le matériel a été endommagé sur le chantier." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "La réserve pour aléas couvre les risques identifiés ; un événement non identifié relève plutôt de la réserve de management, dont l'usage passe par le sponsor.",
+        "d": "Modifier la référence de base exige une demande de changement approuvée ; la solution de contournement peut d'ailleurs éviter tout report.",
+        "e": "Le matériel avait été livré et réceptionné : le fournisseur n'en est plus responsable, et chercher un payeur ne règle pas l'arrêt du chantier."
+      },
+      "explanation": "Quand un risque non identifié se produit, il devient un point à traiter (issue). Le chef de projet réagit par une solution de contournement (workaround), c'est-à-dire une réponse non planifiée qui limite l'impact, ici des armoires de location pour que le second œuvre reprenne à temps. Il consigne l'événement dans le journal des points à traiter (issue log), avec un responsable et une échéance, pour en suivre la résolution. Ensuite, il évaluera l'impact sur les références de base, préparera si besoin une demande de changement et mettra à jour le registre des risques pour les orages à venir, avec un retour d'expérience. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Risque non identifié qui survient : solution de contournement, puis journal des points à traiter.",
+      "tags": ["risk-responses"]
+    },
+    {
+      "id": "BUS-T05-0313",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [5, 3, 7],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 3,
+      "difficulty": 1,
+      "stem": "Vous accompagnez trois équipes agiles qui développent l'espace adhérent de Mutelia, une mutuelle d'assurance. Un audit de sécurité informatique relève plusieurs faiblesses : gestion des mots de passe, journalisation incomplète et dépendances logicielles non mises à jour. Le responsable de la sécurité demande comment ces risques seront suivis et traités sans alourdir le fonctionnement des équipes. Quelles sont les trois MEILLEURES pratiques à proposer ? (Choisissez 3 réponses.)",
+      "options": [
+        { "id": "a", "text": "Transformer les réponses aux risques en éléments du backlog produit, priorisés par le Product Owner avec les autres éléments." },
+        { "id": "b", "text": "Rendre les risques visibles sur un radiateur d'information (information radiator), par exemple un burndown des risques revu en Sprint Review." },
+        { "id": "c", "text": "Ajouter des critères de sécurité, comme l'analyse automatique des dépendances, à la définition de terminé (Definition of Done)." },
+        { "id": "d", "text": "Tenir un registre séparé, mis à jour par le chef de projet, qui attribue chaque mesure de sécurité à un développeur." },
+        { "id": "e", "text": "Regrouper toutes les mesures de sécurité dans un sprint dédié, juste avant la mise en production de l'espace adhérent." },
+        { "id": "f", "text": "Geler le backlog produit jusqu'à la correction de toutes les faiblesses relevées par l'audit de sécurité." }
+      ],
+      "correct": ["a", "b", "c"],
+      "distractorRationale": {
+        "d": "Attribuer les tâches aux développeurs contredit leur autogestion, et un registre tenu à l'écart des équipes rend les risques moins visibles.",
+        "e": "Reporter la sécurité en fin de parcours laisse les faiblesses ouvertes pendant tout le développement et concentre le risque juste avant la mise en production.",
+        "f": "Geler le backlog arrête la livraison de valeur ; les corrections peuvent être priorisées avec les autres éléments."
+      },
+      "explanation": "En agile, le suivi des risques s'intègre au fonctionnement normal des équipes. Les réponses deviennent des éléments du backlog produit, que le Product Owner priorise selon leur valeur et leur exposition (backlog ajusté aux risques, risk-adjusted backlog). Un radiateur d'information, comme un burndown des risques, rend leur statut visible à tous, y compris au responsable de la sécurité lors des Sprint Reviews. Enfin, inscrire des critères de sécurité dans la Definition of Done empêche que de nouvelles faiblesses s'accumulent : chaque incrément les vérifie. Ces pratiques communiquent le statut des risques sans créer un processus parallèle. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Risques en agile : réponses dans le backlog, statut visible sur un radiateur d'information, prévention dans la Definition of Done.",
+      "tags": ["securite-it", "backlog", "risk-responses"]
+    },
+    {
+      "id": "BUS-T05-0314",
+      "version": 1,
+      "domain": "business",
+      "task": 5,
+      "enablers": [6, 1],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Une cheffe de projet dirige chez Cacaova, un chocolatier, le lancement d'une gamme de tablettes : la construction de la ligne de production suit des phases prédictives, et l'emballage est conçu en itérations avec des panels de clients. Un nouveau règlement européen interdira la vente de produits liés à la déforestation. Lors de la revue du registre des risques, la cheffe de projet vérifie que chaque réponse est classée dans la bonne stratégie. Quelles sont les deux réponses CORRECTEMENT qualifiées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Atténuer : souscrire une assurance couvrant les pertes en cas de retrait du marché d'un lot jugé non conforme." },
+        { "id": "b", "text": "Éviter : remplacer le cacao issu de zones à risque par une filière entièrement tracée, ce qui supprime l'exposition au règlement." },
+        { "id": "c", "text": "Exploiter : offrir une prime aux coopératives certifiées pour augmenter les chances d'obtenir assez de cacao tracé." },
+        { "id": "d", "text": "Partager : créer avec un autre chocolatier une plateforme de traçabilité commune, dont les économies sont réparties entre les deux." },
+        { "id": "e", "text": "Accepter activement : ne rien prévoir et traiter les éventuelles saisies de lots si elles surviennent." }
+      ],
+      "correct": ["b", "d"],
+      "distractorRationale": {
+        "a": "Une assurance fait porter l'impact financier par un tiers : c'est un transfert, pas une atténuation, qui réduirait la probabilité ou l'impact.",
+        "c": "Augmenter les chances sans rendre le gain certain relève de l'amélioration ; exploiter consisterait à garantir l'approvisionnement, par exemple par un contrat d'exclusivité.",
+        "e": "Ne rien prévoir est une acceptation passive ; l'acceptation active suppose une réserve pour aléas ou un plan de repli."
+      },
+      "explanation": "Éviter (avoid) une menace, c'est modifier le plan pour supprimer la menace ou y soustraire le projet : une filière entièrement tracée retire le produit du champ du règlement sur la déforestation. Partager (share) une opportunité, c'est en confier une partie à un tiers mieux placé et répartir les bénéfices : une plateforme commune de traçabilité, dont les économies sont réparties, en est l'exemple. Les autres réponses sont mal qualifiées : l'assurance est un transfert, la prime aux coopératives une amélioration, et « ne rien prévoir » une acceptation passive. Une qualification exacte aide à choisir le bon propriétaire et à suivre l'efficacité des réponses, ici au service de la conformité et de la durabilité. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Éviter supprime la menace, transférer la déplace, atténuer la réduit ; améliorer augmente les chances, exploiter les rend certaines, partager les répartit.",
+      "tags": ["risk-responses", "durabilite", "conformite", "env-externe"]
+    }
+  ]
+}

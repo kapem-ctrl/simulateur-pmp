@@ -1,0 +1,561 @@
+{
+  "domain": "process",
+  "task": 5,
+  "questions": [
+    {
+      "id": "PRO-T05-0301",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [
+        1,
+        9
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour l'extension d'un centre hospitalier, menée selon une approche prédictive. Le plan de management des approvisionnements (procurement management plan) doit trancher entre deux options pour la stérilisation des instruments du nouveau bloc opératoire : construire une unité interne ou confier la prestation à un stérilisateur externe agréé. L'ingénieur biomédical vous présente une analyse faire ou acheter (make-or-buy analysis) qui compare seulement le prix d'achat des équipements à cinq ans de redevances du prestataire : l'option interne paraît 20 % moins chère. L'hôpital ne compte aujourd'hui aucun agent formé à la stérilisation, et la direction s'est engagée à réduire la consommation d'énergie et d'eau de l'établissement. Quelle est la MEILLEURE réponse du chef de projet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recommander l'unité interne, puisque l'analyse montre un avantage de coût net et que l'hôpital garde ainsi la maîtrise du processus."
+        },
+        {
+          "id": "b",
+          "text": "Lancer une demande de proposition (RFP) auprès des stérilisateurs agréés pour obtenir des prix réels avant de reprendre l'analyse."
+        },
+        {
+          "id": "c",
+          "text": "Faire compléter l'analyse par le coût complet sur la durée de vie : recrutement et formation, maintenance, énergie, eau et risques de conformité."
+        },
+        {
+          "id": "d",
+          "text": "Soumettre les deux options au comité de direction, mieux placé que l'équipe projet pour arbitrer une décision stratégique de ce niveau."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "L'avantage de 20 % repose sur une comparaison incomplète : sans le coût du personnel à recruter, de l'exploitation et des risques, la recommandation n'est pas fondée.",
+        "b": "La demande de proposition s'adresse au marché une fois la décision d'acheter prise et le besoin défini ; ici, c'est l'analyse elle-même qui est incomplète, en particulier côté interne.",
+        "d": "Remonter au comité de direction une analyse partielle ne l'aide pas à décider : le chef de projet doit d'abord lui fournir une comparaison complète et fiable."
+      },
+      "explanation": "Une analyse faire ou acheter compare des options sur leur coût total de possession (total cost of ownership), et pas seulement sur le prix d'acquisition. Le scénario donne deux indices décisifs : l'hôpital n'a aucun agent formé, donc il faudra recruter, former et maintenir une compétence rare ; la direction s'est engagée sur l'énergie et l'eau, deux postes importants d'une stérilisation. Le chef de projet doit faire intégrer ces coûts d'exploitation, la maintenance et les risques de conformité avant toute recommandation. La comparaison complète alimente ensuite le plan de management des approvisionnements et la décision de la gouvernance. Lancer une RFP ou escalader avec une analyse partielle reviendrait à agir avant d'avoir analysé. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Faire ou acheter : comparer le coût complet sur la durée de vie, compétences et risques compris, pas le seul prix d'achat.",
+      "tags": [
+        "contrats",
+        "durabilite"
+      ]
+    },
+    {
+      "id": "PRO-T05-0302",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [
+        1
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une métropole vous confie, comme chef de projet, l'achat d'un système de régulation du trafic qui ajusterait les feux grâce à des caméras et à un algorithme d'intelligence artificielle. Le projet suit une approche prédictive, et le droit des marchés publics impose une mise en concurrence formelle. L'équipe ignore encore quelles technologies sont matures, si les solutions du marché peuvent analyser les images sans conserver de données personnelles, comme l'exige la déléguée à la protection des données, et quelle fourchette de budget prévoir. Le directeur des achats souhaite publier rapidement un document d'appel d'offres pour tenir le calendrier. Quel document le chef de projet doit-il recommander de publier d'abord ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une demande d'information (request for information, RFI) pour sonder le marché sur les solutions, leur conformité et leurs coûts."
+        },
+        {
+          "id": "b",
+          "text": "Une demande de proposition (request for proposal, RFP) fondée sur les besoins fonctionnels déjà connus, en laissant chaque fournisseur proposer sa technologie."
+        },
+        {
+          "id": "c",
+          "text": "Une demande de prix (request for quotation, RFQ) adressée à trois intégrateurs reconnus, pour comparer rapidement les coûts."
+        },
+        {
+          "id": "d",
+          "text": "Un marché négocié avec l'intégrateur qui équipe la ville voisine, afin de gagner les mois de la mise en concurrence."
+        }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Une RFP suppose des exigences et des critères d'évaluation assez définis ; sans savoir si la contrainte de protection des données est tenable ni quel budget viser, la métropole risque des offres incomparables ou non conformes.",
+        "c": "La demande de prix convient à un produit standard dont seul le prix varie ; ici, les solutions elles-mêmes sont inconnues.",
+        "d": "Contourner la mise en concurrence imposée par le droit des marchés publics est une faute de conformité, quel que soit le gain de temps."
+      },
+      "explanation": "Le scénario accumule les inconnues : maturité des technologies, faisabilité de la contrainte de protection des données personnelles, ordre de grandeur du budget. Dans ce cas, le document adapté est la demande d'information (RFI) : elle permet de connaître l'offre du marché avant de rédiger le cahier des charges (statement of work) et les critères de sélection. La RFP est une bonne pratique, mais au mauvais moment : publiée trop tôt, elle produirait des propositions impossibles à comparer, voire des solutions qui conservent des images, et pourrait obliger à relancer la procédure. La RFI ne fait pas perdre le calendrier : elle sécurise l'appel d'offres qui suivra. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Besoin et marché encore flous : RFI d'abord ; RFP quand le besoin est défini ; RFQ quand seul le prix compte.",
+      "tags": [
+        "contrats",
+        "ia",
+        "conformite",
+        "env-externe"
+      ]
+    },
+    {
+      "id": "PRO-T05-0303",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [
+        3,
+        8
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une université confie à un prestataire le développement de sa plateforme d'inscription en ligne. Le contrat agile fixe un prix ferme par sprint de deux semaines et un nombre maximal de sprints ; le périmètre est variable, et une clause autorise la Product Owner de l'université à remplacer des éléments non commencés du backlog produit (product backlog) par d'autres de taille estimée équivalente, sans frais. Après la sixième Sprint Review, la Product Owner veut remplacer le module de paiement échelonné par un tableau de bord pour les conseillers d'orientation, que les développeurs estiment de même taille. Le responsable commercial du prestataire réclame un avenant et une nouvelle cotation. Quelle est la MEILLEURE réponse du chef de projet de l'université ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ouvrir une demande de changement formelle, analyser l'impact sur le coût et le délai, puis la faire approuver par le comité de contrôle des changements."
+        },
+        {
+          "id": "b",
+          "text": "Accepter la nouvelle cotation du prestataire pour préserver la relation, puis la consigner dans le dossier des approvisionnements."
+        },
+        {
+          "id": "c",
+          "text": "Demander aux développeurs de réestimer tout le backlog avec le prestataire avant de se prononcer sur l'échange de périmètre."
+        },
+        {
+          "id": "d",
+          "text": "Rappeler la clause d'échange au prestataire et laisser la Product Owner réordonner le backlog."
+        }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Ce circuit convient à un contrat prédictif à périmètre figé ; ce contrat a justement prévu l'échange d'éléments de même taille sans changement contractuel.",
+        "b": "Payer une cotation que le contrat ne prévoit pas crée un surcoût injustifié et un précédent qui vide la clause d'échange de son sens.",
+        "c": "Les développeurs ont déjà estimé les deux éléments de même taille ; réestimer tout le backlog retarde une décision que le contrat rend simple."
+      },
+      "explanation": "Le contrat combine un prix ferme par sprint et un périmètre variable : c'est le modèle typique du contrat agile, qui fixe le coût et le délai et laisse évoluer le contenu. La clause d'échange (« money for nothing, change for free » dans sa version anglaise courante) permet à la Product Owner de remplacer un élément non commencé par un autre de taille équivalente sans avenant. Le chef de projet joue son rôle d'administration du contrat : il rappelle au prestataire ce que les parties ont signé, puis la Product Owner, qui décide du quoi et de la priorité, réordonne le backlog. L'échange est tracé, mais il ne passe ni par un comité de contrôle des changements ni par une nouvelle cotation. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Contrat agile à prix fixe par sprint : le périmètre change par le backlog, selon la clause d'échange, sans avenant.",
+      "tags": [
+        "contrats",
+        "backlog",
+        "scrum-roles"
+      ]
+    },
+    {
+      "id": "PRO-T05-0304",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [
+        2,
+        8
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez, selon une approche prédictive, la construction d'un parc éolien terrestre. Le plan de management du projet vous autorise à approuver seul les changements jusqu'à 50 000 €, dans la limite de la réserve pour aléas (contingency reserve). Le plan de management des approvisionnements précise que toute modification d'un contrat doit être signée par la responsable des achats, seule titulaire de la délégation contractuelle. Le service exploitation demande d'ajouter des capteurs de détection de givre sur les pales. Le fournisseur des turbines les chiffre à 32 000 € et se dit prêt à commencer lundi sur simple accord écrit de votre part. Quelle est la MEILLEURE façon de procéder ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Envoyer votre accord écrit au fournisseur, puisque le montant reste dans votre seuil d'approbation et dans la réserve pour aléas."
+        },
+        {
+          "id": "b",
+          "text": "Approuver la demande de changement dans votre seuil, puis faire signer l'avenant par la responsable des achats avant le début des travaux."
+        },
+        {
+          "id": "c",
+          "text": "Transmettre la demande au comité de contrôle des changements, car toute modification touchant un contrat dépasse votre autorité."
+        },
+        {
+          "id": "d",
+          "text": "Laisser le fournisseur démarrer lundi pour profiter de la fenêtre météo et régulariser l'avenant au prochain point mensuel."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Votre seuil vous permet d'approuver le changement de projet, pas d'engager juridiquement l'entreprise : seule la responsable des achats peut modifier le contrat.",
+        "c": "Le changement reste dans votre seuil d'approbation : le renvoyer au comité serait une escalade inutile. Seule la signature contractuelle relève d'une autre personne.",
+        "d": "Faire travailler le fournisseur sans avenant signé crée un changement de fait, source de réclamations sur le prix ou le périmètre."
+      },
+      "explanation": "Deux autorités distinctes coexistent dans le scénario. Le chef de projet peut approuver le changement de projet, puisque 32 000 € restent sous son seuil de 50 000 € et dans la réserve pour aléas : il analyse l'impact, approuve la demande et met à jour les plans. Mais modifier le contrat engage l'organisation, et le plan de management des approvisionnements réserve cette signature à la responsable des achats. La bonne séquence est donc : changement approuvé par le chef de projet, puis avenant signé par la personne qui détient la délégation, avant que le fournisseur ne commence. Un accord écrit du chef de projet serait la bonne décision prise par la mauvaise personne. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Approuver un changement de projet et signer un avenant sont deux autorités distinctes : respecter les deux avant tout travail.",
+      "tags": [
+        "contrats",
+        "gouvernance"
+      ]
+    },
+    {
+      "id": "PRO-T05-0305",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [
+        4,
+        8
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour le déploiement d'un système de gestion d'entrepôt (WMS) dans quatre plateformes logistiques, selon une approche prédictive. Depuis trois mois, l'éditeur manque des jalons contractuels et livre des versions dont les défauts bloquent les essais de réception ; les écarts sont consignés dans les rapports de performance, et deux réunions d'escalade avec sa direction n'ont rien changé. La sponsor vous demande de mettre fin au contrat. Celui-ci prévoit une résiliation pour faute (termination for cause) après une mise en demeure écrite restée sans effet pendant 30 jours, et une résiliation pour convenance (termination for convenience) moyennant le paiement du travail réalisé et une indemnité de 15 %. Quelle est la MEILLEURE action ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Résilier pour convenance dès cette semaine : la clause le permet et évite un débat juridique avec l'éditeur."
+        },
+        {
+          "id": "b",
+          "text": "Suspendre le paiement des prochaines factures jusqu'à ce que l'éditeur rattrape son retard et corrige les défauts."
+        },
+        {
+          "id": "c",
+          "text": "Adresser à l'éditeur une mise en demeure écrite citant les manquements documentés et le délai de 30 jours."
+        },
+        {
+          "id": "d",
+          "text": "Faire démarrer un éditeur concurrent sur une plateforme, en parallèle, pour sécuriser le planning en cas de rupture."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La résiliation pour convenance est licite, mais elle fait payer à l'acheteur une indemnité de 15 % alors que les manquements documentés ouvrent la voie de la résiliation pour faute.",
+        "b": "Retenir des paiements hors des cas prévus au contrat expose l'acheteur à être lui-même en défaut et affaiblit sa position.",
+        "d": "Engager un second éditeur avant d'avoir statué sur le contrat en cours crée des dépenses et des risques juridiques sans base contractuelle."
+      },
+      "explanation": "Les manquements sont graves, répétés et documentés, et le dialogue a été épuisé : la résiliation est justifiée sur le fond. Le contrat fixe la procédure à suivre. La résiliation pour faute exige d'abord une mise en demeure écrite (cure notice) qui décrit les manquements et laisse 30 jours pour y remédier. Le chef de projet, avec la fonction achats, l'adresse en s'appuyant sur les rapports de performance. Si l'éditeur ne corrige pas, l'acheteur résilie sans indemnité ; s'il corrige, le projet y gagne. La résiliation pour convenance est une option légale, mais elle coûte une indemnité que les faits ne justifient pas : c'est une bonne pratique réelle, moins adaptée à ce contexte. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Fournisseur défaillant : appliquer la procédure du contrat, mise en demeure écrite puis résiliation pour faute si rien ne change.",
+      "tags": [
+        "contrats",
+        "escalade"
+      ]
+    },
+    {
+      "id": "PRO-T05-0306",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [
+        5
+      ],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une entreprise d'agroéquipement modernise son usine selon une approche hybride : l'installation des nouvelles presses suit des phases prédictives avec revues de phase (phase gates), tandis que le logiciel de pilotage est développé en itérations par l'équipe interne. Le contrat de l'intégrateur des presses arrive à son terme : les équipements sont installés et le procès-verbal de réception technique est signé. L'intégrateur demande le paiement du solde et la clôture du contrat. Il reste toutefois une réclamation (claim) de 18 000 € pour des heures d'immobilisation, dont les deux parties discutent le bien-fondé depuis un mois. Que doit faire le chef de projet avant la clôture formelle du contrat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faire aboutir la réclamation par la négociation prévue au contrat, puis régler le solde et clore le contrat."
+        },
+        {
+          "id": "b",
+          "text": "Clore le contrat et payer le solde, la réclamation étant confiée ensuite au service juridique dans une procédure distincte."
+        },
+        {
+          "id": "c",
+          "text": "Payer le solde avec les 18 000 € réclamés pour préserver la relation et accélérer la revue de phase."
+        },
+        {
+          "id": "d",
+          "text": "Lancer l'audit des approvisionnements (procurement audit) avec l'intégrateur, la réclamation pouvant attendre ses conclusions."
+        }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Un contrat ne se clôt pas avec une réclamation ouverte : la clôture suppose que toutes les questions financières et contractuelles soient réglées.",
+        "c": "Payer une réclamation contestée sans en examiner le bien-fondé engage des fonds sans justification, ce qui contrevient à la bonne administration du contrat.",
+        "d": "L'audit des approvisionnements est une étape de clôture utile, mais il intervient une fois les litiges réglés et ne remplace pas leur traitement."
+      },
+      "explanation": "La réception technique ne suffit pas à clore un contrat : la clôture des approvisionnements exige aussi que toutes les réclamations soient résolues, que les paiements soient soldés et que le dossier soit archivé. La négociation est le mode de règlement privilégié des réclamations ; la médiation ou l'arbitrage ne viennent qu'ensuite, si le contrat le prévoit. Le chef de projet fait donc aboutir la réclamation de 18 000 €, puis règle le solde et clôt le contrat. L'audit des approvisionnements et les leçons apprises (lessons learned) complètent la clôture, ils ne la précèdent pas. Le caractère hybride du projet ne change rien : la phase prédictive des presses se ferme avec son contrat soldé. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Pas de clôture de contrat avec une réclamation ouverte : négocier, solder, puis auditer et archiver.",
+      "tags": [
+        "contrats"
+      ]
+    },
+    {
+      "id": "PRO-T05-0307",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [
+        2
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une enseigne de prêt-à-porter fait développer son application de fidélité par des équipes Scrum externes. Pour la prochaine version, elle met en concurrence trois prestataires selon les critères de sélection du plan de management des approvisionnements, et la Product Owner, Aiko Tanaka, siège au jury qui note leurs démonstrations. La veille des auditions, elle vous confie en aparté que son beau-frère dirige l'agence Pixelune, l'une des trois candidates. Elle ajoute qu'elle se sent tout à fait capable de noter les offres avec objectivité. Quelle est la MEILLEURE réponse du chef de projet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exclure Pixelune de la consultation, afin qu'aucun doute ne pèse sur l'impartialité de la sélection finale."
+        },
+        {
+          "id": "b",
+          "text": "Lui demander de déclarer ce lien par écrit selon la politique de l'entreprise et de ne pas noter les offres."
+        },
+        {
+          "id": "c",
+          "text": "Garder l'information pour vous, puisqu'elle a été transparente et s'engage à rester objective."
+        },
+        {
+          "id": "d",
+          "text": "Signaler la situation à la direction des achats et demander qu'Aiko Tanaka soit remplacée comme Product Owner du produit."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Exclure un candidat qui n'a commis aucune faute est inéquitable envers lui : c'est le conflit d'intérêts de l'évaluatrice qu'il faut traiter, pas la candidature.",
+        "c": "Un conflit d'intérêts doit être déclaré, même quand la personne est de bonne foi : la sincérité ne remplace pas la transparence exigée par le code de déontologie.",
+        "d": "Le lien familial justifie un retrait du jury, pas le retrait de son rôle de Product Owner : la réponse est disproportionnée."
+      },
+      "explanation": "Le code de déontologie du PMI demande de déclarer tout conflit d'intérêts réel ou apparent et de s'abstenir de participer à la décision concernée. Même si Aiko Tanaka est sincère, sa notation des trois offres serait contestable, car un jury note les candidats les uns par rapport aux autres. Le chef de projet lui demande donc de déclarer ce lien selon la politique de l'entreprise et de ne pas noter les offres ; elle peut toujours exprimer le besoin produit en tant que Product Owner. Exclure Pixelune pénaliserait injustement un candidat, et garder le silence exposerait la sélection à une contestation. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Conflit d'intérêts dans une sélection de fournisseurs : le déclarer et se retirer de la notation, sans pénaliser le candidat.",
+      "tags": [
+        "ethique",
+        "contrats"
+      ]
+    },
+    {
+      "id": "PRO-T05-0308",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [
+        6,
+        7
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une banque régionale utilise dans son application mobile un modèle d'intelligence artificielle de détection de fraude, fourni par une jeune entreprise qui l'améliore en sprints de trois semaines avec la Product Owner de la banque. Le contrat annuel arrive à échéance et le fournisseur annonce une hausse de 40 % de ses tarifs. Vous êtes chef de projet, et la responsable des achats vous associe à la négociation, prévue dans quinze jours. Personne n'a encore étudié de solution de remplacement ni défini ce que la banque est prête à accepter. Que devez-vous faire en PREMIER ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Adresser d'entrée une contre-offre basse au fournisseur, pour ancrer la discussion aussi loin que possible de la hausse de 40 %."
+        },
+        {
+          "id": "b",
+          "text": "Demander au fournisseur sa meilleure offre finale par écrit, afin de gagner du temps avant la réunion."
+        },
+        {
+          "id": "c",
+          "text": "Confier la négociation à la Product Owner, qui connaît mieux que quiconque la valeur que le modèle de fraude apporte au produit."
+        },
+        {
+          "id": "d",
+          "text": "Définir avec la responsable des achats les objectifs, la position de repli et la meilleure solution de rechange (BATNA)."
+        }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Ancrer par une contre-offre peut être une tactique, mais sans objectifs ni solution de rechange, la banque ne sait pas jusqu'où elle peut aller.",
+        "b": "Demander une offre finale avant d'avoir préparé sa propre position revient à négocier sur le terrain du fournisseur.",
+        "c": "La Product Owner apporte l'éclairage sur la valeur, mais la négociation contractuelle relève de la responsable des achats, qui détient l'autorité."
+      },
+      "explanation": "Une négociation se prépare avant de se mener. Le scénario montre que la banque n'a ni position définie ni alternative étudiée : elle négocierait sans savoir ce qu'elle peut accepter ni ce qu'elle ferait en cas d'échec. Le chef de projet définit donc d'abord, avec la responsable des achats, la stratégie de négociation : objectifs, intérêts de chaque partie, position de repli (walk-away point) et meilleure solution de rechange en cas de non-accord (best alternative to a negotiated agreement, BATNA), par exemple un autre fournisseur de modèles ou un développement interne. La Product Owner éclaire la valeur du modèle, mais n'a pas l'autorité contractuelle. Les tactiques d'ouverture viennent ensuite. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Avant de négocier : fixer objectifs, position de repli et BATNA ; les tactiques viennent après.",
+      "tags": [
+        "contrats",
+        "ia"
+      ]
+    },
+    {
+      "id": "PRO-T05-0309",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [
+        4,
+        5,
+        10
+      ],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez le déploiement hybride de boîtiers fibre : le matériel suit des phases prédictives, le micrologiciel est développé en itérations par un sous-traitant. Le contrat paie chaque itération selon les stories acceptées, testées sans le matériel. Les défauts d'intégration apparaissent sur vos bancs d'essai. D'après le graphique, quelle est la MEILLEURE réponse ?",
+      "chart": {
+        "kind": "line",
+        "title": "Micrologiciel : suivi par itération",
+        "xLabel": "Itération",
+        "yLabel": "Nombre",
+        "x": [
+          "It1",
+          "It2",
+          "It3",
+          "It4",
+          "It5",
+          "It6"
+        ],
+        "series": [
+          {
+            "name": "Stories acceptées",
+            "values": [
+              8,
+              8,
+              9,
+              8,
+              9,
+              9
+            ]
+          },
+          {
+            "name": "Défauts d'intégration ouverts",
+            "values": [
+              1,
+              3,
+              6,
+              9,
+              13,
+              17
+            ]
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Le sous-traitant tient ses engagements contractuels : continuer à payer les itérations et traiter les défauts lors de la phase d'intégration prévue."
+        },
+        {
+          "id": "b",
+          "text": "Objectif de l'accord non atteint : revoir la performance avec le sous-traitant et inclure les tests d'intégration dans l'acceptation, par avenant."
+        },
+        {
+          "id": "c",
+          "text": "Le sous-traitant est en défaut : suspendre le paiement des prochaines itérations jusqu'à la résorption des défauts d'intégration ouverts."
+        },
+        {
+          "id": "d",
+          "text": "La production est stable : confier les défauts d'intégration à l'équipe matériel interne pour ne pas ralentir le rythme du sous-traitant."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le constat contractuel est juste, mais laisser les défauts s'accumuler jusqu'à la phase d'intégration repousse un problème qui croît à chaque itération.",
+        "c": "La recette contractuelle porte sur des stories testées sans le matériel : le sous-traitant n'est pas en défaut, et retenir les paiements exposerait l'acheteur.",
+        "d": "Absorber les défauts en interne masque le problème, prive le sous-traitant du retour dont il a besoin et ne traite pas la cause."
+      },
+      "explanation": "Le graphique montre deux courbes divergentes : les stories acceptées restent stables autour de 8 ou 9 par itération, tandis que les défauts d'intégration ouverts passent de 1 à 17. Le sous-traitant atteint donc l'indicateur qui déclenche son paiement, mais l'objectif de l'accord, un micrologiciel qui fonctionne sur le matériel, n'est pas atteint. La cause est contractuelle : l'acceptation ignore l'intégration. Le chef de projet en parle au sous-traitant lors d'une revue de performance, puis fait évoluer les critères d'acceptation pour inclure les tests sur le matériel, par un avenant. Parce que la recette actuelle exclut le matériel, suspendre les paiements serait infondé. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Fournisseur vert sur ses indicateurs mais objectif non atteint : corriger les critères d'acceptation du contrat, pas sanctionner.",
+      "tags": [
+        "contrats",
+        "metriques-agiles"
+      ]
+    },
+    {
+      "id": "PRO-T05-0310",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [
+        3,
+        6
+      ],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Une ONG d'aide alimentaire négocie avec une agence numérique le développement d'une application qui organisera les distributions de ses bénévoles. Le besoin évoluera au fil des retours du terrain, et la Product Owner de l'ONG priorisera le backlog produit (product backlog) sprint après sprint. Le budget, financé par une fondation, est plafonné et ne pourra pas être dépassé. Vous êtes chef de projet et préparez avec le juriste de l'ONG la structure du contrat. Quelles clauses devez-vous privilégier ? (Choisissez 2 réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un prix ferme par sprint, avec un nombre maximal de sprints qui respecte le plafond du budget."
+        },
+        {
+          "id": "b",
+          "text": "Une spécification fonctionnelle détaillée en annexe, avec une pénalité par fonctionnalité non livrée."
+        },
+        {
+          "id": "c",
+          "text": "Une faculté de résiliation anticipée quand la valeur livrée suffit, avec une indemnité limitée convenue d'avance."
+        },
+        {
+          "id": "d",
+          "text": "Une régie en temps et matériel sans plafond, pour laisser à l'agence la souplesse d'absorber les changements."
+        },
+        {
+          "id": "e",
+          "text": "L'approbation par un comité de contrôle des changements de chaque modification du backlog produit."
+        }
+      ],
+      "correct": [
+        "a",
+        "c"
+      ],
+      "distractorRationale": {
+        "b": "Figer une spécification détaillée contredit un besoin qui évoluera avec le terrain et pousse à livrer ce qui était écrit plutôt que ce qui a de la valeur.",
+        "d": "Une régie sans plafond laisse le risque de coût à l'ONG, alors que son budget ne peut pas être dépassé.",
+        "e": "Faire approuver chaque modification du backlog par un comité retire à la Product Owner son rôle et ralentit l'adaptation recherchée."
+      },
+      "explanation": "Le contrat doit concilier deux contraintes : un périmètre qui évolue et un budget plafonné. Le prix ferme par sprint, borné par un nombre maximal de sprints, fixe le coût total tout en laissant la Product Owner faire évoluer le contenu par le backlog produit : c'est le périmètre variable typique d'un contrat agile. La faculté de résiliation anticipée, avec une indemnité limitée connue d'avance, permet à l'ONG d'arrêter quand la valeur livrée suffit et de préserver les fonds de la fondation. Les autres clauses relèvent d'une logique prédictive figée ou transfèrent tout le risque de coût à l'ONG. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Contrat agile à budget plafonné : prix fixe par sprint, nombre de sprints borné, périmètre variable et sortie anticipée possible.",
+      "tags": [
+        "contrats",
+        "backlog",
+        "valeur"
+      ]
+    },
+    {
+      "id": "PRO-T05-0311",
+      "version": 1,
+      "domain": "process",
+      "task": 5,
+      "enablers": [
+        6,
+        8
+      ],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 3,
+      "difficulty": 2,
+      "stem": "Vous dirigez, selon une approche prédictive, la construction d'un pont routier pour un concessionnaire autoroutier. L'entreprise de génie civil, sous contrat à prix forfaitaire, découvre pendant les terrassements une couche d'argile instable absente de l'étude de sol jointe au dossier de consultation. Elle adresse une réclamation (claim) de 210 000 € et de six semaines de délai, en invoquant la clause du contrat sur les conditions de site imprévues (differing site conditions). Le contrat prévoit de régler les différends par la négociation, puis la médiation, puis l'arbitrage. Quelles actions le chef de projet doit-il mener ? (Choisissez 3 réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vérifier la réclamation au regard de la clause invoquée, de l'étude de sol et des constats de chantier."
+        },
+        {
+          "id": "b",
+          "text": "Rejeter la réclamation, puisqu'un prix forfaitaire fait porter au vendeur l'ensemble des risques de coût."
+        },
+        {
+          "id": "c",
+          "text": "Engager la médiation dès maintenant, pour qu'un tiers neutre fixe rapidement le montant à payer."
+        },
+        {
+          "id": "d",
+          "text": "Inscrire la réclamation au dossier et analyser son impact sur le coût et le délai par la maîtrise des changements."
+        },
+        {
+          "id": "e",
+          "text": "Négocier avec l'entreprise un règlement fondé sur les faits établis, premier mode de résolution prévu par le contrat."
+        },
+        {
+          "id": "f",
+          "text": "Autoriser l'entreprise à suspendre les travaux de fondation jusqu'à la conclusion d'un arbitrage."
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "e"
+      ],
+      "distractorRationale": {
+        "b": "Le prix forfaitaire transfère l'essentiel du risque au vendeur, mais la clause sur les conditions de site imprévues rouvre précisément ce risque : la réclamation doit être examinée.",
+        "c": "La médiation vient après l'échec de la négociation, selon l'ordre fixé par le contrat.",
+        "f": "Arrêter les fondations en attendant un arbitrage, qui n'est même pas engagé, aggraverait le retard sans régler le différend."
+      },
+      "explanation": "L'administration du contrat impose de traiter une réclamation selon les termes signés. Le chef de projet vérifie d'abord son bien-fondé au regard de la clause sur les conditions de site imprévues, de l'étude de sol remise aux candidats et des constats de chantier. Il l'inscrit au dossier et en évalue l'impact sur le coût et le délai dans le cadre de la maîtrise intégrée des changements, car un accord modifiera les références de base. Il cherche ensuite un règlement négocié, premier mode prévu par le contrat et le moins coûteux pour les deux parties. La médiation et l'arbitrage ne viennent qu'en cas d'échec. Le prix forfaitaire ne suffit pas à rejeter la demande, puisque la clause invoquée déplace ce risque vers l'acheteur. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Réclamation : vérifier selon le contrat, évaluer l'impact par la maîtrise des changements, négocier avant médiation et arbitrage.",
+      "tags": [
+        "contrats",
+        "risk-responses"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "domain": "business",
+  "task": 1,
+  "questions": [
+    {
+      "id": "BUS-T01-0301",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous venez d'être pressenti comme chef de projet pour le déploiement de la fibre optique dans 40 communes rurales par l'opérateur fictif Nordéa Télécom. Le projet suivra un plan prédictif. Le sponsor vous l'a confié oralement il y a dix jours, mais la charte du projet (project charter) n'est toujours pas signée. Vous sollicitez Karim Benali, responsable du bureau d'études, pour détacher deux ingénieurs à mi-temps. Il refuse : il ne voit aucune décision formelle justifiant ce prélèvement sur ses équipes, dont les objectifs annuels sont déjà serrés. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Obtenir du sponsor qu'il signe et diffuse la charte, qui vous nomme et précise votre autorité sur les ressources." },
+        { "id": "b", "text": "Demander à la direction des ressources humaines d'arbitrer entre les objectifs du bureau d'études et ceux du projet." },
+        { "id": "c", "text": "Négocier avec Karim un détachement provisoire des ingénieurs, le temps que la gouvernance soit formalisée." },
+        { "id": "d", "text": "Confier les premières études à un prestataire externe pour tenir le calendrier annoncé aux communes." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Les ressources humaines n'ont pas à arbitrer l'affectation à un projet : c'est la charte, émise par le sponsor, qui fonde cette décision.",
+        "c": "Négocier est utile, mais sans charte vous n'avez aucune autorité à faire valoir : vous traitez le symptôme et la même objection reviendra à chaque demande.",
+        "d": "Engager une dépense externe alors que le projet n'est pas encore autorisé dépasse votre autorité et contourne la gouvernance."
+      },
+      "explanation": "La bonne réponse est a. L'objection de Karim est légitime : aucun document n'autorise encore le projet. La charte du projet est l'acte qui autorise formellement le projet, nomme le chef de projet et lui confère l'autorité d'engager les ressources de l'organisation. Tant qu'elle n'est pas signée, le PM n'a qu'une mission orale, que les responsables fonctionnels peuvent légitimement refuser de suivre. La cause racine du refus n'est donc pas un conflit de personnes, mais l'absence de l'acte de gouvernance fondateur. Le PM doit obtenir du sponsor qu'il signe et diffuse la charte ; il pourra ensuite planifier avec Karim l'affectation des ingénieurs, en tenant compte de ses contraintes. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Pas de charte signée, pas d'autorité sur les ressources : c'est le sponsor qui l'émet.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "BUS-T01-0302",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez, selon une approche prédictive, le transfert d'une ligne de conditionnement entre deux sites du laboratoire fictif Pharmelys. Le bureau des projets (PMO) de l'entreprise est de type contrôlant (controlling) : il impose ses gabarits et vérifie leur usage lors d'audits trimestriels. Son modèle de rapport mensuel, conçu pour des programmes de plus de 20 M€, compte 35 pages. Votre projet coûte 900 k€ et n'a que quatre parties prenantes clés, qui demandent surtout un point synthétique sur les jalons de qualification. Votre équipe estime que le rapport complet lui prendrait deux jours par mois. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Produire un rapport de cinq pages centré sur les jalons de qualification, puis informer le PMO de ce choix." },
+        { "id": "b", "text": "Proposer au PMO une adaptation justifiée du rapport et la consigner dans le plan." },
+        { "id": "c", "text": "Demander au sponsor d'exempter le projet des exigences du PMO, au vu de son budget et de ses enjeux limités." },
+        { "id": "d", "text": "Appliquer le modèle complet et signaler sa lourdeur dans les retours d'expérience (lessons learned) à la clôture." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le contenu proposé est pertinent, mais un PMO contrôlant exige la conformité : adapter d'abord et informer ensuite revient à contourner ses règles, ce que l'audit relèvera.",
+        "c": "Solliciter le sponsor pour échapper aux règles du PMO est une escalade prématurée : le PMO est l'interlocuteur naturel de l'adaptation de ses propres gabarits.",
+        "d": "Appliquer sans discuter un gabarit disproportionné gaspille deux jours par mois ; attendre la clôture pour le signaler prive le projet d'une amélioration immédiate."
+      },
+      "explanation": "La bonne réponse est b. Un PMO contrôlant (controlling) fournit un cadre et exige la conformité ; un PMO de soutien (supportive) se contente de proposer des ressources, et un PMO directif (directive) gère lui-même les projets. Avec un PMO contrôlant, le chef de projet ne peut ni ignorer les gabarits ni les modifier seul. Il peut en revanche proposer une adaptation (tailoring) proportionnée à la taille du projet, justifiée par les besoins réels des parties prenantes, et la faire figurer dans le plan de management une fois acceptée. Il respecte ainsi la gouvernance de l'organisation tout en évitant un gaspillage. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "PMO contrôlant : on adapte ses gabarits avec son accord, pas à sa place.",
+      "tags": ["gouvernance", "tailoring"]
+    },
+    {
+      "id": "BUS-T01-0303",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous pilotez, selon un cycle prédictif jalonné de revues de phase (phase gates), la rénovation d'un pont pour le conseil départemental fictif de Haute-Brenne. La revue de fin de conception aura lieu dans huit jours devant le comité de pilotage, seul habilité à autoriser la phase suivante. Tous les livrables sont validés, sauf l'étude d'impact sur la faune aquatique exigée par les services de l'État : le bureau d'études annonce trois semaines de retard. Le directeur des routes, membre du comité, vous suggère de lancer dès maintenant la consultation des entreprises de travaux pour gagner du temps. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Lancer la consultation des entreprises, puisqu'un membre du comité de pilotage soutient cette démarche." },
+        { "id": "b", "text": "Reporter de trois semaines la revue de phase, afin de soumettre au comité un dossier de conception complet." },
+        { "id": "c", "text": "Tenir la revue à la date prévue, en exposant l'écart sur l'étude et des options, dont un passage sous conditions." },
+        { "id": "d", "text": "Présenter la conception comme achevée, l'étude d'impact n'ayant qu'une portée réglementaire sans effet sur les plans." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Un membre isolé ne remplace pas la décision du comité : lancer la phase suivante avant la revue contourne la gouvernance de phase.",
+        "b": "Attendre un dossier complet paraît rigoureux, mais vous retardez seul une décision qui appartient au comité et le privez d'options, comme un passage sous conditions.",
+        "d": "Taire un écart réglementaire est contraire à l'honnêteté exigée par le code de déontologie et expose le projet à un blocage par les services de l'État."
+      },
+      "explanation": "La bonne réponse est c. La revue de phase est le moment où l'instance de gouvernance décide de poursuivre, de poursuivre sous conditions, de reprendre ou d'arrêter. Le rôle du chef de projet est de lui fournir une information complète et honnête : l'état des livrables, l'écart sur l'étude d'impact, ses conséquences possibles et des options, par exemple autoriser la préparation de la consultation tout en conditionnant son lancement à la remise de l'étude. Reporter la revue de son propre chef semble prudent, mais c'est retirer au comité une décision qui lui revient. Suivre la suggestion d'un seul membre revient à contourner l'instance collégiale. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Revue de phase : présenter les écarts et des options, et laisser le comité décider.",
+      "tags": ["gouvernance", "durabilite", "conformite"]
+    },
+    {
+      "id": "BUS-T01-0304",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [1],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "L'enseigne fictive Maison Corail développe en Scrum sa nouvelle plateforme de commande en ligne, avec des sprints de deux semaines. Le comité de direction, habitué aux projets prédictifs, exige désormais chaque lundi un rapport de vingt pages donnant un pourcentage d'achèvement par module. Les développeurs y consacrent une demi-journée par semaine et le jugent inutile : aucun décideur n'assiste aux revues de sprint (Sprint Reviews), où l'incrément est pourtant présenté. Vous êtes le Scrum Master de l'équipe. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Rédiger vous-même le rapport hebdomadaire, afin que les développeurs restent concentrés sur l'objectif du sprint (Sprint Goal)." },
+        { "id": "b", "text": "Laisser le Product Owner décider seul de maintenir ou non ce rapport, puisqu'il est l'interlocuteur des décideurs." },
+        { "id": "c", "text": "Arrêter le rapport et expliquer au comité de direction que le cadre Scrum ne prévoit aucun document de ce type." },
+        { "id": "d", "text": "Proposer au comité de suivre l'avancement à la revue de sprint et sur un tableau de bord partagé." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le Scrum Master protège l'équipe, mais produire lui-même le rapport déplace le gaspillage sans traiter la cause : une gouvernance mal alignée sur la cadence agile.",
+        "b": "Le Product Owner décide du contenu du produit, pas des modalités de gouvernance ; s'en décharger sur lui laisse le malentendu entier.",
+        "c": "Refuser en invoquant le cadre est dogmatique : le besoin de visibilité du comité est légitime et doit être satisfait autrement."
+      },
+      "explanation": "La bonne réponse est d. En agile, la gouvernance s'appuie sur la cadence et la transparence : la revue de sprint montre un incrément réel toutes les deux semaines, et un tableau de bord partagé (radiateur d'information, information radiator) donne une visibilité continue sur le backlog et les objectifs. Un pourcentage d'achèvement par module mesure mal l'avancement d'un produit livré par incréments. Le Scrum Master, garant du cadre, aide l'organisation à comprendre ces mécanismes et propose au comité un mode de suivi qui répond à son besoin légitime de contrôle, sans gaspiller la capacité de l'équipe. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Gouvernance agile : la visibilité passe par la cadence (revue de sprint) et la transparence, pas par des rapports lourds.",
+      "tags": ["gouvernance", "changement-org", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T01-0305",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Chez le logisticien fictif Transalis, trois équipes agiles développent un système de gestion d'entrepôt. La gouvernance de portefeuille fixe des garde-fous (guardrails) : chaque Product Owner priorise librement son backlog dans le cadre de l'objectif de produit (Product Goal) et d'une enveloppe trimestrielle de capacité ; toute dépense hors enveloppe relève du responsable métier du portefeuille. Le Product Owner, Lucía Ortega, veut intégrer en urgence un module de déclaration douanière exigé par un grand client. Ce module nécessite un prestataire spécialisé pendant deux sprints, pour 140 k€ non prévus. Quelle est la MEILLEURE démarche ?",
+      "options": [
+        { "id": "a", "text": "Lucía soumet au responsable métier la demande chiffrée, avec la valeur attendue et les options possibles." },
+        { "id": "b", "text": "Lucía place le module en tête du backlog et décale d'autres éléments, puisque la priorisation lui appartient." },
+        { "id": "c", "text": "Les équipes absorbent le module pendant deux sprints en réduisant d'autant leur effort sur la dette technique." },
+        { "id": "d", "text": "Le Scrum Master soumet la demande au comité de portefeuille, en tant que garant du respect du cadre de gouvernance." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "La priorisation appartient bien à Lucía, mais le module exige 140 k€ hors enveloppe : ce point dépasse son garde-fou et relève du responsable métier.",
+        "c": "Le module exige une compétence externe ; sacrifier la dette technique sans décision ne règle pas le financement et dégrade la qualité.",
+        "d": "Le Scrum Master facilite le processus, mais la demande porte sur la valeur et le financement du produit : c'est au Product Owner de la porter."
+      },
+      "explanation": "La bonne réponse est a. La gouvernance agile délègue largement la décision grâce à des garde-fous (guardrails) : tant qu'elle reste dans l'objectif de produit et l'enveloppe de capacité, Lucía décide seule de l'ordre du backlog. Ici, le détail décisif est la dépense de 140 k€ non prévue pour un prestataire : elle franchit le seuil fixé par la gouvernance de portefeuille. La voie d'escalade prévue mène au responsable métier, et c'est le Product Owner, responsable de la valeur, qui doit présenter la demande, chiffrée et argumentée, avec des options comme un financement supplémentaire ou un arbitrage avec d'autres éléments. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Garde-fous agiles : le PO décide dans l'enveloppe ; au-delà, il escalade par la voie prévue.",
+      "tags": ["escalade", "gouvernance", "backlog"]
+    },
+    {
+      "id": "BUS-T01-0306",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet au rectorat fictif de l'académie de Mirande, chargé de choisir une plateforme d'apprentissage en ligne selon un plan prédictif. Le comité d'évaluation des offres, dont vous êtes membre, se réunit dans une semaine. En lisant les réponses, vous découvrez que la directrice commerciale de l'un des quatre candidats, Edunova, est votre belle-sœur. Vous n'avez jamais parlé du marché avec elle et vous êtes convaincu de pouvoir noter les offres en toute impartialité. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Participer à l'évaluation en notant l'offre d'Edunova avec une rigueur particulière, pour écarter tout soupçon." },
+        { "id": "b", "text": "Déclarer ce lien au sponsor et au service des achats, puis suivre leurs consignes de retrait." },
+        { "id": "c", "text": "Demander à un collègue de noter l'offre d'Edunova à votre place et continuer à évaluer les trois autres." },
+        { "id": "d", "text": "Proposer au comité d'écarter l'offre d'Edunova, afin de mettre la procédure à l'abri de toute contestation." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Votre bonne foi ne supprime pas le conflit d'intérêts apparent : sans déclaration, l'évaluation reste contestable, et la sévérité délibérée serait elle-même partiale.",
+        "c": "Se retirer d'une seule offre sans le déclarer laisse le conflit caché : en notant ses concurrents, vous influencez toujours le classement d'Edunova.",
+        "d": "Exclure un candidat à cause de votre lien personnel est inéquitable envers lui ; c'est à vous de vous retirer, pas à l'offre."
+      },
+      "explanation": "La bonne réponse est b. Le code de déontologie du PMI (Code of Ethics and Professional Conduct) demande de déclarer tout conflit d'intérêts, réel ou apparent, aux parties concernées, et de s'abstenir de participer à la décision tant qu'elles n'ont pas statué. La conviction d'être impartial ne suffit pas : c'est l'apparence de partialité qui fragilise la procédure et expose l'organisation à un recours. Les politiques d'achat, qui font partie des actifs organisationnels (OPA), prévoient en général la procédure à suivre ; le chef de projet la déclenche en informant le sponsor et le service des achats. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Conflit d'intérêts, même apparent : le déclarer et se retirer de la décision.",
+      "tags": ["ethique", "conformite"]
+    },
+    {
+      "id": "BUS-T01-0307",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "L'ONG fictive Aïda Secours modernise sa chaîne d'approvisionnement humanitaire au Sahel. Le projet est hybride : la construction de deux entrepôts régionaux suit un plan prédictif, tandis qu'une application de suivi des stocks est développée en itérations avec un Product Owner issu des opérations. Le dossier d'affaires (business case) vise à réduire de 30 % le délai de livraison des médicaments aux centres de santé. Le projet de charte, rédigé par un consultant, ne retient comme critères de réussite que le respect du budget, de l'échéancier et du périmètre. Vous devez soumettre la charte au sponsor la semaine prochaine. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Ajouter à la charte un suivi de l'indice de performance des coûts (CPI) et des délais (SPI) pour chaque phase." },
+        { "id": "b", "text": "Retenir la vélocité de l'équipe applicative comme principal indicateur de réussite de la partie itérative." },
+        { "id": "c", "text": "Définir avec le sponsor et les opérations des critères de résultat mesurables, dont le délai de livraison des médicaments." },
+        { "id": "d", "text": "Faire valider la charte en l'état, puis confier le suivi du délai de livraison au plan de gestion des bénéfices." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le CPI et le SPI sont utiles au pilotage, mais ils mesurent encore le triangle coût-délai : ils ne disent rien du délai de livraison visé par le dossier d'affaires.",
+        "b": "La vélocité est un outil de planification de l'équipe, pas un critère de réussite : elle mesure un volume de travail, pas le résultat obtenu pour les centres de santé.",
+        "d": "Le plan de gestion des bénéfices suivra bien ce résultat, souvent après la clôture, mais le projet doit être autorisé et jugé dès la charte sur ce qui justifie son existence."
+      },
+      "explanation": "La bonne réponse est c. Les critères de réussite d'un projet ne se limitent pas au triangle coût, délai et périmètre : un projet livré dans les temps mais qui ne réduit pas le délai de livraison des médicaments serait un échec au regard du dossier d'affaires. La charte doit donc inclure des critères mesurables liés aux résultats et aux bénéfices, définis avec le sponsor et les opérations qui en bénéficieront, avec une valeur de référence, une cible et une échéance de mesure. Le plan de gestion des bénéfices (benefits management plan) précisera ensuite le suivi, y compris après la clôture, mais il découle de ces critères et ne les remplace pas. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Critères de réussite : inscrire dès la charte les résultats visés par le dossier d'affaires, pas seulement le triangle.",
+      "tags": ["valeur", "gouvernance"]
+    },
+    {
+      "id": "BUS-T01-0308",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "La jeune pousse fictive Vetimo développe en Scrum une application de prise de rendez-vous pour cabinets vétérinaires. Un outil d'intelligence artificielle génère chaque semaine un tableau de bord pour les investisseurs ; il met en avant la vélocité, passée de 28 à 41 points en quatre sprints, comme indicateur de succès du produit. La directrice générale, Ingrid Solberg, propose d'en faire l'objectif annuel des équipes et de comparer leurs vélocités. Pourtant, le nombre de rendez-vous pris chaque semaine par les cabinets clients stagne. Vous accompagnez les équipes comme coach agile. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Soutenir la proposition, puisque la hausse de vélocité montre que les équipes livrent davantage de valeur à chaque sprint." },
+        { "id": "b", "text": "Paramétrer l'outil d'IA pour pondérer la vélocité par la complexité des stories et comparer les équipes équitablement." },
+        { "id": "c", "text": "Laisser le Product Owner fixer un objectif annuel de vélocité, puisqu'il est responsable de la valeur du produit." },
+        { "id": "d", "text": "Expliquer que la vélocité sert à planifier, puis proposer avec le PO des métriques de résultat, comme l'usage réel." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La vélocité mesure un volume de travail estimé, pas la valeur : la stagnation des rendez-vous montre justement que plus de points ne signifie pas plus de résultats.",
+        "b": "Les points d'estimation sont propres à chaque équipe ; les pondérer ne les rend pas comparables, et l'outil d'IA resterait centré sur un indicateur de production.",
+        "c": "Le Product Owner porte bien la valeur, mais fixer un objectif de vélocité pousse à gonfler les estimations au lieu de mesurer les résultats."
+      },
+      "explanation": "La bonne réponse est d. La vélocité est un outil de prévision interne à une équipe : elle aide à planifier, mais elle ne mesure ni la valeur ni la réussite. Transformée en objectif et en outil de comparaison, elle incite à gonfler les estimations (loi de Goodhart) sans améliorer le produit. Le détail décisif est la stagnation des rendez-vous pris : les métriques de réussite doivent porter sur les résultats, comme l'usage réel, la rétention des cabinets ou la satisfaction. Le coach agile éclaire la direction et aide le Product Owner à définir ces indicateurs. Un tableau de bord produit par une IA doit aussi être relu par un humain qui vérifie la pertinence de ce qu'il met en avant. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "La vélocité planifie, elle ne prouve pas la réussite : mesurer les résultats pour les utilisateurs.",
+      "tags": ["metriques-agiles", "ia", "valeur"]
+    },
+    {
+      "id": "BUS-T01-0309",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [1, 3],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 1,
+      "stem": "Vous lancez, selon un plan prédictif, la modernisation d'une ligne d'emboutissage chez l'équipementier automobile fictif Ferval. Lors du précédent projet du site, les décisions restaient bloquées des semaines : personne ne savait qui pouvait approuver un dépassement de budget ou une modification, et chaque responsable s'adressait directement au directeur d'usine. L'entreprise dispose d'une politique groupe de gestion de projet et d'une bibliothèque de modèles. Quelles sont les DEUX actions les plus appropriées pour établir la gouvernance du projet ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Centraliser toutes les décisions de changement à votre niveau, afin de raccourcir les délais d'approbation." },
+        { "id": "b", "text": "Définir, dans un plan de gouvernance validé par le sponsor, les droits de décision, les seuils et les voies d'escalade." },
+        { "id": "c", "text": "Attendre le premier blocage pour définir qui décide, afin d'adapter la gouvernance à un cas concret." },
+        { "id": "d", "text": "Laisser chaque responsable saisir le directeur d'usine, comme sur le précédent projet, pour rester réactif." },
+        { "id": "e", "text": "S'appuyer sur la politique groupe et les modèles existants, en les adaptant à la taille et aux risques du projet." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Décider de tout seul dépasse l'autorité du chef de projet : les changements au-delà de ses seuils relèvent du sponsor ou d'un comité de contrôle des changements (CCB).",
+        "c": "Définir la gouvernance après le premier blocage reproduit exactement l'échec du projet précédent : elle doit être posée dès le lancement.",
+        "d": "Des escalades directes et désordonnées vers le directeur d'usine sont la cause des blocages passés ; elles court-circuitent les niveaux de décision."
+      },
+      "explanation": "Les bonnes réponses sont b et e. Les blocages du projet précédent venaient de l'absence de règles de décision claires. Établir la gouvernance consiste à préciser qui décide de quoi (droits de décision), jusqu'à quel seuil de tolérance (tolerances) et par quelle voie d'escalade (escalation path) une décision remonte, puis à faire valider ce cadre par le sponsor. Il n'est pas nécessaire de tout inventer : la politique groupe et la bibliothèque de modèles sont des actifs organisationnels (OPA) qui fournissent la structure, les procédures et les rapports, à adapter à la taille et aux risques du projet. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Gouvernance au lancement : droits de décision, seuils et escalade validés, en partant des OPA.",
+      "tags": ["gouvernance", "escalade"]
+    },
+    {
+      "id": "BUS-T01-0310",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [1, 3],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "La compagnie d'assurance fictive Mutalia développe en Scrum un portail de déclaration de sinistres. Une nouvelle réglementation européenne sur la résilience numérique impose de démontrer la maîtrise des risques informatiques à chaque mise en production. L'audit interne s'inquiète : sans revues de phase, comment prouver que les règles de sécurité et de conformité sont respectées ? Le Product Owner, Yusuf Demir, et les développeurs souhaitent conserver une mise en production toutes les deux semaines. Quelles sont les DEUX propositions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Intégrer les exigences de sécurité et de conformité à la définition de terminé (Definition of Done), avec des preuves vérifiables." },
+        { "id": "b", "text": "Ajouter à la fin de chaque sprint une revue de phase où un comité signe la mise en production avant le déploiement." },
+        { "id": "c", "text": "Inviter l'audit interne aux revues de sprint et lui ouvrir l'accès au backlog et à la traçabilité des incréments." },
+        { "id": "d", "text": "Regrouper les mises en production par trimestre, pour permettre un audit complet de conformité avant chaque livraison." },
+        { "id": "e", "text": "Charger le Scrum Master de constituer un dossier de conformité à la fin de chaque release, à partir des notes de l'équipe." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Un comité qui signe chaque sprint réintroduit une revue de phase prédictive au rythme agile : il crée un goulet d'étranglement alors que les contrôles peuvent être intégrés au travail.",
+        "d": "Espacer les livraisons rassure l'audit mais sacrifie la cadence et le retour rapide des utilisateurs, alors que la règle peut être tenue à chaque mise en production.",
+        "e": "Un dossier rédigé après coup par le Scrum Master arrive trop tard pour prouver la maîtrise à chaque mise en production, et retire la qualité à l'équipe qui la produit."
+      },
+      "explanation": "Les bonnes réponses sont a et c. En agile, la gouvernance ne repose pas sur des revues de phase mais sur des contrôles intégrés au flux de travail et sur la transparence. Inscrire les exigences de sécurité et de conformité dans la définition de terminé garantit que chaque incrément les respecte, preuves à l'appui (tests automatisés, revues de code, analyses de vulnérabilités). Inviter l'audit interne aux revues de sprint et lui donner accès au backlog et à la traçabilité lui permet de vérifier en continu, sans ralentir la cadence. La nouvelle réglementation, élément de l'environnement externe, est ainsi intégrée aux règles du projet plutôt que traitée en fin de chaîne. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Conformité en agile : l'intégrer à la Definition of Done et la rendre visible, pas l'ajouter en revue de phase.",
+      "tags": ["conformite", "securite-it", "env-externe", "gouvernance"]
+    },
+    {
+      "id": "BUS-T01-0311",
+      "version": 1,
+      "domain": "business",
+      "task": 1,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez pour le distributeur d'énergie fictif Elvéa un projet hybride : la pose de 50 000 compteurs communicants suit un plan prédictif, et l'application client est développée en sprints avec un Product Owner. Le dossier d'affaires vise 60 % de clients actifs sur l'application à la fin du projet, dans trois mois. La revue mensuelle du comité de pilotage a lieu la semaine prochaine. D'après le tableau de bord, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "dashboard",
+        "title": "Tableau de bord du projet — mois 9 sur 12",
+        "tiles": [
+          { "label": "Indice de performance des délais (SPI)", "value": "1,02", "status": "ok" },
+          { "label": "Indice de performance des coûts (CPI)", "value": "0,98", "status": "ok" },
+          { "label": "Compteurs posés", "value": "46 200 / 50 000", "status": "ok" },
+          { "label": "Clients actifs sur l'application", "value": "21 % (cible 60 %)", "status": "bad" },
+          { "label": "Satisfaction des utilisateurs de l'application", "value": "2,9 / 5", "status": "warn" },
+          { "label": "Réclamations liées à la pose", "value": "−12 % sur 3 mois", "status": "ok" }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Annoncer au comité que le projet est en bonne voie, puisque les coûts, les délais et la pose des compteurs sont conformes." },
+        { "id": "b", "text": "Analyser avec le PO les causes de la faible adoption, puis présenter au comité le risque sur les bénéfices et des options." },
+        { "id": "c", "text": "Financer sur la réserve pour aléas une campagne de promotion de l'application pour atteindre la cible d'adoption." },
+        { "id": "d", "text": "Proposer au comité de ramener la cible d'adoption à 30 %, plus réaliste au vu du rythme constaté jusqu'ici." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le triangle est maîtrisé, mais l'adoption à 21 % pour une cible de 60 % met en péril le bénéfice qui justifie le projet : le taire donnerait une image trompeuse.",
+        "c": "Promouvoir l'application avant d'en analyser les causes traite le symptôme : la satisfaction de 2,9 sur 5 suggère un problème de produit qu'une campagne ne réglera pas.",
+        "d": "Abaisser la cible sans analyse revient à ajuster la mesure au résultat ; c'est au comité de décider d'un tel changement, sur la base d'options étayées."
+      },
+      "explanation": "La bonne réponse est b. Le tableau de bord montre un projet maîtrisé sur le triangle (SPI 1,02, CPI 0,98, 92 % des compteurs posés), mais un critère de réussite lié aux bénéfices est très en retard : 21 % de clients actifs pour une cible de 60 % à trois mois de la fin. La satisfaction de 2,9 sur 5 oriente vers une cause liée au produit plutôt qu'à la notoriété. Le chef de projet doit d'abord analyser ces causes avec le Product Owner, qui décide des évolutions du backlog, puis présenter au comité de pilotage le risque sur les bénéfices et des options chiffrées. Les métriques de réussite servent précisément à juger le projet sur sa valeur, pas seulement sur le respect du plan. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Triangle au vert, bénéfices au rouge : analyser la cause et alerter la gouvernance avec des options.",
+      "tags": ["valeur", "metriques-agiles", "gouvernance"]
+    }
+  ]
+}

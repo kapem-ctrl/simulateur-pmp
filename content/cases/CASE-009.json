@@ -1,0 +1,155 @@
+{
+  "id": "CASE-009",
+  "version": 1,
+  "title": "Construction de la ligne de tramway T3 de Lorvagne",
+  "approach": "predictive",
+  "scenario": "Le syndicat mixte des transports de l'agglomération de Lorvagne construit la ligne de tramway T3 : 9,4 km, 16 stations, un dépôt de maintenance et une sous-station électrique. Vous êtes chef de projet côté maître d'ouvrage. Le projet suit une approche prédictive : plan de management du projet approuvé, références de base (baselines) du périmètre, des coûts et de l'échéancier, et comité de contrôle des changements (CCB) mensuel présidé par le sponsor, Thibault Ravenel, directeur général du syndicat. La mise en service est fixée à la semaine 74 : l'État verse une subvention de 38 M€ à condition que la ligne soit ouverte au public avant cette date.\n\nNous sommes à la semaine 30. Le dévoiement des réseaux (eau, gaz, fibre), confié aux concessionnaires, aurait dû s'achever à la semaine 24. Le Gantt ci-joint montre l'avancement de chaque lot. Le chef de chantier de Ferrovia Sud, titulaire du marché à prix forfaitaire (FFP) de la plateforme et de la voie, attend ce dévoiement pour attaquer la section centrale.\n\nPour rattraper le temps perdu, le groupement de génie civil travaille de nuit sur l'avenue des Tilleuls. L'arrêté préfectoral qui autorise le chantier fixe un seuil de bruit nocturne ; les mesures du bureau de contrôle acoustique figurent dans le tableau des indicateurs. Plusieurs riverains ont déjà écrit à la mairie.\n\nL'Union des commerçants de l'avenue des Tilleuls, présidée par Rosalind Okafor, était classée « intérêt moyen, influence faible » au registre des parties prenantes ; le plan d'implication prévoit pour elle une lettre d'information mensuelle. Depuis la fermeture de deux carrefours, l'union a obtenu le soutien de trois conseillers communautaires et une pétition de 2 400 signatures. Ses demandes portent surtout sur l'accès des livraisons, la signalétique des commerces et la visibilité des vitrines derrière les palissades. La métropole a par ailleurs créé une commission d'indemnisation amiable, qu'elle préside et qui instruit les pertes de chiffre d'affaires.\n\nEnfin, Ferrovia Sud accumule les difficultés : soudures de rails non conformes, plans d'exécution remis en retard et rythme de pose inférieur à son engagement contractuel. Son directeur propose de « tout régler » en échange d'une rallonge de 1,5 M€ versée hors avenant, et le directeur technique du syndicat suggère de résilier le marché pour faute.",
+  "exhibits": [
+    {
+      "kind": "gantt",
+      "title": "Échéancier de la ligne T3 — semaine 30",
+      "unit": "semaines",
+      "tasks": [
+        { "id": "T1", "name": "Dévoiement des réseaux", "start": 0, "duration": 24, "progress": 80, "critical": true },
+        { "id": "T2", "name": "Construction du dépôt", "start": 10, "duration": 40, "progress": 52 },
+        { "id": "T3", "name": "Plateforme et voie", "start": 24, "duration": 30, "deps": ["T1"], "progress": 5, "critical": true },
+        { "id": "T4", "name": "Stations et quais", "start": 30, "duration": 22, "deps": ["T1"], "progress": 0 },
+        { "id": "T5", "name": "Alimentation électrique", "start": 36, "duration": 18, "progress": 0 },
+        { "id": "T6", "name": "Aménagements paysagers", "start": 52, "duration": 10, "deps": ["T4"], "progress": 0 },
+        { "id": "T7", "name": "Essais et marche à blanc", "start": 54, "duration": 12, "deps": ["T3", "T5"], "progress": 0, "critical": true },
+        { "id": "T8", "name": "Homologation sécurité", "start": 66, "duration": 8, "deps": ["T7"], "progress": 0, "critical": true },
+        { "id": "M1", "name": "Mise en service", "start": 74, "duration": 0, "deps": ["T8"], "milestone": true, "critical": true }
+      ],
+      "today": 30,
+      "note": "Les tâches en rouge sont sur le chemin critique. La marge des aménagements paysagers est de 12 semaines."
+    },
+    {
+      "kind": "table",
+      "title": "Indicateurs de contrôle — semaine 30",
+      "columns": ["Indicateur", "Seuil ou engagement", "Mesuré", "Source"],
+      "rows": [
+        ["Bruit nocturne, avenue des Tilleuls (22 h – 6 h)", "60 dB(A) maximum (arrêté préfectoral)", "68 dB(A) en moyenne sur 9 nuits", "Bureau de contrôle acoustique"],
+        ["Rails posés (cumul)", "3,4 km (engagement contractuel)", "2,1 km", "Rapport mensuel Ferrovia Sud"],
+        ["Soudures de rails non conformes", "2 maximum par km (cahier des charges)", "7 par km", "Contrôle qualité du maître d'ouvrage"],
+        ["Plans d'exécution remis à temps", "95 %", "71 %", "Registre documentaire"],
+        ["Satisfaction des commerçants", "3,5 / 5 visé", "2,1 / 5", "Enquête trimestrielle"]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-009-Q1",
+      "caseId": "CASE-009",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 8,
+      "enablers": [7, 8],
+      "approach": "predictive",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Lors de la revue de la semaine 30, le sponsor vous demande ce que révèle l'échéancier et quelle menace pèse sur la subvention de l'État. Quelle est la MEILLEURE interprétation ?",
+      "options": [
+        { "id": "a", "text": "Le dévoiement des réseaux, critique et achevé à 80 % six semaines après sa fin prévue, décale la voie, les essais et l'homologation : il faut chiffrer ce retard et étudier la compression." },
+        { "id": "b", "text": "La construction du dépôt, avancée à 52 % seulement, est le principal risque pour la mise en service : il faut renforcer ses équipes avant de traiter les autres lots du chantier." },
+        { "id": "c", "text": "Les aménagements paysagers n'ont pas commencé alors que les stations dont ils dépendent sont prévues : il faut les avancer pour sécuriser la date d'ouverture de la ligne." },
+        { "id": "d", "text": "Le retard du dévoiement reste sans effet sur la mise en service puisque les stations et l'alimentation électrique peuvent démarrer à leur date : il suffit de le surveiller." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le dépôt n'est pas sur le chemin critique et son avancement (52 % après 20 semaines sur 40) correspond au plan : il ne menace pas le jalon.",
+        "c": "Les aménagements paysagers disposent de 12 semaines de marge et ne commencent qu'à la semaine 52 : ils ne sont ni en retard ni critiques.",
+        "d": "Le dévoiement est sur le chemin critique : tout retard non rattrapé se reporte sur la voie, les essais, l'homologation et donc sur la mise en service."
+      },
+      "explanation": "Le Gantt montre que le dévoiement des réseaux (T1) devait finir à la semaine 24 ; à la semaine 30, il n'est achevé qu'à 80 %. Cette tâche est sur le chemin critique (critical path) : la plateforme et la voie (T3) en dépendent, puis les essais (T7), l'homologation (T8) et le jalon de mise en service (M1) lié à la subvention de 38 M€. Le chef de projet analyse donc l'écart d'échéancier, estime le décalage induit sur le jalon et étudie les options de compression, comme l'exécution accélérée (fast tracking) ou l'ajout de ressources (crashing), avant de les présenter au CCB. Le dépôt et les aménagements paysagers ne sont pas critiques et respectent leur plan. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Un retard sur le chemin critique décale le jalon : analyser l'écart, puis étudier la compression de l'échéancier.",
+      "tags": ["estimation"]
+    },
+    {
+      "id": "CASE-009-Q2",
+      "caseId": "CASE-009",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 2,
+      "enablers": [5, 6, 7],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Le groupement de génie civil souhaite poursuivre les travaux de nuit sur l'avenue des Tilleuls, indispensables selon lui au rattrapage du retard. D'après le tableau des indicateurs, quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Poursuivre les travaux de nuit pour protéger la subvention et demander à la préfecture une dérogation au seuil de bruit dès que le dossier technique sera prêt." },
+        { "id": "b", "text": "Rappeler au groupement que les amendes éventuelles lui seront refacturées, conformément au marché, et le laisser organiser librement ses horaires de travail." },
+        { "id": "c", "text": "Suspendre les opérations bruyantes de nuit, définir avec le groupement des mesures correctives et contrôler le retour sous le seuil avant toute reprise." },
+        { "id": "d", "text": "Transmettre les mesures acoustiques au sponsor et lui demander de décider s'il accepte le risque juridique pour préserver la date de mise en service." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Continuer à dépasser un seuil réglementaire en attendant une éventuelle dérogation maintient le projet dans l'illégalité et l'expose à un arrêt du chantier.",
+        "b": "Transférer le coût des amendes ne rend pas le chantier conforme : le maître d'ouvrage reste responsable du respect de l'arrêté et des riverains.",
+        "d": "Le chef de projet peut et doit faire respecter une exigence réglementaire ; il informe le sponsor, mais la conformité ne se négocie pas contre un délai."
+      },
+      "explanation": "Le tableau montre un bruit nocturne moyen de 68 dB(A) pour un seuil réglementaire de 60 dB(A) : le projet n'est pas conforme à l'arrêté préfectoral. Le chef de projet analyse les conséquences du non-respect (arrêt du chantier, sanctions, perte de confiance des riverains) et détermine les mesures nécessaires : suspension des opérations les plus bruyantes, écrans acoustiques, matériel moins bruyant ou replanification de jour. Il mesure ensuite la conformité avant toute reprise et rend compte au sponsor ; les conséquences sur l'échéancier passent par la maîtrise intégrée des changements (integrated change control). Une dérogation peut être étudiée, mais pas en continuant à enfreindre la règle. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Non-conformité réglementaire constatée : faire cesser l'écart, corriger, mesurer, puis traiter l'impact sur le délai par le processus de changement.",
+      "tags": ["conformite", "durabilite"]
+    },
+    {
+      "id": "CASE-009-Q3",
+      "caseId": "CASE-009",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 4,
+      "enablers": [2, 4, 6],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Rosalind Okafor vous écrit que l'Union des commerçants demandera aux conseillers communautaires de bloquer le prochain financement si « rien ne change ». Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Orienter l'Union vers la commission d'indemnisation amiable de la métropole, qui est l'instance prévue pour compenser les pertes subies pendant les travaux." },
+        { "id": "b", "text": "Passer l'Union de la lettre mensuelle à une réunion d'information trimestrielle avec les élus, afin de présenter l'avancement global du chantier." },
+        { "id": "c", "text": "Signaler la menace au sponsor pour qu'il rencontre lui-même les conseillers communautaires et désamorce le risque sur le financement de la ligne." },
+        { "id": "d", "text": "Rencontrer l'Union, réévaluer son influence au registre et convenir de mesures sur les livraisons, la signalétique et les vitrines, intégrées au plan d'implication." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La commission est utile pour les pertes financières, mais elle est pilotée par la métropole et ne répond pas aux demandes principales de l'Union : accès des livraisons, signalétique et visibilité.",
+        "b": "Changer la fréquence d'une communication descendante ne traite pas les besoins exprimés et repose sur une analyse de l'influence devenue fausse.",
+        "c": "L'escalade est prématurée : le chef de projet n'a pas encore rencontré l'Union ni ajusté le plan d'implication, leviers qui relèvent de son rôle."
+      },
+      "explanation": "L'Union était classée « influence faible », mais elle a désormais le soutien de trois élus et une pétition : son analyse au registre des parties prenantes (stakeholder register) est obsolète. Le chef de projet la rencontre pour comprendre ses besoins, réévalue son pouvoir et son intérêt, puis adapte le plan d'implication des parties prenantes (stakeholder engagement plan) avec des mesures concrètes qui relèvent du projet : créneaux et accès de livraison, signalétique des commerces, palissades ajourées ou décorées. Orienter vers la commission d'indemnisation est une bonne pratique, mais le scénario précise que les demandes portent surtout sur l'accès et la visibilité, et non sur l'argent : c'est le détail qui fait préférer la rencontre directe. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Partie prenante dont l'influence grandit : la rencontrer, réévaluer son classement et adapter le plan d'implication à ses besoins réels.",
+      "tags": ["escalade"]
+    },
+    {
+      "id": "CASE-009-Q4",
+      "caseId": "CASE-009",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "process",
+      "task": 5,
+      "enablers": [4, 5, 8],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Face aux écarts de Ferrovia Sud, à la proposition de rallonge de son directeur et à la suggestion de résiliation du directeur technique, quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Résilier le marché pour faute et relancer une consultation, les trois indicateurs du fournisseur étant tous défavorables." },
+        { "id": "b", "text": "Comparer les performances de Ferrovia Sud aux clauses du marché et documenter chaque écart avec les mesures du tableau." },
+        { "id": "c", "text": "Accepter la rallonge de 1,5 M€ sur la réserve pour aléas, afin d'obtenir rapidement un rythme de pose conforme." },
+        { "id": "d", "text": "Donner directement des consignes de travail aux soudeurs de Ferrovia Sud pour corriger les défauts sur la section posée." },
+        { "id": "e", "text": "Tenir une revue de performance formelle avec Ferrovia Sud pour exiger un plan de rattrapage et rappeler les pénalités prévues." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "La résiliation est une mesure extrême, juridiquement risquée et très pénalisante pour le délai : elle ne s'envisage qu'après avoir documenté les manquements et utilisé les leviers contractuels.",
+        "c": "Le marché est à prix forfaitaire : le risque de performance appartient au titulaire, et verser une somme hors avenant contourne la maîtrise des changements et la gouvernance du contrat.",
+        "d": "Le maître d'ouvrage gère le contrat, pas le personnel du titulaire : diriger ses soudeurs crée un risque juridique et brouille les responsabilités sur la qualité."
+      },
+      "explanation": "Le tableau montre trois écarts du titulaire : 2,1 km de rails posés pour 3,4 km promis, 7 soudures non conformes par km pour 2 au maximum, et 71 % de plans remis à temps pour 95 %. Le chef de projet évalue d'abord les performances du fournisseur par rapport aux clauses du marché et documente les écarts, base de toute action contractuelle. Il organise ensuite une revue de performance formelle (procurement performance review) pour exiger un plan de rattrapage et rappeler les pénalités. Dans un marché à prix forfaitaire (firm fixed price), le vendeur porte le risque de coût : une rallonge hors avenant serait irrégulière. La résiliation reste possible plus tard, si le plan échoue. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Fournisseur défaillant : mesurer les écarts au contrat, puis revue de performance formelle et leviers contractuels, avant toute résiliation.",
+      "tags": ["contrats"]
+    }
+  ]
+}

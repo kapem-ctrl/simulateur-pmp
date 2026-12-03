@@ -1,0 +1,155 @@
+{
+  "id": "CASE-014",
+  "version": 1,
+  "title": "Seconde ligne de cellules de batteries à Brévilliers",
+  "approach": "predictive",
+  "scenario": "Voltaris Énergie, fabricant de cellules de batteries lithium-fer-phosphate, construit une seconde ligne de production sur son site de Brévilliers. Vous êtes chef de projet. Le projet suit une approche prédictive : plan de management du projet, références de base (baselines) du périmètre, des coûts et de l'échéancier, et comité de contrôle des changements (CCB) présidé par le sponsor, Rafael Montoya, directeur industriel. Le budget à terminaison (BAC) est de 120 M€ pour 18 mois. Le jalon « première cellule qualifiée », prévu en semaine 60, figure au contrat signé avec le constructeur automobile Norvane, avec une pénalité de 400 000 € par semaine de retard. Le plan de gouvernance vous laisse traiter les écarts qui ne décalent pas ce jalon et qui maintiennent l'estimation à terminaison à moins de 5 % au-dessus du BAC ; au-delà, le CCB décide.\n\nNous sommes en semaine 35, à la fin du mois 8. Depuis le mois 3, l'intégrateur Kessler Automation travaille avec une productivité inférieure de 15 % à celle prévue, faute de techniciens qualifiés sur le marché, et la situation devrait durer. Rafael a décidé que tout retard serait rattrapé par des équipes de nuit et des heures supplémentaires pour tenir le jalon. Le bureau d'études confirme que les estimations initiales du travail restant restent valables. Cette semaine, deux nouveaux retards sont annoncés : le formateur certifié des opérateurs est indisponible, ce qui décale la formation de trois semaines, et l'installateur de la salle sèche annonce deux semaines de retard sur les finitions.\n\nEn relisant les plans, Thandiwe Mokoena, responsable hygiène, sécurité et environnement, découvre qu'une modification approuvée au mois 5 porte le stockage d'électrolyte de la ligne 2 à 30 tonnes, alors que l'arrêté préfectoral d'autorisation du site le limite à 24 tonnes. La cuve doit être installée en semaine 44. Son fournisseur propose de livrer à la place deux petites cuves totalisant 20 tonnes, ce qui réduirait l'autonomie de production de la ligne de trois jours à deux.\n\nEnfin, après l'incendie très médiatisé d'une usine de batteries à l'étranger, l'association de riverains « Brévilliers Respire », présidée par Odile Ferrand, a lancé une pétition qui réunit 2 300 signatures et réclame une réunion publique. Le registre des parties prenantes (stakeholder register), établi au lancement, classe l'association avec un pouvoir faible et un intérêt faible ; le plan d'implication ne prévoyait que l'enquête publique réglementaire, achevée depuis un an. Le maire, Karim Belkacem, favorable au projet et à ses 400 emplois, vous demande d'« éviter que cela devienne une affaire politique ».",
+  "exhibits": [
+    {
+      "kind": "gantt",
+      "title": "Échéancier de référence de la ligne 2 (extrait)",
+      "unit": "semaines",
+      "tasks": [
+        { "id": "T1", "name": "Génie civil du bâtiment", "start": 0, "duration": 20, "progress": 100, "critical": true },
+        { "id": "T2", "name": "Salle sèche", "start": 20, "duration": 18, "deps": ["T1"], "progress": 65, "critical": true },
+        { "id": "T3", "name": "Livraison machines enduction", "start": 8, "duration": 28, "progress": 90 },
+        { "id": "T4", "name": "Installation des machines", "start": 38, "duration": 10, "deps": ["T2", "T3"], "critical": true },
+        { "id": "T5", "name": "Formation des opérateurs", "start": 30, "duration": 12, "progress": 20 },
+        { "id": "T6", "name": "Mise en service", "start": 48, "duration": 12, "deps": ["T4", "T5"], "critical": true },
+        { "id": "M1", "name": "Première cellule qualifiée", "start": 60, "duration": 0, "deps": ["T6"], "milestone": true, "critical": true },
+        { "id": "T7", "name": "Montée en cadence", "start": 60, "duration": 16, "deps": ["M1"] }
+      ],
+      "today": 35,
+      "note": "Barres rouges : chemin critique. Les durées affichées sont celles de la référence de base, avant les retards annoncés cette semaine."
+    },
+    {
+      "kind": "scurve",
+      "title": "Courbe en S de la valeur acquise (M€ cumulés)",
+      "xLabel": "Mois",
+      "yLabel": "M€ cumulés",
+      "x": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M10", "M11", "M12"],
+      "series": [
+        { "name": "PV", "values": [4, 10, 18, 28, 40, 52, 63, 72, 80, 88, 95, 101], "style": "dashed" },
+        { "name": "EV", "values": [4, 9, 16, 25, 35, 45, 54, 61, null, null, null, null] },
+        { "name": "AC", "values": [4, 10, 18, 29, 41, 53, 64, 73, null, null, null, null] }
+      ],
+      "note": "Douze premiers mois d'un projet de 18 mois ; BAC = 120 M€. Fin du mois 8 : PV = 72, EV = 61, AC = 73."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-014-Q1",
+      "caseId": "CASE-014",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 8,
+      "enablers": [7, 8],
+      "approach": "predictive",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Les retards de la formation (trois semaines) et de la salle sèche (deux semaines) sont annoncés le même jour. D'après l'échéancier, quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Traiter d'abord le retard de la formation, le plus long des deux, en cherchant un autre formateur certifié, même à un coût plus élevé." },
+        { "id": "b", "text": "Analyser avec l'installateur de la salle sèche, sur le chemin critique, les options de compression pour protéger le jalon de la semaine 60." },
+        { "id": "c", "text": "Soumettre au CCB une demande de changement unique pour rebaseliner l'échéancier en intégrant les deux retards annoncés cette semaine." },
+        { "id": "d", "text": "Consigner les deux retards dans le rapport mensuel, les marges de l'échéancier permettant a priori de les absorber sans effet sur le jalon." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La formation (T5) se termine en semaine 42 et la mise en service ne commence qu'en semaine 48 : sa marge de six semaines absorbe le retard de trois semaines.",
+        "c": "Rebaseliner avant d'avoir cherché à rattraper le retard est prématuré, et le retard de la formation ne justifie aucun changement de la référence de base.",
+        "d": "La salle sèche (T2) est sur le chemin critique, sans marge : ses deux semaines de retard décalent directement le jalon contractuel si rien n'est fait."
+      },
+      "explanation": "L'analyse des écarts d'échéancier commence par leur position par rapport au chemin critique (critical path). La salle sèche (T2) est critique : deux semaines de retard repoussent l'installation des machines, la mise en service et le jalon « première cellule qualifiée » à la semaine 62, soit 800 000 € de pénalités. La formation (T5) dispose d'une marge totale (total float) de six semaines et absorbe son retard. Le chef de projet étudie donc d'abord avec l'installateur des techniques de compression : chevauchement (fast tracking) ou ajout de ressources (crashing). Si le jalon ne peut pas être protégé, le décalage dépasse son seuil d'autorité et il soumettra une demande de changement au CCB. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Retard annoncé : regarder d'abord le chemin critique et la marge ; une tâche avec marge suffisante n'affecte pas la date de fin.",
+      "tags": []
+    },
+    {
+      "id": "CASE-014-Q2",
+      "caseId": "CASE-014",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 6,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Le contrôleur de gestion vous demande l'estimation à terminaison (EAC) à présenter au prochain CCB. D'après la courbe en S et le scénario, quelle estimation est la plus appropriée ?",
+      "options": [
+        { "id": "a", "text": "Environ 132 M€ (AC + BAC − EV) : l'écart vient de difficultés passées et le travail restant se déroulera au coût prévu." },
+        { "id": "b", "text": "Environ 144 M€ (BAC / CPI) : la faible productivité de l'intégrateur continuera de peser sur le coût du travail restant." },
+        { "id": "c", "text": "Une estimation ascendante du travail restant, refaite par le bureau d'études, ajoutée au coût réel déjà engagé (AC + ETC)." },
+        { "id": "d", "text": "Environ 156 M€, car le rattrapage du retard par des équipes de nuit alourdira aussi le coût : AC + (BAC − EV) / (CPI × SPI)." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La formule de l'écart ponctuel suppose que la cause a disparu ; or la pénurie de techniciens devrait durer et le CPI de 0,84 se maintenir.",
+        "b": "BAC / CPI prolonge la tendance des coûts, mais ignore que le retard (SPI de 0,85) sera rattrapé par des heures supplémentaires coûteuses, décidées par le sponsor.",
+        "c": "Une réestimation ascendante se justifie quand les estimations initiales ne sont plus valables ; le bureau d'études confirme au contraire qu'elles le restent."
+      },
+      "explanation": "À la fin du mois 8, EV = 61, AC = 73 et PV = 72 : CPI = 61/73 ≈ 0,84 et SPI = 61/72 ≈ 0,85. Le choix de la formule dépend des causes. L'écart de coût est durable (productivité de l'intégrateur), ce qui écarte la formule de l'écart ponctuel. Les estimations initiales restent valables, ce qui écarte l'estimation ascendante (bottom-up). Surtout, le sponsor impose de rattraper le retard par des équipes de nuit : le délai pèsera aussi sur les coûts, d'où EAC = AC + (BAC − EV)/(CPI × SPI) = 73 + 59/0,71 ≈ 156 M€. Cette estimation dépasse de loin le seuil de 5 % : le chef de projet la présente au CCB avec ses hypothèses et des options de redressement. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "EAC : AC + (BAC − EV)/(CPI × SPI) quand le retard doit être rattrapé et pèse aussi sur les coûts.",
+      "tags": ["evm", "gouvernance"]
+    },
+    {
+      "id": "CASE-014-Q3",
+      "caseId": "CASE-014",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 2,
+      "enablers": [3, 5, 6],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Thandiwe vous informe que la cuve prévue dépasserait la quantité d'électrolyte autorisée par l'arrêté préfectoral. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Faire analyser par Thandiwe les conséquences d'un dépassement et les options possibles, puis soumettre au CCB une demande de changement chiffrée." },
+        { "id": "b", "text": "Maintenir l'installation de la cuve de 30 tonnes en semaine 44 et déposer en parallèle une demande de modification de l'autorisation en préfecture." },
+        { "id": "c", "text": "Accepter la proposition du fournisseur de livrer deux cuves de 20 tonnes au total, une solution conforme qui ne retarde pas l'installation." },
+        { "id": "d", "text": "Informer Norvane du risque de non-conformité et lui demander si elle accepte une autonomie de production de la ligne réduite à deux jours." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Installer une capacité supérieure à l'autorisation avant toute décision de la préfecture exposerait le site à une exploitation non conforme, avec sanctions et risque d'arrêt.",
+        "c": "La solution est conforme, mais elle modifie un changement approuvé et réduit la performance de la ligne : c'est au CCB d'en décider, au vu de l'analyse d'impact.",
+        "d": "Consulter le client sur une seule option, avant toute analyse et sans passer par la gouvernance, est prématuré ; sa position pourra éclairer la décision du CCB."
+      },
+      "explanation": "La non-conformité est encore évitable, puisque la cuve n'est pas installée. Le chef de projet fait d'abord confirmer l'exigence et analyser les conséquences du non-respect (sanctions, arrêt d'exploitation, atteinte à la réputation) ainsi que les options : réduire la capacité, ou demander une modification de l'autorisation, avec leurs délais et leurs coûts. Comme toute option touche une modification déjà approuvée, la performance de la ligne et peut-être l'échéancier, elle suit la maîtrise intégrée des changements (integrated change control) : demande de changement chiffrée, décision du CCB, mise à jour des plans. Les deux petites cuves sont l'option la plus tentante, car conforme et rapide, mais l'accepter seul reviendrait à modifier le périmètre sans décision du CCB. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Écart de conformité détecté avant qu'il se produise : analyser conséquences et options, puis décision du CCB, même pour la solution conforme.",
+      "tags": ["conformite", "gouvernance"]
+    },
+    {
+      "id": "CASE-014-Q4",
+      "caseId": "CASE-014",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "people",
+      "task": 4,
+      "enablers": [2, 4, 6],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "La pétition de « Brévilliers Respire » prend de l'ampleur et le maire s'inquiète. Quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Mettre à jour l'analyse des parties prenantes : l'association a désormais une influence et un intérêt élevés, et le plan d'implication doit être adapté." },
+        { "id": "b", "text": "Demander au maire, favorable au projet, de rencontrer l'association à votre place pour apaiser les inquiétudes avant qu'elles ne s'étendent." },
+        { "id": "c", "text": "Publier un communiqué rappelant que l'enquête publique est achevée et que le projet respecte l'autorisation préfectorale en vigueur." },
+        { "id": "d", "text": "Rencontrer Odile Ferrand avec Thandiwe pour comprendre les craintes de l'association et présenter les mesures de prévention des incendies." },
+        { "id": "e", "text": "Organiser une réunion publique où Rafael Montoya présentera les 400 emplois créés et les retombées économiques de la ligne 2 pour la commune." }
+      ],
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "Déléguer le dialogue au maire évite le contact direct avec l'association et l'expose politiquement, ce qu'il souhaite justement éviter ; le projet doit porter lui-même ses réponses.",
+        "c": "Une communication à sens unique ignore les craintes de sécurité et serait inexacte : la cuve prévue dépasse aujourd'hui la quantité autorisée.",
+        "e": "Mettre en avant les emplois ne répond pas à la crainte d'incendie qui motive la pétition et risque d'être perçu comme une diversion."
+      },
+      "explanation": "Le classement de l'association, fait au lancement, n'est plus exact : avec 2 300 signatures et l'attention du maire, son influence et son intérêt sont devenus élevés. Le chef de projet met donc à jour l'analyse des parties prenantes et le plan d'implication (stakeholder engagement plan) pour viser un niveau d'engagement adapté. Ensuite, il instaure un climat de confiance en rencontrant directement la présidente avec la responsable HSE : écouter les craintes liées au risque d'incendie et y répondre par des faits, par exemple les mesures de prévention et un dispositif d'échange régulier. Le communiqué serait à la fois à sens unique et inexact au regard du dépassement de la quantité d'électrolyte autorisée, et la réunion centrée sur l'emploi ne répond pas à la crainte exprimée. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Partie prenante dont l'influence grandit : mettre à jour son analyse et son plan d'implication, puis dialoguer directement sur ses préoccupations réelles.",
+      "tags": ["securite-it"]
+    }
+  ]
+}

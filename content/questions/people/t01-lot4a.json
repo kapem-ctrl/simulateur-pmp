@@ -1,0 +1,320 @@
+{
+  "domain": "people",
+  "task": 1,
+  "questions": [
+    {
+      "id": "PEO-T01-0301",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour Aquanor, régie fictive qui construit une usine de dessalement d'eau de mer. La charte du projet (project charter) fixe la vision : « sécuriser l'approvisionnement en eau potable de la côte au moindre coût ». La référence de base de l'échéancier (schedule baseline) est approuvée et les études de détail sont à mi-parcours. Le conseil d'administration, renouvelé après les élections régionales, adopte un plan climat qui impose que toute nouvelle installation soit alimentée à 100 % par des énergies renouvelables. Le sponsor vous transmet le plan sans commentaire. Votre ingénieur principal propose de rédiger dès aujourd'hui une demande de changement pour ajouter une centrale solaire au périmètre. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Organiser avec le sponsor et les parties prenantes clés une révision de la vision et des critères de réussite, puis évaluer les impacts sur les références de base." },
+        { "id": "b", "text": "Rédiger la demande de changement avec l'ingénieur et la soumettre au comité de contrôle des changements (CCB), accompagnée d'une analyse d'impact sur le coût et le délai." },
+        { "id": "c", "text": "Poursuivre les études selon les références de base, la charte signée restant le document de référence tant que le sponsor ne l'a pas formellement modifiée." },
+        { "id": "d", "text": "Mettre à jour l'énoncé de vision de la charte pour y intégrer l'objectif renouvelable, puis le diffuser à l'équipe et aux parties prenantes." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "La demande de changement viendra, mais trop tôt : la centrale solaire n'est qu'une solution parmi d'autres, et la vision « au moindre coût » entre en tension avec le plan climat. Il faut d'abord redéfinir avec le sponsor ce que signifie la réussite.",
+        "c": "Le contexte a changé de façon majeure : continuer sur une vision devenue incohérente avec la stratégie de l'organisation fait courir le risque de livrer une usine non conforme au plan climat.",
+        "d": "La charte et sa vision appartiennent au sponsor et aux parties prenantes clés : le chef de projet ne la réécrit pas seul, sans quoi la vision ne serait plus partagée."
+      },
+      "explanation": "La bonne réponse est a. Maintenir la vision à jour, c'est réagir quand l'environnement externe ou la stratégie change. Ici, le plan climat ne modifie pas seulement le périmètre : il remet en cause l'arbitrage central de la vision (« au moindre coût »). Le chef de projet réunit donc le sponsor et les parties prenantes clés pour reformuler la vision et les critères de réussite (énergie renouvelable, coût acceptable, délai). Ce n'est qu'ensuite qu'il évalue les options (centrale solaire, contrat d'achat d'électricité verte…) et prépare, par la maîtrise intégrée des changements, les demandes de changement nécessaires sur les références de base. Commencer par une demande de changement figerait une solution avant d'avoir aligné les parties prenantes sur le but. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Contexte stratégique modifié : revoir d'abord la vision avec le sponsor, ensuite seulement les demandes de changement.",
+      "tags": ["durabilite", "env-externe", "gouvernance"]
+    },
+    {
+      "id": "PEO-T01-0302",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'application de paiement mobile de la Banque Orsalis, établissement fictif. L'objectif de produit (Product Goal) est de « devenir l'application de paiement entre particuliers préférée des 18-30 ans ». Au milieu du sprint 9, un concurrent lance un service gratuit équivalent, et la direction demande au Product Owner, Kofi, de réorienter le produit vers les paiements chez les petits commerçants. Kofi vous confie que l'objectif de produit lui semble dépassé. L'objectif du sprint en cours, sécuriser l'authentification forte, reste utile quelle que soit l'orientation retenue. Les développeurs se demandent s'il faut arrêter le sprint. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Proposer à Kofi d'annuler le sprint, l'orientation du produit ayant changé, et de tenir un nouveau Sprint Planning dès que la direction aura précisé sa demande." },
+        { "id": "b", "text": "Aider Kofi à redéfinir l'objectif de produit avec les parties prenantes et à réordonner le backlog produit, en laissant le sprint se poursuivre." },
+        { "id": "c", "text": "Rédiger avec les développeurs un objectif de produit centré sur les commerçants, puis le soumettre à Kofi et à la direction lors de la revue de sprint." },
+        { "id": "d", "text": "Demander à la direction de maintenir l'objectif actuel jusqu'à la fin de la release, afin de préserver la stabilité de l'équipe et la prévisibilité des livraisons." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "L'annulation d'un sprint, décidée par le Product Owner, ne se justifie que si l'objectif de sprint (Sprint Goal) devient obsolète. Or l'authentification forte reste utile : annuler gaspillerait du travail à valeur.",
+        "c": "L'objectif de produit relève de la responsabilité du Product Owner. Le Scrum Master et les développeurs peuvent y contribuer, mais pas le rédiger à sa place.",
+        "d": "Le marché a changé : maintenir un objectif dépassé pour la stabilité de l'équipe sacrifie la valeur. En agile, l'objectif de produit s'adapte aux nouvelles informations."
+      },
+      "explanation": "La bonne réponse est b. En Scrum, l'objectif de produit (Product Goal) est l'engagement du backlog produit ; le Product Owner en est responsable et le fait évoluer lorsque le contexte change, ici l'arrivée d'un concurrent gratuit et une nouvelle orientation de la direction. Le Scrum Master l'aide à mener cette révision avec les parties prenantes, à la rendre transparente et à réordonner le backlog produit en conséquence. Le détail décisif est que l'objectif de sprint reste valable : rien ne justifie d'annuler le sprint, qui se termine normalement. La revue de sprint (Sprint Review) sera l'occasion de présenter l'objectif révisé et d'en discuter avec les parties prenantes. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Product Goal dépassé : le PO le révise avec les parties prenantes ; le sprint continue tant que son Sprint Goal garde sa valeur.",
+      "tags": ["scrum-roles", "env-externe", "backlog"]
+    },
+    {
+      "id": "PEO-T01-0303",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet au rectorat fictif de Valmoré, chargé d'équiper 40 collèges d'un environnement numérique de travail. Le projet suit une approche prédictive et vous préparez la charte du projet (project charter). Le sponsor, directeur académique, vous remet un énoncé de vision (vision statement) qu'il a rédigé seul : « Faire du numérique un levier de réussite pour tous les élèves ». Lors de vos premiers échanges, les principaux parlent surtout de communication avec les familles, les enseignants de ressources pédagogiques, et le conseil départemental, qui finance le matériel, de maîtrise des coûts de maintenance. Que devez-vous faire avant de soumettre la charte à l'approbation ?",
+      "options": [
+        { "id": "a", "text": "Reprendre l'énoncé du sponsor tel quel dans la charte, puis présenter la vision aux principaux et aux enseignants lors de la réunion de lancement." },
+        { "id": "b", "text": "Envoyer à tous les enseignants et à toutes les familles un questionnaire en ligne sur leurs attentes, puis en faire la synthèse dans le plan de projet." },
+        { "id": "c", "text": "Réunir le sponsor et des représentants des parties prenantes clés pour préciser ensemble la vision et les critères de réussite de la charte." },
+        { "id": "d", "text": "Reporter l'examen des attentes divergentes au recueil des exigences (requirements), une fois le plan de management du périmètre établi." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Présenter une vision rédigée par une seule personne ne la rend pas commune : les attentes divergentes resteraient cachées jusqu'aux premiers livrables.",
+        "b": "Un questionnaire massif peut être utile plus tard, mais il ne permet pas d'arbitrer entre les attentes des parties prenantes clés avant l'approbation de la charte.",
+        "d": "Les divergences portent sur le but même du projet, pas sur le détail des exigences : les reporter fragilise toute la planification."
+      },
+      "explanation": "La bonne réponse est c. Une vision commune se construit avec les parties prenantes clés dès l'initialisation, au moment où la charte du projet (project charter) formalise le but, les objectifs et les critères de réussite. Le chef de projet facilite donc un atelier réunissant le sponsor, des principaux, des enseignants et le conseil départemental, afin de traduire l'énoncé général du sponsor en objectifs que chacun reconnaît (lien avec les familles, ressources pédagogiques, coût de maintenance maîtrisé). La charte, ainsi enrichie, est ensuite soumise à l'approbation du sponsor. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Vision en prédictif : la co-construire avec les parties prenantes clés avant d'approuver la charte.",
+      "tags": ["gouvernance", "leadership"]
+    },
+    {
+      "id": "PEO-T01-0304",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [4],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une chef de projet, Mei, dirige pour Translog Avenir, prestataire logistique fictif, l'automatisation d'un entrepôt en approche prédictive. L'énoncé de vision de la charte promet « un délai de livraison client réduit de moitié ». Tous les responsables ont assisté à l'atelier de lancement et ont reçu la charte. Au troisième mois, le directeur des opérations se félicite que la préparation des commandes soit passée de 4 heures à 2 heures, tandis que la directrice commerciale se plaint que les clients attendent toujours trois jours entre leur commande et la réception. Chacun accuse l'autre de ne pas avoir compris la vision. Quelle est la cause la PLUS probable de ce désalignement ?",
+      "options": [
+        { "id": "a", "text": "La communication a été insuffisante : un atelier de lancement et la diffusion de la charte ne suffisent pas à ancrer la vision dans les équipes." },
+        { "id": "b", "text": "La directrice commerciale résiste au changement, l'automatisation réduisant l'influence de son service sur l'organisation des expéditions." },
+        { "id": "c", "text": "Le sponsor s'est trop peu impliqué, laissant chaque direction interpréter la vision selon les priorités de son propre service." },
+        { "id": "d", "text": "La vision repose sur un terme non défini : le « délai de livraison » n'a pas été traduit en critère mesurable partagé." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Les deux directeurs connaissent la vision et la citent : le problème n'est pas qu'ils l'ignorent, mais qu'ils la comprennent différemment.",
+        "b": "Rien dans l'énoncé n'indique une résistance : la directrice commerciale défend au contraire la vision telle qu'elle la comprend.",
+        "c": "Une implication plus forte du sponsor aurait pu aider, mais l'énoncé ne dit rien de son rôle ; l'écart s'explique directement par les deux définitions du délai."
+      },
+      "explanation": "La bonne réponse est d. Pour identifier la cause profonde (root cause) d'une mauvaise compréhension de la vision, le chef de projet compare les interprétations. Ici, les deux directions mesurent un « délai de livraison » différent : le temps de préparation en entrepôt pour l'une, le délai de bout en bout entre commande et réception pour l'autre. Tous ont reçu la même information : la cause tient à la formulation de la vision, qui n'a pas été traduite en critère de réussite mesurable et défini. Mei réunit les deux directions et le sponsor pour fixer la mesure attendue (point de départ, point d'arrivée, cible), l'inscrire dans la charte et ajuster le plan si nécessaire. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Deux lectures d'une même vision : vérifier d'abord que chaque terme clé a une définition mesurable partagée.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T01-0305",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe la plateforme de téléconsultation de Clinéa, réseau de cliniques fictif. Les développeurs sont répartis entre Lyon, Bangalore et São Paulo. L'objectif de produit (Product Goal), permettre aux patients ruraux d'obtenir un avis spécialisé en moins de 48 heures, figure en tête du backlog produit dans l'outil partagé. Les développeurs de Bangalore et de São Paulo, qui ne suivent les revues de sprint (Sprint Reviews) qu'en différé, par enregistrement, livrent des fonctionnalités conformes mais sans lien visible avec ce délai. Le budget de déplacement est gelé pour l'année. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Faire traduire l'objectif de produit dans les langues des équipes et l'afficher dans l'outil partagé, avec un rappel automatique avant chaque Sprint Planning." },
+        { "id": "b", "text": "Proposer au Product Owner de réunir toute l'équipe à Lyon pour un atelier de vision, en présentant ce coût comme un investissement dans la valeur." },
+        { "id": "c", "text": "Organiser avec le Product Owner des revues de sprint en direct, à horaires alternés, où tous les développeurs échangent avec des médecins et des patients." },
+        { "id": "d", "text": "Demander aux responsables locaux de vérifier, avant chaque sprint, que chaque story de leur site est reliée à l'objectif de produit." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "L'objectif est déjà visible dans l'outil : un affichage traduit et des rappels restent une communication à sens unique, qui ne crée pas de compréhension du besoin des patients.",
+        "b": "Un atelier en présentiel est une bonne pratique pour une équipe distribuée, mais le gel du budget de déplacement la rend irréaliste cette année.",
+        "d": "Ce contrôle par des responsables locaux contredit l'autogestion de l'équipe et traite le symptôme, sans donner aux développeurs le sens de leur travail."
+      },
+      "explanation": "La bonne réponse est c. Dans une équipe distribuée, la vision se diffuse moins par les documents que par les échanges directs avec ceux qui en bénéficient. Les développeurs de Bangalore et de São Paulo ne vivent jamais la revue de sprint en direct : ils n'entendent ni les questions des médecins ni les difficultés des patients ruraux. Des revues synchrones à horaires alternés partagent équitablement la contrainte des fuseaux horaires et permettent à tous de relier leurs incréments au délai de 48 heures. Le Scrum Master facilite ce dispositif avec le Product Owner, sans contrôler le travail des développeurs. Le gel du budget écarte l'atelier en présentiel. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Équipe distribuée : promouvoir la vision par des échanges synchrones et équitables avec les utilisateurs, pas seulement par l'outil.",
+      "tags": ["scrum-roles", "leadership"]
+    },
+    {
+      "id": "PEO-T01-0306",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [4, 1],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une chef de projet, Ayşe, dirige pour Ferrovia Components, équipementier fictif, la modernisation d'une usine : l'installation des machines suit des phases prédictives avec revues de phase (phase gates), et le logiciel de pilotage de la production (MES) est développé en sprints. La vision, définie en atelier par le sponsor et les directeurs d'usine avant l'arrivée du Product Owner, vise à augmenter de 15 % le rendement des lignes. Six mois plus tard, le Product Owner a surtout priorisé des tableaux de bord pour la direction, que les chefs d'atelier jugent inutiles. Une analyse montre qu'il n'a jamais eu accès aux comptes rendus de l'atelier de vision. Qu'aurait-il fallu faire ?",
+      "options": [
+        { "id": "a", "text": "Associer le Product Owner à la vision dès son arrivée, pour qu'il en dérive avec le sponsor et les directeurs d'usine un objectif de produit cohérent." },
+        { "id": "b", "text": "Faire valider chaque élément du backlog produit par les directeurs d'usine avant son entrée en sprint, pour garantir sa contribution au rendement." },
+        { "id": "c", "text": "Inscrire au registre des risques (risk register) la dérive des priorités logicielles, et désigner le Product Owner comme propriétaire de ce risque." },
+        { "id": "d", "text": "Conditionner le passage de la revue de phase suivante à un gain de rendement démontré par le logiciel sur au moins une ligne de production." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Une validation systématique par les directeurs retire au Product Owner sa responsabilité de priorisation et alourdit le flux, sans lui donner la compréhension de la vision qui lui manquait.",
+        "c": "Le registre des risques documente un risque, mais ne transmet pas la vision au Product Owner : la cause profonde, son absence de l'atelier, resterait entière.",
+        "d": "Durcir le critère de la revue de phase sanctionne le résultat après coup ; cela n'aurait pas empêché le Product Owner de prioriser sans connaître la vision."
+      },
+      "explanation": "La bonne réponse est a. L'analyse révèle la cause profonde (root cause) du désalignement : le Product Owner, arrivé après l'atelier, n'a jamais eu accès à la vision. Dans un projet hybride, la vision du projet doit irriguer à la fois les objectifs de phase et l'objectif de produit (Product Goal) du volet agile. La chef de projet aurait dû organiser l'intégration du Product Owner : séance avec le sponsor et les directeurs d'usine, partage des comptes rendus, puis formulation par le Product Owner d'un objectif de produit relié au gain de 15 % de rendement. Les autres options ajoutent du contrôle ou de la documentation sans traiter cette cause. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Nouvel acteur clé en cours de projet : le faire entrer dans la vision avant qu'il ne prenne des décisions de priorité.",
+      "tags": ["scrum-roles", "tailoring"]
+    },
+    {
+      "id": "PEO-T01-0307",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [3, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour Ventaris, développeur fictif d'un parc éolien en mer, en approche prédictive. Le gestionnaire national du réseau vient d'annoncer un report de deux ans du raccordement. En réunion, le sponsor et le comité de pilotage ont convenu de recentrer la vision sur la production d'hydrogène sur place. Pour gagner du temps, vous demandez à l'outil d'IA générative de l'entreprise de rédiger, à partir du compte rendu, un nouvel énoncé de vision et une note destinée aux 300 parties prenantes du projet. Le texte obtenu est clair, mais il mentionne un objectif de production annuelle que personne n'a évoqué en réunion. Quelle est la MEILLEURE prochaine étape ?",
+      "options": [
+        { "id": "a", "text": "Diffuser la note après avoir retiré le chiffre non validé, puisque le reste du texte reprend fidèlement les décisions du comité de pilotage." },
+        { "id": "b", "text": "Demander à l'outil d'IA de régénérer le texte avec une consigne plus précise, puis diffuser la version qui ne contient plus de chiffre inventé." },
+        { "id": "c", "text": "Diffuser la note telle quelle, en indiquant qu'elle a été générée par IA et que les objectifs chiffrés seront confirmés ultérieurement." },
+        { "id": "d", "text": "Faire valider l'énoncé révisé par le sponsor et le comité de pilotage, puis le diffuser par des canaux adaptés à chaque groupe." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Retirer l'erreur repérée ne garantit pas que le reste du texte traduit fidèlement la nouvelle vision : un énoncé de vision qui engage le projet doit être validé par ceux qui l'ont décidée.",
+        "b": "Une meilleure consigne peut améliorer le texte, mais remplacer une vérification humaine par une nouvelle génération ne règle pas la question de la validation.",
+        "c": "Diffuser un objectif non décidé, même avec un avertissement, crée des attentes erronées chez 300 parties prenantes et brouille la vision au moment où elle change."
+      },
+      "explanation": "La bonne réponse est d. Le report du raccordement est un changement de contexte majeur, et le comité de pilotage a déjà décidé de recentrer la vision : il faut maintenant la formaliser et la promouvoir. L'IA générative peut accélérer la rédaction, mais la responsabilité du contenu reste humaine. Le chiffre inventé (une « hallucination ») montre que le texte doit être relu et validé par le sponsor et le comité de pilotage avant toute diffusion. Le chef de projet adapte ensuite le message à chaque groupe (équipe, fournisseurs, collectivités, riverains) selon le plan de management des communications, plutôt qu'une note unique. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Vision rédigée avec l'IA : validation humaine par le sponsor avant diffusion, puis communication adaptée à chaque public.",
+      "tags": ["ia", "env-externe", "gouvernance"]
+    },
+    {
+      "id": "PEO-T01-0308",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [1],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes coach agile auprès de la métropole fictive de Brélande, qui développe en Scrum une application de mobilité réunissant bus, vélos en libre-service et covoiturage. La Product Owner, Inès, vient d'être nommée. La direction des transports veut augmenter la fréquentation, le service financier réduire le coût par trajet, et les associations d'usagers améliorer l'accessibilité. Inès vous demande de rédiger à sa place l'objectif de produit (Product Goal), « puisque vous connaissez mieux Scrum qu'elle ». Le premier sprint commence dans trois semaines. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Rédiger un premier objectif de produit à partir des attentes recueillies, puis le soumettre à Inès pour qu'elle le valide avant le premier sprint." },
+        { "id": "b", "text": "Aider Inès à animer un atelier avec ces parties prenantes, afin qu'elle formule ensuite l'objectif de produit dont elle est responsable." },
+        { "id": "c", "text": "Inviter les trois groupes à voter pour leur attente prioritaire, puis retenir comme objectif de produit celle qui recueille le plus de voix." },
+        { "id": "d", "text": "Conseiller à Inès de rédiger seule l'objectif de produit pour affirmer son rôle, puis de le présenter aux parties prenantes au premier sprint." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Même soumis à validation, un objectif rédigé par le coach prive Inès de sa responsabilité et de l'appropriation de la vision par les parties prenantes.",
+        "c": "Un vote majoritaire élimine les attentes minoritaires, comme l'accessibilité, au lieu de construire un objectif qui les concilie.",
+        "d": "Inès est bien responsable de l'objectif, mais le rédiger seule ignorerait les attentes divergentes : la vision ne serait pas partagée."
+      },
+      "explanation": "La bonne réponse est b. En Scrum, le Product Owner est responsable de l'objectif de produit (Product Goal), qui découle de la vision du produit (product vision). Le coach agile, en leader-serviteur, ne fait pas le travail à la place d'Inès : il l'aide à développer sa compétence. Le meilleur moyen de garantir une vision partagée est un atelier où la direction des transports, le service financier et les associations d'usagers confrontent leurs attentes. Inès formule ensuite un objectif de produit qui les concilie, par exemple une hausse de fréquentation à coût maîtrisé et accessible à tous. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Product Goal : le PO le formule après avoir aligné les parties prenantes ; le coach facilite, il ne rédige pas.",
+      "tags": ["scrum-roles", "leadership"]
+    },
+    {
+      "id": "PEO-T01-0309",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [2, 4],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'une ligne de tramway commandée par une agglomération fictive, en approche prédictive. Les études sont réparties entre votre bureau de Nantes, un bureau d'ingénierie partenaire à Casablanca et un sous-traitant à Varsovie. La vision de la charte place l'accessibilité des personnes à mobilité réduite au même rang que le respect du budget. En revue de conception, vous constatez que les plans de stations produits à Casablanca et à Varsovie respectent les normes minimales, mais tranchent systématiquement en faveur du coût. Ces deux équipes ont reçu la charte par courriel au lancement. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Signaler au sponsor que les partenaires s'écartent de la vision et lui demander d'intervenir auprès de leurs directions respectives." },
+        { "id": "b", "text": "Échanger avec les responsables des deux équipes pour comprendre comment elles ont interprété la vision et les arbitrages attendus." },
+        { "id": "c", "text": "Appliquer les pénalités contractuelles pour non-respect de la vision et exiger la reprise de tous les plans de stations concernés." },
+        { "id": "d", "text": "Demander une révision de la référence de base des coûts (cost baseline) pour financer un niveau d'accessibilité supérieur aux normes." },
+        { "id": "e", "text": "Organiser des sessions à distance régulières où la vision est illustrée par des exemples concrets d'arbitrage entre coût et accessibilité." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "L'escalade est prématurée : le chef de projet n'a pas encore parlé aux équipes concernées ni compris l'origine de leurs arbitrages.",
+        "c": "Les plans respectent les normes : sanctionner un écart d'interprétation d'une vision transmise par simple courriel est injuste et détériore la collaboration.",
+        "d": "Rien n'indique que le budget est insuffisant ; modifier la référence de base des coûts avant d'avoir compris la cause traite une hypothèse, pas le problème."
+      },
+      "explanation": "Les bonnes réponses sont b et e. Les deux équipes distantes ont reçu la vision par courriel, sans échange : leurs arbitrages en faveur du coût suggèrent une compréhension incomplète du poids donné à l'accessibilité. Le chef de projet commence par analyser la cause avec leurs responsables (b) : ont-ils compris que l'accessibilité pèse autant que le budget ? quelles règles d'arbitrage appliquent-ils ? Il promeut ensuite la vision par des échanges réguliers adaptés à une équipe distribuée (e), avec des exemples concrets qui rendent les arbitrages attendus explicites. L'escalade, les pénalités ou la modification de la référence de base viendraient avant toute compréhension du problème. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Équipes distantes qui s'écartent de la vision : comprendre leur lecture, puis l'illustrer par des échanges concrets.",
+      "tags": ["leadership", "contrats"]
+    },
+    {
+      "id": "PEO-T01-0310",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [3, 2],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "Une chef de projet agile accompagne l'équipe Scrum qui développe le site marchand de Maison Lumen, enseigne fictive de décoration. L'objectif de produit (Product Goal) vise à augmenter de 25 % le panier moyen. Une réglementation imposera dans neuf mois d'afficher l'indice de réparabilité et l'empreinte carbone de chaque produit, et la direction en a fait l'occasion de repositionner l'enseigne sur la consommation responsable. Le Product Owner, Tomás, a ajouté trois stories d'affichage réglementaire au backlog produit, mais l'objectif de produit n'a pas changé et les parties prenantes continuent de juger chaque incrément sur le seul panier moyen. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Aider Tomás à revoir l'objectif de produit avec la direction et les parties prenantes clés, à la lumière du repositionnement annoncé." },
+        { "id": "b", "text": "Demander aux développeurs d'intégrer les trois stories réglementaires au sprint en cours, afin de sécuriser l'échéance de conformité." },
+        { "id": "c", "text": "Conserver l'objectif de produit actuel et inscrire les exigences d'affichage dans la Definition of Done comme contrainte de conformité." },
+        { "id": "d", "text": "Inviter Tomás à présenter en revue de sprint l'objectif révisé et le lien entre chaque incrément et la consommation responsable." },
+        { "id": "e", "text": "Envoyer aux parties prenantes une note expliquant que les nouvelles stories répondent à une obligation légale et non à un choix produit." }
+      ],
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "L'échéance est à neuf mois : imposer des stories en cours de sprint contourne le Sprint Planning et le rôle du Product Owner, sans régler le décalage de vision.",
+        "c": "Traiter la réglementation comme une simple contrainte serait défendable si la stratégie n'avait pas changé ; or la direction repositionne l'enseigne, ce que l'objectif actuel ne reflète pas.",
+        "e": "Présenter les stories comme une simple obligation contredit le repositionnement voulu par la direction et entretient l'idée que seul le panier moyen compte."
+      },
+      "explanation": "Les bonnes réponses sont a et d. Le détail décisif est le repositionnement stratégique : la réglementation n'est plus une contrainte isolée, elle change le sens du produit. Garder un objectif de produit (Product Goal) centré sur le panier moyen entretient le désalignement, puisque les parties prenantes évaluent les incréments sur un critère dépassé. La chef de projet aide donc Tomás, responsable de l'objectif, à le revoir avec la direction et les parties prenantes clés (a). Elle l'aide ensuite à promouvoir l'objectif révisé en revue de sprint (Sprint Review), en reliant les incréments à la consommation responsable (d). Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Stratégie repositionnée : réviser le Product Goal avec les parties prenantes, puis le rendre visible en Sprint Review.",
+      "tags": ["durabilite", "conformite", "scrum-roles"]
+    },
+    {
+      "id": "PEO-T01-0311",
+      "version": 1,
+      "domain": "people",
+      "task": 1,
+      "enablers": [3, 4],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une chef de projet, Leïla, dirige pour Pharmeris, laboratoire fictif, un projet hybride : la construction d'un laboratoire de contrôle qualité suit des phases prédictives, et le logiciel de gestion des échantillons (LIMS) est développé en sprints. Chaque mois, elle mesure par groupe la part des personnes qui jugent que le projet sert la stratégie du laboratoire. D'après le graphique, quelle est la MEILLEURE interprétation ?",
+      "chart": {
+        "kind": "line",
+        "title": "Adhésion à la vision du projet",
+        "xLabel": "Mois",
+        "yLabel": "% d'accord",
+        "x": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8"],
+        "series": [
+          { "name": "Direction et métiers", "values": [85, 88, 87, 86, 62, 48, 41, 37] },
+          { "name": "Équipe logicielle", "values": [80, 83, 85, 86, 87, 88, 88, 89] },
+          { "name": "Équipe travaux", "values": [78, 80, 81, 83, 84, 84, 85, 86] }
+        ],
+        "note": "Fin du mois 4 : la direction annonce l'abandon des génériques au profit des biomédicaments."
+      },
+      "options": [
+        { "id": "a", "text": "Les équipes de réalisation ignorent la nouvelle stratégie : leur présenter l'annonce de la direction en revue de phase et en revue de sprint." },
+        { "id": "b", "text": "La vision n'a pas suivi l'annonce : la revoir avec le sponsor et les métiers, puis aligner l'objectif de produit et les objectifs de phase." },
+        { "id": "c", "text": "Les métiers résistent aux changements apportés par le projet : leur proposer un plan d'accompagnement du changement et des formations au LIMS." },
+        { "id": "d", "text": "La baisse traduit une lassitude passagère des métiers : poursuivre la mesure mensuelle et n'agir que si elle se prolonge après le mois 8." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Les équipes de réalisation adhèrent à la vision telle qu'elle existe : leur annoncer la nouvelle stratégie ne suffit pas tant que la vision du projet n'est pas révisée.",
+        "c": "La chute commence juste après l'annonce stratégique, sans changement livré par le projet : rien n'indique une résistance au LIMS ou au nouveau laboratoire.",
+        "d": "La baisse est continue sur quatre mois, de 86 % à 37 % : attendre encore laisserait le projet livrer des résultats que la direction juge hors stratégie."
+      },
+      "explanation": "La bonne réponse est b. Le graphique montre une rupture nette chez la direction et les métiers juste après l'annonce de la fin du mois 4, alors que l'adhésion des deux équipes de réalisation continue de progresser. La lecture la plus probable : la stratégie a changé, mais la vision du projet, elle, est restée centrée sur les génériques. Les équipes restent alignées sur une vision devenue obsolète, tandis que les métiers ne voient plus le lien avec leur stratégie. Leïla doit maintenir la vision à jour : la réviser avec le sponsor et les métiers, puis la décliner dans l'objectif de produit (Product Goal) du LIMS et dans les objectifs des prochaines revues de phase (phase gates), en passant par la maîtrise des changements pour le volet prédictif. Domaine : Humain (People), tâche 1 : Développer une vision commune.",
+      "rule": "Adhésion qui chute après un changement de stratégie : réviser la vision avant de communiquer davantage.",
+      "tags": ["changement-org", "tailoring"]
+    }
+  ]
+}

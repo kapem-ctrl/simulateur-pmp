@@ -1,0 +1,403 @@
+{
+  "domain": "people",
+  "task": 3,
+  "questions": [
+    {
+      "id": "PEO-T03-0301",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [7, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le portail client de Nordalink, un opérateur télécom. En Sprint Planning, le Product Owner, Tomasz, présente un objectif de sprint (Sprint Goal) et les items les mieux classés du backlog produit. Les développeurs, qui jugent ces items plus volumineux que ceux du sprint précédent, estiment pouvoir en terminer six. Leur responsable hiérarchique, Sabine, présente à la séance, rappelle que l'équipe en a livré huit la dernière fois et demande qu'elle en prenne huit « pour tenir l'engagement commercial ». Tomasz, embarrassé, répond que c'est à Sabine de trancher puisqu'elle gère les ressources. Quelle est la MEILLEURE réponse du Scrum Master ?",
+      "options": [
+        { "id": "a", "text": "Demander à Tomasz, responsable de la valeur du produit, de fixer lui-même le nombre d'items après avoir entendu Sabine et les développeurs." },
+        { "id": "b", "text": "Rappeler que les développeurs fixent le volume selon leur capacité, et inviter Sabine à porter l'engagement commercial auprès de Tomasz." },
+        { "id": "c", "text": "Proposer de retenir sept items en guise de compromis, puis vérifier lors de la rétrospective si ce volume était soutenable." },
+        { "id": "d", "text": "Suspendre le Sprint Planning et demander au sponsor de préciser qui, de Sabine ou de Tomasz, arbitre la capacité de l'équipe." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "C'est l'option la plus attirante, car le Product Owner est bien responsable de la valeur. Mais il décide du quoi et de l'ordre du backlog, pas de la quantité de travail que les développeurs peuvent terminer : ce serait déplacer la décision vers la mauvaise personne.",
+        "c": "Un compromis imposé par le Scrum Master retire aux développeurs une décision qui leur appartient et ne repose sur aucune estimation de leur part.",
+        "d": "Escalade prématurée : le cadre Scrum répond déjà à la question, et le Scrum Master peut le rappeler lui-même en séance."
+      },
+      "explanation": "La bonne réponse est b. En Sprint Planning, le Product Owner propose comment le produit peut gagner en valeur et présente les items ordonnés ; l'équipe Scrum formule ensemble l'objectif de sprint ; les développeurs, autogérés (self-managing), sélectionnent le volume d'items qu'ils pensent pouvoir terminer, selon leur capacité et leur connaissance du travail. Ni la responsable hiérarchique ni le Product Owner ne fixent ce volume. Le détail décisif est que les items sont plus volumineux : la comparaison « huit la dernière fois » n'a pas de sens. Le Scrum Master protège le cadre tout en orientant l'attente légitime de Sabine vers le bon interlocuteur : c'est avec Tomasz qu'elle doit discuter de l'ordre des priorités. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Sprint Planning : le PO apporte le quoi et l'ordre, les développeurs fixent le volume ; un manager n'impose pas la capacité.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "PEO-T03-0302",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [7, 5],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "La Banque Corvelle fait passer ses équipes informatiques à Scrum, et vous êtes le chef de projet chargé d'accompagner cette transition. Pour l'équipe « Crédit en ligne », la direction propose de nommer Product Owner Imani, responsable de la recette depuis dix ans, car « personne ne connaît mieux qu'elle les défauts du produit ». Imani prévoit de tester elle-même chaque story avant la Sprint Review. Karim, responsable métier du crédit, qui arbitre aujourd'hui les priorités entre les demandes et rencontre régulièrement les clients, n'a pas été sollicité. Quelle est la MEILLEURE recommandation ?",
+      "options": [
+        { "id": "a", "text": "Confirmer Imani et lui confier la rédaction d'une définition de terminé (Definition of Done) exigeante, qu'elle fera respecter à chaque Sprint Review." },
+        { "id": "b", "text": "Nommer Imani et Karim co-Product Owners, l'une garante de la qualité, l'autre des priorités, pour réunir leurs deux expertises." },
+        { "id": "c", "text": "Confirmer Imani, mais lui adjoindre un testeur afin qu'elle consacre son temps à l'affinage du backlog et aux parties prenantes." },
+        { "id": "d", "text": "Proposer Karim comme Product Owner et intégrer Imani parmi les développeurs, où son expertise du test servira toute l'équipe." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Elle fait de la Product Owner une gardienne de la qualité : or la Definition of Done est un engagement de toute l'équipe Scrum, et les développeurs sont responsables de la qualité de l'incrément.",
+        "b": "Scrum prévoit un seul Product Owner, une personne et non un comité ; partager le rôle entre qualité et priorités diluerait la responsabilité de la valeur.",
+        "c": "Défendable, car elle libère Imani du test, mais elle garde à la tête du backlog une personne sans pratique de l'arbitrage métier, alors que Karim exerce déjà ce rôle."
+      },
+      "explanation": "La bonne réponse est d. Le Product Owner est responsable de maximiser la valeur du produit : il ordonne le backlog produit, explique les besoins et arbitre entre les demandes. Le profil qui correspond est celui de Karim, qui arbitre déjà les priorités et connaît les clients. Le Product Owner n'est pas un testeur QA : il accepte le travail selon les critères d'acceptation, tandis que la qualité relève de toute l'équipe via la Definition of Done. Dans Scrum, les compétences de test font partie des développeurs (Developers) : y intégrer Imani renforce l'équipe et respecte la diversité de ses expériences. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Le PO se choisit pour sa capacité à porter la valeur et les priorités ; l'expertise du test va aux développeurs.",
+      "tags": ["scrum-roles", "changement-org"]
+    },
+    {
+      "id": "PEO-T03-0303",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [7, 4],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 3,
+      "stem": "La Région Vallée-d'Ombre modernise son portail de demandes d'aides. Le projet est hybride : un plan de management prédictif encadre le budget, le contrat avec l'intégrateur et la revue de phase (phase gate) avant la mise en service, tandis qu'une équipe Scrum développe le portail en sprints de deux semaines, avec un Product Owner et une Scrum Master à temps plein. Vous êtes chef de projet. Vous assistez aux Daily Scrums et plusieurs développeurs ont pris l'habitude de vous y rendre compte de leur avancement. L'équipe vous demande de clarifier votre place. Quelles sont les TROIS actions qui vous reviennent ? (Choisissez 3 réponses.)",
+      "options": [
+        { "id": "a", "text": "Répartir les tâches du sprint backlog entre les développeurs selon leurs compétences et la charge de chacun." },
+        { "id": "b", "text": "Piloter le budget, le contrat avec l'intégrateur et la préparation de la revue de phase." },
+        { "id": "c", "text": "Arbitrer l'ordre du backlog produit lorsque le Product Owner hésite entre deux demandes des services." },
+        { "id": "d", "text": "Représenter l'équipe devant le comité de pilotage, en y portant ses risques, ses besoins et ses résultats." },
+        { "id": "e", "text": "Cesser de recueillir l'avancement au Daily Scrum et suivre le projet à partir du burndown et des incréments." },
+        { "id": "f", "text": "Animer les rétrospectives afin d'en reporter les décisions dans le registre des enseignements du projet." }
+      ],
+      "selectCount": 3,
+      "correct": ["b", "d", "e"],
+      "distractorRationale": {
+        "a": "Dans une équipe Scrum, les développeurs se répartissent eux-mêmes le travail du sprint backlog ; le chef de projet qui distribue les tâches supprime leur autonomie.",
+        "c": "L'ordre du backlog produit est la responsabilité du Product Owner ; le chef de projet peut l'aider à obtenir des informations, pas décider à sa place.",
+        "f": "La rétrospective appartient à l'équipe Scrum et c'est la Scrum Master qui en garantit le bon déroulement ; le chef de projet n'a pas à la conduire."
+      },
+      "explanation": "Les bonnes réponses sont b, d et e. Dans un projet hybride, le chef de projet garde la responsabilité de la partie prédictive : budget, contrat, jalons et revue de phase (b). Il fait le lien avec la gouvernance et représente la voix de l'équipe auprès du comité de pilotage (d). En revanche, le Daily Scrum est une réunion des développeurs pour inspecter leur progression vers l'objectif de sprint, pas un point d'avancement destiné au chef de projet : il suit le projet grâce aux artefacts transparents de l'équipe (e). Répartir les tâches, ordonner le backlog ou animer la rétrospective reviennent respectivement aux développeurs, au Product Owner et à la Scrum Master. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "PM en hybride : gouvernance, budget, contrats et voix de l'équipe ; le comment, la priorité et le cadre Scrum restent à l'équipe Scrum.",
+      "tags": ["scrum-roles", "gouvernance"]
+    },
+    {
+      "id": "PEO-T03-0304",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [3, 7],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Aux Laboratoires Ostrea, un projet hybride déploie un logiciel de pilotage des lots de production : les phases de qualification sont prédictives et le développement se fait en sprints. Vous êtes Scrum Master de l'équipe logicielle. Au Daily Scrum, les développeurs signalent pour la troisième journée consécutive que l'environnement de test validé reste inaccessible : la demande de droits est bloquée au service Infrastructure, qui exige la signature d'un responsable que personne dans l'équipe ne connaît. L'objectif de sprint est menacé. Lors des sprints précédents, vous avez encouragé l'équipe à résoudre elle-même ses blocages. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Prendre en charge ce blocage : identifier le signataire au service Infrastructure, obtenir l'accès et tenir l'équipe informée." },
+        { "id": "b", "text": "Inviter les développeurs à rechercher eux-mêmes le signataire, afin de renforcer leur autonomie face aux obstacles du projet." },
+        { "id": "c", "text": "Demander au Product Owner de retirer du sprint les items qui dépendent de l'environnement de test, pour protéger le reste du travail." },
+        { "id": "d", "text": "Inscrire le blocage au journal des points à traiter (issue log) et le présenter au prochain comité de qualification du projet." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "C'est une bonne pratique pour les problèmes que l'équipe peut résoudre, et c'est pourquoi elle attire. Ici, le blocage dépend d'un autre service et d'une autorité inconnue de l'équipe, et il dure depuis trois jours : c'est un obstacle organisationnel que le Scrum Master doit aider à lever.",
+        "c": "Retirer des items revient à renoncer au travail avant d'avoir tenté de lever l'obstacle ; c'est une décision de dernier recours, pas une première réponse.",
+        "d": "Consigner le blocage est utile, mais attendre le prochain comité laisse l'objectif de sprint se dégrader alors qu'une action directe est possible."
+      },
+      "explanation": "La bonne réponse est a. Le Scrum Master aide à lever les obstacles (impediments) qui freinent l'équipe. Développer l'autonomie reste l'objectif, mais elle s'applique à ce que l'équipe peut maîtriser. Les détails décisifs sont dans l'énoncé : le blocage se situe dans un autre service, il exige une signature d'un responsable que l'équipe ne connaît pas, il dure depuis trois jours et menace l'objectif de sprint. Le Scrum Master utilise alors son réseau et son influence dans l'organisation pour obtenir l'accès, puis rend compte à l'équipe. Retirer des items ou attendre un comité serait accepter la perte de valeur avant d'avoir agi. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Obstacle hors de portée de l'équipe et qui menace le Sprint Goal : le Scrum Master le prend en charge.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "PEO-T03-0305",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [2, 7],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'application de suivi des tournées de Transvia Logistique. Au milieu du sprint, la Product Owner, Leïla, apprend qu'un client majeur souhaite exporter les preuves de livraison au format PDF. Elle demande aux développeurs s'ils peuvent ajouter cette fonction au sprint. Ceux-ci examinent la demande : l'export est petit, ils disposent d'une marge et il ne compromet pas l'objectif de sprint (Sprint Goal). L'un d'eux vous demande pourtant si « les règles de Scrum autorisent un changement en plein sprint ». Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Non : le sprint backlog est figé après le Sprint Planning, et l'export doit être ajouté au backlog produit pour le prochain sprint." },
+        { "id": "b", "text": "Oui, à condition que Leïla rédige une demande de changement et que vous la validiez avant que l'équipe ne l'intègre au sprint." },
+        { "id": "c", "text": "Oui : si l'objectif de sprint n'est pas compromis, le périmètre se renégocie avec la PO, et les développeurs jugent s'ils peuvent l'absorber." },
+        { "id": "d", "text": "Oui, mais Leïla doit d'abord retirer du sprint un item de taille équivalente, afin que le volume prévu au Sprint Planning reste stable." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "C'est le réflexe le plus répandu, mais il est trop rigide : le Guide Scrum interdit les changements qui compromettent l'objectif de sprint, pas toute évolution du sprint backlog.",
+        "b": "Le Scrum Master n'est pas une instance d'approbation : la négociation se fait entre la Product Owner et les développeurs, qui gèrent le sprint backlog.",
+        "d": "Cette règle mécanique n'existe pas dans Scrum : c'est aux développeurs de juger, au regard de leur capacité, s'ils doivent ou non retirer quelque chose."
+      },
+      "explanation": "La bonne réponse est c. Le Guide Scrum prévoit que, pendant le sprint, aucun changement ne doit compromettre l'objectif de sprint, mais que le périmètre peut être clarifié et renégocié avec le Product Owner à mesure que l'on apprend. Le sprint backlog appartient aux développeurs : ce sont eux qui jugent s'ils peuvent absorber le nouvel item. Ici, la Product Owner a fait la bonne démarche en les consultant, et ils confirment que l'objectif n'est pas menacé. Le rôle du Scrum Master est d'expliquer le cadre, pas de le durcir ni de devenir un point de validation. Refuser par principe priverait le client d'une valeur disponible sans raison. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "En cours de sprint : ce qui menace le Sprint Goal est exclu ; le reste se renégocie entre le PO et les développeurs.",
+      "tags": ["scrum-roles", "backlog"]
+    },
+    {
+      "id": "PEO-T03-0306",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [2, 7],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master chez Apprenta, une jeune entreprise qui développe une plateforme de cours en ligne pour les lycées. Le Product Owner, Ngozi, teste un outil d'IA qui estime automatiquement les user stories à partir de leur description. Pour la story « tableau de bord de l'enseignant », l'outil propose 3 points, alors que les développeurs l'ont estimée à 13 pendant l'affinage du backlog (backlog refinement). Ngozi propose de retenir désormais les estimations de l'outil, « plus rapides et plus objectives », pour préparer les sprints. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Retenir pour cette story la moyenne des deux estimations, puis comparer l'écart avec le temps réellement passé à la fin du sprint." },
+        { "id": "b", "text": "Faire expliquer aux développeurs leur estimation : l'outil peut éclairer le débat, mais l'estimation reste la leur." },
+        { "id": "c", "text": "Accepter un sprint d'essai avec les estimations de l'outil, puisque le Product Owner est responsable de la préparation du backlog." },
+        { "id": "d", "text": "Suspendre l'usage de l'outil d'IA dans l'équipe tant que la direction n'a pas publié de politique encadrant son utilisation." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La moyenne a l'air raisonnable, mais elle produit une estimation que personne n'a faite et retire aux développeurs la responsabilité du dimensionnement de leur travail.",
+        "c": "Le Product Owner prépare et ordonne le backlog, mais il n'estime pas le travail ; un sprint d'essai fondé sur ces chiffres pourrait surcharger l'équipe.",
+        "d": "Rien n'indique de risque de confidentialité ou d'éthique ici ; suspendre l'outil empêcherait d'en tirer un éclairage utile, alors que la vraie question est celle du rôle."
+      },
+      "explanation": "La bonne réponse est b. Dans Scrum, ce sont les développeurs, qui feront le travail, qui en estiment la taille ; le Product Owner apporte le quoi et l'ordre de priorité. Un outil d'IA peut servir de point de comparaison, mais un écart de 3 à 13 points signale surtout une compréhension différente de la story : complexité cachée, dépendances, critères d'acceptation. Le Scrum Master facilite donc la discussion pour que les développeurs explicitent leur raisonnement, que Ngozi précise son besoin et que l'outil reste une aide sous contrôle humain. Si la story est trop grosse, le Product Owner peut la découper avec l'équipe. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Une estimation d'IA éclaire le débat ; elle ne remplace pas celle des développeurs, seuls responsables du dimensionnement.",
+      "tags": ["scrum-roles", "ia", "estimation"]
+    },
+    {
+      "id": "PEO-T03-0307",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Hélioval pour la construction d'une centrale solaire de 40 MW, menée selon un plan de management approuvé. Bastien, technicien expérimenté et reconnu pour la qualité de ses raccordements, avait proposé une méthode de câblage que le comité technique a écartée le mois dernier. Depuis, son travail reste irréprochable, mais il ne prend plus la parole en réunion, ne propose plus d'amélioration et décline les sollicitations de ses collègues. Selon le leadership situationnel (situational leadership), quel style devez-vous adopter avec Bastien ?",
+      "options": [
+        { "id": "a", "text": "Directif : lui fixer des consignes précises et des points de contrôle rapprochés jusqu'à ce que son engagement revienne." },
+        { "id": "b", "text": "Délégatif : lui confier un lot de travaux en toute autonomie, puisque sa compétence technique n'est pas en cause." },
+        { "id": "c", "text": "Soutien : l'écouter sur la décision écartée, l'associer aux choix techniques et reconnaître ses apports." },
+        { "id": "d", "text": "Persuasif : lui réexpliquer en détail la décision du comité et l'accompagner pas à pas dans la méthode retenue." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le style directif convient à une personne peu compétente sur la tâche ; appliqué à un expert démobilisé, il serait perçu comme de la défiance et accentuerait son retrait.",
+        "b": "Le style délégatif suppose compétence et engagement élevés ; or l'engagement de Bastien a chuté, et le laisser seul risque de prolonger son isolement.",
+        "d": "Le style persuasif (coaching) apporte du contenu technique à une personne en apprentissage ; Bastien n'a pas besoin qu'on lui réexplique la méthode."
+      },
+      "explanation": "La bonne réponse est c. Le leadership situationnel adapte le style au niveau de compétence et d'engagement de la personne sur une tâche donnée. Bastien reste très compétent, comme le montre la qualité de son travail, mais son engagement a baissé depuis le rejet de sa proposition. Cette combinaison appelle un style de soutien (supporting) : peu de consignes, beaucoup d'écoute, de participation aux décisions et de reconnaissance. Le chef de projet ne remet pas en cause la décision du comité, mais il traite la cause du retrait en donnant à Bastien l'occasion d'être entendu et de contribuer à nouveau. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Compétence élevée et engagement en baisse : style de soutien (écoute, participation, reconnaissance).",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T03-0308",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [1, 5],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour Horizons Partagés, une ONG qui déploie un système de gestion des stocks humanitaires dans ses bureaux de Dakar, Amman et Manille, selon un plan de management approuvé. L'équipe est entièrement virtuelle. La réunion hebdomadaire se tient à 15 h, heure de Paris, soit 22 h à Manille : les membres philippins y assistent caméra éteinte et interviennent rarement. Les décisions prises en séance sont souvent contestées par écrit le lendemain par l'équipe de Manille, ce qui oblige à les rediscuter. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Demander aux membres de Manille d'allumer leur caméra et de s'exprimer davantage, pour que leur point de vue soit entendu." },
+        { "id": "b", "text": "Revoir la charte d'équipe (team charter) avec tous : horaires de réunion tournants et règles de décision connues de chacun." },
+        { "id": "c", "text": "Tenir une réunion séparée avec l'équipe de Manille à une heure qui lui convient, et lui transmettre ensuite les décisions prises." },
+        { "id": "d", "text": "Signaler au directeur des opérations que l'équipe de Manille remet régulièrement en cause les décisions collectives." },
+        { "id": "e", "text": "Diffuser par écrit les points à trancher avant chaque réunion et recueillir les avis de chacun de façon asynchrone." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Elle fait porter le problème sur les personnes plutôt que sur l'organisation des réunions : à 22 h, la faible participation est surtout une conséquence de l'horaire.",
+        "c": "Elle crée deux équipes et maintient l'équipe de Manille hors des décisions, ce qui alimenterait les contestations au lieu de les prévenir.",
+        "d": "Escalade prématurée et accusatrice : le chef de projet dispose des leviers pour corriger le fonctionnement de l'équipe."
+      },
+      "explanation": "Les bonnes réponses sont b et e. Dans une équipe virtuelle, les décheances contestées le lendemain signalent que certains membres ne participent pas réellement aux décisions. La cause est structurelle : un horaire défavorable à une partie de l'équipe et des règles de décision implicites. Le chef de projet établit donc des attentes communes en revoyant avec tous la charte d'équipe (b), qui fixe un partage équitable des horaires difficiles et la manière dont les décisions sont prises. Il complète ce dispositif par des échanges asynchrones (e), qui permettent à chacun, quels que soient son fuseau et son style d'expression, d'apporter sa perspective avant la décision. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Équipe virtuelle : horaires partagés équitablement, règles de décision explicites et canal asynchrone pour que chacun pèse sur les choix.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T03-0309",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [4],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet à la Communauté urbaine de Bellerive pour la dématérialisation des permis de construire, conduite selon un plan de management approuvé. Le jalon de mise en service est atteint avec deux semaines d'avance, en grande partie grâce à un script de migration des archives conçu par deux agents, Oumar et Clémence, de leur propre initiative. En comité de pilotage, devant les élus et les directeurs, le directeur général vous félicite personnellement pour cette réussite. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Remercier le directeur en soulignant le travail de l'équipe, notamment l'initiative d'Oumar et de Clémence." },
+        { "id": "b", "text": "Accepter les félicitations au nom du projet, puis remercier l'équipe en détail lors de la prochaine réunion interne." },
+        { "id": "c", "text": "Proposer au directeur d'accorder une prime à Oumar et Clémence, puisque leur script explique l'avance obtenue sur le jalon." },
+        { "id": "d", "text": "Remercier le directeur, puis consigner le script de migration au registre des enseignements tirés (lessons learned register)." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Remercier l'équipe en interne est utile, mais laisser la direction attribuer la réussite au seul chef de projet prive l'équipe d'une reconnaissance visible au bon niveau.",
+        "c": "Les primes relèvent des règles de l'organisation et des RH ; la proposer en séance est prématuré, alors que la reconnaissance attendue ici est d'abord de rendre le mérite visible.",
+        "d": "Capitaliser la bonne pratique est pertinent, mais cela ne répond pas à l'enjeu du moment : attribuer publiquement la réussite à ceux qui l'ont rendue possible."
+      },
+      "explanation": "La bonne réponse est a. Diriger l'équipe, c'est aussi représenter sa voix et faire reconnaître sa contribution auprès des décideurs. Lorsque la direction félicite le chef de projet pour un résultat obtenu grâce à l'initiative de membres de l'équipe, le leader-serviteur (servant leader) redirige la reconnaissance vers eux, publiquement et précisément. Nommer Oumar et Clémence devant les élus et les directeurs renforce leur motivation, encourage l'initiative dans toute l'équipe et donne une image fidèle du fonctionnement du projet. Les autres actions peuvent compléter cette réponse, mais elles ne la remplacent pas. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Félicité pour un succès de l'équipe : le PM rend publiquement le mérite à ceux qui l'ont obtenu.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T03-0310",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [5, 2],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Constructa pour la construction d'un groupe scolaire à faible empreinte carbone, selon un plan de management approuvé. Le maître d'ouvrage exige une maquette numérique (BIM) mise à jour à chaque jalon, avec le bilan carbone des matériaux. Seule Anaïs, dessinatrice arrivée récemment, maîtrise cet outil ; les autres membres de l'équipe, très expérimentés sur chantier, se disent inquiets. Le plan de management des ressources prévoit un budget de formation encore inutilisé, et le prochain jalon est dans dix semaines. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Bâtir avec l'équipe un plan de montée en compétences sur le BIM, financé par le budget de formation déjà prévu." },
+        { "id": "b", "text": "Confier à Anaïs l'ensemble de la maquette et du bilan carbone, puisqu'elle est la seule à maîtriser l'outil." },
+        { "id": "c", "text": "Demander au maître d'ouvrage de reporter l'exigence BIM au jalon suivant, le temps que l'équipe se forme." },
+        { "id": "d", "text": "Organiser un binômage où Anaïs transmet l'outil et apprend en retour l'expérience de chantier de ses collègues." },
+        { "id": "e", "text": "Recruter un prestataire BIM externe pour toute la durée du projet, afin de ne pas ralentir les travaux." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "Elle surcharge une nouvelle arrivée et fait d'elle un point unique de défaillance, sans développer les compétences du reste de l'équipe.",
+        "c": "L'exigence est contractuelle et le délai de dix semaines laisse le temps de se former ; demander un report revient à éviter le problème.",
+        "e": "Un prestataire peut dépanner, mais il ne développe pas les compétences de l'équipe alors que le budget de formation et le délai le permettent."
+      },
+      "explanation": "Les bonnes réponses sont a et d. Diriger l'équipe, c'est aussi développer ses compétences pour qu'elle réponde aux exigences du projet. Le scénario donne les leviers : un budget de formation prévu et inutilisé, et dix semaines avant le prochain jalon. Un plan de montée en compétences construit avec l'équipe (a) répond à son inquiétude et l'implique. Le binômage (d) valorise la diversité des expériences : Anaïs apporte la maîtrise de l'outil numérique, ses collègues la connaissance du chantier, ce qui améliore aussi la qualité de la maquette et du bilan carbone. Le chef de projet met ensuite à jour le plan de management des ressources. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Compétence manquante et temps disponible : former et faire apprendre les membres entre eux plutôt que concentrer ou externaliser.",
+      "tags": ["leadership", "durabilite"]
+    },
+    {
+      "id": "PEO-T03-0311",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [4, 3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet à la Caisse Méridienne pour la migration du système de paiement interbancaire, conduite selon un échéancier de référence (schedule baseline) approuvé. Le comité de direction souhaite avancer la mise en service de six semaines pour l'aligner sur une campagne commerciale. Votre équipe a analysé la demande : elle estime que ce gain n'est possible qu'en réduisant la phase de tests de non-régression, et deux ingénieurs vous confient leur crainte d'un incident en production. Le comité attend votre réponse demain. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Accepter la nouvelle date, puis demander à l'équipe de chercher des optimisations qui préservent la phase de tests." },
+        { "id": "b", "text": "Refuser la demande au nom de l'équipe, en expliquant au comité que la qualité des tests n'est pas négociable." },
+        { "id": "c", "text": "Transmettre la demande au sponsor pour qu'il arbitre lui-même entre la date souhaitée et le niveau de tests." },
+        { "id": "d", "text": "Présenter l'analyse de l'équipe : options, impacts sur le risque et demande de changement à arbitrer." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Elle engage une date que l'équipe juge irréaliste sans tests réduits : le chef de projet ignore la voix de l'équipe et contourne la maîtrise des changements.",
+        "b": "Défendre la qualité est légitime, mais un refus sans options prive le comité d'une décision éclairée ; il existe peut-être des compromis acceptables.",
+        "c": "Le sponsor décidera peut-être, mais sans l'analyse de l'équipe ; le chef de projet doit d'abord préparer les éléments d'arbitrage et les porter lui-même."
+      },
+      "explanation": "La bonne réponse est d. Modifier la date de mise en service touche l'échéancier de référence : la demande suit la maîtrise intégrée des changements, avec une analyse d'impact et une décision de l'instance compétente. Le chef de projet représente la voix de l'équipe : il présente fidèlement son analyse, y compris le risque d'incident en production identifié par les ingénieurs, et propose des options (date maintenue, gain partiel, tests réduits avec risque accepté explicitement). Le comité décide ainsi en connaissance de cause. Accepter, refuser ou transmettre sans analyse revient à priver l'organisation d'un arbitrage éclairé. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Pression sur le délai : porter l'analyse de l'équipe et des options chiffrées, puis laisser l'instance décider via une demande de changement.",
+      "tags": ["gouvernance", "leadership"]
+    },
+    {
+      "id": "PEO-T03-0312",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [3, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Plastimer pour l'industrialisation d'emballages en plastique recyclé, selon un plan de management approuvé. Depuis deux semaines, les essais de moulage affichent un taux de rebut de 12 %, contre 3 % prévus dans le plan qualité. Les régleurs, les qualiticiens et le fournisseur de granulés avancent chacun une explication différente, et deux régleurs vous demandent de « trancher pour qu'on avance ». Le prochain jalon d'industrialisation est dans un mois. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Retenir l'explication la plus probable selon votre expérience et lancer les réglages correspondants sur la ligne." },
+        { "id": "b", "text": "Réunir régleurs, qualiticiens et fournisseur pour rechercher ensemble la cause racine à partir des données d'essai." },
+        { "id": "c", "text": "Demander au fournisseur de remplacer le lot de granulés, puisque la matière recyclée est la nouveauté du procédé." },
+        { "id": "d", "text": "Informer le sponsor que l'objectif de 3 % de rebut est menacé et lui proposer de réviser cette cible qualité." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Trancher seul sans analyse traite peut-être un symptôme et prive l'équipe de l'occasion de résoudre le problème ensemble.",
+        "c": "L'hypothèse matière est plausible, mais rien ne la confirme encore : agir avant l'analyse risque de coûter cher sans régler le problème.",
+        "d": "Escalade prématurée : le délai d'un mois permet d'analyser la cause, et revoir la cible avant de comprendre le problème serait renoncer trop tôt."
+      },
+      "explanation": "La bonne réponse est b. Face à un problème dont les causes sont discutées, le chef de projet ne choisit pas une explication à la place des experts : il facilite une analyse de la cause racine (root cause analysis) avec toutes les personnes concernées, à partir des données d'essai, par exemple avec un diagramme d'Ishikawa. Cette démarche évite de traiter un symptôme, mobilise des expertises complémentaires et développe la capacité de l'équipe à résoudre elle-même ses problèmes. Le délai d'un mois avant le jalon laisse le temps de cette analyse. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Explications concurrentes sur un problème : faciliter l'analyse de la cause racine avec l'équipe plutôt que trancher seul.",
+      "tags": ["leadership", "durabilite"]
+    },
+    {
+      "id": "PEO-T03-0313",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [7, 3],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master de l'équipe qui développe l'application de fidélité de l'enseigne Maison Lirac. Le graphique ci-dessus montre, par sprint, les demandes que des responsables de magasins adressent directement aux développeurs, les items terminés et les items ajoutés par la Product Owner en cours de sprint. D'après ce graphique, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "line",
+        "title": "Équipe Fidélité — suivi par sprint",
+        "xLabel": "Sprint",
+        "yLabel": "Nombre",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "series": [
+          { "name": "Demandes directes aux développeurs", "values": [1, 2, 4, 6, 7, 9] },
+          { "name": "Items terminés", "values": [9, 9, 8, 7, 6, 5] },
+          { "name": "Items ajoutés par la PO en sprint", "values": [0, 1, 0, 1, 0, 0] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Demander à la Product Owner de cesser d'ajouter des items en cours de sprint, car ces ajouts expliquent la baisse." },
+        { "id": "b", "text": "Prévoir moins d'items au Sprint Planning pour que l'équipe garde une marge réservée aux demandes des magasins." },
+        { "id": "c", "text": "Aider les responsables de magasins à adresser leurs demandes à la PO, et les développeurs à les lui rediriger." },
+        { "id": "d", "text": "Signaler à la direction des magasins que ses responsables perturbent l'équipe et lui demander d'y mettre fin." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le graphique montre que les ajouts de la Product Owner restent rares et stables (0 ou 1 par sprint) : ils n'expliquent pas la baisse continue des items terminés.",
+        "b": "Elle institutionnalise le contournement de la Product Owner : les demandes des magasins seraient traitées sans être ordonnées par rapport au reste du backlog.",
+        "d": "Escalade prématurée et accusatrice : le Scrum Master peut d'abord coacher les parties prenantes sur le fonctionnement de Scrum."
+      },
+      "explanation": "La bonne réponse est c. Le graphique montre une corrélation nette : les demandes adressées directement aux développeurs passent de 1 à 9, tandis que les items terminés tombent de 9 à 5. Les ajouts de la Product Owner, eux, restent marginaux. La cause la plus probable est donc le contournement de la Product Owner, seule responsable de l'ordre du backlog produit (product backlog). Le Scrum Master sert l'organisation en aidant les parties prenantes à comprendre ce fonctionnement et l'équipe en l'aidant à rediriger poliment les demandes. Les responsables de magasins restent écoutés, mais leurs demandes sont ordonnées avec le reste. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Demandes adressées directement aux développeurs : les rediriger vers le PO, seul à ordonner le backlog.",
+      "tags": ["scrum-roles", "backlog"]
+    },
+    {
+      "id": "PEO-T03-0314",
+      "version": 1,
+      "domain": "people",
+      "task": 3,
+      "enablers": [1, 7],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet au Centre hospitalier de Pontval pour un projet hybride : le déploiement du nouveau dossier patient suit des phases prédictives, et une équipe agile développe les interfaces en itérations. Vous constatez que certains développeurs utilisent un assistant d'IA générative pour écrire du code et résumer des tickets, que d'autres le refusent par principe, et qu'aucune règle commune ne précise ce que l'on peut y saisir ni comment le code produit est relu. L'hôpital dispose d'une politique de sécurité des systèmes d'information. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Définir avec l'équipe des règles d'usage de l'IA alignées sur la politique de sécurité de l'hôpital, et les inscrire dans la charte d'équipe." },
+        { "id": "b", "text": "Laisser chacun libre de son choix, puisque l'équipe agile est autogérée sur sa manière de travailler et sur ses outils." },
+        { "id": "c", "text": "Interdire l'assistant d'IA à toute l'équipe jusqu'à la fin du projet, pour écarter tout risque sur les données des patients." },
+        { "id": "d", "text": "Demander au responsable de la sécurité informatique de contrôler les postes des développeurs qui utilisent l'outil." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "L'autogestion s'exerce dans le cadre des règles de l'organisation ; avec des données de santé, l'absence de règle commune sur la saisie et la relecture est un risque réel.",
+        "c": "Une interdiction générale prive l'équipe d'un outil potentiellement utile et ne remplace pas un accord sur les bonnes conditions d'usage.",
+        "d": "Le contrôle des postes traite le symptôme dans une logique de surveillance, sans établir les attentes communes qui manquent à l'équipe."
+      },
+      "explanation": "La bonne réponse est a. Le problème vient de l'absence d'attentes partagées : chacun décide seul de l'usage de l'IA, sans règle sur les données saisies ni sur la vérification humaine du code. Le chef de projet établit donc des attentes au niveau de l'équipe en co-construisant avec elle des règles d'usage, cohérentes avec la politique de sécurité de l'hôpital, puis en les inscrivant dans la charte d'équipe (team charter). Les règles précisent par exemple qu'aucune donnée de patient n'est saisie dans l'outil et que tout code généré est relu. L'équipe garde ainsi son autonomie, dans un cadre clair et respectueux de la confidentialité. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Usage de l'IA dans l'équipe : co-construire des règles alignées sur la politique de sécurité et les inscrire dans la charte d'équipe.",
+      "tags": ["ia", "securite-it"]
+    }
+  ]
+}

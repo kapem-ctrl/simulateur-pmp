@@ -1,0 +1,320 @@
+{
+  "domain": "business",
+  "task": 3,
+  "questions": [
+    {
+      "id": "BUS-T03-0301",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'un centre aquatique intercommunal. Le projet suit une approche prédictive : le plan de management des changements prévoit que toute modification au-delà de 50 000 € est décidée par le comité de contrôle des changements (CCB), dont le sponsor est membre. Lors d'une visite de chantier, le sponsor, président de la communauté de communes, vous prend à part : il souhaite ajouter un bassin d'apprentissage pour les tout-petits, promis aux familles lors d'une réunion publique. « Je suis le sponsor, lancez les plans modifiés dès lundi », vous dit-il. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Analyser l'impact du bassin sur le coût, le délai et les risques, puis formaliser une demande de changement pour le CCB, en expliquant ce circuit au sponsor." },
+        { "id": "b", "text": "Demander à l'architecte d'engager les plans modifiés pour gagner du temps, le sponsor ayant l'autorité nécessaire pour porter la décision au CCB ensuite." },
+        { "id": "c", "text": "Expliquer au sponsor que le périmètre est figé par la référence de base et que le bassin pourra faire l'objet d'un projet distinct après la livraison." },
+        { "id": "d", "text": "Inscrire la demande au journal des changements et la présenter telle quelle à la prochaine séance du CCB pour que ses membres en débattent." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Lancer les plans avant toute décision contourne la maîtrise des changements : le sponsor est membre du CCB, mais le plan ne lui donne pas le pouvoir de décider seul d'un changement de cette taille.",
+        "c": "Une référence de base n'est pas figée : elle évolue par des changements approuvés. Refuser d'emblée prive le CCB d'une décision éclairée sur une demande qui peut créer de la valeur.",
+        "d": "Enregistrer la demande est utile, mais la présenter sans analyse d'impact empêche le CCB de décider : l'analyse doit précéder la séance."
+      },
+      "explanation": "Une demande du sponsor, même pressante et faite en personne, reste une demande de changement. En approche prédictive, la maîtrise intégrée des changements (integrated change control) s'applique : le chef de projet analyse l'impact sur le coût, le délai, les risques et la qualité, formalise la demande de changement (change request), puis la soumet à l'instance prévue par le plan, ici le CCB puisque le bassin dépasse largement 50 000 €. Expliquer ce circuit au sponsor fait partie de la réponse : il est membre du CCB et peut y défendre sa demande, mais il ne décide pas seul. Présenter la demande sans analyse est l'erreur la plus fréquente : le CCB ne peut pas trancher sans connaître les conséquences. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Même venue du sponsor, une demande de changement passe par l'analyse d'impact puis par l'instance de décision prévue.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "BUS-T03-0302",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez, chez un laboratoire pharmaceutique, l'installation d'une ligne de conditionnement en approche prédictive. La semaine dernière, le comité de contrôle des changements (CCB) a rejeté une demande du directeur commercial : ajouter un format d'étiquetage pour l'export, jugé trop coûteux à valider sans débouché confirmé. Le rejet est consigné au journal des changements (change log) et le demandeur en a été informé. Ce matin, le directeur vous annonce la signature d'une lettre d'intention avec un distributeur japonais. Il suggère d'inclure discrètement le format dans les essais de qualification, « l'équipement le permet déjà ». Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Rappeler que la décision du CCB s'impose et que le format ne sera pas qualifié dans ce projet, puis consigner l'échange." },
+        { "id": "b", "text": "L'aider à présenter une demande révisée, appuyée par la lettre d'intention, pour que le CCB la réexamine ; d'ici là, rien n'est engagé." },
+        { "id": "c", "text": "Ajouter le format aux essais de qualification, puisque l'équipement le permet et que le surcoût de cette étape reste limité." },
+        { "id": "d", "text": "Porter la demande auprès du sponsor pour qu'il revienne sur la décision du CCB, compte tenu de l'enjeu commercial que représente le Japon." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Respecter le rejet est juste, mais la décision a été prise sans débouché confirmé : la lettre d'intention est un élément nouveau qui justifie un réexamen, pas un refus de principe.",
+        "c": "Intégrer le format sans approbation contourne le CCB, même si le coût paraît faible : c'est un changement non autorisé, de surcroît dans un environnement validé.",
+        "d": "Demander au sponsor de passer outre le CCB est une escalade prématurée : le processus prévoit déjà de réexaminer une demande enrichie d'éléments nouveaux."
+      },
+      "explanation": "Un rejet du CCB n'est pas définitif quand des informations nouvelles modifient l'analyse. Le CCB avait refusé faute de débouché confirmé ; la lettre d'intention change précisément ce point. La meilleure réponse est donc de faire suivre au demandeur le processus de maîtrise des changements : une demande révisée, avec une analyse d'impact mise à jour, que le CCB réexaminera. Jusqu'à la décision, rien n'est engagé, et surtout pas une qualification « discrète » qui créerait un changement non autorisé dans un environnement soumis aux bonnes pratiques de fabrication. Se contenter de rappeler le rejet paraît rigoureux, mais ignore le fait nouveau qui pourrait créer de la valeur. Le sponsor n'a pas à court-circuiter le CCB quand le circuit normal suffit. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Changement rejeté : on ne l'applique pas en douce ; un fait nouveau justifie une demande révisée, réexaminée par le CCB.",
+      "tags": ["gouvernance", "conformite", "ethique"]
+    },
+    {
+      "id": "BUS-T03-0303",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la construction d'un poste électrique raccordant un parc éolien, en approche prédictive. Le comité de contrôle des changements (CCB) se réunit toutes les trois semaines. Le plan de management des changements prévoit qu'en cas d'urgence de sécurité, le président du CCB peut approuver seul un changement, ensuite présenté pour ratification à la séance suivante. Pendant les essais, l'ingénieur de mise en service découvre qu'un réglage des protections spécifié par le fournisseur expose les équipes à un risque d'arc électrique. La correction coûte 18 000 € et la mise sous tension est prévue dans trois jours. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Reporter la mise sous tension à la prochaine séance du CCB afin que la demande suive le circuit habituel." },
+        { "id": "b", "text": "Convoquer une séance extraordinaire du CCB complet d'ici trois jours pour que la décision soit prise collectivement." },
+        { "id": "c", "text": "Évaluer rapidement l'impact, soumettre la demande au président du CCB selon la procédure d'urgence, puis la faire ratifier." },
+        { "id": "d", "text": "Autoriser le fournisseur à corriger le réglage dès aujourd'hui, la sécurité primant, et régulariser la demande à la séance suivante." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Attendre trois semaines retarde la mise en service alors que le plan prévoit justement un circuit d'urgence pour ce type de situation.",
+        "b": "Réunir tout le CCB est une pratique défendable, mais le plan a déjà défini une voie d'urgence plus rapide ; réunir tous les membres en trois jours est incertain et inutile ici.",
+        "d": "La sécurité justifie d'agir vite, pas de décider seul : le chef de projet n'a pas l'autorité d'approuver ce changement, que le plan confie au président du CCB."
+      },
+      "explanation": "Un changement urgent n'échappe pas à la maîtrise des changements : il suit la voie d'urgence que le plan de management des changements (change management plan) a prévue. Ici, le président du CCB peut approuver seul en cas d'urgence de sécurité, à condition que la décision soit ratifiée à la séance suivante. Le chef de projet évalue donc rapidement l'impact (coût, délai, risques), soumet la demande au président, fait mettre en œuvre la correction approuvée, puis présente le changement pour ratification et met à jour la documentation. Une séance extraordinaire du CCB complet serait acceptable si le plan ne prévoyait rien ; il prévoit justement un circuit plus rapide. Agir sans approbation, même pour la sécurité, sort du seuil d'autorité du chef de projet. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Changement urgent : appliquer la procédure d'urgence du plan, puis faire ratifier et documenter.",
+      "tags": ["gouvernance", "risk-responses"]
+    },
+    {
+      "id": "BUS-T03-0304",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [3, 4],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez un équipementier aéronautique pour l'industrialisation d'un support de train d'atterrissage, en approche prédictive. Il y a trois semaines, le comité de contrôle des changements (CCB) a approuvé une modification de l'épaisseur d'une patte de fixation. Le journal des changements indique « approuvé, clos » et le plan a été révisé à l'indice D. Pourtant, l'atelier vient d'usiner une série de pièces à l'ancienne cote. Les opérateurs affirment avoir suivi le plan affiché au poste, à l'indice C. Quelle est la cause la plus probable ?",
+      "options": [
+        { "id": "a", "text": "Le CCB a approuvé la modification sans analyse d'impact suffisante sur les opérations de l'atelier d'usinage." },
+        { "id": "b", "text": "Les opérateurs n'ont pas respecté les procédures qualité, qui imposent de vérifier chaque plan avant l'usinage." },
+        { "id": "c", "text": "Le fournisseur de bruts a livré une matière non conforme, ce qui a conduit l'atelier à conserver l'ancienne cote." },
+        { "id": "d", "text": "La gestion de configuration n'a pas diffusé l'indice D : le plan en usage au poste n'a pas été remplacé." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Rien n'indique un défaut d'analyse : la modification a été approuvée et le plan révisé ; le problème survient après la décision.",
+        "b": "Les opérateurs ont suivi le plan qu'on leur a fourni : les blâmer masque la défaillance du processus de diffusion des documents.",
+        "c": "Aucun élément du scénario ne met en cause la matière ; les pièces sont conformes à l'indice C, ce qui désigne un problème documentaire."
+      },
+      "explanation": "Mettre en œuvre un changement approuvé ne s'arrête pas à la révision du plan. La gestion de configuration (configuration management) doit garantir que la version approuvée remplace partout la version précédente, en particulier aux postes de travail, et que l'ancienne version est retirée de l'usage tout en restant archivée. Ici, le changement est approuvé, le plan est à l'indice D, mais l'atelier travaille toujours à l'indice C : la mise à jour n'a pas atteint les utilisateurs, et le changement a été clos trop tôt. Blâmer les opérateurs ou le CCB ne traite pas cette cause racine. Le chef de projet doit faire vérifier la diffusion des documents avant de clore un changement. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Un changement n'est clos que lorsque la version approuvée a remplacé l'ancienne là où elle est utilisée.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "BUS-T03-0305",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe un logiciel de gestion d'entrepôts pour un prestataire logistique. Au milieu d'un sprint de deux semaines, la responsable d'exploitation d'un entrepôt client contacte deux développeurs. Elle leur demande d'ajouter un export des tournées de préparation vers un tableur, « une petite chose, à peine une journée ». Les développeurs vous demandent comment réagir, car la demande ne figure pas dans le sprint backlog. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Orienter la responsable vers le Product Owner, qui évaluera la demande et l'ordonnera dans le backlog produit." },
+        { "id": "b", "text": "Laisser les développeurs ajouter l'export, la tâche étant courte et sans effet visible sur l'objectif du sprint." },
+        { "id": "c", "text": "Signaler au sponsor du client que ses équipes contactent les développeurs et lui demander d'y mettre fin." },
+        { "id": "d", "text": "Faire estimer l'export par les développeurs et l'ajouter au sprint backlog si leur capacité le permet encore." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Même petite, une demande ajoutée sans le Product Owner contourne celui qui décide du contenu et de la priorité du produit.",
+        "c": "Escalader au sponsor est prématuré : il suffit d'expliquer à la demandeuse le bon circuit, celui du Product Owner.",
+        "d": "Les développeurs décident du comment et de leur capacité, mais pas de ce qui entre dans le produit : c'est au Product Owner d'arbitrer."
+      },
+      "explanation": "En Scrum, toute demande de changement passe par le Product Owner (PO), qui décide du contenu et de l'ordre du backlog produit (product backlog). Le Scrum Master protège le sprint et fait respecter le cadre : il oriente la responsable d'exploitation vers le PO, qui évaluera la valeur de l'export et le placera dans le backlog. Si l'urgence le justifiait, le PO et les développeurs pourraient renégocier le sprint backlog sans compromettre l'objectif du sprint (Sprint Goal), mais cette décision ne revient ni aux seuls développeurs ni au Scrum Master. Escalader au sponsor serait disproportionné pour une demande faite de bonne foi. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Agile : une demande en cours de sprint va au Product Owner et au backlog produit, pas directement aux développeurs.",
+      "tags": ["scrum-roles", "backlog"]
+    },
+    {
+      "id": "BUS-T03-0306",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le parcours de souscription en ligne d'un assureur. L'objectif du sprint (Sprint Goal) est de permettre la souscription complète d'une assurance habitation, mise en production à la fin du sprint. Au quatrième jour sur dix, l'autorité de contrôle publie une règle sur le libellé du consentement, applicable aux nouveaux contrats dans trois semaines. Le Product Owner souhaite remplacer une story non commencée, « rappel de renouvellement », par « nouveau libellé de consentement », de taille comparable. Les développeurs estiment que l'objectif du sprint reste atteignable. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Inscrire le nouveau libellé en tête du backlog produit pour le sprint suivant, afin de préserver le sprint backlog en cours." },
+        { "id": "b", "text": "Faciliter un échange entre le Product Owner et les développeurs pour ajuster le sprint backlog, l'objectif du sprint restant atteignable." },
+        { "id": "c", "text": "Proposer au Product Owner d'annuler le sprint et d'en planifier un nouveau qui intègre la règle de l'autorité de contrôle." },
+        { "id": "d", "text": "Valider vous-même l'échange des deux stories, puisqu'elles sont de même taille, pour éviter à l'équipe une réunion supplémentaire." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Protéger le sprint est souvent juste, mais l'incrément mis en production à la fin du sprint porterait un libellé bientôt non conforme ; le Scrum Guide permet d'ajuster le périmètre sans compromettre l'objectif.",
+        "c": "L'annulation n'a de sens que si l'objectif du sprint devient obsolète ; ici il reste valable et atteignable.",
+        "d": "Le Scrum Master ne décide pas du contenu du sprint : l'échange relève du Product Owner, en accord avec les développeurs."
+      },
+      "explanation": "Le Scrum Guide prévoit que le périmètre du sprint peut être clarifié et renégocié avec le Product Owner (PO) à mesure que l'on apprend, tant que l'objectif du sprint n'est pas compromis. Ici, la règle touche directement le parcours livré à la fin du sprint : le mettre en production avec un libellé bientôt non conforme créerait un risque de conformité. Le PO propose un échange de taille comparable et les développeurs confirment que l'objectif reste atteignable : le Scrum Master facilite cet ajustement du sprint backlog, sans en décider lui-même. Reporter au sprint suivant paraît prudent, mais protégerait le cadre au détriment de la valeur et de la conformité. Annuler le sprint serait disproportionné. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "En cours de sprint, le PO et les développeurs peuvent renégocier le sprint backlog tant que l'objectif du sprint tient.",
+      "tags": ["scrum-roles", "conformite", "env-externe"]
+    },
+    {
+      "id": "BUS-T03-0307",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet dans une entreprise de services numériques, titulaire d'un contrat à prix forfaitaire ferme (FFP) pour le portail de demandes d'aides sociales d'un département. Le projet est hybride : cadrage, homologation de sécurité et mise en service suivent des phases prédictives, le développement avance en itérations. Le contrat autorise le Product Owner du client à échanger des éléments du backlog de taille équivalente sans avenant ; tout ajout net passe par la procédure de modification du contrat. Après l'itération 4, ce Product Owner demande trois fonctionnalités nouvelles, estimées à 35 points. Il refuse de retirer quoi que ce soit : tous les éléments restants découlent d'obligations légales. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Intégrer les trois fonctionnalités au backlog produit et compter sur la hausse de vélocité observée pour les livrer dans le prix convenu." },
+        { "id": "b", "text": "Demander au Product Owner d'ordonner les trois fonctionnalités par valeur et faire entrer les plus prioritaires dès l'itération suivante." },
+        { "id": "c", "text": "Chiffrer l'ajout et proposer au client un avenant, selon la procédure de modification prévue au contrat." },
+        { "id": "d", "text": "Saisir la direction de votre entreprise pour qu'elle refuse toute évolution du périmètre jusqu'à la fin du contrat." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Absorber un ajout net dans un forfait fait porter un risque non chiffré au prestataire et contourne la procédure contractuelle ; une hausse de vélocité ne garantit rien.",
+        "b": "Ordonner par valeur est une bonne pratique agile, mais aucun élément n'étant retiré, toute fonctionnalité ajoutée reste un ajout net que le contrat soumet à un avenant.",
+        "d": "Refuser toute évolution est contraire à l'esprit du projet hybride et à la relation client ; le contrat prévoit justement une procédure pour ce cas, sans besoin d'escalade."
+      },
+      "explanation": "Dans un contrat à prix forfaitaire ferme (firm fixed price, FFP), le prestataire porte le risque de coût sur le périmètre convenu. Ce contrat hybride a adapté la maîtrise des changements : le Product Owner du client peut échanger des éléments de taille équivalente sans formalité, ce qui préserve la souplesse agile, mais tout ajout net exige un avenant. Ici, le Product Owner ajoute 35 points sans rien retirer : la souplesse de l'échange ne s'applique pas. Le chef de projet chiffre donc l'impact sur le coût et les jalons, puis propose un avenant selon la procédure de modification du contrat. Faire ordonner les fonctionnalités par le Product Owner serait la bonne réponse si le client acceptait un échange ; sans retrait, c'est un ajout de périmètre non financé. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Hybride à prix forfaitaire : on échange à taille égale dans le backlog ; un ajout net passe par un avenant.",
+      "tags": ["contrats", "tailoring", "gouvernance"]
+    },
+    {
+      "id": "BUS-T03-0308",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez pour une ONG un projet prédictif d'adduction d'eau potable dans 40 villages, au budget de 400 000 €. Le plan de management des changements vous autorise à approuver seul les changements inférieurs à 5 000 € ; au-delà, le comité de contrôle des changements (CCB) décide. Il prévoit aussi de saisir le sponsor dès que le cumul des changements dépasse 8 % du budget. En cinq mois, vous avez approuvé neuf petits changements, dont le remplacement de pompes diesel par des pompes solaires, pour un cumul de 31 000 €. Une dixième demande, de 4 000 €, vient d'arriver. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Approuver la demande, dont le montant reste sous le seuil individuel de 5 000 € qui relève de votre seule autorité." },
+        { "id": "b", "text": "Geler toute nouvelle demande de changement jusqu'à la fin du projet pour stabiliser le budget." },
+        { "id": "c", "text": "Approuver la demande, puis signaler au sponsor dans le prochain rapport mensuel que le cumul a dépassé 8 %." },
+        { "id": "d", "text": "Saisir le sponsor avec le bilan cumulé des changements, cette demande portant le total au-delà de 8 %." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Chaque demande est sous le seuil individuel, mais le plan fixe aussi un seuil cumulé : 35 000 € dépassent les 32 000 € qui déclenchent la saisine du sponsor.",
+        "b": "Geler toute demande est rigide : des changements utiles, comme les pompes solaires, peuvent encore créer de la valeur ; la gouvernance prévoit qui décide, pas l'interdiction.",
+        "c": "Informer le sponsor après coup revient à décider au-delà de son autorité : le seuil cumulé impose de le saisir avant d'approuver."
+      },
+      "explanation": "Des changements individuellement mineurs peuvent dériver jusqu'à modifier l'équilibre du projet. C'est pourquoi ce plan de management des changements fixe deux seuils : un seuil par demande (5 000 €) et un seuil cumulé (8 % du budget, soit 32 000 €). Les neuf changements approuvés totalisent 31 000 € ; la dixième demande porterait le cumul à 35 000 €. Même si elle reste sous le seuil individuel, le chef de projet sort de sa tolérance cumulée : il prépare le bilan des changements (montants, effets sur le délai et les bénéfices, comme la baisse de consommation de carburant) et saisit le sponsor avant toute décision. Approuver puis informer dans le rapport mensuel serait une communication après coup, et non une décision dans les règles. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Petits changements cumulés : suivre le total, et escalader dès que la tolérance cumulée serait franchie.",
+      "tags": ["gouvernance", "escalade", "durabilite"]
+    },
+    {
+      "id": "BUS-T03-0309",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [2, 4],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous accompagnez une équipe Scrum qui développe une plateforme de devoirs en ligne pour un réseau d'écoles. Après une Sprint Review, le Product Owner a accepté une demande importante des enseignants : un mode hors connexion pour les élèves mal équipés. Il l'a placée en tête du backlog produit, ce qui repousse deux fonctionnalités annoncées pour la prochaine release. Les directeurs d'école, qui ont communiqué ces dates aux familles, se plaignent de ne pas savoir où en sont leurs demandes. Quelles actions permettent de communiquer l'état des changements et de tenir à jour la documentation du produit ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rédiger une demande de changement formelle pour chaque story déplacée et la soumettre au comité de direction du réseau." },
+        { "id": "b", "text": "Le Product Owner met à jour la feuille de route (product roadmap) et le backlog produit, consultables par les directeurs." },
+        { "id": "c", "text": "Le Scrum Master réordonne lui-même le backlog pour rétablir les deux fonctionnalités annoncées aux familles." },
+        { "id": "d", "text": "Geler le backlog produit jusqu'à la release pour que les dates communiquées aux familles ne bougent plus." },
+        { "id": "e", "text": "Présenter à la prochaine Sprint Review les prévisions de release revues, à partir du burnup mis à jour." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Une demande formelle par story transpose un circuit prédictif dans un cadre où le Product Owner décide de l'ordre du backlog ; cela alourdit sans informer mieux.",
+        "c": "Le Scrum Master ne décide pas de l'ordre du backlog : c'est le rôle du Product Owner, qui a déjà arbitré en faveur du mode hors connexion.",
+        "d": "Geler le backlog supprime l'adaptation au retour des utilisateurs, qui fait la valeur de l'agilité, sans répondre au besoin d'information des directeurs."
+      },
+      "explanation": "En agile, l'état des changements se communique par des artefacts transparents et des événements d'inspection, non par un circuit formel de demandes. Le Product Owner tient à jour le backlog produit et la feuille de route (product roadmap) : les directeurs y voient où se trouvent leurs demandes et pourquoi deux fonctionnalités sont repoussées. La Sprint Review est le moment où les parties prenantes inspectent l'incrément et les prévisions : un graphique d'avancement (burnup) mis à jour montre l'effet du changement sur la release et permet aux directeurs d'ajuster ce qu'ils disent aux familles. Le Scrum Master facilite ces échanges, mais ne réordonne pas le backlog. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Agile : on communique les changements par un backlog et une feuille de route à jour, et en Sprint Review.",
+      "tags": ["backlog", "metriques-agiles", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T03-0310",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [3, 4],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 3,
+      "difficulty": 2,
+      "stem": "Vous dirigez le développement d'une pompe à perfusion chez un fabricant de dispositifs médicaux. Le projet est hybride : le matériel suit des phases prédictives avec des références de base, le logiciel embarqué est développé en sprints par une équipe Scrum. Après analyse d'impact, le comité de contrôle des changements (CCB) vient d'approuver le remplacement d'un capteur de pression devenu introuvable chez son fournisseur. Le changement décale de trois semaines le jalon des essais et exige d'adapter le pilote logiciel du capteur. Quelles actions devez-vous mener pour mettre en œuvre ce changement approuvé ? (Choisissez 3 réponses.)",
+      "options": [
+        { "id": "a", "text": "Relancer une analyse d'impact complète pour confirmer la décision du CCB avant d'engager le moindre travail." },
+        { "id": "b", "text": "Mettre à jour les références de base et la nomenclature sous gestion de configuration, avec un nouvel indice." },
+        { "id": "c", "text": "Demander aux développeurs d'intégrer l'adaptation du pilote au sprint en cours pour limiter le décalage du jalon." },
+        { "id": "d", "text": "Transmettre au Product Owner le besoin d'adapter le pilote, qu'il ordonnera dans le backlog produit." },
+        { "id": "e", "text": "Remplacer dans le dossier technique les documents de l'ancien capteur par ceux du nouveau, pour éviter toute confusion." },
+        { "id": "f", "text": "Informer les parties prenantes prévues au plan de communication, dont l'organisme notifié, du changement et du nouveau jalon." }
+      ],
+      "correct": ["b", "d", "f"],
+      "distractorRationale": {
+        "a": "L'analyse d'impact a précédé la décision du CCB : la refaire retarde la mise en œuvre sans élément nouveau qui la justifie.",
+        "c": "Imposer un travail en cours de sprint contourne le Product Owner et les développeurs, qui décident ensemble du contenu du sprint.",
+        "e": "Écraser les anciens documents détruit la traçabilité exigée par la gestion de configuration et par la réglementation des dispositifs médicaux : les versions se remplacent par un nouvel indice, l'ancien restant archivé."
+      },
+      "explanation": "Mettre en œuvre un changement approuvé consiste à le répercuter dans tous les documents et circuits concernés, selon l'approche de chaque partie du projet. Côté prédictif, le chef de projet met à jour les références de base (délai des essais, coût) et la nomenclature sous gestion de configuration (configuration management), avec un nouvel indice qui conserve l'historique. Côté agile, l'adaptation du pilote devient un élément du backlog produit que le Product Owner ordonne ; elle n'est pas imposée au sprint en cours. Enfin, le changement et le nouveau jalon sont communiqués aux parties prenantes du plan de communication, y compris l'organisme notifié, puisque le dispositif est soumis à une évaluation de conformité. Refaire l'analyse d'impact arrive trop tard : la décision est prise. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Changement approuvé en hybride : références de base et configuration versionnées, backlog via le PO, parties prenantes informées.",
+      "tags": ["conformite", "env-externe", "tailoring"]
+    },
+    {
+      "id": "BUS-T03-0311",
+      "version": 1,
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le site de vente en ligne d'une enseigne d'articles de sport. Le directeur commercial s'étonne que l'équipe « livre de moins en moins » et propose de lui fixer un objectif de points par sprint. D'après le graphique ci-dessus, quelle est la MEILLEURE interprétation, et l'action qui en découle ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Travail par sprint — site de vente en ligne",
+        "xLabel": "Sprint",
+        "yLabel": "Points",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "series": [
+          { "name": "Engagés au Sprint Planning", "values": [30, 30, 32, 30, 31, 30] },
+          { "name": "Ajoutés en cours de sprint", "values": [0, 2, 5, 8, 10, 13] },
+          { "name": "Terminés", "values": [29, 29, 28, 24, 21, 17] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "L'équipe sous-estime ses stories depuis S4 : il faut recalibrer les estimations lors du prochain affinage du backlog." },
+        { "id": "b", "text": "Les ajouts en cours de sprint montent quand le terminé baisse : en parler en rétrospective et les orienter vers le PO." },
+        { "id": "c", "text": "L'équipe a atteint sa capacité maximale : demander au sponsor des développeurs supplémentaires pour absorber la demande." },
+        { "id": "d", "text": "L'engagement étant stable, la baisse vient d'obstacles techniques que les développeurs doivent signaler au Daily Scrum." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Une sous-estimation durable se verrait sans ajouts ; ici, la baisse du terminé suit exactement la hausse du travail injecté en cours de sprint.",
+        "c": "L'équipe livrait 29 points quand on ne lui ajoutait rien : sa capacité n'a pas changé, c'est le flux de demandes qui la disperse. Renforcer l'équipe traite le symptôme.",
+        "d": "L'engagement initial est stable, mais le graphique montre une cause visible, les ajouts en cours de sprint ; supposer des obstacles techniques ignore cette donnée."
+      },
+      "explanation": "Le graphique montre un engagement stable d'environ 30 points, alors que le travail ajouté en cours de sprint passe de 0 à 13 points et que le terminé recule de 29 à 17. Les demandes injectées pendant le sprint déplacent le travail planifié et fragilisent l'objectif du sprint (Sprint Goal) : c'est un problème de circuit des changements, pas de productivité. Le Scrum Master rend ce constat visible, en discute avec l'équipe en rétrospective et accompagne les parties prenantes, dont le directeur commercial, pour que leurs demandes passent par le Product Owner et le backlog produit. Fixer un objectif de points ou ajouter des développeurs ne traiterait pas cette cause. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Travail injecté en cours de sprint qui monte et terminé qui baisse : canaliser les demandes par le PO et le backlog.",
+      "tags": ["metriques-agiles", "scrum-roles", "backlog"]
+    }
+  ]
+}

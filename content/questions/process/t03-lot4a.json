@@ -1,0 +1,168 @@
+{
+  "domain": "process",
+  "task": 3,
+  "questions": [
+    {
+      "id": "PRO-T03-0301",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous dirigez, selon une approche prédictive, l'installation d'un trieur automatique de colis dans le hub régional d'un transporteur. Le plan de gestion des bénéfices (benefits management plan) désigne le directeur des opérations du hub comme propriétaire du bénéfice (benefit owner) : il doit mesurer, pendant les douze mois qui suivront la mise en service, la hausse attendue de 30 % du nombre de colis triés par heure. À quatre mois de la clôture, ce directeur quitte l'entreprise et son poste reste vacant. Le sponsor vous demande comment sécuriser le suivi de ce bénéfice. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Reprendre vous-même le rôle de propriétaire du bénéfice et prévoir de mesurer la cadence de tri durant l'année qui suit la clôture." },
+        { "id": "b", "text": "Demander à l'adjoint du directeur, qui connaît bien le hub, de suivre l'indicateur jusqu'à l'arrivée d'un successeur." },
+        { "id": "c", "text": "Demander au sponsor de nommer un nouveau propriétaire du bénéfice dans l'exploitation, puis mettre à jour le plan." },
+        { "id": "d", "text": "Inscrire ce départ au registre des risques et réexaminer la question du suivi lors de la préparation de la clôture du projet." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le rôle du chef de projet s'arrête à la clôture : il ne peut pas porter de façon crédible un bénéfice qui se mesure dans l'exploitation pendant l'année suivante.",
+        "b": "Cet arrangement informel ne donne à l'adjoint aucune responsabilité reconnue et n'est ni décidé par le sponsor ni inscrit dans le plan de gestion des bénéfices.",
+        "d": "Le départ est déjà un fait, donc un point à traiter et non un risque ; attendre la clôture laisse le bénéfice sans responsable pendant quatre mois."
+      },
+      "explanation": "Le propriétaire du bénéfice (benefit owner) est la personne de l'organisation métier qui répond de la réalisation et de la mesure d'un bénéfice. Comme les bénéfices se concrétisent souvent après la clôture, ce rôle doit être tenu par quelqu'un qui reste dans l'exploitation, pas par le chef de projet. Quand ce propriétaire disparaît, le chef de projet alerte le sponsor, qui a l'autorité pour désigner un remplaçant côté métier. Il met ensuite à jour le plan de gestion des bénéfices et le registre des bénéfices (benefits register), puis transmet au nouveau propriétaire l'indicateur, sa valeur de départ et le calendrier de mesure. Le système de mesure des bénéfices reste ainsi opérationnel au-delà du projet. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Propriétaire du bénéfice absent : le sponsor en nomme un nouveau côté métier, puis on met à jour le plan de gestion des bénéfices.",
+      "tags": ["valeur", "gouvernance"]
+    },
+    {
+      "id": "PRO-T03-0302",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui prépare la release d'une application de gestion de forfaits pour un opérateur télécom. La date de lancement commercial, fixée par la direction marketing, laisse trois sprints. Le Product Owner a classé le backlog de la release avec les parties prenantes selon la méthode MoSCoW (Must, Should, Could, Won't). Lors de l'affinage du backlog (backlog refinement), les développeurs constatent que les éléments « Must » représentent à eux seuls environ 90 % de leur capacité prévue sur les trois sprints. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Aider le Product Owner à revoir avec les parties prenantes ce qui est indispensable au lancement, afin de laisser une marge." },
+        { "id": "b", "text": "Proposer à la direction marketing d'ajouter un quatrième sprint pour que les éléments « Must » et « Should » tiennent dans la release." },
+        { "id": "c", "text": "Reclasser vous-même en « Should » les éléments « Must » les moins urgents, puis présenter la nouvelle répartition au Product Owner." },
+        { "id": "d", "text": "Conserver ce classement et convenir avec l'équipe que les éléments « Could » seront retirés en premier en cas de retard." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "La date de lancement est fixée par le marketing : rallonger la release contourne le problème au lieu de traiter un classement qui ne laisse aucune marge.",
+        "c": "La priorité relève du Product Owner : le Scrum Master facilite et coache, il ne reclasse pas le backlog à sa place.",
+        "d": "Avec 90 % de la capacité en « Must », les éléments « Could » ne pèsent presque rien : les retirer ne suffira pas à absorber un dépassement d'estimation."
+      },
+      "explanation": "La méthode MoSCoW ne protège une échéance fixe que si les éléments « Must » restent nettement en dessous de la capacité (on vise souvent environ 60 % de l'effort) : les « Should » et les « Could » servent alors de marge si les estimations dérapent. À 90 %, le moindre imprévu met en péril les « Must », donc le lancement lui-même. Le Product Owner décide de la priorité ; le Scrum Master l'aide à revoir le classement avec les parties prenantes, en rappelant qu'un « Must » est un élément sans lequel la release n'a pas de valeur ou ne peut pas être lancée. Le tri se fait sur la valeur et le retour des parties prenantes, pas par l'ajout de temps ni par une décision du Scrum Master. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "MoSCoW : les « Must » doivent laisser une marge de capacité ; sinon le PO les revoit avec les parties prenantes.",
+      "tags": ["backlog", "scrum-roles"]
+    },
+    {
+      "id": "PRO-T03-0303",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [3, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez, selon une approche prédictive, la construction d'une ligne de tramway de 12 km pour une métropole. Les références de base (baselines) prévoient une mise en service unique de toute la ligne dans vingt mois. Le tronçon nord, qui dessert le CHU et une grande zone d'emplois, sera terminé dix mois plus tôt que le reste. L'élue chargée des mobilités vous demande s'il serait possible de l'ouvrir dès son achèvement, ce qui exigerait un terminus provisoire et une campagne d'essais supplémentaire. Le comité de contrôle des changements (CCB) se réunit dans deux semaines. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Lancer dès maintenant les études du terminus provisoire, pour ne pas retarder l'ouverture anticipée si le comité l'approuve." },
+        { "id": "b", "text": "Expliquer à l'élue que le plan approuvé prévoit une mise en service unique et qu'une ouverture partielle sortirait du périmètre." },
+        { "id": "c", "text": "Transmettre la demande au sponsor pour qu'il en décide directement avec l'élue, puisqu'elle touche aux bénéfices attendus." },
+        { "id": "d", "text": "Analyser les coûts, les risques et les bénéfices d'une ouverture anticipée, puis soumettre une demande de changement au CCB." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Engager des études avant la décision du CCB consomme du budget et du temps sur un changement non approuvé : c'est une action unilatérale.",
+        "b": "Refuser au nom du plan ignore une occasion réelle de livrer de la valeur plus tôt ; une référence de base peut évoluer par la maîtrise des changements.",
+        "c": "Le sponsor décidera peut-être, mais sans analyse d'impact il ne dispose d'aucun élément, et la gouvernance prévue pour ce type de changement est le CCB."
+      },
+      "explanation": "La livraison incrémentale n'est pas réservée à l'agile : ouvrir un tronçon utilisable dix mois plus tôt permettrait de desservir le CHU et la zone d'emplois bien avant la fin du projet, donc de commencer à produire des bénéfices. Mais l'ouverture anticipée modifie le périmètre (terminus provisoire), le coût, l'échéancier et les risques (essais de sécurité). En prédictif, elle suit la maîtrise intégrée des changements : le chef de projet compare les bénéfices gagnés, en s'appuyant sur le plan de gestion des bénéfices, aux coûts et aux risques, rédige la demande de changement et la présente au CCB. Si elle est approuvée, il met à jour les plans et communique la décision. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Livraison incrémentale en prédictif : comparer bénéfices anticipés, coûts et risques, puis passer par la maîtrise intégrée des changements.",
+      "tags": ["valeur"]
+    },
+    {
+      "id": "PRO-T03-0304",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [4],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Un laboratoire pharmaceutique développe une application d'accompagnement des patients pour un futur traitement contre l'asthme. Le projet est hybride : des jalons de phase (phase gates) encadrent la validation réglementaire, et une équipe agile livre l'application par sprints. Le prochain jalon a lieu dans quatre mois ; le projet coûte 90 k€ par mois. La directrice médicale vous apprend que la direction générale vient d'arrêter le développement du traitement, après des résultats d'essai clinique décevants. Le Product Owner souhaite poursuivre : l'équipe avance bien et plusieurs fonctionnalités sont presque terminées. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Suspendre les sprints en cours et demander à l'équipe de documenter l'existant, afin de limiter les dépenses jusqu'à la décision." },
+        { "id": "b", "text": "Informer le sponsor sans attendre le jalon, avec la valeur restante et les options : arrêt, réorientation ou réutilisation." },
+        { "id": "c", "text": "Laisser le Product Owner réordonner le backlog autour des fonctionnalités réutilisables pour d'autres traitements du laboratoire." },
+        { "id": "d", "text": "Préparer pour le prochain jalon de phase un dossier complet sur la valeur restante, afin que la gouvernance décide sur une base solide." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Suspendre le travail de l'équipe revient à décider seul d'un arrêt partiel : cette décision dépasse l'autorité du chef de projet et appartient au sponsor.",
+        "c": "Réorienter le produit vers d'autres traitements change sa finalité et son dossier d'affaires : ce n'est plus un choix de priorité du Product Owner, mais une décision de gouvernance.",
+        "d": "Le jalon est le bon lieu de décision en temps normal, mais attendre quatre mois engagerait environ 360 k€ sur un produit dont la raison d'être vient de disparaître."
+      },
+      "explanation": "La valeur de l'application dépend entièrement du traitement : son arrêt rend probablement caduc le dossier d'affaires (business case). La valeur doit être réexaminée tout au long du projet, pas seulement aux jalons prévus. Le détail décisif est le coût : 90 k€ par mois pendant quatre mois. Le chef de projet n'arrête pas le projet lui-même, car cette décision revient au sponsor et à la gouvernance, mais il leur apporte l'information sans délai, avec une analyse de la valeur restante et des options : arrêt, réorientation vers un autre usage, réutilisation de composants. Arrêter tôt un projet dont la valeur a disparu est un bon résultat de gouvernance, pas un échec. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Valeur disparue : alerter le sponsor sans attendre le jalon, avec les options ; la décision d'arrêt revient à la gouvernance.",
+      "tags": ["gouvernance", "valeur"]
+    },
+    {
+      "id": "PRO-T03-0305",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe la plateforme de suivi des distributions alimentaires d'une ONG. Le bailleur principal exige un module de rapports d'impact dans dix semaines au plus tard, faute de quoi il suspendra son financement. Les développeurs, qui ont déjà réalisé un module comparable, estiment ce travail à six semaines avec confiance. L'inscription des bénéficiaires par SMS prendrait deux semaines et ferait gagner chaque semaine des heures de saisie aux bénévoles. Le Product Owner veut traiter les rapports en premier, car leur coût du retard (cost of delay) lui paraît le plus élevé. Que devez-vous lui conseiller ?",
+      "options": [
+        { "id": "a", "text": "Commencer par le module de rapports, dont l'échéance conditionne le financement, puis livrer l'inscription par SMS juste après." },
+        { "id": "b", "text": "Livrer d'abord l'inscription par SMS, dont la valeur commence tout de suite, puis les rapports, qui seront prêts avant l'échéance." },
+        { "id": "c", "text": "Demander au bailleur de repousser l'échéance de quelques semaines afin de pouvoir livrer les deux fonctionnalités sans pression." },
+        { "id": "d", "text": "Répartir les développeurs en deux groupes qui avancent en parallèle sur les deux fonctionnalités dès le prochain sprint." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "C'est l'intuition du Product Owner, mais le coût du retard d'un élément à date fixe reste quasi nul tant qu'il est livré avant l'échéance : commencer par lui retarde de six semaines un gain immédiat.",
+        "c": "Rien ne justifie de renégocier l'échéance : les deux fonctionnalités tiennent dans les dix semaines (deux puis six), avec deux semaines de marge.",
+        "d": "Travailler en parallèle disperse l'équipe et retarde la fin de chaque élément ; c'est d'ailleurs aux développeurs de décider de leur organisation, pas au Scrum Master."
+      },
+      "explanation": "Le coût du retard (cost of delay) dépend du profil d'urgence de chaque élément. L'inscription par SMS a un profil standard : chaque semaine d'attente fait perdre des heures de bénévoles. Le module de rapports a un profil à date fixe : son coût du retard est presque nul jusqu'à l'échéance, puis très élevé (perte du financement). La séquence qui maximise la valeur consiste donc à livrer d'abord l'inscription par SMS (semaines 1 et 2), puis le module de rapports (semaines 3 à 8), ce qui laisse deux semaines de marge avant l'échéance. L'estimation jugée fiable par les développeurs rend cette marge suffisante. Le Scrum Master éclaire le raisonnement ; le Product Owner reste maître de l'ordre du backlog. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Coût du retard : un élément à date fixe n'est urgent qu'à l'approche de son échéance ; livrer d'abord la valeur qui commence tout de suite.",
+      "tags": ["backlog", "scrum-roles"]
+    },
+    {
+      "id": "PRO-T03-0306",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une chef de projet a dirigé, selon une approche prédictive, l'installation de panneaux photovoltaïques sur la toiture d'une usine de pièces automobiles. Le dossier d'affaires (business case) promettait une baisse de 18 % de la facture d'électricité et des émissions de carbone associées. Six mois après la clôture, le directeur de l'usine veut vérifier ce bénéfice pour son rapport de durabilité, mais personne ne peut le chiffrer : la consommation n'était relevée que sur la facture globale du site, qui a entre-temps intégré une nouvelle ligne de production. Qu'aurait-il fallu faire ?",
+      "options": [
+        { "id": "a", "text": "Prévoir dans le contrat de l'installateur une garantie de production minimale des panneaux pendant les premières années." },
+        { "id": "b", "text": "Fixer une cible plus prudente dans le dossier d'affaires pour tenir compte des évolutions possibles de l'activité de l'usine." },
+        { "id": "c", "text": "Prolonger le projet de six mois après la mise en service afin de mesurer les économies avant de prononcer la clôture." },
+        { "id": "d", "text": "Prévoir dès la planification un comptage dédié et une consommation de référence, pour isoler l'effet des panneaux." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Une garantie de production protège l'acheteur sur le rendement des panneaux, mais ne permet pas de mesurer la baisse de la facture promise par le dossier d'affaires.",
+        "b": "Une cible plus prudente ne règle rien : sans dispositif de mesure ni valeur de départ, aucun résultat, prudent ou non, ne peut être vérifié.",
+        "c": "Prolonger le projet ne servirait à rien sans comptage adapté, et la mesure des bénéfices relève de l'exploitation, pas d'un projet maintenu ouvert."
+      },
+      "explanation": "Un bénéfice ne peut être suivi que si un système de mesure est en place avant la livraison : un indicateur défini, une valeur de départ (baseline) relevée avant les travaux et un moyen de mesure capable d'isoler l'effet du projet. Ici, la facture globale du site mélange l'effet des panneaux et celui de la nouvelle ligne de production : le bénéfice devient invérifiable, y compris pour le rapport de durabilité. Le plan de gestion des bénéfices (benefits management plan), établi dès la planification, aurait dû prévoir un comptage dédié et une consommation de référence. Le projet livre alors un dispositif qui permet à l'exploitation de démontrer la valeur obtenue. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Pas de mesure sans valeur de départ ni comptage qui isole l'effet du projet : à prévoir dès la planification.",
+      "tags": ["durabilite", "valeur"]
+    }
+  ]
+}

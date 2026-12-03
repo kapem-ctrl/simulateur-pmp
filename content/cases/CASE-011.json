@@ -1,0 +1,150 @@
+{
+  "id": "CASE-011",
+  "version": 1,
+  "title": "Modernisation du système d'information de la mutuelle Solvéa",
+  "approach": "hybrid",
+  "scenario": "Solvéa est une mutuelle santé de 420 000 adhérents. Elle remplace son ancien système central de gestion des remboursements, exploité depuis vingt-cinq ans, par une plateforme du marché, et crée en parallèle un nouvel espace adhérent en ligne. Vous êtes chef de programme. L'approche est hybride : la migration des données, le paramétrage de la plateforme et la bascule suivent un plan prédictif avec des jalons et des revues de phase (phase gates) ; l'espace adhérent est développé par une équipe Scrum, avec une Product Owner, Nadia Benkirane, et des sprints de trois semaines. Le budget à terminaison (BAC) est de 12 M€ sur 18 mois. Le plan de gouvernance vous laisse gérer les écarts tant que l'estimation à terminaison (EAC) reste à moins de 5 % du BAC ; au-delà, vous devez saisir sans délai le comité de pilotage présidé par la sponsor, Amandine Rocher, directrice générale déléguée.\n\nNous sommes à la fin du mois 10. Depuis le mois 4, les interfaces avec les organismes partenaires, réalisées en régie au temps passé, consomment chaque mois environ 30 % de jours de plus que prévu ; l'intégrateur explique que les formats d'échange sont plus complexes qu'annoncé et que cela durera jusqu'à la fin du programme. La courbe en S est jointe. La réserve de management est détenue par la direction générale.\n\nLe directeur des systèmes d'information, Rodrigue Mballa, enthousiasmé par les résultats de l'équipe Scrum, propose de passer tout le programme en sprints, y compris la migration des données. Or la bascule doit se faire en un seul week-end, sur des données de santé soumises à de fortes exigences de confidentialité, et l'autorité de contrôle doit être informée de la date de bascule trois mois à l'avance.\n\nLes 180 gestionnaires de remboursements verront 60 % de leurs dossiers traités automatiquement. Dans une organisation très hiérarchique, où les décisions descendent de la direction, des rumeurs de suppressions de postes circulent et les représentants du personnel demandent des explications. Aucune action n'est prévue pour eux avant la formation du mois 16.\n\nEnfin, la sponsor vous reproche d'avoir appris le dépassement de coûts « par hasard », alors que vous envoyez chaque semaine un rapport complet à toutes les parties prenantes. Le plan de communication actuel est joint.",
+  "exhibits": [
+    {
+      "kind": "scurve",
+      "title": "Valeur acquise cumulée du programme (M€)",
+      "xLabel": "Mois",
+      "yLabel": "M€",
+      "x": ["M2", "M4", "M6", "M8", "M10", "M12", "M14", "M16", "M18"],
+      "series": [
+        { "name": "PV", "values": [0.6, 1.6, 3.0, 4.6, 6.4, 8.2, 9.8, 11.0, 12.0], "style": "dashed" },
+        { "name": "EV", "values": [0.6, 1.5, 2.8, 4.1, 5.4, null, null, null, null] },
+        { "name": "AC", "values": [0.6, 1.7, 3.3, 5.0, 6.8, null, null, null, null] }
+      ],
+      "note": "BAC = 12 M€. Valeurs cumulées ; mesure arrêtée à la fin du mois 10."
+    },
+    {
+      "kind": "table",
+      "title": "Plan de communication actuel (extrait)",
+      "columns": ["Destinataire", "Document reçu", "Fréquence", "Format", "Constat"],
+      "rows": [
+        ["Comité de pilotage", "Rapport d'avancement complet", "Hebdomadaire", "PDF de 40 pages", "Rarement lu ; l'écart de coût figure page 31"],
+        ["Conseil d'administration", "Aucun", "—", "—", "Demande des nouvelles sur la qualité de service aux adhérents"],
+        ["Équipe Scrum de l'espace adhérent", "Rapport d'avancement complet", "Hebdomadaire", "PDF de 40 pages", "Ignoré ; l'équipe suit son propre burnup"],
+        ["Gestionnaires de remboursements", "Aucun", "—", "—", "Première information prévue à la formation du mois 16"],
+        ["Autorité de contrôle", "Rapport annuel sur les risques informatiques", "Annuelle", "Formulaire réglementaire", "Prochaine échéance au mois 12, non préparé"]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-011-Q1",
+      "caseId": "CASE-011",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 1,
+      "enablers": [1, 2, 4],
+      "approach": "hybrid",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Rodrigue Mballa vous demande d'appuyer sa proposition de conduire tout le programme en sprints, migration des données comprise. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Appuyer la proposition, car les bons résultats de l'équipe Scrum montrent que l'agilité convient désormais à l'ensemble du programme." },
+        { "id": "b", "text": "Refuser la proposition et revenir à un plan prédictif pour tout le programme, espace adhérent compris, afin d'unifier le pilotage." },
+        { "id": "c", "text": "Conserver le plan prédictif pour la migration et la bascule, et le développement itératif pour l'espace adhérent, en expliquant pourquoi." },
+        { "id": "d", "text": "Laisser l'intégrateur choisir l'approche de la migration, puisqu'il connaît la plateforme et porte la réalisation technique." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La réussite d'une équipe sur un produit évolutif ne rend pas l'agilité adaptée à une bascule unique, planifiée et notifiée à l'autorité trois mois à l'avance.",
+        "b": "L'espace adhérent a des besoins évolutifs et l'équipe Scrum livre de la valeur : imposer le prédictif partout serait un dogme inverse.",
+        "d": "Le choix de l'approche relève du chef de programme et de la gouvernance ; l'intégrateur apporte son avis, mais ne décide pas pour Solvéa."
+      },
+      "explanation": "Le chef de projet adapte l'approche à chaque composante (tailoring). La migration des données et la bascule ont un périmètre stable, une fenêtre unique d'un week-end, des données de santé confidentielles et une date à notifier trois mois à l'avance : un plan prédictif avec jalons et revues de phase y est adapté. L'espace adhérent, dont les besoins évoluent avec les retours des adhérents, profite au contraire d'un développement itératif. Le chef de programme explique ce raisonnement au DSI plutôt que de choisir une approche unique par préférence. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Hybride : chaque composante reçoit l'approche qui convient à sa stabilité, à ses contraintes et à son mode de livraison.",
+      "tags": ["tailoring"]
+    },
+    {
+      "id": "CASE-011-Q2",
+      "caseId": "CASE-011",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Les représentants du personnel demandent une réunion sur l'avenir des gestionnaires de remboursements. Quelle est la MEILLEURE réponse du chef de programme ?",
+      "options": [
+        { "id": "a", "text": "Évaluer avec les RH et les managers l'impact sur les métiers, puis associer dès maintenant des gestionnaires aux tests et à la conception des nouveaux rôles." },
+        { "id": "b", "text": "Maintenir la formation prévue au mois 16 et éviter d'ici là toute communication, afin de ne pas alimenter les rumeurs avant que les choix soient définitifs." },
+        { "id": "c", "text": "Demander à la sponsor d'annoncer par note de service que la transformation est décidée et qu'elle s'imposera à tous les services concernés." },
+        { "id": "d", "text": "Organiser une démonstration de la plateforme pour les représentants du personnel, afin de montrer les gains d'automatisation pour les adhérents." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le silence laisse les rumeurs s'installer et fait découvrir le changement trop tard, alors que l'adhésion se prépare bien avant la formation.",
+        "c": "Une annonce imposée renforce la culture descendante et la résistance, sans répondre aux inquiétudes sur les emplois et les rôles.",
+        "d": "Montrer les gains pour les adhérents ne répond pas à la question posée, qui porte sur l'avenir des gestionnaires et l'évolution de leurs métiers."
+      },
+      "explanation": "L'automatisation de 60 % des dossiers change profondément le travail de 180 personnes, dans une organisation hiérarchique où circulent des rumeurs. Le chef de programme évalue la culture et l'impact du changement organisationnel avec les ressources humaines et les managers, puis implique tôt les gestionnaires : utilisateurs clés dans les tests, ateliers sur les nouveaux rôles, réponse transparente aux représentants du personnel. Cette approche de gestion du changement (change management) prépare l'adoption de la plateforme ; sans elle, les bénéfices attendus risquent de ne pas se réaliser même si la bascule réussit techniquement. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Changement qui touche des métiers : évaluer la culture et l'impact, puis impliquer tôt les personnes concernées.",
+      "tags": ["changement-org", "transition"]
+    },
+    {
+      "id": "CASE-011-Q3",
+      "caseId": "CASE-011",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 6,
+      "enablers": [5, 6, 7],
+      "approach": "hybrid",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Vous préparez votre analyse de la courbe en S à la fin du mois 10. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Retenir une EAC de 13,4 M€, l'écart des interfaces étant ponctuel, et demander à la direction générale de débloquer la réserve de management correspondante." },
+        { "id": "b", "text": "Calculer une EAC d'environ 15 M€ selon la tendance actuelle et saisir le comité de pilotage avec l'analyse des causes et des options de redressement." },
+        { "id": "c", "text": "Analyser les causes avec l'intégrateur et lancer des actions correctives sur les interfaces, puis présenter les résultats au comité de pilotage trimestriel." },
+        { "id": "d", "text": "Réduire le périmètre de l'espace adhérent avec Nadia pour compenser le dépassement, puis rendre compte du nouvel équilibre budgétaire à la sponsor." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "L'intégrateur annonce que la complexité durera jusqu'à la fin : l'écart n'est pas ponctuel, la formule AC + (BAC − EV) sous-estime l'EAC ; et la réserve de management se demande à la direction, pas sur une estimation biaisée.",
+        "c": "Analyser les causes et corriger sont indispensables, mais l'EAC dépasse largement le seuil de 5 % : la gouvernance impose de saisir le comité sans délai, pas au prochain trimestre.",
+        "d": "Réduire le périmètre est une option à proposer au comité ; la décider seul alors que le seuil de tolérance est dépassé contourne la gouvernance."
+      },
+      "explanation": "À la fin du mois 10, EV = 5,4 M€, AC = 6,8 M€ et PV = 6,4 M€ : CPI = 0,79 et SPI = 0,84, deux indices défavorables. Le scénario précise que le surcoût des interfaces durera jusqu'à la fin : on retient donc la formule de tendance EAC = BAC / CPI, soit environ 15,1 M€, plus de 25 % au-dessus du BAC. Ce dépassement excède largement le seuil de 5 % fixé par la gouvernance ; le chef de programme doit saisir sans délai le comité de pilotage avec l'estimation à terminaison (estimate at completion), l'analyse des causes et des options : réduction de périmètre, renégociation, appel à la réserve de management. Analyser et corriger seul serait juste sous le seuil, mais pas ici. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Écart durable : EAC = BAC / CPI ; au-delà du seuil de tolérance, saisir la gouvernance avec causes et options.",
+      "tags": ["evm", "gouvernance", "escalade"]
+    },
+    {
+      "id": "CASE-011-Q4",
+      "caseId": "CASE-011",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "people",
+      "task": 8,
+      "enablers": [1, 3, 4, 5],
+      "approach": "hybrid",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Après le reproche de la sponsor, vous revoyez la communication du programme. D'après le plan de communication actuel, quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Enrichir le rapport hebdomadaire d'une annexe financière détaillée, afin qu'aucun écart ne puisse plus échapper au comité de pilotage." },
+        { "id": "b", "text": "Adresser désormais le rapport à la seule sponsor, qui le relaiera auprès des autres destinataires selon ce qu'elle juge utile de partager." },
+        { "id": "c", "text": "Analyser les besoins de chaque destinataire, dont l'autorité de contrôle et le conseil, et adapter contenu, fréquence et format du plan." },
+        { "id": "d", "text": "Laisser chaque responsable de lot communiquer avec ses propres parties prenantes, à son rythme et dans le format de son choix." },
+        { "id": "e", "text": "Remplacer le PDF par un tableau de bord synthétique partagé qui signale les écarts, et recueillir l'avis des destinataires sur son utilité." }
+      ],
+      "correct": ["c", "e"],
+      "distractorRationale": {
+        "a": "Le rapport de 40 pages n'est déjà pas lu : l'alourdir aggrave le problème au lieu de mettre les écarts en évidence.",
+        "b": "Faire de la sponsor le seul canal la surcharge et prive les autres parties prenantes, dont l'autorité de contrôle, de l'information qui les concerne.",
+        "d": "Sans stratégie commune, les messages divergent et le programme perd la cohérence et la transparence que la sponsor réclame."
+      },
+      "explanation": "Le tableau montre un même rapport de 40 pages envoyé à des publics aux besoins très différents, tandis que d'autres (conseil d'administration, gestionnaires) ne reçoivent rien et que le rapport réglementaire du mois 12 n'est pas préparé. Le chef de programme analyse d'abord les besoins de chaque partie prenante et les exigences de rapport, puis adapte le plan de communication (communications management plan) : contenu, fréquence, format et canal. Il remplace ensuite le document unique par un tableau de bord synthétique où les écarts sont visibles, et établit une boucle de retour d'information (feedback loop) pour vérifier que l'information est utile. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Communication inefficace : adapter le plan aux besoins de chaque public et vérifier son utilité par une boucle de retour.",
+      "tags": ["gouvernance", "conformite"]
+    }
+  ]
+}

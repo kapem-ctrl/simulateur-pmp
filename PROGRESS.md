@@ -128,7 +128,8 @@ Fichier de reprise : ce qui est fait, ce qui reste, les décisions prises. Le ca
 
 ## Reste à faire
 
-- **Lot 4 — extension de la banque :** paliers 600 puis 1 500, au moins 40 questions par tâche, au moins 60 cas. Durcir la difficulté.
+- **Lot 4a (palier 600), en cours sur la branche `lot4a` :** 550 questions valides et 18 cas au 3 décembre 2026. Il manque 50 questions réparties sur 9 tâches, plus 6 études de cas. La liste précise est dans `docs/reprise-lot4.md`. La rédaction peut être confiée à un autre modèle (consignes dans `AGENTS.md`). La relecture à l'aveugle, les tests et l'installeur 0.4.0 suivent.
+- **Lot 4b (palier 1 500) :** répartition par tâche et configuration dans `docs/reprise-lot4.md`. Au moins 40 questions par tâche et au moins 60 cas. Durcir la difficulté.
 - **Passes d'interface :** à refaire sur les nouveaux écrans des lots 3 et 4. Idée notée : n'afficher le bouton « barrer » d'une option qu'au survol ou au focus, pour alléger l'écran.
 - **Journal d'erreurs :** `docs/Journal_erreurs_PMP.md` est absent. Le déposer pour affiner la surpondération des points faibles.
 - **Bascule FR/EN :** le champ `en` est prévu dans le schéma, mais pas encore de contenu.

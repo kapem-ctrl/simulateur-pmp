@@ -1,0 +1,401 @@
+{
+  "domain": "process",
+  "task": 9,
+  "questions": [
+    {
+      "id": "PRO-T09-0301",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [6, 7],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour le déploiement de la fibre optique dans un département rural, piloté avec des références de base (baselines) approuvées et un budget à l'achèvement (BAC) de 20 M€. Au rapport du huitième mois, la valeur acquise (EV) est de 8 M€ et le coût réel (AC) de 10 M€. Les dépassements viennent de sols rocheux plus fréquents que prévu, et les sondages montrent que le tracé restant présente les mêmes conditions. Avant le comité de pilotage, le directeur financier vous demande si l'objectif de terminer dans le BAC reste crédible. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Indiquer qu'avec un TCPI de 1,2 contre un CPI de 0,8, le BAC est peu crédible, et présenter l'EAC et des options." },
+        { "id": "b", "text": "Fixer aux équipes de pose un objectif d'efficacité de 1,2 pour les mois restants et suivre chaque mois le CPI cumulé." },
+        { "id": "c", "text": "Soumettre au comité de contrôle des changements une demande portant le budget à 25 M€ pour aligner la référence de base." },
+        { "id": "d", "text": "Attendre deux rapports supplémentaires avant de se prononcer, le CPI pouvant encore se redresser sur les prochains tronçons." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Exiger une efficacité de 1,2 alors que l'équipe réalise 0,8 sur un terrain identique n'est pas réaliste : c'est fixer un objectif sans analyse ni moyens.",
+        "c": "Une demande de changement viendra peut-être, mais le directeur financier demande d'abord une évaluation honnête ; le PM doit présenter la prévision et les options (périmètre, techniques, financement) avant de proposer une nouvelle baseline.",
+        "d": "Les sondages montrent que la cause persiste : attendre retarde une information dont la gouvernance a besoin maintenant."
+      },
+      "explanation": "L'indice de performance des coûts (CPI = EV/AC) vaut 8/10 = 0,8. L'indice de performance nécessaire pour terminer (TCPI = (BAC − EV)/(BAC − AC)) vaut 12/10 = 1,2 : il faudrait que chaque euro restant produise 1,2 euro de valeur, alors que l'équipe en produit 0,8 et que les conditions de sol restent les mêmes. Un TCPI très supérieur au CPI signale un objectif irréaliste. Comme la tendance va se poursuivre, l'estimation à terminaison (EAC = BAC/CPI) avoisine 25 M€. Le chef de projet répond donc honnêtement, avec la prévision et des options à soumettre à la gouvernance, plutôt que de fixer un objectif inatteignable ou d'attendre. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "TCPI nettement supérieur au CPI : le BAC n'est plus crédible ; présenter l'EAC et des options.",
+      "tags": ["evm", "gouvernance"]
+    },
+    {
+      "id": "PRO-T09-0302",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez la construction d'un viaduc autoroutier, pilotée selon un échéancier de référence approuvé. À 85 % de la durée prévue, l'indice de performance des délais (SPI) cumulé est de 0,97 et l'indice de performance des coûts (CPI) de 1,01. Le rapport automatique classe le délai « au vert ». En consultant le détail, vous constatez que les terrassements et les équipements annexes, hors chemin critique, ont pris de l'avance, alors que la pose du tablier, sur le chemin critique (critical path), accuse trois semaines de retard. Le comité de pilotage se réunit dans deux jours. Quelle interprétation devez-vous lui présenter ?",
+      "options": [
+        { "id": "a", "text": "Le délai est maîtrisé : un SPI de 0,97 reste dans la tolérance de 5 % habituellement admise pour les ouvrages d'art." },
+        { "id": "b", "text": "L'avance des lots non critiques compense le retard du tablier : la date de fin globale n'est pas affectée à ce stade." },
+        { "id": "c", "text": "Le SPI global masque un retard sur le chemin critique : la date de fin est menacée et des options de rattrapage s'imposent." },
+        { "id": "d", "text": "Le SPI n'est plus fiable en fin de projet : il faut le retirer du rapport et ne montrer que l'avancement physique des lots." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La tolérance citée n'est pas celle de la gouvernance du projet, et un SPI global proche de 1 ne dit rien du chemin critique.",
+        "b": "De l'avance hors chemin critique ne raccourcit pas le projet : seul le chemin critique fixe la date de fin.",
+        "d": "Le SPI perd en effet de sa sensibilité en fin de projet, mais le retirer prive le comité d'un indicateur ; il faut le compléter par l'analyse du chemin critique, pas le cacher."
+      },
+      "explanation": "Le SPI (EV/PV) agrège tout le travail, critique ou non, et tend mécaniquement vers 1 à l'approche de la fin. Ici, l'avance des lots non critiques compense en valeur le retard du tablier, alors que ce retard de trois semaines porte sur le chemin critique et menace directement la date de fin. Le chef de projet doit donc présenter une interprétation fidèle : un indicateur global au vert mais un risque réel sur la date, avec une date de fin prévisionnelle et des options de rattrapage (compression des délais (crashing), exécution accélérée (fast tracking)) à soumettre au comité. Retirer le SPI serait excessif : on le complète par l'analyse du chemin critique. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "SPI proche de 1 ne garantit pas la date : toujours vérifier le chemin critique.",
+      "tags": ["evm", "gouvernance"]
+    },
+    {
+      "id": "PRO-T09-0303",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction du laboratoire de contrôle qualité d'un groupe pharmaceutique, piloté avec des références de base approuvées. L'autorité sanitaire a fixé une date d'inspection qui ne peut pas être décalée. Les données actuelles sont : budget à l'achèvement (BAC) 10 M€, valeur planifiée (PV) 5 M€, valeur acquise (EV) 4 M€, coût réel (AC) 5 M€. Pour rattraper le retard, le projet paie déjà des heures supplémentaires et des équipes de nuit, et le sponsor exige le maintien de la date : ces conditions pèseront sur tout le travail restant. Quelle estimation à terminaison (EAC) devez-vous présenter au comité de pilotage ?",
+      "options": [
+        { "id": "a", "text": "11,0 M€, en considérant l'écart actuel comme ponctuel et le reste du travail réalisé au coût budgété." },
+        { "id": "b", "text": "12,5 M€, en supposant que la performance des coûts constatée jusqu'ici se maintiendra jusqu'à la fin." },
+        { "id": "c", "text": "10,0 M€, le BAC restant la seule référence tant qu'aucune demande de changement n'est approuvée." },
+        { "id": "d", "text": "Environ 14,4 M€, les performances des coûts et des délais pesant toutes deux sur le travail restant." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La formule AC + (BAC − EV) suppose un écart ponctuel ; ici, les surcoûts liés au rattrapage vont se poursuivre.",
+        "b": "BAC/CPI ne tient compte que de la performance des coûts ; or le retard, avec une date imposée, va générer des coûts d'accélération supplémentaires.",
+        "c": "Le BAC est la référence approuvée, pas une prévision : présenter 10 M€ masquerait au comité un dépassement connu."
+      },
+      "explanation": "CPI = EV/AC = 4/5 = 0,8 et SPI = EV/PV = 4/5 = 0,8. Le scénario précise que le retard, combiné à une date d'inspection impossible à décaler, impose des heures supplémentaires et des équipes de nuit sur tout le travail restant : les performances des coûts et des délais pèsent donc toutes deux. La formule adaptée est EAC = AC + (BAC − EV)/(CPI × SPI) = 5 + 6/0,64 ≈ 14,4 M€. Choisir la formule selon les hypothèses du contexte, et les écrire dans le rapport, permet à la gouvernance de décider en connaissance de cause (réserve, périmètre, financement). Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Date imposée et retard qui coûte : EAC = AC + (BAC − EV)/(CPI × SPI).",
+      "tags": ["evm", "conformite"]
+    },
+    {
+      "id": "PRO-T09-0304",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [7],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 1,
+      "stem": "Une cheffe de projet dirige la dématérialisation des demandes de permis de construire pour une métropole, pilotée en approche prédictive. Au sixième mois, l'écart de coûts (cost variance, CV) est de −180 k€ et l'écart de délais (schedule variance, SV) de −120 k€. Le comité de pilotage, composé d'élus et de directeurs généraux, consacre vingt minutes au projet et doit décider s'il libère une partie de la réserve de management (management reserve). Elle prépare le rapport d'état destiné à ce comité. Quels éléments doit-elle y faire figurer en priorité ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "L'export complet des données de valeur acquise par lot de travaux, pour que chaque membre puisse refaire les calculs." },
+        { "id": "b", "text": "Les prévisions à terminaison (EAC, VAC et date de fin estimée), avec les hypothèses sur lesquelles elles reposent." },
+        { "id": "c", "text": "Un indicateur global vert, orange ou rouge, sans chiffres, pour ne pas noyer les élus dans le détail technique." },
+        { "id": "d", "text": "Les causes des écarts, les options correctives étudiées et la décision précise attendue de la part du comité." },
+        { "id": "e", "text": "La liste des responsables des lots en retard, afin que le comité puisse les auditionner lors de sa prochaine séance." }
+      ],
+      "correct": ["b", "d"],
+      "distractorRationale": {
+        "a": "Les données détaillées ont leur place en annexe ; en vingt minutes, le comité a besoin d'une synthèse orientée vers la décision.",
+        "c": "Un code couleur seul ne permet pas de décider de libérer une réserve : il faut des prévisions chiffrées et leurs hypothèses.",
+        "e": "Désigner des personnes relève du blâme, pas du pilotage ; le comité doit traiter des causes et des options."
+      },
+      "explanation": "Un rapport destiné à la gouvernance doit être adapté à son public et à la décision attendue. Les écarts de coûts (CV = EV − AC) et de délais (SV = EV − PV) négatifs décrivent le passé ; le comité doit surtout savoir où va le projet : estimation à terminaison (EAC), écart à terminaison (VAC = BAC − EAC) et date de fin prévue, avec leurs hypothèses. Il doit aussi comprendre les causes, les options étudiées et ce qu'on lui demande précisément, ici la libération d'une partie de la réserve de management. Les données brutes vont en annexe, un simple code couleur ne suffit pas, et la recherche de coupables n'aide pas à décider. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Rapport à la gouvernance : prévisions, causes, options et décision attendue.",
+      "tags": ["evm", "gouvernance"]
+    },
+    {
+      "id": "PRO-T09-0305",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [5, 6],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Un chef de projet pilote la refonte du site marchand d'une enseigne de bricolage en approche hybride : le budget et la date de mise en ligne sont fixés par contrat, et le développement se déroule en dix sprints pour une release de 120 points et un budget de 600 k€, dont la consommation est planifiée de façon linéaire. Après quatre sprints, l'équipe a terminé 40 points conformes à la définition de terminé (Definition of Done), et 260 k€ ont été dépensés. La contrôleuse de gestion estime que le projet est sain, puisque moins de la moitié du budget est consommée. Quelle est la MEILLEURE interprétation ?",
+      "options": [
+        { "id": "a", "text": "Le budget est tenu, mais le projet a environ un sprint de retard : il faut renforcer l'équipe pour rattraper la vélocité prévue." },
+        { "id": "b", "text": "Le projet est en retard et en surcoût : avec une valeur acquise de 200 k€, l'EAC avoisine 780 k€ si la tendance se poursuit." },
+        { "id": "c", "text": "Le projet est sain : 43 % du budget est consommé pour 40 % de la durée, un écart trop faible pour justifier une alerte." },
+        { "id": "d", "text": "Les points de story ne mesurent pas la valeur acquise : la comparaison au budget doit attendre la fin de la release." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le retard est réel, mais le budget n'est pas tenu : 260 k€ ont été dépensés pour 200 k€ de valeur acquise ; renforcer l'équipe aggraverait le surcoût sans analyse.",
+        "c": "Comparer le budget consommé à la durée écoulée ne mesure pas la performance : il faut comparer le coût au travail réellement terminé.",
+        "d": "En agile, les points terminés selon la Definition of Done permettent justement de calculer une valeur acquise à chaque sprint."
+      },
+      "explanation": "La valeur acquise se calcule ici à partir des points terminés : EV = 40/120 × 600 k€ = 200 k€. La valeur planifiée après quatre sprints sur dix vaut PV = 240 k€, et le coût réel AC = 260 k€. D'où CPI = 200/260 ≈ 0,77 et SPI = 200/240 ≈ 0,83 : le projet est à la fois en surcoût et en retard. Si la tendance se poursuit, EAC = BAC/CPI ≈ 780 k€, soit environ 180 k€ au-delà d'un budget contractuel. Le raisonnement « moins de la moitié du budget consommée » confond dépense et avancement. Le chef de projet doit corriger cette lecture et préparer l'analyse des causes et des options avec le Product Owner et la gouvernance. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Budget consommé n'est pas avancement : comparer le coût réel à la valeur réellement terminée.",
+      "tags": ["evm", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T09-0306",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [1, 6],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous accompagnez une équipe qui traite en Kanban les évolutions du système de virements d'une banque en ligne. Sur les six dernières semaines, le débit (throughput) est resté stable, autour de 12 éléments terminés par semaine. Dans le même temps, le temps de cycle (cycle time) moyen est passé de 6 à 11 jours et le nombre d'éléments en cours a presque doublé, l'équipe ayant relâché ses limites de travail en cours (WIP limits) pour satisfaire les demandes urgentes de plusieurs métiers. Les métiers se plaignent d'attendre de plus en plus. Quelle est la cause la plus probable de cette dégradation ?",
+      "options": [
+        { "id": "a", "text": "Une baisse de productivité de l'équipe, que masque la stabilité apparente du débit hebdomadaire." },
+        { "id": "b", "text": "Des demandes plus complexes qu'auparavant, qui allongent le temps de travail sur chaque élément." },
+        { "id": "c", "text": "La hausse du travail en cours : à débit constant, plus d'éléments en cours allonge le temps de cycle." },
+        { "id": "d", "text": "Une mesure faussée par les urgences, qui entrent dans le flux sans estimation ni date de début fiable." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Un débit stable signifie justement que l'équipe termine autant qu'avant : sa productivité n'a pas baissé.",
+        "b": "Des demandes plus complexes réduiraient le débit ; or il est stable, et le scénario explique déjà la hausse par le travail en cours.",
+        "d": "Rien n'indique une erreur de mesure ; les dates d'entrée et de sortie suffisent à mesurer le temps de cycle, sans estimation."
+      },
+      "explanation": "La loi de Little relie les trois métriques de flux : temps de cycle moyen = travail en cours / débit. Avec un débit stable de 12 éléments par semaine, doubler le travail en cours double à peu près le temps de cycle, ce qui correspond au passage de 6 à 11 jours. En relâchant les limites de WIP pour « faire plaisir » à chacun, l'équipe a commencé davantage sans terminer plus vite : chaque demande attend plus longtemps. L'action à faciliter consiste à revoir avec l'équipe et les métiers les limites de WIP et une politique de classe de service pour les vraies urgences, plutôt que d'incriminer la productivité. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Débit stable et WIP en hausse : le temps de cycle s'allonge (loi de Little).",
+      "tags": ["kanban", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T09-0307",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [6, 7],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes responsable de programme agile chez un logisticien, où trois équipes Scrum développent le nouveau système de gestion d'entrepôt. Le directeur des opérations découvre que la vélocité moyenne est de 25 points pour l'équipe A, de 48 pour l'équipe B et de 33 pour l'équipe C. Il souhaite publier ce classement chaque mois et demander à l'équipe A de justifier son « retard de productivité ». Chaque équipe estime pourtant ses stories de façon indépendante, avec sa propre échelle. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Expliquer que la vélocité est propre à chaque équipe et proposer de suivre l'avancement du programme vers ses objectifs." },
+        { "id": "b", "text": "Harmoniser d'abord l'échelle d'estimation des trois équipes, afin que le classement mensuel devienne vraiment équitable." },
+        { "id": "c", "text": "Rencontrer l'équipe A pour comprendre les causes de sa vélocité plus faible avant la publication du premier classement." },
+        { "id": "d", "text": "Accepter la publication, en ajoutant au classement le nombre de défauts de chaque équipe pour en donner une image plus juste." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Normaliser les estimations pour classer les équipes inciterait à gonfler les points : la vélocité deviendrait un objectif au lieu d'un outil de prévision.",
+        "c": "Ce rendez-vous suppose que l'équipe A a un problème, alors que les chiffres ne sont pas comparables entre équipes.",
+        "d": "Ajouter un indicateur ne corrige pas le défaut de fond : comparer des vélocités issues d'échelles différentes."
+      },
+      "explanation": "La vélocité mesure la capacité d'une équipe dans sa propre unité d'estimation : elle sert à cette équipe pour planifier et prévoir, pas à comparer des équipes. Ici, chaque équipe utilise sa propre échelle : 25 points pour l'une peuvent représenter autant de valeur que 48 pour l'autre. Publier un classement inciterait à gonfler les estimations et dégraderait la fiabilité des prévisions. Le responsable de programme explique cette limite au directeur et propose des métriques utiles à son besoin : avancement du programme vers ses objectifs (burnup de release commun, fonctionnalités livrées, valeur obtenue). Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "La vélocité sert à l'équipe pour prévoir, jamais à comparer les équipes.",
+      "tags": ["metriques-agiles", "gouvernance"]
+    },
+    {
+      "id": "PRO-T09-0308",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [5, 7],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une équipe Scrum développe une application de téléconsultation pour un réseau de centres de santé. La direction demande au Product Owner une date de mise en service fiable. D'après le graphique d'avancement de la release (release burnup chart) ci-dessus, quelle est la MEILLEURE analyse ?",
+      "chart": {
+        "kind": "burnup",
+        "title": "Release 1 — points terminés et périmètre",
+        "xLabel": "Sprint",
+        "yLabel": "Points",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Terminé", "values": [18, 38, 57, 78, 97, 118, 138, 158] },
+          { "name": "Périmètre total", "values": [200, 200, 220, 240, 262, 280, 300, 320], "style": "dashed" }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "La vélocité de l'équipe baisse depuis le troisième sprint : il faut en chercher la cause à la prochaine rétrospective." },
+        { "id": "b", "text": "Au rythme d'environ 20 points par sprint, les 162 points restants seront terminés dans huit sprints environ." },
+        { "id": "c", "text": "Le travail terminé progresse trop lentement : l'équipe doit s'engager sur davantage de points à chaque sprint." },
+        { "id": "d", "text": "Le périmètre croît au même rythme que le terminé : aucune date n'est prévisible sans revoir le contenu de la release." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La ligne du terminé monte régulièrement d'environ 20 points par sprint : la vélocité est stable.",
+        "b": "Ce calcul suppose un périmètre figé, alors qu'il augmente d'environ 20 points par sprint depuis S3 : le reste à faire ne diminue pas.",
+        "c": "La livraison est régulière ; c'est l'ajout continu de périmètre qui empêche la convergence, et la capacité relève des développeurs, pas d'une injonction."
+      },
+      "explanation": "Le graphique d'avancement (burnup) sépare deux lignes : le travail terminé, qui progresse régulièrement d'environ 20 points par sprint, et le périmètre total, qui augmente lui aussi d'environ 20 points par sprint depuis S3. Les deux lignes restent parallèles : le reste à faire stagne autour de 162 points et ne converge pas. La vélocité n'est donc pas en cause, et aucune date fiable ne peut être annoncée tant que le périmètre continue de croître ainsi. La bonne analyse, à partager avec la direction, consiste à rendre visible cette dynamique et à revoir avec le Product Owner et les parties prenantes le contenu de la release (produit minimum viable, priorités, report de certaines stories) pour obtenir une prévision. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Burnup aux lignes parallèles : le périmètre croît aussi vite que la livraison, aucune date n'est prévisible.",
+      "tags": ["metriques-agiles", "backlog"]
+    },
+    {
+      "id": "PRO-T09-0309",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [1, 6],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une cheffe de projet pilote la construction de trois centrales solaires en approche hybride : les travaux suivent des phases prédictives avec revues de phase (phase gates), tandis que le logiciel de supervision est développé en itérations. Le comité de pilotage reçoit chaque mois le CPI cumulé, le nombre de jalons atteints et le taux de défauts constatés à la réception. Après une dérive sur la première centrale, découverte trop tard, le sponsor demande un indicateur qui alerte avant que les écarts n'apparaissent dans ces chiffres. Quel indicateur la cheffe de projet doit-elle proposer d'ajouter ?",
+      "options": [
+        { "id": "a", "text": "Le nombre de jalons franchis en retard depuis le début du projet, ventilé par centrale et par lot." },
+        { "id": "b", "text": "L'écart de coûts (CV) cumulé de chaque centrale, comparé à celui des projets similaires du portefeuille." },
+        { "id": "c", "text": "Le nombre de non-conformités relevées lors des réceptions partielles des installations déjà montées." },
+        { "id": "d", "text": "Le taux de livraison à temps des équipements à long délai et le nombre de permis encore en instruction." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Les jalons franchis en retard constatent un écart déjà survenu : c'est un indicateur retardé, comme ceux que le comité reçoit déjà.",
+        "b": "L'écart de coûts cumulé mesure un résultat passé ; le comparer à d'autres projets ne le rend pas prédictif.",
+        "c": "Les non-conformités à la réception mesurent la qualité obtenue après coup : c'est un indicateur retardé."
+      },
+      "explanation": "Le comité ne reçoit que des indicateurs retardés (lagging indicators) : CPI cumulé, jalons atteints et défauts à la réception constatent des résultats déjà acquis. Le sponsor demande un indicateur avancé (leading indicator), qui signale une dérive avant qu'elle ne se traduise en coût ou en délai. Dans un projet de centrales solaires, les retards de livraison des équipements à long délai (onduleurs, transformateurs) et les permis encore en instruction annoncent les futurs glissements de jalons. La cheffe de projet propose donc de les ajouter au rapport, avec des seuils d'alerte, et met à jour le plan de communication et les métriques en conséquence. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Indicateur avancé : il annonce l'écart ; indicateur retardé : il le constate.",
+      "tags": ["gouvernance", "durabilite"]
+    },
+    {
+      "id": "PRO-T09-0310",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [2, 8],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet dans une ONG humanitaire pour l'installation de dix points d'eau dans une région rurale, un projet de quatre mois piloté en prédictif avec un budget modeste. Le bureau des projets (PMO) de l'ONG impose à tous les projets un rapport mensuel standard de 35 pages, conçu pour les grands programmes multi-pays. Sa préparation mobilise deux jours par mois du coordinateur terrain, alors que le bailleur de fonds ne lit que la synthèse financière et l'avancement des forages. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Produire le rapport complet, car le respect des modèles du PMO garantit la comparabilité entre les projets de l'ONG." },
+        { "id": "b", "text": "Proposer au PMO une version adaptée du rapport, fondée sur les besoins du bailleur, et la documenter dans le plan." },
+        { "id": "c", "text": "Envoyer au bailleur une synthèse de deux pages à la place du rapport, puis en informer le PMO au bilan de fin de projet." },
+        { "id": "d", "text": "Demander au bailleur de fonds de valider par écrit la suppression des sections du rapport mensuel qu'il ne lit pas." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Appliquer le modèle sans l'adapter gaspille une ressource rare sur le terrain pour des informations que personne n'utilise.",
+        "c": "Remplacer le rapport sans accord contourne le PMO, qui fixe le standard et peut avoir des besoins de consolidation.",
+        "d": "L'avis du bailleur est utile, mais c'est le PMO qui définit le standard de l'ONG : le court-circuiter ne règle pas la question."
+      },
+      "explanation": "Les artefacts du projet doivent être adaptés (tailoring) à sa taille, à sa complexité et aux besoins réels de ceux qui les utilisent. Ici, un rapport conçu pour de grands programmes coûte deux jours par mois à un petit projet, alors que le bailleur n'en lit que deux rubriques. Le chef de projet évalue l'efficacité de cet artefact et propose au PMO, qui est le propriétaire du standard, une version allégée qui conserve les informations utiles au bailleur et à la consolidation de l'ONG. Une fois validée, l'adaptation est consignée dans le plan de management (plan de communication). Agir seul ou passer par le bailleur contournerait la gouvernance. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Artefact surdimensionné : proposer une adaptation au propriétaire du standard, puis la documenter.",
+      "tags": ["tailoring", "gouvernance"]
+    },
+    {
+      "id": "PRO-T09-0311",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [4],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe un service en ligne pour une caisse d'allocations familiales. L'équipe suit son travail sur un grand tableau mural et affiche ses graphiques d'avancement dans sa salle. Depuis une réorganisation, deux développeurs travaillent à distance trois jours par semaine, et une experte métier qui vient de rejoindre l'équipe utilise un lecteur d'écran. Lors de la rétrospective, ces trois personnes indiquent qu'elles découvrent souvent l'état du sprint avec retard. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Photographier le tableau chaque matin et envoyer l'image aux personnes à distance et à l'experte métier." },
+        { "id": "b", "text": "Faciliter avec l'équipe le choix d'un support numérique partagé, compatible avec les lecteurs d'écran." },
+        { "id": "c", "text": "Choisir vous-même un outil en ligne et y transférer le tableau, pour qu'il soit prêt dès le prochain sprint." },
+        { "id": "d", "text": "Demander au Product Owner de résumer l'état du sprint par courriel après chaque Daily Scrum de l'équipe." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Une photo n'est pas lisible par un lecteur d'écran et reste un instantané : l'information n'est ni accessible ni à jour.",
+        "c": "L'outil sert à toute l'équipe, qui est autogérée : le Scrum Master facilite le choix, il ne l'impose pas.",
+        "d": "Le suivi du sprint appartient aux développeurs ; confier un résumé au PO crée un intermédiaire et ne rend pas l'artefact accessible."
+      },
+      "explanation": "Les artefacts de suivi (tableau des tâches, graphiques d'avancement) ne remplissent leur rôle de radiateur d'information (information radiator) que s'ils sont accessibles à tous ceux qui en ont besoin. Avec des membres à distance et une experte qui utilise un lecteur d'écran, un tableau mural ne l'est plus. Le Scrum Master, en leader-serviteur, aide l'équipe à choisir ensemble un support numérique partagé et accessible (compatible avec les technologies d'assistance, droits d'accès adaptés), puis vérifie lors des rétrospectives suivantes que l'information parvient bien à chacun. Imposer un outil ou multiplier les intermédiaires ne règle pas durablement le problème. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Un artefact utile est accessible à tous : membres à distance et personnes en situation de handicap compris.",
+      "tags": ["conformite", "changement-org"]
+    },
+    {
+      "id": "PRO-T09-0312",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [1, 3],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "Un chef de projet pilote l'installation d'une ligne d'emboutissage dans une usine automobile, en approche hybride : les travaux et la mise en service suivent un plan prédictif, le logiciel de pilotage de la ligne est développé en sprints. Pour le rapport mensuel, il compare ses sources : la comptabilité indique un coût réel de 3,1 M€, le tableau de suivi des factures fournisseurs 2,7 M€ ; l'intégrateur déclare 70 % d'avancement mécanique, l'inspection sur site en constate 55 %. Le rapport est attendu dans trois jours. Quelles actions doit-il mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rechercher avec le responsable de chaque source l'origine des écarts : dates d'arrêté, provisions, règles de mesure." },
+        { "id": "b", "text": "Retenir la moyenne des deux valeurs pour le coût réel comme pour l'avancement, afin de rester neutre entre les sources." },
+        { "id": "c", "text": "Retenir les chiffres de l'intégrateur, qui est contractuellement responsable de déclarer l'avancement de ses travaux." },
+        { "id": "d", "text": "Faire valider des règles communes de mesure et d'arrêté des données, puis les consigner dans le plan de management." },
+        { "id": "e", "text": "Reporter le rapport jusqu'à ce que toutes les sources concordent, pour ne diffuser aucun chiffre contestable." }
+      ],
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "Une moyenne produit un chiffre qui ne correspond à aucune réalité et masque la cause de l'écart.",
+        "c": "La déclaration de l'intégrateur est une source parmi d'autres ; l'écart avec l'inspection sur site doit être expliqué, pas tranché en faveur de la partie intéressée.",
+        "e": "Ne pas diffuser de chiffres faux est légitime, mais retarder le rapport prive la gouvernance d'information ; mieux vaut le publier à temps en signalant les points en cours de réconciliation."
+      },
+      "explanation": "Des sources contradictoires sur le coût réel et l'avancement rendent la valeur acquise inexploitable. La réconciliation (reconciliation) consiste d'abord à comprendre l'origine de chaque écart avec les propriétaires des données : la comptabilité intègre souvent des provisions pour factures non reçues, le suivi des factures s'arrête à une autre date, et l'avancement déclaré par l'intégrateur peut suivre une règle de mesure plus généreuse que l'inspection physique. Il faut ensuite traiter la cause : faire valider des règles communes (date d'arrêté, méthode de mesure de l'avancement, source de référence) et les inscrire dans le plan de management pour que les prochains rapports soient cohérents. Le rapport du mois peut paraître à temps, avec les écarts expliqués ou signalés. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Données contradictoires : expliquer l'écart avec chaque source, puis fixer des règles de mesure communes.",
+      "tags": ["evm", "gouvernance"]
+    },
+    {
+      "id": "PRO-T09-0313",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [3, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la rénovation de la signalisation d'une ligne ferroviaire régionale, pilotée avec des références de base approuvées. Il y a trois semaines, le comité de contrôle des changements (CCB) a approuvé une demande de changement qui décale de deux mois la fin des travaux, et l'échéancier de référence a été mis à jour. Le tableau de bord produit par l'outil d'IA du bureau des projets affiche aujourd'hui un SPI de 0,72 et une alerte rouge, alors que les responsables de lots indiquent que les activités suivent le nouveau planning. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Vérifier quelle version de l'échéancier de référence l'outil utilise, corriger la source et recalculer les indicateurs." },
+        { "id": "b", "text": "Diffuser l'alerte rouge au comité de pilotage, puisque l'outil calcule ses indicateurs à partir des données officielles." },
+        { "id": "c", "text": "Demander aux responsables de lots un plan de rattrapage détaillé pour ramener le SPI au-dessus du seuil de 0,9." },
+        { "id": "d", "text": "Soumettre au CCB une nouvelle mise à jour de la référence de base pour que l'outil intègre le décalage approuvé." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Diffuser une alerte sans vérifier sa cohérence avec un changement approuvé récent risque d'induire la gouvernance en erreur.",
+        "c": "Un plan de rattrapage traite un retard qui n'est peut-être pas réel : il faut d'abord vérifier la donnée.",
+        "d": "La baseline a déjà été mise à jour après décision du CCB ; le problème vient de la source utilisée par l'outil, pas d'une nouvelle décision à prendre."
+      },
+      "explanation": "Un SPI de 0,72 qui contredit les responsables de lots, trois semaines après un report de deux mois approuvé par le CCB, suggère que l'outil d'IA compare encore la valeur acquise à l'ancienne référence de base : la valeur planifiée (PV) y est surestimée. Le chef de projet reste responsable des indicateurs qu'il diffuse : il vérifie la version de l'échéancier de référence utilisée, fait corriger la source avec le bureau des projets, recalcule les indicateurs et s'assure que les artefacts liés au changement ont bien été mis à jour partout. Lancer un rattrapage ou alerter le comité sur la base d'une donnée non vérifiée serait agir avant d'analyser. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Indicateur IA contradictoire après un changement : vérifier la baseline utilisée avant toute action.",
+      "tags": ["ia", "evm"]
+    },
+    {
+      "id": "PRO-T09-0314",
+      "version": 1,
+      "domain": "process",
+      "task": 9,
+      "enablers": [3, 8],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "Une équipe Scrum développe le logiciel de traçabilité des lots d'un fabricant de vaccins. Ce logiciel est soumis aux bonnes pratiques de fabrication (GxP), qui exigent des traces auditables des exigences, des tests et des validations. Lors de la rétrospective, les développeurs indiquent qu'ils consacrent près d'une journée par sprint à tenir à jour cinq documents qui se recoupent largement. Le Scrum Master constate que deux d'entre eux ne sont plus consultés par personne depuis des mois. Quelles actions sont les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Supprimer les cinq documents dès le prochain sprint et s'appuyer sur le backlog produit et la Definition of Done." },
+        { "id": "b", "text": "Recenser avec l'équipe, le Product Owner et l'assurance qualité l'usage réel de chaque document et ses destinataires." },
+        { "id": "c", "text": "Conserver les cinq documents en l'état, car tout allègement de la documentation expose l'entreprise à un constat d'inspection." },
+        { "id": "d", "text": "Laisser le Product Owner décider seul des documents à supprimer, puisqu'il est responsable de la valeur du produit." },
+        { "id": "e", "text": "Fusionner ou automatiser les documents redondants en préservant les traces exigées, avec l'accord de l'assurance qualité." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Supprimer tous les documents ferait disparaître des traces exigées par les GxP : l'allègement doit préserver la conformité.",
+        "c": "La conformité impose des traces, pas cinq documents redondants : conserver un dispositif inefficace sans l'évaluer gaspille la capacité de l'équipe.",
+        "d": "Le PO priorise le backlog, mais les exigences réglementaires de documentation relèvent aussi de l'assurance qualité ; il ne peut pas trancher seul."
+      },
+      "explanation": "Évaluer en continu l'efficacité de la gestion des artefacts consiste à vérifier que chaque artefact sert un usage réel et justifie son coût. Dans un contexte réglementé (GxP), on ne peut ni tout supprimer ni tout garder par prudence. La démarche appropriée commence par un inventaire avec l'équipe, le Product Owner et l'assurance qualité : à quoi sert chaque document, qui le lit, quelle exigence il couvre. Ensuite, on fusionne ou on automatise ce qui fait doublon (par exemple, une traçabilité générée depuis l'outil de backlog et de tests) tout en préservant les traces auditables, avec la validation de l'assurance qualité. L'équipe retrouve de la capacité sans créer de risque de conformité. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Artefacts en contexte réglementé : inventorier l'usage, puis alléger sans perdre la traçabilité exigée.",
+      "tags": ["conformite", "tailoring"]
+    }
+  ]
+}

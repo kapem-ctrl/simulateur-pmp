@@ -1,10 +1,10 @@
 {
-  "palier": 250,
-  "comment": "Cibles du palier en cours. bank:validate signale en erreur tout écart hors tolérance. Paliers : 150 (lot 1), 250 (lot 3), 600 puis 1500 (lot 4).",
+  "palier": 600,
+  "comment": "Cibles du palier en cours. bank:validate signale en erreur tout écart hors tolérance. Paliers : 150 (lot 1), 250 (lot 3), 600 (lot 4a) puis 1500 (lot 4b).",
   "targets": {
-    "total": 250,
-    "minPerTask": 8,
-    "minCases": 8,
+    "total": 600,
+    "minPerTask": 16,
+    "minCases": 24,
     "domainShare": {
       "people": 0.33,
       "process": 0.41,
@@ -22,11 +22,13 @@
     "answerPositionTolerance": 0.1,
     "lengthRankMax": 0.4,
     "typeMin": {
-      "graphic": 35,
-      "matching": 12,
-      "enhanced_matching": 12,
-      "hotspot": 12,
-      "dropdown": 12
+      "graphic": 60,
+      "matching": 16,
+      "enhanced_matching": 16,
+      "hotspot": 16,
+      "dropdown": 16,
+      "multiple": 70,
+      "case": 90
     }
   },
   "renderableExhibitKinds": [

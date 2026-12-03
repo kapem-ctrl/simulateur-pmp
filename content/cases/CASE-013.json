@@ -1,0 +1,150 @@
+{
+  "id": "CASE-013",
+  "version": 1,
+  "title": "Plateforme d'e-learning de l'université Rhône-Lumière",
+  "approach": "agile",
+  "scenario": "L'université Rhône-Lumière, établissement public de 38 000 étudiants, développe Campus Ouvert, une plateforme d'apprentissage en ligne qui doit proposer les cours du tronc commun de première année à la rentrée de septembre, dans cinq mois. Le projet suit Scrum : sprints de deux semaines, une Product Owner, Inès Haddad, directrice de la pédagogie numérique, et sept développeurs (Developers). Vous êtes chef de projet et tenez le rôle de Scrum Master. L'objectif de produit (Product Goal) est de réduire le taux d'abandon en première année grâce à des cours accessibles à distance.\n\nDeux développeurs, Lucas Ferreira et Aya Nakamura, ont rejoint l'équipe au sprint 6. Ils viennent du service informatique, où un responsable répartissait chaque matin le travail de chacun. Depuis leur arrivée, ils attendent à la fin de chaque Daily Scrum que vous leur indiquiez sur quoi travailler, puis vous rendent compte individuellement de leur avancement.\n\nLe sprint 7 a mal commencé : l'environnement d'intégration avec l'annuaire de l'université, géré par la direction du numérique, a été indisponible du jour 1 au jour 5 ; il fonctionne de nouveau. Au jour 6, le vice-président chargé de la formation, le Pr Olivier Brandt, a demandé directement à un développeur, Kofi Mensah, d'ajouter au sprint une fonction de télésurveillance des examens par webcam, analysée par un outil d'IA, « pour la présenter au conseil d'administration dans dix jours ». Kofi a créé les tâches correspondantes dans le sprint backlog sans en parler à Inès. L'objectif de sprint (Sprint Goal) reste d'ouvrir l'inscription en ligne aux cours.\n\nPar ailleurs, le ministère a publié la semaine dernière un arrêté : à compter du 1er septembre, toute plateforme d'enseignement public devra respecter le référentiel national d'accessibilité numérique au niveau AA, avec un audit annuel publié. Un audit rapide montre que 14 des 22 écrans déjà livrés ne sont pas conformes. La définition de terminé (Definition of Done) de l'équipe ne mentionne pas l'accessibilité.\n\nEnfin, Inès doit arrêter ce qui sera livré à la rentrée. La direction générale souhaite « une plateforme complète en septembre », alors que deux facultés, Lettres et Sciences, se portent volontaires pour tester la plateforme avec leurs étudiants dès juin. Le délégué à la protection des données n'a pas encore été consulté sur la télésurveillance.",
+  "exhibits": [
+    {
+      "kind": "burndown",
+      "title": "Burndown du sprint 7 (fin du jour 7)",
+      "xLabel": "Jour du sprint",
+      "yLabel": "Points restants",
+      "x": ["J0", "J1", "J2", "J3", "J4", "J5", "J6", "J7", "J8", "J9", "J10"],
+      "series": [
+        { "name": "Travail restant", "values": [80, 80, 79, 78, 78, 77, 95, 90, null, null, null] },
+        { "name": "Idéal", "values": [80, 72, 64, 56, 48, 40, 32, 24, 16, 8, 0], "style": "dashed" }
+      ],
+      "note": "Sprint de 10 jours. Engagement initial : 80 points."
+    },
+    {
+      "kind": "table",
+      "title": "Extrait du backlog produit (priorisation en cours)",
+      "columns": ["ID", "Élément", "Valeur métier (1 à 10)", "Effort (points)", "Remarque"],
+      "rows": [
+        ["B1", "Inscription en ligne aux cours", 9, 13, "Objectif du sprint 7"],
+        ["B2", "Cours vidéo du tronc commun, sous-titrés", 10, 21, "Contenus des facultés pilotes prêts en juin"],
+        ["B3", "Quiz d'auto-évaluation", 7, 8, "—"],
+        ["B4", "Télésurveillance des examens par IA", 4, 40, "Demande du vice-président ; protection des données non évaluée"],
+        ["B5", "Application mobile native", 5, 55, "—"]
+      ],
+      "note": "Aucun indicateur de bénéfice ni valeur de référence (par exemple le taux d'abandon actuel) n'est associé aux éléments du backlog."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-013-Q1",
+      "caseId": "CASE-013",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 3,
+      "enablers": [2, 7],
+      "approach": "agile",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Lucas et Aya attendent, à la fin de chaque Daily Scrum, que vous leur attribuiez leur travail, puis vous rendent compte individuellement. En tant que Scrum Master, quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Leur attribuer leurs tâches pendant deux ou trois sprints, le temps qu'ils prennent leurs repères, puis réduire peu à peu ce suivi individuel." },
+        { "id": "b", "text": "Demander à Inès, en tant que Product Owner, de leur indiquer chaque matin les éléments sur lesquels travailler en priorité." },
+        { "id": "c", "text": "Les aider à choisir eux-mêmes leur travail dans le sprint backlog avec les autres développeurs, en rappelant le but de la Daily Scrum." },
+        { "id": "d", "text": "Signaler à leur ancien responsable du service informatique qu'ils manquent d'autonomie et lui demander de les former à Scrum." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Continuer à distribuer les tâches entretient le fonctionnement hiérarchique qu'ils ont connu et retarde l'autogestion de l'équipe ; le Scrum Master coache, il n'assigne pas.",
+        "b": "La Product Owner décide du quoi et de l'ordre du backlog produit, pas de la répartition quotidienne du travail entre développeurs, qui leur revient.",
+        "d": "Renvoyer la question à leur ancien responsable est une escalade inutile : accompagner l'équipe vers l'autogestion fait partie du rôle du Scrum Master."
+      },
+      "explanation": "Lucas et Aya reproduisent le fonctionnement de leur ancien service, où un responsable distribuait le travail. Dans Scrum, l'équipe est autogérée (self-managing) : les développeurs choisissent eux-mêmes le travail du sprint backlog et se coordonnent pendant la Daily Scrum, qui est leur événement et non un compte rendu au chef de projet. En leader-serviteur (servant leader), vous les coachez : vous expliquez le but de la Daily Scrum, vous les aidez à prendre des éléments avec leurs collègues, éventuellement en binôme au début, et vous cessez de recevoir des comptes rendus individuels. Vous donnez ainsi plus d'autonomie à l'équipe et clarifiez les rôles. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Nouveaux venus habitués au commandement : le Scrum Master les coache vers l'autogestion, il ne distribue pas les tâches.",
+      "tags": ["leadership", "scrum-roles"]
+    },
+    {
+      "id": "CASE-013-Q2",
+      "caseId": "CASE-013",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 9,
+      "enablers": [5, 6, 7],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Au jour 7, Inès vous demande ce que montre le burndown du sprint 7 et ce qu'il faut faire. D'après le graphique et le scénario, quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Montrer que le travail restant a augmenté au jour 6 et revoir avec Inès et les développeurs le contenu du sprint au regard de son objectif." },
+        { "id": "b", "text": "Conclure que l'équipe a surestimé sa capacité et proposer de réduire d'un tiers le nombre de points prévus au sprint 8 lors de la prochaine planification." },
+        { "id": "c", "text": "Demander aux développeurs de travailler deux soirs de plus cette semaine pour rejoindre la courbe idéale avant la revue de sprint." },
+        { "id": "d", "text": "Recalculer la courbe idéale à partir du jour 6 pour y intégrer le nouveau travail, afin que le graphique reflète le périmètre réel du sprint." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le plateau des jours 1 à 5 s'explique par un obstacle externe, désormais levé, et la hausse du jour 6 par un ajout de travail : conclure à une surestimation de capacité est une mauvaise lecture du graphique.",
+        "c": "Imposer des heures supplémentaires traite le symptôme, n'est pas soutenable et laisse dans le sprint un travail que la Product Owner n'a pas accepté.",
+        "d": "Redessiner la ligne idéale masque l'écart au lieu de le rendre transparent et entérine un ajout de périmètre qui n'a pas été décidé."
+      },
+      "explanation": "Le burndown montre deux phénomènes : un plateau du jour 1 au jour 5, dû à l'indisponibilité de l'environnement d'intégration, puis une hausse de 18 points au jour 6, qui correspond aux tâches de télésurveillance ajoutées par Kofi à la demande du vice-président. Au jour 7, il reste 90 points pour une ligne idéale à 24 : l'objectif de sprint (Sprint Goal) est menacé. La bonne réponse rend l'écart transparent et le traite avec les bonnes personnes : la Product Owner décide si ce nouveau travail a sa place (il retourne normalement au backlog produit pour être priorisé) et les développeurs ajustent le sprint backlog pour préserver l'objectif. Mesurer, analyser et communiquer l'état réel prime sur l'embellissement des indicateurs. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Burndown qui remonte en cours de sprint : du travail a été ajouté ; le rendre visible et revoir le contenu avec le PO et les développeurs.",
+      "tags": ["metriques-agiles", "scrum-roles"]
+    },
+    {
+      "id": "CASE-013-Q3",
+      "caseId": "CASE-013",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 8,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Inès vous demande comment intégrer au projet l'arrêté ministériel sur l'accessibilité numérique, à cinq mois de la rentrée. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs d'interrompre le sprint en cours pour corriger les 14 écrans non conformes avant de reprendre les nouvelles fonctionnalités." },
+        { "id": "b", "text": "Ajouter dès maintenant le niveau AA du référentiel à la Definition of Done, afin que chaque élément livré à partir du sprint 8 soit conforme à l'arrêté." },
+        { "id": "c", "text": "Solliciter le vice-président pour obtenir du ministère un report de l'échéance, cinq mois étant un délai trop court pour l'équipe actuelle." },
+        { "id": "d", "text": "Évaluer avec Inès l'impact de l'arrêté sur le backlog : prioriser la mise en conformité de l'existant et faire adapter la Definition of Done." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Interrompre le sprint sur injonction court-circuite la Product Owner, seule à pouvoir annuler un sprint, et la priorisation du backlog produit.",
+        "b": "Modifier la Definition of Done est utile, mais ne couvre que les éléments futurs : les 14 écrans déjà livrés resteraient non conformes au 1er septembre.",
+        "c": "Demander un report sans avoir analysé l'impact est une escalade prématurée ; rien n'indique que l'échéance soit inatteignable."
+      },
+      "explanation": "Un changement réglementaire de l'environnement externe s'analyse d'abord pour son impact sur le périmètre, ici le backlog produit. Il touche deux choses : le travail déjà livré (14 écrans non conformes) et le travail futur. La Product Owner, aidée du chef de projet, crée et priorise les éléments de mise en conformité ; l'équipe Scrum, qui détient la définition de terminé (Definition of Done), y ajoute le niveau AA pour que les nouveaux incréments naissent conformes. L'option qui modifie seulement la Definition of Done est attirante, mais elle laisse de côté l'existant, alors que l'arrêté s'applique à toute la plateforme à la rentrée. Interrompre le sprint ou demander un report viendrait avant toute analyse. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Nouvelle réglementation en agile : évaluer l'impact sur le backlog (existant et futur), prioriser avec le PO, adapter la Definition of Done.",
+      "tags": ["env-externe", "conformite", "backlog"]
+    },
+    {
+      "id": "CASE-013-Q4",
+      "caseId": "CASE-013",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "process",
+      "task": 3,
+      "enablers": [2, 3, 5],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Inès prépare la feuille de route jusqu'à la rentrée. D'après le backlog produit et le scénario, quelles sont les DEUX actions qui contribuent le mieux à une livraison axée sur la valeur ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Placer B4 en tête du backlog, le vice-président étant la partie prenante la plus influente et sa démonstration étant prévue dans dix jours." },
+        { "id": "b", "text": "Proposer à Inès de livrer B1 et B2 aux facultés de Lettres et de Sciences dès juin, pour recueillir les retours des étudiants avant la rentrée." },
+        { "id": "c", "text": "Reclasser vous-même le backlog selon le rapport entre valeur et effort, puis le transmettre aux développeurs pour la planification du sprint 8." },
+        { "id": "d", "text": "Suivre le souhait de la direction générale et tout livrer en septembre, afin de présenter aux étudiants une plateforme complète et cohérente." },
+        { "id": "e", "text": "Aider Inès à définir un indicateur de bénéfice, comme le taux d'abandon en première année, avec sa valeur actuelle comme référence." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "B4 a la valeur la plus faible pour l'un des efforts les plus élevés, et ses enjeux de protection des données ne sont pas évalués : l'influence du demandeur ne suffit pas à la prioriser.",
+        "c": "Le rapport valeur sur effort est un bon critère, mais c'est la Product Owner qui ordonne le backlog produit ; le chef de projet l'aide sans décider à sa place.",
+        "d": "Une livraison unique en septembre repousse tout retour utilisateur et toute valeur à la dernière minute, alors que deux facultés pilotes sont prêtes en juin."
+      },
+      "explanation": "La livraison axée sur la valeur cherche à livrer tôt ce qui compte le plus et à vérifier que les bénéfices sont mesurés. B1 et B2 ont la plus forte valeur métier pour un effort modéré, et deux facultés volontaires permettent une livraison incrémentale en juin : la plateforme apporte de la valeur plus tôt et les retours des étudiants orientent le backlog avant la rentrée. Ensuite, l'objectif de produit (Product Goal) porte sur le taux d'abandon, mais aucun indicateur ni valeur de référence (baseline) n'est défini : sans cela, impossible de savoir si le projet produit le bénéfice attendu. Reclasser le backlog soi-même est le piège principal : le bon critère, appliqué par la mauvaise personne. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Valeur : livrer tôt et par incréments ce qui vaut le plus, et mesurer le bénéfice par rapport à une valeur de référence.",
+      "tags": ["valeur", "backlog"]
+    }
+  ]
+}

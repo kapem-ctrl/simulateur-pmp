@@ -1,0 +1,402 @@
+{
+  "domain": "people",
+  "task": 5,
+  "questions": [
+    {
+      "id": "PEO-T05-0301",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master de l'équipe qui développe l'application de fidélité de l'enseigne Maraval. Le directeur commercial, Gérald Fontanes, sponsor du projet, est venu deux fois cette semaine demander directement à deux développeurs d'ajouter des coupons géolocalisés « avant la fin du sprint, c'est un petit développement ». La Product Owner, Inès Haddad, n'a pas été informée, et un développeur a déjà commencé. Interrogé dans le couloir, Gérald explique qu'il finance le produit et qu'il lui revient donc de fixer les priorités. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs de suspendre le travail sur les coupons et rappeler par écrit au sponsor qu'il doit adresser ses demandes à la Product Owner." },
+        { "id": "b", "text": "Rencontrer Gérald avec Inès pour comprendre l'enjeu des coupons et convenir que ses demandes passeront désormais par elle." },
+        { "id": "c", "text": "Ajouter la story des coupons au sprint backlog en retirant un élément de taille équivalente, afin de satisfaire le sponsor sans dépasser la capacité." },
+        { "id": "d", "text": "Inviter Gérald à présenter sa demande à la prochaine revue de sprint, le moment où les parties prenantes influencent l'ordre du backlog produit." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Arrêter le travail peut être nécessaire, mais une note écrite au sponsor relève du contrôle : elle ne traite ni son besoin réel ni sa conviction erronée sur les rôles.",
+        "c": "Le Scrum Master modifie seul le contenu du sprint et met la Product Owner devant le fait accompli : c'est le même contournement que celui du sponsor.",
+        "d": "La revue de sprint est un bon canal, mais elle arrive tard : d'ici là, le travail non priorisé continue et l'attente erronée du sponsor n'est pas corrigée."
+      },
+      "explanation": "La bonne réponse est b. Le problème de fond n'est pas la fonction de coupons, mais une attente mal placée : le sponsor croit que financer le produit l'autorise à diriger les développeurs. En Scrum, la Product Owner est seule responsable de l'ordre du backlog produit ; le sponsor influence cet ordre en passant par elle. Le Scrum Master, garant du cadre, organise une discussion directe avec Gérald, en présence d'Inès, pour comprendre l'enjeu commercial des coupons (qui peut être réel et urgent), expliquer les responsabilités et convenir d'un mode de fonctionnement. Inès pourra alors juger si la demande justifie de renégocier le sprint avec les développeurs. Inviter le sponsor à la revue de sprint est utile ensuite, mais ne règle pas la situation en cours. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Sponsor qui contourne le PO : écouter son besoin et le réorienter vers le PO, sans contrôle ni contournement inverse.",
+      "tags": ["scrum-roles", "backlog"]
+    },
+    {
+      "id": "PEO-T05-0302",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une équipe Scrum développe le module de prescription électronique de la clinique Saint-Ylan. Le chef du service pharmacie, partie prenante clé, a exigé que la Product Owner, Noémie Varga, teste elle-même chaque story avant livraison pour garantir qu'aucune erreur de dosage ne passe. Noémie consacre désormais deux jours par sprint à dérouler des tests manuels, l'affinage du backlog (backlog refinement) prend du retard et les développeurs disent que la qualité, « c'est le travail de Noémie ». Vous êtes le Scrum Master. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Proposer le recrutement d'un testeur rattaché à Noémie, qui reprendrait les tests manuels et lui laisserait du temps pour l'affinage." },
+        { "id": "b", "text": "Expliquer au chef de service que les tests ne relèvent pas de la Product Owner et lui demander de désigner un pharmacien testeur." },
+        { "id": "c", "text": "Demander à Noémie de réserver ses tests aux stories qui touchent au calcul des doses, pour réduire sa charge sans inquiéter la pharmacie." },
+        { "id": "d", "text": "Réunir le chef de service et l'équipe pour inscrire les contrôles de dosage dans la définition de terminé (Definition of Done) de l'équipe." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Un testeur rattaché à la Product Owner conforte l'idée fausse que la qualité est son affaire et crée une étape de contrôle séparée de l'équipe.",
+        "b": "Le rappel des rôles est juste, mais l'option renvoie le problème au client sans répondre à son attente légitime de sécurité ni corriger la posture des développeurs.",
+        "c": "Réduire le volume de tests de Noémie diminue le symptôme mais maintient la confusion : la Product Owner reste perçue comme la testeuse de l'équipe."
+      },
+      "explanation": "La bonne réponse est d. L'attente du chef de service est légitime (aucune erreur de dosage), mais elle est adressée à la mauvaise personne : la Product Owner n'est pas un testeur QA. Elle accepte les éléments selon les critères d'acceptation ; la qualité relève de toute l'équipe Scrum, à travers la définition de terminé. Le Scrum Master facilite donc une discussion qui réunit la partie prenante et l'équipe : l'exigence de sécurité est traduite en contrôles explicites (tests automatisés des calculs de dose, revue par un pharmacien pendant le sprint, par exemple) inscrits dans la définition de terminé. Le chef de service obtient une garantie plus solide qu'un test manuel isolé, les développeurs reprennent la responsabilité de la qualité et Noémie retrouve du temps pour le backlog. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Le PO n'est pas le testeur : une exigence de qualité se traduit dans la Definition of Done, portée par toute l'équipe.",
+      "tags": ["scrum-roles", "conformite"]
+    },
+    {
+      "id": "PEO-T05-0303",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [1, 2, 3],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet d'un programme hybride chez Fervex Industries : l'installation d'une ligne d'assemblage suit un plan prédictif avec jalons et références de base, tandis que le logiciel de supervision est développé en sprints. Le directeur d'usine, Bruno Lacaze, sollicite chaque semaine la Scrum Master, Yuki Tanaka : il exige un rapport d'avancement par tâche, lui demande d'attribuer le travail aux développeurs et la tient responsable des dates. Yuki vous en parle, mal à l'aise. Bruno doit surtout savoir si le logiciel sera prêt pour la mise en service de la ligne, jalon de la baseline. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Rencontrer Bruno pour cerner son besoin sur le jalon, lui clarifier les rôles et intégrer la prévision de release à votre rapport de jalons." },
+        { "id": "b", "text": "Demander à Yuki de produire le rapport hebdomadaire par tâche pendant quelques sprints, le temps que Bruno se familiarise avec le fonctionnement de Scrum." },
+        { "id": "c", "text": "Organiser pour l'encadrement de l'usine une formation aux rôles Scrum, afin que chacun les connaisse avant la prochaine revue de phase (phase gate)." },
+        { "id": "d", "text": "Encourager Yuki à expliquer elle-même à Bruno que l'équipe est autogérée et que la Scrum Master n'attribue pas les tâches." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Céder à la demande transforme la Scrum Master en chef de projet et installe durablement une attente erronée envers son rôle.",
+        "c": "La formation est une bonne pratique, mais elle arrive tard et reste générale : elle ne répond pas au besoin immédiat du directeur sur le jalon.",
+        "d": "Le message est juste, mais il laisse Yuki seule face à un directeur influent et ne lui apporte pas l'information de délai qu'il cherche réellement."
+      },
+      "explanation": "La bonne réponse est a. Derrière une attente mal placée (traiter la Scrum Master comme un chef de projet), il y a un besoin légitime : savoir si le logiciel sera prêt pour un jalon de la baseline. Dans un environnement hybride, c'est le chef de projet qui intègre les deux volets et rend compte des jalons. Il rencontre donc Bruno, catégorie de partie prenante à fort pouvoir, pour comprendre ce dont il a besoin, explique que Yuki facilite le cadre et lève les obstacles, que le Product Owner porte le contenu et que les développeurs s'organisent eux-mêmes, puis lui fournit une prévision de release (burnup, par exemple) dans son propre rapport. L'attente est réorientée vers le bon interlocuteur et le besoin réel est satisfait. La formation peut suivre, mais ne suffit pas maintenant. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Scrum Master pris pour un chef de projet : satisfaire le besoin réel par le bon canal, puis clarifier les rôles.",
+      "tags": ["scrum-roles", "changement-org"]
+    },
+    {
+      "id": "PEO-T05-0304",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe, pour l'agence régionale de l'emploi d'Ardoisière, un portail de demande d'aides à la formation. La directrice générale adjointe, Odile Marchetti, sponsor du projet, assiste au Daily Scrum depuis trois sprints et y annonce aux développeurs les fonctions à traiter en priorité. À deux reprises, l'équipe a réorienté son travail en cours. Le Product Owner, Karim Belkadi, se sent dépossédé et les développeurs ne savent plus quelles priorités suivre. Quelles actions devez-vous mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rencontrer Odile en privé pour comprendre ce qui motive ses interventions et lui expliquer que l'ordre du backlog produit relève de Karim, qui lui en rend compte." },
+        { "id": "b", "text": "Reprendre vous-même l'ordre du backlog produit après chaque Daily Scrum pour y intégrer les priorités annoncées par Odile et éviter les conflits." },
+        { "id": "c", "text": "Demander aux développeurs de terminer le travail en cours avant de traiter les demandes d'Odile dans l'ordre où elle les a exprimées." },
+        { "id": "d", "text": "Mettre en place avec Karim un point régulier avec Odile sur l'objectif de produit (Product Goal) et l'inviter aux revues de sprint pour peser sur les priorités." },
+        { "id": "e", "text": "Réserver le Daily Scrum aux seuls développeurs et diffuser une note à la direction rappelant les règles de participation aux événements Scrum." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "Le Scrum Master n'ordonne pas le backlog produit : il prendrait la place du Product Owner et entérinerait le contournement.",
+        "c": "Les demandes d'Odile resteraient traitées sans passer par le Product Owner, et dans un ordre qui ne reflète pas forcément la valeur.",
+        "e": "Le Daily Scrum est bien l'événement des développeurs, mais une note de rappel relève du contrôle et ignore le besoin qui pousse la sponsor à intervenir."
+      },
+      "explanation": "Les bonnes réponses sont a et d. La sponsor contourne le Product Owner parce qu'elle a des attentes qu'elle ne voit pas prises en compte ; le Scrum Master traite cette cause plutôt que le symptôme. Il commence par un échange privé pour comprendre ce qui motive ses interventions (pression politique, échéance, manque de visibilité) et lui expliquer que Karim est responsable de l'ordre du backlog et lui rend des comptes. Il donne ensuite à Odile un canal légitime : un point régulier avec Karim sur l'objectif de produit et sa participation aux revues de sprint, où les parties prenantes influencent la suite. Le Daily Scrum redevient alors l'événement de planification des développeurs, sans qu'il faille en interdire l'accès par une note. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Sponsor qui priorise en Daily Scrum : comprendre son besoin, puis lui ouvrir un canal légitime via le PO.",
+      "tags": ["scrum-roles", "gouvernance"]
+    },
+    {
+      "id": "PEO-T05-0305",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Ventaval pour l'implantation d'un parc éolien de douze machines. La charte du projet est approuvée et le plan de management est en cours d'élaboration. Au fil des réunions publiques et des entretiens, vous avez recueilli une soixantaine d'attentes émanant de la préfecture, de trois communes, d'éleveurs, d'une association de protection des oiseaux et du gestionnaire du réseau électrique. Plusieurs se contredisent : emplacement des machines, calendrier des travaux, compensation des nuisances. Que devez-vous faire avant d'arbitrer entre ces attentes ?",
+      "options": [
+        { "id": "a", "text": "Transmettre la liste complète des attentes au sponsor pour qu'il tranche lui-même les contradictions entre les parties prenantes." },
+        { "id": "b", "text": "Retenir en priorité les attentes des acteurs les plus puissants, puis informer les autres parties prenantes des choix effectués et de leurs raisons." },
+        { "id": "c", "text": "Classer les parties prenantes par catégorie, puis leurs attentes par nature : obligation réglementaire, besoin lié aux objectifs, souhait." },
+        { "id": "d", "text": "Lancer une seconde série de réunions publiques afin de recueillir d'autres attentes avant d'analyser celles qui sont déjà consignées." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Escalader une liste brute est prématuré : le chef de projet peut d'abord l'analyser, et le sponsor aura besoin de cette analyse pour décider.",
+        "b": "Le pouvoir guide le niveau d'implication, mais une obligation réglementaire ou une attente d'acteur moins puissant peut être non négociable : trier sans analyse est risqué.",
+        "d": "Les attentes recueillies sont déjà nombreuses : en ajouter d'autres retarde l'analyse sans aider à résoudre les contradictions existantes."
+      },
+      "explanation": "La bonne réponse est c. Face à des attentes nombreuses et contradictoires, le chef de projet structure avant d'arbitrer. Il classe les parties prenantes par catégorie (par exemple selon leur pouvoir et leur intérêt dans une grille pouvoir/intérêt (power/interest grid)) et distingue la nature des attentes : une obligation réglementaire, comme une prescription de la préfecture sur l'avifaune, n'est pas négociable ; un besoin lié aux objectifs de la charte pèse plus qu'un simple souhait. Consignée dans le registre des parties prenantes (stakeholder register), cette analyse révèle quelles contradictions sont réelles et lesquelles se règlent d'elles-mêmes. Elle prépare les discussions d'alignement et, si nécessaire, une décision éclairée du sponsor. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Attentes contradictoires : catégoriser parties prenantes et attentes (obligatoire, besoin, souhait) avant d'arbitrer.",
+      "tags": ["durabilite", "conformite"]
+    },
+    {
+      "id": "PEO-T05-0306",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [2, 3],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Transalpe Logistique pour l'automatisation d'un entrepôt. Le plan de management du projet et les références de base sont approuvés. La directrice financière, Hélène Morvan, exige le respect strict du budget. Le directeur des opérations, Samir Ouali, attend un second convoyeur de tri qui, selon lui, avait été « promis » pendant la négociation du contrat ; il ne figure pas dans l'énoncé du périmètre. Chacun vous a vu séparément et affirme que le sponsor partage son point de vue. Le sponsor est disponible cette semaine. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Réunir Hélène et Samir pour confronter leurs attentes aux objectifs de la charte et au périmètre, puis instruire un changement si nécessaire." },
+        { "id": "b", "text": "Présenter les deux positions au sponsor, disponible cette semaine, et lui demander d'arbitrer puisque chaque directeur se réclame de lui." },
+        { "id": "c", "text": "Rédiger une demande de changement pour le second convoyeur et la soumettre au comité de contrôle des changements (CCB), qui pèsera coût et capacité." },
+        { "id": "d", "text": "Indiquer à Samir que le convoyeur est hors périmètre et que la baseline approuvée fait foi, puis consigner l'échange dans le registre." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "L'escalade est défendable, les deux directeurs invoquant le sponsor, mais elle est prématurée : le chef de projet n'a pas encore réuni les intéressés ni vérifié la « promesse ».",
+        "c": "La demande de changement sera peut-être nécessaire, mais la lancer maintenant saute l'étape de clarification : le besoin réel et l'origine de la promesse restent flous.",
+        "d": "La baseline fait bien foi, mais clore le sujet ignore une attente forte d'un acteur puissant, qui risque de resurgir plus tard sous forme de conflit."
+      },
+      "explanation": "La bonne réponse est a. Deux parties prenantes puissantes ont des attentes contradictoires et chacune croit avoir le sponsor de son côté : c'est le signe qu'elles ne se sont jamais parlé sur ce sujet. Le chef de projet facilite d'abord une discussion commune, en s'appuyant sur des références partagées : objectifs de la charte, analyse de rentabilité (business case), énoncé du périmètre. Cette rencontre permet de vérifier l'origine de la promesse et de préciser le besoin réel (pic d'activité, capacité de tri). Si le convoyeur reste souhaité, il suit la maîtrise intégrée des changements : analyse d'impact, demande de changement et décision du CCB. L'escalade au sponsor n'intervient que si les deux directeurs restent en désaccord après cette étape. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Attentes contradictoires de deux acteurs puissants : les réunir face aux objectifs communs avant d'escalader ou de lancer un changement.",
+      "tags": ["escalade", "gouvernance"]
+    },
+    {
+      "id": "PEO-T05-0307",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [4],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Chez Classéo, éditeur de logiciels éducatifs, vous êtes chef de projet agile expérimenté et participez au programme de mentorat interne. Vous accompagnez Tomás Ruiz, ancien analyste QA nommé Product Owner il y a deux mois. Tomás repasse lui-même tous les tests à chaque sprint, et le panel d'enseignants qui utilise le produit lui envoie désormais chaque anomalie, convaincu qu'il est le testeur de l'équipe. Il manque de temps pour affiner le backlog et rencontrer les utilisateurs. Lors de votre séance de mentorat, il vous demande conseil. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Lui conseiller de poursuivre ses tests tant que l'équipe n'a pas automatisé les siens, car son expertise reste précieuse." },
+        { "id": "b", "text": "L'aider à recentrer son rôle sur la valeur et le backlog, et à revoir avec le panel le circuit de ses retours." },
+        { "id": "c", "text": "Suggérer à sa responsable de confier le rôle de Product Owner à un profil plus expérimenté en gestion de produit." },
+        { "id": "d", "text": "Reprendre vous-même la relation avec le panel d'enseignants pendant quelques mois, le temps qu'il trouve ses marques." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Ce conseil prolonge l'attente erronée du panel et prive le produit du travail de Product Owner que Tomás n'a plus le temps de faire.",
+        "c": "Le mentorat vise à faire grandir Tomás ; proposer son remplacement après deux mois est prématuré et contraire à l'esprit du programme.",
+        "d": "Le mentor qui agit à la place de son mentoré l'empêche d'apprendre et crée une nouvelle confusion de rôles auprès du panel."
+      },
+      "explanation": "La bonne réponse est b. Le mentorat consiste à aider le mentoré à progresser par lui-même, pas à agir à sa place. Tomás reproduit son ancien métier et le panel a pris l'habitude de le traiter en testeur. Le mentor l'aide à comprendre son rôle de Product Owner : maximiser la valeur, ordonner le backlog, définir des critères d'acceptation clairs, tandis que la qualité relève de toute l'équipe à travers la définition de terminé (Definition of Done). Il l'aide aussi à préparer une discussion avec le panel pour réaligner ses attentes : où et comment signaler une anomalie, comment les retours sont pris en compte dans le backlog. Son expertise QA reste utile pour coacher les développeurs, sans qu'il porte seul les tests. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Mentorat : aider le mentoré à clarifier son rôle et à réaligner ses parties prenantes, sans agir à sa place.",
+      "tags": ["scrum-roles", "leadership"]
+    },
+    {
+      "id": "PEO-T05-0308",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [3],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une chef de projet, Leïla Mansour, dirige aux laboratoires Orvane le déploiement d'un outil d'IA générative d'aide à la rédaction des dossiers réglementaires. L'approche est hybride : la qualification du système suit des revues de phase prédictives, tandis que les modèles de documents et les consignes sont mis au point par itérations. Les rédacteurs médicaux attendent un gain de temps, les affaires réglementaires une traçabilité complète et une relecture humaine systématique, la sécurité informatique l'absence de données confidentielles dans un modèle externe. Les deux dernières réunions ont tourné à la défense de positions. Leïla prépare un atelier d'alignement. Quelle est la MEILLEURE façon de l'ouvrir ?",
+      "options": [
+        { "id": "a", "text": "Présenter d'emblée l'architecture technique retenue par la DSI, afin que les échanges portent tout de suite sur des points concrets." },
+        { "id": "b", "text": "Laisser chaque groupe exposer longuement ses exigences, sans contrainte de temps, pour que tous se sentent entendus avant d'échanger." },
+        { "id": "c", "text": "Faire convenir de règles d'échange et d'un mode de décision, puis rappeler l'objectif commun avant que chacun expose ses attentes." },
+        { "id": "d", "text": "Demander au sponsor d'ouvrir l'atelier en annonçant les priorités de la direction, pour cadrer les débats dès le départ." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Partir d'une solution déjà choisie oriente le débat avant que les attentes soient partagées et risque de raviver l'opposition des autres groupes.",
+        "b": "Écouter chacun est utile, mais sans règles ni objectif commun l'atelier reproduit les réunions précédentes : chaque groupe défend sa position.",
+        "d": "Imposer d'emblée les priorités de la direction coupe court à la discussion et transforme l'atelier d'alignement en simple annonce."
+      },
+      "explanation": "La bonne réponse est c. Quand les réunions précédentes ont tourné à la défense de positions, la facilitatrice commence par poser le cadre : règles d'échange (écoute, temps de parole, confidentialité) et mode de décision connu de tous (consensus, vote, arbitrage du sponsor en dernier recours). Elle rappelle ensuite l'objectif commun du projet, qui sert de critère pour trier les attentes. Les groupes exposent alors leurs besoins dans un cadre qui favorise la recherche d'intérêts communs plutôt que l'affrontement : ici, la relecture humaine et la protection des données peuvent devenir des exigences partagées, compatibles avec le gain de temps attendu. Présenter une solution ou les priorités de la direction dès l'ouverture empêcherait cet alignement. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Atelier d'alignement : poser règles et mode de décision, rappeler l'objectif commun, puis seulement exposer les attentes.",
+      "tags": ["ia", "securite-it"]
+    },
+    {
+      "id": "PEO-T05-0309",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour l'ONG Terre d'Ancrage, qui va forer vingt puits dans une région rurale, avec le financement d'une fondation. La charte du projet vient d'être approuvée et vous commencez à élaborer le plan de management. Lors de la réunion de lancement, la représentante de la fondation a seulement déclaré vouloir « que le projet réussisse ». L'autorité régionale de l'eau ne s'est pas présentée, et les chefs de village ont confié leurs souhaits, de façon informelle, au coordinateur de terrain. Que devez-vous faire maintenant ?",
+      "options": [
+        { "id": "a", "text": "Considérer que l'autorité régionale de l'eau n'a pas d'attente particulière, puisqu'elle n'a pas jugé utile de venir à la réunion." },
+        { "id": "b", "text": "Diffuser le plan à toutes les parties prenantes dès qu'il sera prêt, en leur demandant de signaler leurs désaccords sous quinze jours, afin de ne rien oublier." },
+        { "id": "c", "text": "Demander au coordinateur de terrain de rédiger, de mémoire, une synthèse des souhaits des chefs de village pour le registre." },
+        { "id": "d", "text": "Mener des entretiens avec la fondation, l'autorité de l'eau et les villages pour expliciter leurs attentes et critères de réussite." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "L'absence d'une partie prenante ne prouve pas l'absence d'attentes : une autorité de l'eau a souvent des exigences réglementaires qui peuvent bloquer le projet.",
+        "b": "Attendre les réactions à un plan déjà rédigé fait découvrir les attentes trop tard et repose sur une démarche passive.",
+        "c": "Une synthèse de mémoire, de seconde main, risque de déformer les attentes ; il faut les recueillir auprès des intéressés eux-mêmes."
+      },
+      "explanation": "La bonne réponse est d. Les attentes des parties prenantes sont ici implicites (« que le projet réussisse »), inconnues (autorité de l'eau absente) ou recueillies de façon informelle et indirecte (chefs de village). Avant de planifier, le chef de projet doit les identifier de manière active : entretiens individuels ou collectifs pour faire préciser ce que signifie la réussite pour chacun (nombre de puits, qualité de l'eau, entretien après le projet, conformité aux autorisations) et quels critères seront utilisés pour en juger. Ces attentes sont ensuite consignées dans le registre des parties prenantes (stakeholder register) et serviront à bâtir le plan d'implication. Supposer, attendre ou se fier à un intermédiaire laisse des attentes cachées qui ressurgiront en fin de projet. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Attentes implicites ou absentes : aller les chercher auprès de chaque partie prenante et faire expliciter ses critères de réussite.",
+      "tags": ["conformite"]
+    },
+    {
+      "id": "PEO-T05-0310",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Hydrélia pour la rénovation d'un barrage hydroélectrique. Le plan d'implication des parties prenantes (stakeholder engagement plan), approuvé il y a six mois, classe le collectif des riverains de la Durolle en pouvoir faible et intérêt moyen : il reçoit une lettre d'information trimestrielle. Depuis trois semaines, le collectif multiplie les interventions dans la presse et a déposé un recours contre l'autorisation d'abaisser le niveau du lac pendant les travaux. La préfecture demande des explications à Hydrélia. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Réévaluer la catégorie du collectif dans le registre, puis le rencontrer pour comprendre ses attentes et adapter le plan d'implication." },
+        { "id": "b", "text": "Conserver la lettre trimestrielle prévue par le plan approuvé, en y ajoutant un article qui répond point par point aux critiques parues dans la presse." },
+        { "id": "c", "text": "Rencontrer les porte-parole du collectif pour négocier le retrait du recours en échange d'un calendrier d'abaissement du lac adapté." },
+        { "id": "d", "text": "Confier le dossier au service juridique, le recours relevant désormais d'un contentieux qui dépasse le cadre et l'autorité du projet." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le plan a été conçu pour un collectif peu influent : appliquer une stratégie devenue inadaptée ignore le changement de pouvoir de cette partie prenante.",
+        "c": "Rencontrer le collectif est utile, mais négocier un calendrier avant d'avoir compris ses attentes et analysé l'impact engage la baseline sans maîtrise des changements.",
+        "d": "Le juridique traite le recours, mais l'implication de la partie prenante reste du ressort du chef de projet : se désengager aggraverait la défiance."
+      },
+      "explanation": "La bonne réponse est a. La classification des parties prenantes n'est pas figée : un acteur jugé peu influent peut gagner du pouvoir, ici par la presse, le recours juridique et l'attention de la préfecture. Le chef de projet commence donc par réévaluer la catégorie du collectif dans le registre des parties prenantes, ce qui justifie de passer d'une simple information à une gestion étroite. Il le rencontre ensuite pour comprendre ses attentes réelles (niveau du lac en été, activités de loisirs, faune), puis adapte le plan d'implication. Négocier tout de suite un calendrier est tentant, mais engagerait le projet avant toute analyse d'impact et toute demande de changement. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Une partie prenante gagne du pouvoir : réévaluer sa catégorie, comprendre ses attentes, puis adapter le plan d'implication.",
+      "tags": ["env-externe", "durabilite"]
+    },
+    {
+      "id": "PEO-T05-0311",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [2, 3],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "La banque Ostral a confié à un chef de projet la refonte de son outil d'octroi de crédits immobiliers, selon une approche prédictive. Les exigences ont été approuvées par la direction marketing, propriétaire métier, et le réseau d'agences n'a été consulté qu'au démarrage, par un questionnaire. Lors de la recette finale, le directeur du réseau refuse le livrable : les conseillers s'attendaient à pouvoir modifier une offre après la simulation, ce que l'outil ne permet pas. Qu'aurait dû faire le chef de projet pour éviter cette situation ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Associer des conseillers du réseau aux ateliers d'exigences et leur faire valider les critères d'acceptation du livrable." },
+        { "id": "b", "text": "Limiter l'approbation des exigences à la seule direction marketing, propriétaire métier, pour éviter de multiplier les validations." },
+        { "id": "c", "text": "Présenter au réseau, à chaque jalon, les maquettes et livrables intermédiaires pour confronter ses attentes au produit en construction." },
+        { "id": "d", "text": "Constituer une réserve de management plus importante pour absorber les demandes du réseau découvertes pendant la recette." },
+        { "id": "e", "text": "Prévoir dans le contrat de l'intégrateur une pénalité applicable si le livrable venait à être refusé lors de la recette." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "C'est précisément ce qui a conduit à l'échec : une catégorie de parties prenantes directement concernée a été tenue à l'écart des décisions.",
+        "d": "Une réserve finance les imprévus, elle n'aligne pas les attentes : l'écart serait seulement découvert, puis payé, plus tard.",
+        "e": "La pénalité transfère une partie du coût vers l'intégrateur, alors que le problème vient d'exigences incomplètes côté banque, pas de la réalisation."
+      },
+      "explanation": "Les bonnes réponses sont a et c. Le refus en recette révèle une attente qui n'a jamais été identifiée ni discutée : celle des utilisateurs finaux, les conseillers. Un questionnaire au démarrage ne suffit pas à faire émerger des attentes précises. Le chef de projet aurait dû associer cette catégorie de parties prenantes aux ateliers d'exigences et lui faire valider les critères d'acceptation, pour que le livrable soit jugé sur des critères connus et partagés. En prédictif aussi, il est possible de vérifier l'alignement en cours de route : présenter maquettes et livrables intermédiaires à chaque jalon permet de détecter tôt un écart et de le traiter par une demande de changement plutôt que par un refus final. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Éviter un refus en recette : impliquer les utilisateurs dans les exigences et vérifier leurs attentes à chaque jalon.",
+      "tags": ["contrats", "changement-org"]
+    },
+    {
+      "id": "PEO-T05-0312",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [4],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet senior chez Bâtisseurs du Lys, qui construit un campus de bureaux à énergie positive : le gros œuvre suit un planning prédictif, l'application de pilotage énergétique destinée aux occupants est développée par itérations. Le bureau des projets (PMO) vous demande de mentorer Adaeze Okafor, chef de projet junior. Elle a tendance à promettre à chaque partie prenante ce qu'elle demande, puis évite les discussions quand les attentes se contredisent. Quelles actions de mentorat sont les plus appropriées ? (Choisissez 3 réponses.)",
+      "options": [
+        { "id": "a", "text": "L'inviter à observer l'une de vos réunions d'arbitrage, puis analyser avec elle les techniques que vous y avez employées." },
+        { "id": "b", "text": "Animer à sa place les réunions avec les parties prenantes les plus exigeantes, jusqu'à ce qu'elle se sente prête à le faire." },
+        { "id": "c", "text": "Préparer avec elle son prochain atelier d'alignement, la laisser l'animer, puis en faire ensemble le bilan." },
+        { "id": "d", "text": "Rendre compte au PMO de chacune de ses erreurs, afin qu'il puisse suivre précisément l'évolution de ses compétences." },
+        { "id": "e", "text": "Lui transmettre vos modèles de comptes rendus et la laisser les appliquer seule, l'autonomie étant le but du mentorat." },
+        { "id": "f", "text": "Convenir avec elle d'objectifs de progression et d'un rythme de rencontres, dans un cadre de confiance et de confidentialité." }
+      ],
+      "selectCount": 3,
+      "correct": ["a", "c", "f"],
+      "distractorRationale": {
+        "b": "Faire à sa place la prive de l'expérience dont elle a besoin et confirme aux parties prenantes qu'elle n'est pas leur interlocutrice.",
+        "d": "Le mentorat repose sur la confiance : rapporter chaque erreur le transforme en évaluation et l'incite à cacher ses difficultés.",
+        "e": "Des modèles peuvent aider, mais sans accompagnement ils ne développent pas la compétence visée : savoir mener une discussion d'alignement difficile."
+      },
+      "explanation": "Les bonnes réponses sont a, c et f. Un mentorat efficace commence par un cadre clair : objectifs de progression (ici, oser confronter des attentes contradictoires plutôt que tout promettre), rythme de rencontres et confidentialité, qui permet à la mentorée de parler librement de ses difficultés. Le mentor combine ensuite apprentissage par l'observation, en l'invitant à une réunion d'arbitrage suivie d'un débriefing, et apprentissage par la pratique accompagnée : préparer ensemble un atelier d'alignement, la laisser l'animer, puis en tirer les enseignements. Adaeze développe ainsi sa propre manière de faciliter, adaptée aux deux volets du projet. Faire à sa place, la surveiller pour le PMO ou la laisser seule avec des modèles ne la fait pas progresser. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Mentorat : cadre de confiance, observation puis pratique accompagnée et débriefing, jamais faire à la place.",
+      "tags": ["leadership", "durabilite"]
+    },
+    {
+      "id": "PEO-T05-0313",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master de l'équipe qui développe le portail libre-service de l'opérateur Telvia. Le sprint 6 vient de se terminer. Le directeur marketing a annoncé en interne le lancement commercial de toutes les fonctions de la release à la fin du sprint 8. D'après le burnup, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "burnup",
+        "title": "Release 1 — portail libre-service",
+        "xLabel": "Sprint",
+        "yLabel": "Points",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "series": [
+          { "name": "Terminé", "values": [20, 42, 60, 80, 98, 118] },
+          { "name": "Périmètre total", "values": [200, 200, 215, 235, 250, 265], "style": "dashed" }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs d'augmenter leur vélocité pour livrer les 147 points restants d'ici la fin du sprint 8." },
+        { "id": "b", "text": "Bloquer tout nouvel ajout au backlog produit jusqu'au sprint 8, afin de stabiliser le périmètre de la release." },
+        { "id": "c", "text": "Présenter le burnup au directeur avec le Product Owner et décider ensemble des fonctions prioritaires à lancer au sprint 8." },
+        { "id": "d", "text": "Analyser en rétrospective (Sprint Retrospective) les causes de la baisse de performance de l'équipe ces derniers sprints." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La vélocité est stable autour de 20 points : exiger plus de 70 points par sprint est irréaliste et contraire à l'autogestion des développeurs.",
+        "b": "Même avec un périmètre gelé, 147 points restent à livrer, soit environ sept sprints : le blocage ne règle pas l'écart d'attentes.",
+        "d": "Le graphique ne montre aucune baisse de performance : la ligne du terminé progresse régulièrement, c'est le périmètre total qui augmente."
+      },
+      "explanation": "La bonne réponse est c. Le burnup montre une vélocité stable (environ 20 points par sprint) et un périmètre total passé de 200 à 265 points. Il reste 147 points, soit environ sept sprints au rythme actuel : l'attente du directeur, tout lancer après le sprint 8, n'est pas réaliste. Le problème n'est pas la performance de l'équipe mais l'écart entre attentes et réalité, aggravé par la croissance du périmètre. Le Scrum Master aide le Product Owner à rendre cet écart transparent : en partageant le graphique avec le directeur, ils peuvent discuter d'un lancement au sprint 8 centré sur les fonctions de plus forte valeur, puis de livraisons suivantes. La décision sur le contenu reste celle du Product Owner. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Attente de date irréaliste en agile : rendre l'écart visible avec le burnup et réaligner le contenu avec le PO.",
+      "tags": ["metriques-agiles", "valeur"]
+    },
+    {
+      "id": "PEO-T05-0314",
+      "version": 1,
+      "domain": "people",
+      "task": 5,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Chez Nubio, éditeur d'une plateforme RH en mode SaaS, une équipe Scrum développe un module d'IA qui résume les entretiens annuels des salariés. À la revue de sprint (Sprint Review), la responsable de la sécurité des systèmes d'information, Fatou Diallo, présente pour la première fois, rejette l'incrément : les résumés sont produits par un modèle hébergé hors de l'Union européenne. Elle rappelle qu'elle avait envoyé ses exigences il y a trois sprints au Scrum Master, qu'elle pensait être le chef de projet chargé de valider les exigences. Le Scrum Master avait classé le courriel. Qu'aurait-il dû faire à sa réception ?",
+      "options": [
+        { "id": "a", "text": "Traduire lui-même les exigences de Fatou en user stories et les placer en tête du backlog produit, compte tenu de leur caractère réglementaire." },
+        { "id": "b", "text": "Organiser une rencontre entre Fatou et le Product Owner pour que ses exigences deviennent des critères d'acceptation ou des éléments de la Definition of Done." },
+        { "id": "c", "text": "Transmettre le courriel aux développeurs pour qu'ils intègrent ces contraintes à leurs choix techniques dès le sprint en cours." },
+        { "id": "d", "text": "Répondre à Fatou que la sécurité serait vérifiée lors d'une phase de validation finale prévue avant la mise en production." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le Scrum Master n'ordonne pas le backlog produit : il remplacerait le Product Owner, qui doit arbitrer ces exigences avec les autres attentes.",
+        "c": "Les développeurs décident du comment, mais l'hébergement des données est un choix de produit : le Product Owner doit le connaître et l'intégrer au backlog.",
+        "d": "Repousser la sécurité à une validation finale est une logique prédictive qui fait découvrir les écarts trop tard, comme ici à la revue de sprint."
+      },
+      "explanation": "La bonne réponse est b. La responsable de la sécurité a adressé ses attentes au mauvais interlocuteur, persuadée que le Scrum Master était un chef de projet qui valide les exigences. Le rôle du Scrum Master est de l'orienter vers le Product Owner et de faciliter leur rencontre : c'est le Product Owner qui intègre les attentes des parties prenantes dans le backlog produit. Les exigences de protection des données (hébergement, confidentialité des contenus soumis au modèle d'IA) deviennent alors des critères d'acceptation, voire des éléments de la définition de terminé (Definition of Done) si elles s'appliquent à tout le module. Fatou aurait aussi pu être invitée aux revues suivantes. Transmettre le courriel aux seuls développeurs aurait contourné le Product Owner. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Exigence adressée au Scrum Master : l'orienter vers le PO, qui la traduit en critères d'acceptation ou en Definition of Done.",
+      "tags": ["scrum-roles", "ia", "securite-it"]
+    }
+  ]
+}

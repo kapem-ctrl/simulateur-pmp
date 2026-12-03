@@ -1,0 +1,317 @@
+{
+  "domain": "process",
+  "task": 8,
+  "questions": [
+    {
+      "id": "PRO-T08-0301",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [8, 7],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la rénovation du bloc opératoire d'une clinique, avec un échéancier de référence (schedule baseline) approuvé. Le plombier annonce que la pose des réseaux de gaz médicaux prendra 5 jours de plus que prévu. L'analyse du réseau montre que cette activité a une marge totale (total float) de 12 jours et une marge libre (free float) de 2 jours. Son successeur direct, la pose des faux plafonds, est confié à une autre entreprise, dont l'équipe est attendue sur un autre chantier juste après son intervention chez vous. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Soumettre au comité de contrôle des changements (CCB) une demande de changement pour décaler de 5 jours la date de fin du projet." },
+        { "id": "b", "text": "Conserver le plan actuel : la marge totale de 12 jours absorbe le retard et la date de fin du projet n'est pas touchée." },
+        { "id": "c", "text": "Prévenir l'entreprise de faux plafonds du glissement de 3 jours, vérifier sa disponibilité et mettre à jour les prévisions." },
+        { "id": "d", "text": "Demander au plombier de renforcer son équipe pour tenir la durée initiale, afin de préserver la date de début des faux plafonds." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le retard de 5 jours est inférieur à la marge totale de 12 jours : la date de fin ne bouge pas, une demande de changement sur la fin du projet n'est pas justifiée.",
+        "b": "La marge totale protège la date de fin, mais le retard dépasse la marge libre de 2 jours : le successeur commence 3 jours plus tard, ce qui pose problème pour une équipe dont la disponibilité est contrainte.",
+        "d": "Accélérer le plombier coûte de l'argent avant même de savoir si l'entreprise de faux plafonds peut décaler son intervention de 3 jours. C'est une option à étudier ensuite, pas la première réponse."
+      },
+      "explanation": "La marge totale (12 jours) indique de combien une activité peut glisser sans retarder la fin du projet ; la marge libre (2 jours) indique de combien elle peut glisser sans retarder le début au plus tôt de son successeur. Ici, 5 jours de retard ne touchent pas la date de fin, mais décalent de 3 jours (5 − 2) le début des faux plafonds. Comme cette équipe est attendue ailleurs juste après, le vrai risque est de la perdre et de créer un retard bien plus long. Le chef de projet prévient donc tout de suite l'entreprise concernée, vérifie sa disponibilité et met à jour les prévisions ; si elle ne peut pas décaler, il étudiera alors des options comme le renfort du plombier. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Retard inférieur à la marge totale : la fin tient ; retard supérieur à la marge libre : le successeur glisse, prévenir ses ressources.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T08-0302",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [8, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez la construction d'une plateforme logistique frigorifique. L'échéancier de référence comporte deux chemins vers le jalon de mise en service : le bâtiment (chemin critique (critical path), 40 semaines) et les équipements frigorifiques (36 semaines). La semaine dernière, le comité de pilotage a approuvé la compression (crashing) de deux activités du bâtiment pour gagner 2 semaines, à la demande du client. Ce matin, vous apprenez que les essais d'étanchéité des chambres froides doivent être refaits, ce qui allonge de 7 semaines le chemin des équipements. Votre tolérance sur le jalon est de 2 semaines. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Poursuivre la compression approuvée du bâtiment, puis traiter le retard des équipements par une demande de changement distincte." },
+        { "id": "b", "text": "Suspendre la compression du bâtiment, chercher des options de rattrapage sur les équipements et présenter au comité l'impact résiduel." },
+        { "id": "c", "text": "Soumettre une demande de changement pour reporter le jalon de 7 semaines, l'écart dépassant votre tolérance de 2 semaines." },
+        { "id": "d", "text": "Utiliser la réserve de management pour accélérer les nouveaux essais d'étanchéité, puisque cet événement n'était pas prévu au registre des risques." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La décision du comité était bonne quand le bâtiment était critique. Avec 43 semaines, le chemin des équipements devient le chemin critique : dépenser pour comprimer le bâtiment ne raccourcit plus le projet.",
+        "c": "Le report n'est pas de 7 semaines mais de 3 (43 contre 40), et aucune option de rattrapage n'a été étudiée sur le nouveau chemin critique avant de demander un report.",
+        "d": "La réserve de management est hors référence de base : son utilisation relève du sponsor ou de la gouvernance, pas d'une décision du chef de projet."
+      },
+      "explanation": "Le chemin des équipements passe de 36 à 43 semaines : il dépasse le bâtiment (40 semaines, 38 après compression) et devient le nouveau chemin critique. Le projet glisse de 3 semaines, au-delà de la tolérance de 2 semaines. La compression du bâtiment, approuvée sur d'anciennes hypothèses, coûterait de l'argent sans aucun gain de délai : le chef de projet la suspend et refait l'analyse. Il cherche des options de rattrapage sur le nouveau chemin critique (essais en parallèle, travail en équipes), puis présente au comité l'impact résiduel et ces options, car l'écart dépasse son seuil d'autorité. Poursuivre la compression respecte une décision mais ignore que le chemin critique s'est déplacé. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Après tout retard, recalculer le réseau : le chemin critique peut se déplacer, et la compression doit viser le nouveau chemin critique.",
+      "tags": ["gouvernance", "escalade"]
+    },
+    {
+      "id": "PRO-T08-0303",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [3, 5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une chef de projet construit l'échéancier d'un nouveau collège, en mode prédictif. Le bureau d'études lui signale deux contraintes : la chape des salles de classe doit sécher 21 jours avant la pose du revêtement de sol ; la peinture d'un étage peut commencer 4 jours avant la fin de l'électricité de cet étage, car les peintres débutent par les cages d'escalier, déjà terminées. Le planificateur propose de créer une activité « Séchage » de 21 jours, avec deux ouvriers affectés. Comment la chef de projet doit-elle modéliser ces deux contraintes ?",
+      "options": [
+        { "id": "a", "text": "Fin-début avec un retard (lag) de 21 jours entre chape et revêtement ; fin-début avec une avance (lead) de 4 jours entre électricité et peinture." },
+        { "id": "b", "text": "Fin-début avec une avance (lead) de 21 jours entre chape et revêtement ; fin-début avec un retard (lag) de 4 jours entre électricité et peinture." },
+        { "id": "c", "text": "Garder l'activité « Séchage » avec ses deux ouvriers, et relier électricité et peinture par un début-début (start-to-start) sans décalage." },
+        { "id": "d", "text": "Début-début de 21 jours entre chape et revêtement, et fin-fin (finish-to-finish) entre électricité et peinture." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Les deux notions sont inversées : le séchage impose d'attendre (retard), alors que la peinture peut anticiper la fin de l'électricité (avance).",
+        "c": "Le séchage ne consomme aucune ressource : y affecter deux ouvriers gonfle le coût et fausse la charge. Un début-début sans décalage ferait commencer la peinture en même temps que l'électricité, ce qui n'est pas la contrainte.",
+        "d": "Un début-début de 21 jours ne garantit pas le séchage si la chape dure plus longtemps que prévu ; la contrainte porte sur la fin de la chape."
+      },
+      "explanation": "Un retard (lag) est un délai imposé entre deux activités liées : ici, le revêtement ne peut commencer que 21 jours après la fin de la chape. Ce délai ne consomme aucune ressource : en faire une activité avec deux ouvriers fausserait les coûts et l'affectation des ressources. Une avance (lead) permet au successeur de commencer avant la fin de son prédécesseur : la peinture démarre 4 jours avant la fin de l'électricité. Les deux contraintes restent des relations fin-début (finish-to-start), avec un retard ou une avance. Bien modéliser les dépendances rend le calcul du chemin critique et des marges fiable. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Retard (lag) = attente imposée après le prédécesseur ; avance (lead) = le successeur commence avant la fin du prédécesseur.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T08-0304",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [3, 4],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour le transfert de la fabrication d'un médicament vers un nouveau site. La validation du procédé, exigée par l'autorité de santé, est sur le chemin critique. À partir des données historiques de cinq transferts comparables, l'équipe qualité fournit une estimation à trois points (three-point estimate) : 20 jours (optimiste), 26 jours (le plus probable) et 44 jours (pessimiste). Le directeur du site veut inscrire 26 jours dans l'échéancier, « puisque c'est la durée la plus probable ». Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Retenir 26 jours, la valeur la plus probable, et inscrire un dépassement éventuel au registre des risques (risk register)." },
+        { "id": "b", "text": "Retenir 30 jours, la moyenne simple des trois estimations, qui donne le même poids aux trois scénarios." },
+        { "id": "c", "text": "Retenir 28 jours selon la méthode PERT, avec un écart type de 4 jours, et présenter la date avec son niveau de confiance." },
+        { "id": "d", "text": "Retenir 44 jours, car une validation réglementaire ne doit pas dépasser la date annoncée à l'autorité de santé." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La distribution est asymétrique (le pessimiste est loin du plus probable) : 26 jours sous-estime la durée attendue, et l'activité est critique.",
+        "b": "La moyenne simple (distribution triangulaire) est un calcul valable, mais elle surpondère le pessimiste ; la méthode PERT pondère davantage le plus probable et c'est l'approche attendue ici.",
+        "d": "Retenir le pessimiste revient à ajouter une marge cachée (padding) sur une activité critique ; l'incertitude se gère par un niveau de confiance et une réserve explicite."
+      },
+      "explanation": "L'estimation PERT (bêta) vaut (O + 4M + P) / 6 = (20 + 104 + 44) / 6 = 28 jours, et l'écart type (P − O) / 6 = 4 jours. La durée attendue est donc plus longue que la valeur la plus probable, car le scénario pessimiste est éloigné. Le chef de projet retient 28 jours et présente la date avec son niveau de confiance : environ 68 % de chances de finir entre 24 et 32 jours, ce qui aide la direction à décider d'une éventuelle réserve pour aléas (contingency reserve) sur cette activité critique et réglementaire. S'appuyer sur des transferts comparables renforce la crédibilité de l'estimation. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "PERT : (O + 4M + P) / 6, écart type (P − O) / 6 ; annoncer une date avec son niveau de confiance.",
+      "tags": ["estimation", "conformite"]
+    },
+    {
+      "id": "PRO-T08-0305",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [2, 7],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 3,
+      "stem": "Une chef de projet dirige la modernisation d'un poste électrique. Le génie civil et l'appareillage suivent un échéancier prédictif ; le logiciel de supervision est développé en sprints de deux semaines. La mise sous tension du nouvel appareillage exige une coupure du réseau, que le service exploitation planifie six mois à l'avance. Elle apprend qu'un autre projet du groupe, le raccordement d'un parc éolien, vise une coupure sur le même poste à des dates proches. Aucune date n'est encore réservée. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "selectCount": 2,
+      "options": [
+        { "id": "a", "text": "Réserver dès cette semaine la coupure auprès de l'exploitation, avant l'autre projet, pour sécuriser le jalon de mise sous tension." },
+        { "id": "b", "text": "Organiser avec le chef de projet du parc éolien et l'exploitation une planification commune, pour étudier une coupure unique ou deux coupures enchaînées." },
+        { "id": "c", "text": "Demander au comité de portefeuille d'arbitrer entre les deux projets, puisqu'ils visent la même ressource du réseau." },
+        { "id": "d", "text": "Demander à l'équipe logicielle d'accélérer ses sprints pour finir la supervision avant la date de coupure la plus précoce." },
+        { "id": "e", "text": "Inscrire la coupure comme dépendance externe et jalon de l'échéancier, puis aligner le backlog de la supervision sur la date convenue." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Réserver seule le créneau règle le problème pour son projet au détriment de l'autre et de l'exploitation : c'est une action unilatérale, alors qu'une solution commune (coupure unique) peut être meilleure pour le groupe.",
+        "c": "L'arbitrage du portefeuille sera utile si les deux chefs de projet et l'exploitation ne trouvent pas d'accord ; aucune date n'est réservée et rien n'a encore été tenté entre eux.",
+        "d": "La date de coupure n'est pas encore connue, et le rythme d'une équipe agile ne s'accélère pas sur demande : c'est le backlog qu'on priorise, pas la vélocité qu'on impose."
+      },
+      "explanation": "La coupure est une ressource partagée entre deux projets et les opérations. La meilleure réponse est d'abord la coordination : réunir l'autre chef de projet et l'exploitation pour construire ensemble une solution, par exemple une coupure unique qui sert les deux projets et limite la gêne pour le réseau. Ensuite, la coupure doit apparaître dans l'échéancier comme dépendance externe et jalon, et la partie agile s'aligne sur cette date par la priorisation du backlog. L'escalade au comité de portefeuille est justifiée sur le fond si un conflit persiste, mais elle est prématurée tant que les acteurs ne se sont pas parlé. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Ressource partagée avec un autre projet ou les opérations : planifier ensemble, puis inscrire la dépendance externe dans l'échéancier.",
+      "tags": ["tailoring", "escalade"]
+    },
+    {
+      "id": "PRO-T08-0306",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [7, 8],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour l'installation d'une ligne de surgélation dans une usine de plats cuisinés. Le contrat avec le fournisseur du tunnel de surgélation est à prix forfaitaire (firm fixed price, FFP), avec une date de livraison et des pénalités de retard. Cette livraison est sur le chemin critique. Le fournisseur vous écrit que le tunnel aura « environ trois semaines de retard », à cause d'un composant importé bloqué en douane. Que doit faire le chef de projet en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Soumettre au CCB une demande de changement pour décaler de trois semaines le jalon de démarrage de la ligne." },
+        { "id": "b", "text": "Obtenir du fournisseur une date ferme et ses options de rattrapage, puis analyser l'impact sur le chemin critique." },
+        { "id": "c", "text": "Demander au service achats d'appliquer les pénalités de retard du contrat, pour inciter le fournisseur à tenir ses engagements." },
+        { "id": "d", "text": "Informer le client que la mise en service est reportée de trois semaines, par souci de transparence sur l'état du projet." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "« Environ trois semaines » n'est pas une donnée fiable : sans date ferme ni analyse des options (livraison partielle, transport express, travaux en parallèle), la demande de changement serait prématurée et peut-être surdimensionnée.",
+        "c": "Les pénalités sont un droit contractuel, mais elles ne récupèrent aucun jour ; les appliquer d'emblée dégrade la relation au moment où la coopération du fournisseur est nécessaire.",
+        "d": "Communiquer est nécessaire, mais annoncer un report de trois semaines avant de connaître le retard réel et les possibilités de rattrapage diffuse une information non vérifiée."
+      },
+      "explanation": "Un retard fournisseur sur le chemin critique menace directement la date de fin, mais l'information reçue est vague (« environ trois semaines »). Le chef de projet commence par la clarifier avec le fournisseur : date ferme, cause, options de rattrapage (expédition partielle, transport express, montage anticipé des éléments disponibles). Il analyse ensuite l'impact sur le chemin critique et les marges, cherche des moyens de rattrapage dans le projet, puis, si la référence de base doit bouger, prépare une demande de changement et informe le client avec des données fiables. Les pénalités restent un levier contractuel, à gérer avec les achats, mais elles ne remplacent pas l'analyse. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Retard fournisseur sur le chemin critique : clarifier la date et les options, analyser l'impact, puis seulement changer le plan.",
+      "tags": ["contrats", "env-externe"]
+    },
+    {
+      "id": "PRO-T08-0307",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [4, 3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une enseigne de bricolage lance une application de retrait en magasin. L'équipe Scrum vient d'être constituée et n'a encore réalisé aucun sprint. Les développeurs ont estimé à 180 points le backlog de la première release. Le directeur commercial demande au Product Owner une date de release à présenter au comité de direction la semaine prochaine. Une autre équipe de l'entreprise, sur un produit voisin, affiche une vélocité stable de 30 points par sprint. Quelle est la MEILLEURE approche pour la planification de la release (release planning) ?",
+      "options": [
+        { "id": "a", "text": "Retenir la vélocité de 30 points de l'autre équipe et annoncer une release ferme dans six sprints." },
+        { "id": "b", "text": "Attendre la fin de trois sprints pour mesurer la vélocité réelle avant de communiquer une quelconque date au comité." },
+        { "id": "c", "text": "Faire décomposer toutes les stories de la release en tâches estimées en heures, pour calculer une date précise dès maintenant." },
+        { "id": "d", "text": "Donner une fourchette provisoire, fondée avec prudence sur l'autre équipe, et l'affiner après les premiers sprints." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Les points sont relatifs à chaque équipe : la vélocité d'une autre équipe n'est pas transposable telle quelle, et une date ferme sans aucune donnée propre est une fausse certitude.",
+        "b": "Attendre trois sprints sans rien dire prive la direction d'une information utile ; une prévision provisoire, présentée comme telle, est préférable au silence.",
+        "c": "Détailler en heures toute la release est coûteux et donne une précision illusoire : le détail en tâches se fait sprint par sprint, au Sprint Planning."
+      },
+      "explanation": "Sans historique propre, l'équipe ne connaît pas encore sa vélocité. La meilleure approche consiste à donner une fourchette provisoire, en s'appuyant avec prudence sur un point de comparaison (une équipe voisine) et en explicitant les hypothèses, puis à l'affiner dès que les premiers sprints fournissent une vélocité réelle. La direction obtient une information utile pour décider, sans engagement trompeur. Les points d'effort (story points) sont propres à chaque équipe : on ne compare pas la vélocité de deux équipes et on ne l'emprunte pas comme engagement. La prévision de release s'actualise ensuite à chaque sprint. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Nouvelle équipe : fourchette provisoire fondée sur un point de comparaison, affinée dès que la vélocité réelle est connue.",
+      "tags": ["estimation", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T08-0308",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [2, 7],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'espace client mobile d'un opérateur télécom. Le suivi de commande, prévu pour la release dans trois sprints, dépend d'une interface (API) qu'une autre équipe Scrum doit fournir. Au Daily Scrum, un développeur indique que cette API n'apparaît pas dans le backlog de l'autre équipe : son Product Owner n'a jamais été informé du besoin. Votre Product Owner considère le suivi de commande comme la fonction la plus importante de la release. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs de l'autre équipe d'ajouter l'API à leur sprint en cours, puisque le besoin est désormais connu et urgent." },
+        { "id": "b", "text": "Signaler la dépendance à la direction des systèmes d'information, pour qu'elle fixe la priorité de l'API dans l'autre équipe." },
+        { "id": "c", "text": "Proposer que votre équipe développe elle-même l'API, pour supprimer la dépendance et protéger la date de la release." },
+        { "id": "d", "text": "Réunir sans attendre les deux Product Owners pour rendre la dépendance visible et décider de sa priorité, puis la suivre ensemble." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Ce n'est pas aux développeurs de l'autre équipe de décider d'ajouter du travail, ni à vous de le leur demander : le contenu de leur backlog relève de leur Product Owner, et leur sprint en cours a son propre objectif.",
+        "b": "L'escalade peut devenir utile si les Product Owners ne trouvent pas d'accord, mais l'autre Product Owner n'a même pas encore été informé.",
+        "c": "Contourner l'équipe propriétaire de l'API peut sembler rapide, mais crée un risque de doublon, de dette technique et de conflit sur un composant qui ne vous appartient pas ; cette option se discute entre les deux équipes, pas en premier."
+      },
+      "explanation": "La dépendance existe mais n'est connue que d'un côté : le premier besoin est de la rendre visible à la personne qui décide de la priorité dans l'autre équipe, son Product Owner. Le Scrum Master facilite donc une rencontre entre les deux Product Owners, qui évaluent ensemble la valeur et fixent la priorité de l'API. La dépendance est ensuite suivie dans un outil commun (tableau des dépendances, synchronisation entre équipes). Développer l'API soi-même est une piste réelle, mais elle contourne l'équipe propriétaire et se décide, si besoin, après cette coordination. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Dépendance entre équipes agiles : la rendre visible et la prioriser entre Product Owners, avant toute escalade ou tout contournement.",
+      "tags": ["scrum-roles", "backlog"]
+    },
+    {
+      "id": "PRO-T08-0309",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [4, 8],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet agile d'une plateforme d'apprentissage en ligne pour un réseau d'universités. Il reste 115 points dans le backlog de la release. Le sprint 4 a clôturé des stories reportées des sprints 2 et 3. Une partie prenante propose de prévoir la date à partir du meilleur sprint. D'après le graphique, quelle est la MEILLEURE prévision ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Vélocité par sprint",
+        "xLabel": "Sprint",
+        "yLabel": "Points terminés",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Vélocité", "values": [18, 22, 20, 34, 21, 23, 22, 24] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Entre 5 et 6 sprints, d'après la vélocité récente de 21 à 24 points, sans tenir compte du sprint 4." },
+        { "id": "b", "text": "Environ 4 sprints, car le sprint 4 montre la capacité réelle de l'équipe une fois ses obstacles levés." },
+        { "id": "c", "text": "Exactement 5 sprints, d'après la moyenne des huit sprints, à présenter au comité comme une date ferme." },
+        { "id": "d", "text": "Environ 7 sprints, d'après la vélocité du sprint 1, la plus basse, afin de ne prendre aucun risque sur la date." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le pic du sprint 4 vient de stories reportées des sprints précédents : c'est une valeur aberrante, pas une capacité durable. 115 / 34 donnerait une date trop optimiste.",
+        "c": "La moyenne de 23 points est proche de la réalité, mais elle inclut le pic du sprint 4, et une prévision agile s'exprime en fourchette, pas en date ferme.",
+        "d": "Le sprint 1 reflète la mise en route de l'équipe ; s'en servir ignore la tendance stable des derniers sprints et ajoute une marge excessive."
+      },
+      "explanation": "Le graphique montre une vélocité stable entre 21 et 24 points depuis le sprint 5, et un pic isolé au sprint 4, expliqué par des stories reportées. Pour prévoir, on s'appuie sur la tendance récente et on écarte les valeurs aberrantes : 115 / 24 ≈ 4,8 et 115 / 21 ≈ 5,5, soit 5 à 6 sprints. Présenter une fourchette rend l'incertitude visible, et la prévision s'actualise à chaque sprint. Utiliser le meilleur sprint conduirait à une promesse intenable ; utiliser le plus mauvais, à une marge injustifiée. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Prévision par la vélocité : tendance récente et stable, valeurs aberrantes écartées, résultat en fourchette.",
+      "tags": ["metriques-agiles", "estimation"]
+    },
+    {
+      "id": "PRO-T08-0310",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [1, 6, 5],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la dématérialisation des démarches d'une communauté d'agglomération, sur 18 mois. La phase 1 (portail et trois démarches pilotes) est bien définie ; le contenu des phases 2 et 3 dépend d'une loi sur l'identité numérique en cours d'examen et des retours des usagers sur les pilotes. Les démarches sont développées en itérations, mais la gouvernance exige un échéancier de référence validé à chaque revue de phase (phase gate). Le directeur général demande, avant la première revue, un échéancier détaillé à la tâche sur les 18 mois. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Proposer une planification par vagues successives (rolling wave planning) : détailler la phase 1, garder les suivantes en lots de planification avec leurs jalons." },
+        { "id": "b", "text": "Produire l'échéancier détaillé des 18 mois en estimant les phases 2 et 3 par analogie, puis le réviser par demande de changement si la loi évolue." },
+        { "id": "c", "text": "Expliquer que les itérations rendent la référence de base inutile, et présenter un backlog priorisé avec une date de fin indicative." },
+        { "id": "d", "text": "Établir la référence de base sur la phase 1 seule, et ne donner aucune date pour la suite tant que la loi n'est pas votée." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "C'est ce que demande le directeur, mais détailler à la tâche un contenu qui dépend d'une loi non votée donne une précision illusoire et entraînera une série de demandes de changement.",
+        "c": "La gouvernance exige une référence de base à chaque revue de phase : l'approche hybride doit la respecter, pas la supprimer.",
+        "d": "Refuser toute date prive la gouvernance de jalons pour piloter ; les phases incertaines peuvent être planifiées à un niveau plus global, avec des jalons."
+      },
+      "explanation": "La planification par vagues successives (rolling wave planning) est une forme d'élaboration progressive : le travail proche et bien connu (phase 1) est détaillé en lots de travail, tandis que le travail lointain et incertain (phases 2 et 3) reste en lots de planification (planning packages) avec des jalons et des estimations globales. Chaque revue de phase permet de détailler la vague suivante et de valider la nouvelle référence de base, ce qui répond exactement à la gouvernance décrite. Le chef de projet adapte ainsi l'échéancier à l'approche hybride et à l'incertitude réglementaire, au lieu de produire un détail illusoire ou de renoncer à toute prévision. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Travail proche détaillé, travail lointain en lots de planification avec jalons : c'est la planification par vagues successives.",
+      "tags": ["tailoring", "env-externe"]
+    },
+    {
+      "id": "PRO-T08-0311",
+      "version": 1,
+      "domain": "process",
+      "task": 8,
+      "enablers": [3, 4],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Une ONG développe, en sprints de deux semaines, une application de coordination des bénévoles. Pour préparer la release, le Product Owner a testé un outil d'intelligence artificielle (IA) qui, à partir du texte des 40 user stories, propose une estimation en points de chaque story et une date de release. L'outil totalise 160 points ; la vélocité de l'équipe a varié de 18 à 22 points sur les six derniers sprints. Le Product Owner veut publier la date de l'outil dans la lettre aux donateurs. Quelles sont les DEUX meilleures recommandations ? (Choisissez 2 réponses.)",
+      "selectCount": 2,
+      "options": [
+        { "id": "a", "text": "Faire estimer les stories par les développeurs, par exemple en planning poker, en utilisant au besoin les propositions de l'outil comme point de départ." },
+        { "id": "b", "text": "Retenir les estimations de l'outil, plus neutres que celles de l'équipe, et demander aux développeurs d'ajuster leur vélocité en conséquence." },
+        { "id": "c", "text": "Publier la date de l'outil en ajoutant deux sprints de marge, pour couvrir l'incertitude propre à une estimation automatique." },
+        { "id": "d", "text": "Calculer la prévision à partir de la vélocité observée, sous forme de fourchette, et la mettre à jour à chaque sprint." },
+        { "id": "e", "text": "Confier l'estimation des stories au Scrum Master, qui connaît la vélocité de l'équipe et le fonctionnement de l'outil." }
+      ],
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "Les points n'ont de sens que relatifs à l'équipe qui fait le travail ; une estimation externe n'est pas « neutre », et la vélocité est une mesure observée, pas un réglage.",
+        "c": "Une marge arbitraire sur une date non vérifiée reste une date non vérifiée : l'engagement public auprès des donateurs mérite une prévision fondée sur les données de l'équipe.",
+        "e": "Le Scrum Master facilite l'estimation mais ne la fait pas : ce sont les développeurs, qui réaliseront le travail, qui estiment."
+      },
+      "explanation": "Un outil d'IA peut accélérer l'affinage du backlog, mais ses propositions doivent être vérifiées par des humains : ce sont les développeurs, qui feront le travail, qui estiment les stories, par exemple en planning poker, en se servant de l'outil comme point de départ. La prévision de release se fonde ensuite sur les données historiques de l'équipe : avec 18 à 22 points par sprint, 160 points représentent environ 8 à 9 sprints, à présenter en fourchette et à actualiser à chaque sprint. Avant un engagement public auprès des donateurs, cette rigueur protège la crédibilité de l'ONG. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "IA en estimation : point de départ seulement ; les développeurs estiment, la vélocité observée donne la fourchette.",
+      "tags": ["ia", "estimation"]
+    }
+  ]
+}

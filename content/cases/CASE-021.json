@@ -1,0 +1,150 @@
+{
+  "id": "CASE-021",
+  "version": 1,
+  "title": "Assistant IA du service client de Telvia Mobile",
+  "approach": "agile",
+  "scenario": "Telvia Mobile, opérateur télécom de 4,2 millions d'abonnés, reçoit chaque mois près de 900 000 contacts au service client, dont 60 % portent sur la facturation. Pour réduire l'attente, l'entreprise développe Lina, un assistant conversationnel fondé sur un grand modèle de langage hébergé par un fournisseur externe. Vous êtes chef de projet agile et Scrum Master d'une équipe Scrum de sept développeurs (Developers), dont deux anciennes conseillères du centre d'appels, Awa Diallo et Sofia Moretti, chargées de la conception des dialogues. La Product Owner, Inès Haddad, gère le backlog produit. Les sprints durent deux semaines.\n\nL'objectif de la release 2 est que Lina règle seule 35 % des contacts de facturation d'ici trois sprints, sans dégrader la satisfaction. Un pilote tourne depuis un mois auprès de 5 % des abonnés. Selon l'analyse de l'équipe, 58 % des transferts vers un conseiller concernent des questions sur une facture précise, auxquelles Lina ne peut pas répondre faute d'accès au système de facturation. Les réponses erronées viennent presque toutes d'une base tarifaire qui n'intègre pas les offres lancées en septembre.\n\nNous sommes au jour 6 du sprint 6, dont l'objectif est « répondre aux questions sur les frais d'itinérance ». Au jour 3, Marc Delorme, directeur de la relation client, a demandé directement à deux développeurs d'ajouter la gestion des demandes de résiliation, qu'il juge urgente ; ils ont accepté sans en parler à Inès. Depuis, les développeurs disent ne plus savoir sur quoi se concentrer et vous demandent de leur dire qui doit faire quoi d'ici la fin du sprint.\n\nLors d'un contrôle, l'ingénieur sécurité a constaté que les journaux de conversation envoyés au fournisseur du modèle contiennent des numéros IBAN et des adresses d'abonnés en clair. Le contrat prévoit un hébergement dans l'Union européenne, mais le fournisseur indique que les journaux sont conservés 30 jours sur des serveurs aux États-Unis pour améliorer son modèle. La déléguée à la protection des données n'a pas été associée au projet.\n\nPour la suite de la release, plusieurs demandes attendent dans le backlog : un avatar animé avec voix de synthèse souhaité par le marketing, l'extension de Lina aux demandes de résiliation, la connexion au système de facturation et la mise à jour de la base tarifaire. Inès vous demande votre avis avant le prochain affinage du backlog (backlog refinement).",
+  "exhibits": [
+    {
+      "kind": "burndown",
+      "title": "Sprint 6 — travail restant",
+      "xLabel": "Jour du sprint",
+      "yLabel": "Points restants",
+      "x": ["J0", "J1", "J2", "J3", "J4", "J5", "J6", "J7", "J8", "J9", "J10"],
+      "series": [
+        { "name": "Travail restant", "values": [40, 37, 33, 44, 43, 42, 41, null, null, null, null] },
+        { "name": "Idéal", "values": [40, 36, 32, 28, 24, 20, 16, 12, 8, 4, 0], "style": "dashed" }
+      ],
+      "note": "Relevé à la fin du jour 6. Les jours 7 à 10 restent à courir."
+    },
+    {
+      "kind": "dashboard",
+      "title": "Pilote de Lina — indicateurs du mois (5 % des abonnés)",
+      "tiles": [
+        { "label": "Contacts de facturation réglés sans conseiller", "value": "22 % (cible 35 %)", "status": "bad" },
+        { "label": "Transferts vers un conseiller", "value": "41 %", "status": "warn" },
+        { "label": "Réponses tarifaires erronées", "value": "6 % (seuil 2 %)", "status": "bad" },
+        { "label": "Satisfaction après échange avec Lina", "value": "3,1 / 5", "status": "warn" },
+        { "label": "Durée moyenne de traitement des conseillers", "value": "− 12 %", "status": "ok" },
+        { "label": "Données personnelles masquées dans les journaux", "value": "Non", "status": "bad" }
+      ],
+      "note": "Indicateurs calculés sur les 30 derniers jours du pilote."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-021-Q1",
+      "caseId": "CASE-021",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 9,
+      "enablers": [5, 6],
+      "approach": "agile",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Inès Haddad vous demande, en vue de la revue de sprint, ce que montre le graphique d'avancement du sprint 6. Quelle est la MEILLEURE interprétation ?",
+      "options": [
+        { "id": "a", "text": "Du travail a été ajouté au jour 3 et, au rythme actuel, l'objectif de sprint ne sera pas atteint au jour 10." },
+        { "id": "b", "text": "L'équipe a pris de l'avance au début du sprint, ce qui lui laisse une marge suffisante pour la seconde moitié." },
+        { "id": "c", "text": "Le travail restant baisse chaque jour depuis le jour 3, donc l'équipe rattrapera la courbe idéale d'ici la fin." },
+        { "id": "d", "text": "La vélocité de l'équipe a chuté au jour 3, signe qu'un développeur a été absent pendant plusieurs jours." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "L'équipe suivait la courbe idéale jusqu'au jour 2, sans avance notable, et elle se trouve désormais 25 points au-dessus de l'idéal.",
+        "c": "Le travail restant baisse d'un point par jour seulement ; à ce rythme, il resterait environ 37 points au jour 10.",
+        "d": "Le travail restant a augmenté de 11 points, ce qui traduit un ajout de travail et non une baisse de capacité. Le scénario confirme l'ajout de la résiliation."
+      },
+      "explanation": "Le graphique d'avancement (burndown chart) montre un saut de 33 à 44 points au jour 3 : du travail a été ajouté au sprint, ce que confirme la demande de Marc Delorme acceptée par deux développeurs. Depuis, la courbe ne baisse que d'un point par jour, loin de la pente idéale de quatre points : au jour 10, il resterait près de 37 points et l'objectif de sprint (Sprint Goal) est menacé. Le Scrum Master rend cette situation visible, rappelle que les ajouts passent par la Product Owner et aide l'équipe à renégocier avec elle le travail du sprint plutôt que de laisser le périmètre dériver. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Burndown qui remonte en cours de sprint : du travail a été ajouté, l'objectif de sprint est à renégocier avec le PO.",
+      "tags": ["metriques-agiles", "scrum-roles"]
+    },
+    {
+      "id": "CASE-021-Q2",
+      "caseId": "CASE-021",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 3,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Les développeurs vous demandent de répartir vous-même les tâches restantes du sprint 6 afin de « ne plus perdre de temps ». Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Répartir les tâches selon les compétences de chacun pour ce sprint seulement, puis rendre la main à l'équipe au sprint 7." },
+        { "id": "b", "text": "Demander à Inès Haddad d'attribuer les tâches restantes, puisqu'elle connaît le mieux les priorités du produit." },
+        { "id": "c", "text": "Faciliter une séance où les développeurs réorganisent eux-mêmes le travail autour de l'objectif et voient avec Inès ce qui peut sortir du sprint." },
+        { "id": "d", "text": "Retirer la story de résiliation du sprint vous-même et la renvoyer à Marc Delorme avec un rappel des règles de Scrum." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Attribuer les tâches, même pour un seul sprint, retire aux développeurs la décision du comment et entretient leur dépendance au lieu de développer leur autogestion.",
+        "b": "La Product Owner décide du quoi et de la priorité, pas de la répartition du travail entre développeurs, qui relève de l'équipe elle-même.",
+        "d": "Le Scrum Master n'a pas autorité sur le contenu du sprint : c'est à la Product Owner et aux développeurs de renégocier le périmètre. Renvoyer sèchement la demande à Marc ne règle pas la confusion de l'équipe."
+      },
+      "explanation": "En Scrum, les développeurs (Developers) sont autogérés (self-managing) : ils décident du comment et organisent eux-mêmes le sprint backlog. Le Scrum Master, en leader-serviteur (servant leader), ne répartit pas les tâches même quand l'équipe le lui demande ; il facilite une séance courte où les développeurs reconstruisent leur plan autour de l'objectif de sprint et sollicitent la Product Owner sur le travail qui peut sortir du sprint, comme la résiliation ajoutée hors processus. Il coache ensuite Marc Delorme et l'équipe pour que les prochaines demandes passent par le backlog produit. Prendre la main ou la confier à la PO soulagerait l'équipe à court terme mais affaiblirait son autonomie. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "L'équipe demande qui fait quoi : le Scrum Master facilite, les développeurs s'organisent eux-mêmes.",
+      "tags": ["scrum-roles", "leadership"]
+    },
+    {
+      "id": "CASE-021-Q3",
+      "caseId": "CASE-021",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 2,
+      "enablers": [3, 6],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Après le constat de l'ingénieur sécurité, Inès propose d'inscrire une story de masquage des données en tête du backlog produit pour le sprint 7. Le pilote continue d'ici là. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Approuver la proposition d'Inès, car elle respecte le cadre Scrum et traitera le masquage dès le prochain sprint planning." },
+        { "id": "b", "text": "Demander au fournisseur un avenant interdisant le stockage hors de l'Union européenne et poursuivre le pilote pendant la négociation." },
+        { "id": "c", "text": "Porter le sujet au comité de direction de Telvia pour qu'il décide de l'avenir du projet avant toute autre mesure." },
+        { "id": "d", "text": "Saisir avec Inès la déléguée à la protection des données et suspendre l'envoi des journaux non masqués pendant l'évaluation." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Passer par le backlog est la bonne voie pour une évolution, mais ici des données bancaires continuent d'être transférées hors de l'UE pendant deux semaines : une non-conformité en cours ne peut pas attendre le sprint suivant.",
+        "b": "Un avenant est utile à terme, mais il ne stoppe pas la fuite actuelle et contourne l'experte de la conformité, qui n'a toujours pas été consultée.",
+        "c": "L'escalade est prématurée : l'équipe peut contenir le problème elle-même et associer la DPO, qui est l'interlocutrice prévue pour évaluer la gravité et les obligations de notification."
+      },
+      "explanation": "Le tableau de bord confirme que les journaux ne sont pas masqués et le scénario précise qu'ils partent aux États-Unis, contrairement au contrat : c'est une non-conformité en cours au règlement sur la protection des données (RGPD). La proposition d'Inès est une bonne pratique agile, mais elle laisse le transfert se poursuivre deux semaines. La meilleure action associe la PO et la déléguée à la protection des données (DPO), jusqu'ici absente, et arrête l'envoi des données en clair le temps de l'évaluation ; le masquage durable entre ensuite dans le backlog. L'avenant et l'escalade viendront si la DPO le juge nécessaire. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Non-conformité en cours sur des données personnelles : la contenir et associer la DPO avant de planifier la correction.",
+      "tags": ["conformite", "ia", "securite-it"]
+    },
+    {
+      "id": "CASE-021-Q4",
+      "caseId": "CASE-021",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "process",
+      "task": 3,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Pour l'affinage du backlog, Inès vous demande quelles demandes rapprocheront le plus vite Lina de l'objectif de la release, au vu des indicateurs du pilote. Quelles sont les DEUX recommandations à lui faire ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Placer l'avatar animé en tête du backlog, car il devrait relever la satisfaction de 3,1 sur 5 dès sa mise en service." },
+        { "id": "b", "text": "Classer la mise à jour de la base tarifaire avant les nouvelles fonctionnalités, puisqu'elle cause l'essentiel des réponses erronées." },
+        { "id": "c", "text": "Étendre Lina aux demandes de résiliation pour augmenter le volume de contacts réglés sans conseiller." },
+        { "id": "d", "text": "Regrouper toutes les demandes en une seule livraison en fin de release pour mesurer leur effet global en une fois." },
+        { "id": "e", "text": "Livrer d'abord une connexion à la facturation limitée aux factures du mois et mesurer son effet sur les transferts du pilote." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "L'avatar répond à une attente du marketing, mais rien n'indique qu'il réduise les transferts ou les erreurs, qui pèsent le plus sur l'objectif de 35 %.",
+        "c": "La résiliation élargit le périmètre alors que Lina n'atteint pas encore sa cible sur la facturation et donne 6 % de réponses erronées : c'est étendre un service qui ne tient pas encore ses promesses.",
+        "d": "Une livraison unique en fin de release retarde la valeur et empêche d'apprendre sprint après sprint quelles demandes font réellement progresser l'indicateur."
+      },
+      "explanation": "Les indicateurs pointent deux freins à la valeur : 58 % des transferts viennent de l'absence d'accès aux factures, et les réponses erronées (6 % pour un seuil de 2 %) viennent de la base tarifaire. Le chef de projet aide la Product Owner à prioriser selon la valeur et le retour des utilisateurs : corriger d'abord la base tarifaire, qui dégrade la confiance, puis livrer une première tranche de la connexion à la facturation, comme un produit minimum viable (MVP), et mesurer son effet sur le pilote avant d'aller plus loin. L'extension à la résiliation est tentante, car elle augmente le volume automatisable, mais elle étend un service qui n'atteint pas encore ses cibles de qualité. La décision finale reste à Inès. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Prioriser la valeur : traiter d'abord ce qui freine l'indicateur cible, livrer par tranches et mesurer.",
+      "tags": ["valeur", "backlog", "ia"]
+    }
+  ]
+}

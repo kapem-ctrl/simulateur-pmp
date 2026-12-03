@@ -1,0 +1,229 @@
+{
+  "domain": "process",
+  "task": 1,
+  "questions": [
+    {
+      "id": "PRO-T01-0301",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        1,
+        2
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet à l'Agence intercommunale de l'eau du Val d'Arly, qui doit moderniser sa station d'épuration pour respecter de nouveaux seuils de rejet fixés par arrêté préfectoral. Les exigences sont précises et stables, chaque étape (études, permis, travaux, mise en service) doit être validée par les services de l'État, et les entreprises de travaux seront retenues par appel d'offres public à prix forfaitaire. Le bureau des projets (PMO) vous demande une recommandation argumentée sur l'approche avant la rédaction du plan de management du projet. Un membre du comité de direction suggère de « passer en agile pour gagner du temps ». Quelle est la MEILLEURE recommandation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une approche prédictive dont les revues de phase reprennent les validations de l'État, avec une documentation au niveau exigé."
+        },
+        {
+          "id": "b",
+          "text": "Une approche agile avec des sprints de deux semaines, en invitant les services de l'État aux revues de sprint pour accélérer leurs validations."
+        },
+        {
+          "id": "c",
+          "text": "La méthodologie standard du PMO appliquée telle quelle, puisque ses modèles couvrent déjà les livrables d'un projet d'infrastructure."
+        },
+        {
+          "id": "d",
+          "text": "Une approche hybride, avec des itérations courtes pour les études, puis des phases prédictives pour les travaux et la mise en service."
+        }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Les exigences sont stables et chaque étape dépend d'une validation formelle de l'État : des sprints n'apportent pas de retour utile et ne raccourcissent pas les délais d'instruction.",
+        "c": "Appliquer un modèle sans l'adapter n'est pas un choix d'approche argumenté : l'adaptation (tailoring) consiste justement à dimensionner les processus et documents selon le contexte.",
+        "d": "Les études répondent ici à des exigences fixées par arrêté et ne présentent pas l'incertitude qui justifierait des itérations ; l'hybride ajoute de la complexité sans bénéfice."
+      },
+      "explanation": "La bonne réponse est a. Le choix de l'approche part de l'évaluation des besoins et du contexte : des exigences claires et stables, une forte contrainte réglementaire avec des validations formelles à chaque étape, et des marchés publics à prix forfaitaire qui demandent un périmètre défini. Tout cela oriente vers une approche prédictive. Le chef de projet l'adapte (tailoring) en calant les revues de phase (phase gates) sur les validations de l'État et en dimensionnant la documentation selon ce que les autorités exigent, ni plus ni moins. La suggestion de « passer en agile » n'est pas un dogme à suivre : l'agilité apporte de la valeur quand l'incertitude sur le besoin ou la solution est forte, ce qui n'est pas le cas ici. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Exigences stables et validations réglementaires par étape : approche prédictive, adaptée au juste niveau de formalisme exigé.",
+      "tags": [
+        "tailoring",
+        "conformite"
+      ]
+    },
+    {
+      "id": "PRO-T01-0302",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        1,
+        2
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet à la banque en ligne Norvane, où une équipe Scrum développe un nouveau parcours d'ouverture de compte sur mobile. Le comportement des clients est très incertain : le taux d'abandon dépend de choix d'ergonomie que seuls des tests auprès d'utilisateurs permettront de trancher. Le parcours doit aussi respecter les obligations de connaissance du client (Know Your Customer, KYC), et l'audit interne rappelle qu'il faudra prouver, pour chaque exigence réglementaire, comment elle a été mise en œuvre et testée. La responsable de la conformité, Mme Okafor, propose de figer toutes les spécifications avant le premier sprint. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Passer le projet en approche prédictive, car la réglementation impose une traçabilité qu'un cahier des charges validé en amont garantit mieux."
+        },
+        {
+          "id": "b",
+          "text": "Garder l'agile en intégrant les exigences KYC aux critères d'acceptation et à la Definition of Done, avec une traçabilité par incrément."
+        },
+        {
+          "id": "c",
+          "text": "Laisser le Product Owner décider seul de la place des exigences de conformité dans le backlog, puisque le quoi et la priorité relèvent de son rôle."
+        },
+        {
+          "id": "d",
+          "text": "Demander au sponsor d'arbitrer entre la proposition de la conformité et celle de l'équipe, afin de ne pas retarder le premier sprint."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La contrainte réelle est de prouver la mise en œuvre et les tests de chaque exigence, pas de tout spécifier d'avance. Figer l'ergonomie alors qu'elle est très incertaine ferait perdre l'apprentissage par les tests utilisateurs.",
+        "c": "Le PO priorise bien le backlog, mais les exigences réglementaires ne sont pas négociables : elles doivent être intégrées au cadre de travail (critères, DoD) avec la conformité, pas laissées à un arbitrage isolé.",
+        "d": "L'escalade est prématurée : le chef de projet peut proposer une adaptation qui répond à la fois au besoin de preuve de la conformité et à l'incertitude du produit."
+      },
+      "explanation": "La bonne réponse est b. Deux facteurs pèsent sur l'approche : une forte incertitude sur le besoin (l'ergonomie qui réduit l'abandon) et une contrainte réglementaire de preuve. L'incertitude plaide pour l'agile ; la réglementation n'impose pas de spécifications figées, mais une traçabilité vérifiable. Le chef de projet adapte donc l'approche (tailoring) : les exigences KYC deviennent des critères d'acceptation, la Definition of Done inclut les preuves de test attendues, une matrice de traçabilité est tenue à jour à chaque incrément et la conformité participe aux revues. L'option a semble prudente, mais elle répond au mauvais problème : elle sacrifie l'apprentissage nécessaire sans apporter plus de preuve que l'agile bien outillé. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Réglementation ne veut pas dire prédictif : intégrer les exigences de preuve à la DoD et à la traçabilité quand le besoin reste incertain.",
+      "tags": [
+        "tailoring",
+        "conformite"
+      ]
+    },
+    {
+      "id": "PRO-T01-0303",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        1,
+        5
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une chef de projet, Aïssata Diallo, dirige à la clinique Saint-Lunel le réaménagement de la salle d'attente des urgences : trois mois de travaux, quatre intervenants, un budget modeste et un seul fournisseur de mobilier. Les urgences restent ouvertes pendant le chantier. Le modèle du bureau des projets (PMO) prévoit quatorze plans subsidiaires (subsidiary plans) distincts pour tout projet. Son adjoint propose de les remplir à partir de ceux d'un ancien projet de construction de bloc opératoire, afin que le dossier soit complet. Que doit faire Aïssata ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reprendre les quatorze plans du projet de bloc opératoire, comme le propose son adjoint, puis les soumettre à la validation du PMO."
+        },
+        {
+          "id": "b",
+          "text": "Se limiter à un échéancier et à un budget, les autres plans n'ayant pas d'utilité pour un projet de cette taille."
+        },
+        {
+          "id": "c",
+          "text": "Adapter le plan : regrouper ou alléger les plans subsidiaires, garder ceux qui comptent ici et justifier ce choix auprès du PMO."
+        },
+        {
+          "id": "d",
+          "text": "Demander au PMO une dérogation complète à son modèle, puis rédiger le plan de management du projet selon ses propres pratiques."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Des plans copiés d'un projet bien plus complexe donnent un dossier complet en apparence, mais inadapté et peu utilisé ; ils ne reflètent ni les risques ni les parties prenantes de ce chantier.",
+        "b": "Le chantier se déroule dans des urgences ouvertes : la sécurité des patients, les risques et les communications méritent d'être planifiés, même de façon légère.",
+        "d": "Le modèle du PMO reste la référence de l'organisation : on l'adapte de façon justifiée plutôt que de s'en affranchir entièrement."
+      },
+      "explanation": "La bonne réponse est c. Le plan de management du projet intégré rassemble les plans subsidiaires et les références de base, mais son contenu se dimensionne selon la taille, la complexité et les risques du projet. Pour un petit chantier, Aïssata peut regrouper plusieurs plans en un document court et en alléger d'autres. Elle conserve ce qui compte vraiment : la sécurité et les risques liés aux urgences ouvertes, les communications avec le personnel et les patients, l'achat du mobilier. Elle documente cette adaptation (tailoring) auprès du PMO, qui garde ainsi la cohérence de sa méthodologie. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Plans subsidiaires : les dimensionner selon la taille et les risques du projet, et justifier l'adaptation auprès du PMO.",
+      "tags": [
+        "tailoring",
+        "gouvernance"
+      ]
+    },
+    {
+      "id": "PRO-T01-0304",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        5,
+        8
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Fonderies Marbach pour l'installation d'une nouvelle ligne de moulage. Le plan de management du projet et ses références de base (baselines) ont été approuvés il y a deux semaines. En préparant le premier rapport de valeur acquise (earned value), le contrôleur de gestion constate que la référence de base des coûts a été répartie dans le temps à partir d'une version de l'échéancier antérieure à celle qui a été approuvée. Le budget total est identique, mais plusieurs dépenses sont placées deux mois trop tôt. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Corriger la répartition mensuelle de la référence de base des coûts, puisque le budget total approuvé reste inchangé."
+        },
+        {
+          "id": "b",
+          "text": "Conserver la référence de base telle quelle et neutraliser l'écart chaque mois dans les rapports, avec une note explicative pour le sponsor."
+        },
+        {
+          "id": "c",
+          "text": "Signaler l'anomalie au sponsor et lui proposer de redéfinir l'ensemble des références de base à partir d'un plan entièrement revu."
+        },
+        {
+          "id": "d",
+          "text": "Soumettre une demande de changement pour réaligner les coûts sur l'échéancier approuvé, en précisant l'effet sur les indicateurs."
+        }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La correction est juste sur le fond, mais une référence de base approuvée ne se modifie que par la maîtrise intégrée des changements, même quand le total ne bouge pas.",
+        "b": "Garder une référence de base incohérente fausserait la valeur planifiée et donc le SPI et le SV pendant tout le projet ; des retraitements manuels sont sources d'erreurs et d'opacité.",
+        "c": "Seule la répartition des coûts est en cause : refaire toutes les références de base serait disproportionné et ferait perdre un plan par ailleurs valide."
+      },
+      "explanation": "La bonne réponse est d. Les références de base du périmètre, de l'échéancier et des coûts forment la référence de base de mesure de la performance (performance measurement baseline) : elles doivent être cohérentes entre elles. Ici, la valeur planifiée (PV) suit un ancien échéancier, si bien que les indicateurs de valeur acquise seraient faussés dès le premier rapport. Le chef de projet doit corriger cette incohérence, mais la référence de base est approuvée : il passe par une demande de changement qui explique l'erreur, la correction proposée et son effet sur les indicateurs. L'option a vise le bon résultat par un chemin unilatéral. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Référence de base approuvée mais incohérente : la corriger par demande de changement, même si le budget total ne change pas.",
+      "tags": [
+        "evm",
+        "gouvernance"
+      ]
+    },
+    {
+      "id": "PRO-T01-0305",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        3
+      ],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Maisons Clervy, enseigne de décoration, pour la rénovation de douze magasins. Les travaux suivent des phases prédictives, tandis que l'affichage numérique des magasins est développé en itérations par une équipe interne. La direction de la responsabilité sociétale (RSE) annonce que le conseil d'administration recevra chaque trimestre l'empreinte carbone des chantiers, y compris celle des matériaux achetés et de leur transport. Le plan de management du projet est en cours de rédaction et ne prévoit rien sur ce point. Quelle est la MEILLEURE action ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prévoir un bilan carbone global à la clôture du projet et l'intégrer aux retours d'expérience (lessons learned) de l'enseigne."
+        },
+        {
+          "id": "b",
+          "text": "Laisser la direction RSE recueillir elle-même les données auprès des fournisseurs, ce reporting étant extérieur au périmètre du projet."
+        },
+        {
+          "id": "c",
+          "text": "Demander au Product Owner de l'affichage d'ajouter au backlog une story qui mesure la consommation électrique des écrans."
+        },
+        {
+          "id": "d",
+          "text": "Définir avec la RSE les données, sources et fréquences, puis les intégrer aux plans des communications, des achats et de la qualité."
+        }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le conseil attend un suivi trimestriel : un bilan à la clôture arrive trop tard et les données des achats passés seraient difficiles à reconstituer.",
+        "b": "Les données viennent des achats et des chantiers du projet : sans clauses fournisseurs ni collecte prévue dans le plan, la RSE ne pourra pas les obtenir de façon fiable.",
+        "c": "La consommation des écrans est un autre sujet : l'exigence porte sur l'empreinte des chantiers, matériaux et transport compris."
+      },
+      "explanation": "La bonne réponse est d. Une exigence de durabilité est une exigence d'information indispensable : elle doit être prise en compte dès la planification, car elle touche plusieurs plans à la fois. Le chef de projet précise avec la RSE les indicateurs attendus, les sources (fournisseurs, transporteurs, entreprises de travaux), la fréquence et le format. Il les intègre ensuite au plan des communications (reporting trimestriel au conseil), au plan des approvisionnements (clauses de transmission des données dans les contrats) et au plan qualité (contrôle de la fiabilité des données). Sans cela, le reporting serait incomplet ou impossible à produire à temps. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Exigence de durabilité : définir les données à recueillir dès la planification et les intégrer aux plans concernés, contrats compris.",
+      "tags": [
+        "durabilite"
+      ]
+    }
+  ]
+}
