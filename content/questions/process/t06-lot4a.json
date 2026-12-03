@@ -328,6 +328,406 @@
         "metriques-agiles",
         "backlog"
       ]
+    },
+    {
+      "id": "PRO-T06-0308",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [
+        1,
+        3
+      ],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez la modernisation d'une usine de pièces automobiles selon une approche hybride : l'installation de deux presses suit un plan prédictif, et le système de pilotage de la production (MES) est développé en itérations. La trésorerie du groupe libère le financement par trimestre, avec un plafond de 1,5 M€ que la direction financière a déclaré non négociable. Le profil de dépenses de la référence de base prévoit 1,9 M€ au deuxième trimestre : 1,4 M€ d'acompte sur les presses et 0,5 M€ pour trois itérations du MES. Ces itérations ne sont pas sur le chemin critique et disposent de marge ; le troisième trimestre ne prévoit que 0,9 M€ de dépenses. Quelle est la MEILLEURE action du chef de projet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Demander à la direction financière d'avancer 0,4 M€ du financement du troisième trimestre, en justifiant le besoin par l'acompte."
+        },
+        {
+          "id": "b",
+          "text": "Couvrir le pic du deuxième trimestre avec la réserve pour aléas, puis la reconstituer au trimestre suivant."
+        },
+        {
+          "id": "c",
+          "text": "Négocier avec le fournisseur le report de l'acompte, quitte à payer la pénalité prévue au contrat."
+        },
+        {
+          "id": "d",
+          "text": "Décaler au trimestre suivant les itérations du MES qui ont de la marge, par une demande de changement approuvée."
+        }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La direction financière a déclaré le plafond non négociable : la solliciter revient à escalader un problème que le chef de projet peut résoudre par la planification.",
+        "b": "La réserve pour aléas couvre des risques identifiés, pas un décalage de trésorerie prévisible ; la consommer affaiblit la protection du projet contre ses risques.",
+        "c": "Payer une pénalité augmente le coût du projet alors qu'un levier gratuit existe : les itérations disposent de marge."
+      },
+      "explanation": "Le chef de projet doit réaliser le rapprochement avec les limites de financement (funding limit reconciliation) : comparer le profil de dépenses prévu aux plafonds de financement et ajuster la planification pour les respecter. Ici, décaler au troisième trimestre les trois itérations du MES (0,5 M€) ramène le deuxième trimestre à 1,4 M€ et porte le troisième à 1,4 M€ : les deux plafonds sont respectés. Comme ces itérations ont de la marge et ne sont pas sur le chemin critique, la date de fin n'est pas affectée. La répartition dans le temps de la référence de base des coûts change : la modification suit donc la maîtrise intégrée des changements, et le Product Owner du MES est associé pour réordonner le contenu des itérations. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Dépenses prévues au-dessus du plafond de financement : réordonnancer les activités qui ont de la marge, par une demande de changement.",
+      "tags": [
+        "gouvernance",
+        "estimation"
+      ]
+    },
+    {
+      "id": "PRO-T06-0309",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [
+        4,
+        6
+      ],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une cheffe de projet pilote la migration d'un centre de données selon une approche hybride : l'infrastructure suit des phases prédictives, les applications migrent en itérations. Le métier a accepté de décaler sans pénalité la migration des dernières applications si nécessaire. D'après le graphique arrêté à fin M6, quelle conclusion doit-elle présenter au comité de pilotage ?",
+      "chart": {
+        "kind": "scurve",
+        "title": "Migration du centre de données — valeurs cumulées (k€)",
+        "xLabel": "Mois",
+        "yLabel": "k€",
+        "x": [
+          "M1",
+          "M2",
+          "M3",
+          "M4",
+          "M5",
+          "M6",
+          "M7",
+          "M8",
+          "M9"
+        ],
+        "series": [
+          {
+            "name": "PV",
+            "values": [
+              200,
+              500,
+              900,
+              1300,
+              1700,
+              2100,
+              2500,
+              2800,
+              3000
+            ]
+          },
+          {
+            "name": "EV",
+            "values": [
+              180,
+              450,
+              800,
+              1150,
+              1500,
+              1850,
+              null,
+              null,
+              null
+            ]
+          },
+          {
+            "name": "AC",
+            "values": [
+              190,
+              520,
+              950,
+              1350,
+              1750,
+              2150,
+              null,
+              null,
+              null
+            ]
+          }
+        ],
+        "note": "Données arrêtées à fin M6. Budget à l'achèvement (BAC) : 3 000 k€."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Écart de coût durable : EAC ≈ 3 490 k€ (BAC / CPI), VAC ≈ −490 k€ ; un TCPI proche de 1,35 rend le BAC hors d'atteinte."
+        },
+        {
+          "id": "b",
+          "text": "Écart ponctuel lié aux mois M2 et M3 : EAC = 3 300 k€ (AC + BAC − EV), le reste étant réalisé au coût prévu."
+        },
+        {
+          "id": "c",
+          "text": "Retard et surcoût se cumulent : EAC ≈ 3 670 k€ (AC + (BAC − EV) / (CPI × SPI)), pour financer le rattrapage du délai."
+        },
+        {
+          "id": "d",
+          "text": "Le coût réel (2 150 k€) reste proche de la valeur planifiée (2 100 k€) : le budget est tenu, sans révision à prévoir."
+        }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "L'écart n'est pas ponctuel : de M4 à M6, chaque mois coûte 400 k€ pour 350 k€ de valeur acquise. Supposer que le reste coûtera le prix prévu sous-estime l'EAC.",
+        "c": "La formule combinée suppose que le retard devra être rattrapé à grands frais ; or le métier accepte de décaler les dernières migrations sans pénalité.",
+        "d": "Comparer AC à PV ne mesure rien : la performance des coûts se lit en comparant AC à EV (1 850 k€), ce qui révèle un dépassement de 300 k€."
+      },
+      "explanation": "À fin M6 : PV = 2 100, EV = 1 850 et AC = 2 150 k€. CPI = 1 850 / 2 150 ≈ 0,86 et SPI = 1 850 / 2 100 ≈ 0,88 : le projet est en retard et en dépassement. La courbe montre que l'écart est durable : depuis M4, chaque mois apporte 350 k€ de valeur pour 400 k€ dépensés. La tendance des coûts se poursuivra, d'où EAC = BAC / CPI = 3 000 × 2 150 / 1 850 ≈ 3 486 k€, soit un écart à l'achèvement (VAC, variance at completion) d'environ −490 k€. La formule combinée (≈ 3 670 k€) ne s'impose pas, puisque le délai peut glisser sans pénalité ni rattrapage coûteux. Le TCPI (to-complete performance index) vaut (3 000 − 1 850) / (3 000 − 2 150) = 1 150 / 850 ≈ 1,35 : tenir le BAC est irréaliste. La cheffe de projet présente donc une prévision révisée et ses hypothèses au comité. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Écart de coût durable et délai sans contrainte : EAC = BAC / CPI ; un TCPI supérieur à 1,1 signale un BAC hors d'atteinte.",
+      "tags": [
+        "evm",
+        "estimation"
+      ]
+    },
+    {
+      "id": "PRO-T06-0310",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [
+        3,
+        7
+      ],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 3,
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'une nouvelle aile d'hôpital, gérée selon une approche prédictive. Vous préparez la référence de base des coûts (cost baseline) qui sera soumise à l'approbation du comité de pilotage. Le contrôleur de gestion de l'hôpital souhaite la rapprocher du budget total du projet et du plan de financement de l'agence régionale de santé, et vous demande ce qu'elle doit contenir. Quels sont les TROIS éléments à inclure dans la référence de base des coûts ? (Choisissez 3 réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "La réserve de management détenue par la direction générale pour les risques non identifiés."
+        },
+        {
+          "id": "b",
+          "text": "Les estimations des coûts des activités, agrégées par lots de travail et par comptes de contrôle."
+        },
+        {
+          "id": "c",
+          "text": "Les réserves pour aléas associées aux risques identifiés du registre des risques."
+        },
+        {
+          "id": "d",
+          "text": "Le devis d'une modification demandée par le service de cardiologie, en attente de décision du CCB."
+        },
+        {
+          "id": "e",
+          "text": "La répartition dans le temps des dépenses prévues, qui servira de courbe de valeur planifiée."
+        },
+        {
+          "id": "f",
+          "text": "Les montants de financement déjà versés par l'agence régionale de santé à la date d'approbation."
+        }
+      ],
+      "correct": [
+        "b",
+        "c",
+        "e"
+      ],
+      "distractorRationale": {
+        "a": "La réserve de management est hors de la référence de base : elle s'ajoute à celle-ci pour former le budget du projet, et son usage relève de la direction.",
+        "d": "Une modification non approuvée n'entre pas dans la référence de base ; elle n'y sera intégrée que si le CCB l'accepte.",
+        "f": "Le financement décrit quand l'argent est disponible ; il se rapproche de la référence de base mais n'en fait pas partie."
+      },
+      "explanation": "La référence de base des coûts est la version approuvée et répartie dans le temps (time-phased) du budget, hors réserve de management. Elle se construit en agrégeant les estimations des coûts des activités par lots de travail, puis par comptes de contrôle (control accounts), en y ajoutant les réserves pour aléas (contingency reserves) des risques identifiés. Sa répartition dans le temps donne la courbe en S de la valeur planifiée, qui sert à mesurer la performance. Le budget du projet est égal à la référence de base plus la réserve de management (management reserve), destinée aux inconnus inconnus. Le contrôleur de gestion pourra ensuite rapprocher ce profil de dépenses des versements prévus par le financeur (funding limit reconciliation). Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Référence de base des coûts = estimations des lots + réserves pour aléas, réparties dans le temps ; budget = référence de base + réserve de management.",
+      "tags": [
+        "gouvernance",
+        "risk-responses"
+      ]
+    },
+    {
+      "id": "PRO-T06-0311",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [
+        4,
+        6
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour le déploiement de la fibre optique dans un département rural, selon un plan de management prédictif. Le budget à l'achèvement est de 30 M€. Le plan de management des coûts fixe une tolérance de ±2 M€ sur l'écart à l'achèvement (VAC, variance at completion) ; au-delà, le comité de pilotage doit être saisi. Au dernier rapport, la valeur acquise est de 9 M€ et le coût réel de 10 M€ ; l'analyse montre que les surcoûts de génie civil sont structurels et se poursuivront. Le directeur financier du sponsor estime que « 1 M€ d'écart reste dans la tolérance ». Quelle est la MEILLEURE réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Confirmer que l'écart de coût de 1 M€ reste dans la tolérance, et suivre l'évolution du CPI au prochain rapport mensuel."
+        },
+        {
+          "id": "b",
+          "text": "Demander au CCB de libérer 1 M€ de réserve pour aléas, afin de ramener à zéro l'écart de coût constaté à ce jour."
+        },
+        {
+          "id": "c",
+          "text": "Expliquer que la VAC prévue avoisine −3,3 M€, au-delà de la tolérance, et saisir le comité de pilotage avec la cause et des options."
+        },
+        {
+          "id": "d",
+          "text": "Alléger les essais de réception des raccordements restants pour récupérer l'écart sans modifier la référence de base."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La tolérance porte sur la VAC, pas sur l'écart de coût à date : avec un surcoût structurel, l'écart final sera plus de trois fois supérieur.",
+        "b": "La réserve pour aléas couvre des risques identifiés ; l'utiliser pour effacer un écart structurel masque le problème sans en traiter la cause.",
+        "d": "Réduire les essais de réception déplace le problème vers la qualité et contourne la maîtrise des changements : c'est une action unilatérale."
+      },
+      "explanation": "L'écart de coût (CV, cost variance) mesure le passé : EV − AC = 9 − 10 = −1 M€. La tolérance du plan de management des coûts porte sur l'écart prévu à l'achèvement. CPI = 9 / 10 = 0,90 ; le surcoût étant structurel, l'EAC tendancielle est BAC / CPI = 30 / 0,9 ≈ 33,3 M€, d'où VAC = BAC − EAC ≈ −3,3 M€. Le seuil de ±2 M€ est donc dépassé, même si l'écart à date semble modeste. Le chef de projet corrige l'interprétation du directeur financier avec ces chiffres et saisit le comité, comme le prévoit la gouvernance, en présentant la cause et des options (optimisation des techniques de génie civil, demande de changement sur le budget ou le périmètre). Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "CV = écart à date ; VAC = écart prévu à l'achèvement : c'est la VAC qu'on compare aux tolérances de fin de projet.",
+      "tags": [
+        "evm",
+        "gouvernance"
+      ]
+    },
+    {
+      "id": "PRO-T06-0312",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [
+        2
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une métropole développe en Scrum un portail de services aux habitants, avec un assistant conversationnel fondé sur l'IA. Pendant la planification de la release, l'équipe et le Product Owner ont identifié trois risques : une hausse des tarifs du fournisseur d'IA (probabilité 30 %, impact 60 k€), un audit d'accessibilité imposant des reprises (10 %, 100 k€) et une subvention numérique qui réduirait les coûts de 25 k€ (20 %). Le conseil détient par ailleurs une réserve de management. Quelle réserve pour aléas le chef de projet doit-il recommander d'inscrire dans la demande de financement, sur la base de la valeur monétaire attendue (EMV) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "23 k€ : la valeur attendue des deux menaces (18 k€ + 10 k€) diminuée de celle de l'opportunité (5 k€)."
+        },
+        {
+          "id": "b",
+          "text": "28 k€ : la valeur attendue des deux menaces (18 k€ + 10 k€), l'opportunité étant trop incertaine."
+        },
+        {
+          "id": "c",
+          "text": "33 k€ : la valeur attendue des menaces, majorée de 5 k€ par prudence au titre de l'opportunité."
+        },
+        {
+          "id": "d",
+          "text": "160 k€ : la somme des impacts des deux menaces, pour couvrir le pire scénario."
+        }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Une opportunité identifiée et quantifiée entre dans le calcul de l'EMV avec une valeur positive : l'ignorer surestime la réserve.",
+        "c": "La valeur attendue d'une opportunité réduit la réserve ; l'ajouter inverse son signe.",
+        "d": "La somme des impacts ignore les probabilités ; couvrir le pire scénario n'est pas le rôle de la réserve pour aléas, et la réserve de management existe pour les inconnus."
+      },
+      "explanation": "La valeur monétaire attendue (EMV, expected monetary value) d'un risque est sa probabilité multipliée par son impact. Menaces : 30 % × 60 k€ = 18 k€ et 10 % × 100 k€ = 10 k€. Opportunité : 20 % × 25 k€ = 5 k€, qui vient en déduction. La réserve pour aléas (contingency reserve) des risques identifiés vaut donc 18 + 10 − 5 = 23 k€. Elle fait partie du financement de la release et sert aux réponses aux risques connus ; la réserve de management, détenue par le conseil, couvre les inconnus inconnus et n'a pas à être recalculée ici. En agile, ces risques et leur réserve sont revus au fil des sprints, à mesure que le backlog et les connaissances évoluent. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Réserve pour aléas par EMV : somme des probabilités × impacts des menaces, moins celle des opportunités.",
+      "tags": [
+        "risk-responses",
+        "ia",
+        "estimation"
+      ]
+    },
+    {
+      "id": "PRO-T06-0313",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [
+        5,
+        6
+      ],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "Une banque régionale remplace son système de gestion des crédits selon une approche hybride : la migration des données suit un plan prédictif avec jalons, et les écrans des conseillers sont développés en itérations. Une échéance réglementaire impose la mise en service à une date fixe. Le BAC est de 6 M€. En fin de trimestre, la valeur planifiée est de 3,0 M€, la valeur acquise de 2,4 M€ et le coût réel de 2,25 M€. Le retard vient de l'indisponibilité de spécialistes du fournisseur ; le rattraper exigera des renforts. Le responsable du fournisseur se félicite d'un projet « sous le budget ». Quelles sont les DEUX meilleures actions du chef de projet ? (Choisissez 2 réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Annoncer au comité une économie prévisible d'environ 0,4 M€ calculée par BAC / CPI, et proposer de restituer une partie de la réserve pour aléas."
+        },
+        {
+          "id": "b",
+          "text": "Présenter une EAC d'environ 6,5 M€, calculée avec le produit CPI × SPI, puisque le retard devra être rattrapé avant l'échéance réglementaire."
+        },
+        {
+          "id": "c",
+          "text": "Faire faire des heures supplémentaires aux équipes internes dès la semaine prochaine pour combler le retard, puis en chiffrer le coût."
+        },
+        {
+          "id": "d",
+          "text": "Analyser avec le fournisseur la cause de l'indisponibilité de ses spécialistes et chiffrer des options de rattrapage à soumettre à la gouvernance."
+        },
+        {
+          "id": "e",
+          "text": "Alléger les tests des écrans développés en itérations pour récupérer du temps sans toucher au budget ni à la date de mise en service."
+        }
+      ],
+      "correct": [
+        "b",
+        "d"
+      ],
+      "distractorRationale": {
+        "a": "Le CPI de 1,07 ne reflète pas une économie : on a peu dépensé parce qu'on a peu avancé. Le rattrapage imposé coûtera plus cher ; restituer de la réserve serait prématuré.",
+        "c": "Agir avant d'avoir analysé la cause et chiffré les options traite le symptôme ; le retard vient du fournisseur, pas des équipes internes.",
+        "e": "Réduire les tests sacrifie la qualité d'un système bancaire soumis à une échéance réglementaire et crée un risque de non-conformité."
+      },
+      "explanation": "CPI = 2,4 / 2,25 ≈ 1,07 et SPI = 2,4 / 3,0 = 0,80 : le projet dépense moins, mais parce qu'il avance moins vite. BAC / CPI = 5,625 M€ suggérerait une économie trompeuse. La date étant imposée par la réglementation, le retard devra être rattrapé avec des renforts : coût et délai pèseront tous deux sur le travail restant. La formule adaptée est EAC = AC + (BAC − EV) / (CPI × SPI) = 2,25 + 3,6 / (1,0667 × 0,80) = 2,25 + 3,6 / 0,8533 ≈ 2,25 + 4,22 ≈ 6,47 M€, soit une VAC d'environ −0,47 M€. En parallèle, le chef de projet traite la cause racine avec le fournisseur et chiffre des options de rattrapage (compression des délais, renforts) pour que la gouvernance décide en connaissance de cause. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "CPI supérieur à 1 avec SPI inférieur à 1 : pas d'économie à annoncer ; si le retard doit être rattrapé, EAC = AC + (BAC − EV) / (CPI × SPI).",
+      "tags": [
+        "evm",
+        "conformite",
+        "contrats"
+      ]
+    },
+    {
+      "id": "PRO-T06-0314",
+      "version": 1,
+      "domain": "process",
+      "task": 6,
+      "enablers": [
+        3,
+        4
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Un groupe agroalimentaire développe en Scrum une application de traçabilité des lots. La direction financière exige un rapport mensuel et propose que les développeurs saisissent leurs heures par tâche, afin de calculer un pourcentage d'avancement de chaque user story. Elle suggère aussi de faire générer ce rapport par un outil d'IA connecté à l'outil de suivi, puis de l'envoyer tel quel au comité. Les développeurs craignent une surcharge administrative. En tant que chef de projet, quelle est la MEILLEURE approche pour planifier les rapports financiers ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accepter la saisie des heures par tâche, puisque la direction financière est la destinataire du rapport, et confier sa production à l'outil d'IA."
+        },
+        {
+          "id": "b",
+          "text": "Définir avec la finance des indicateurs fondés sur les incréments terminés et le coût par sprint, le brouillon de l'IA étant relu."
+        },
+        {
+          "id": "c",
+          "text": "Expliquer que Scrum ne prévoit pas de rapport financier, et inviter la direction financière aux revues de sprint."
+        },
+        {
+          "id": "d",
+          "text": "Rédiger vous-même chaque mois un rapport détaillé à partir des estimations des développeurs, pour leur éviter toute saisie."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un pourcentage d'avancement par story crédite du travail non terminé, et un rapport d'IA envoyé sans relecture humaine peut diffuser des erreurs au comité.",
+        "c": "Le besoin de la finance est légitime : refuser tout rapport au nom de Scrum est dogmatique ; la revue de sprint ne remplace pas un suivi financier.",
+        "d": "Produire un rapport à partir d'estimations, sans données réelles ni concertation, le rend peu fiable et ne règle pas la question du format."
+      },
+      "explanation": "Planifier les rapports financiers, c'est convenir avec leurs destinataires de ce qui sera mesuré, à quelle fréquence et à partir de quelles données. En agile, l'avancement se mesure par les incréments qui répondent à la définition de terminé (Definition of Done), pas par des pourcentages de tâches. Le chef de projet adapte donc le rapport (tailoring) : coût par sprint, consommation du budget (burn rate) au regard du financement, prévision des sprints restants à partir de la vélocité. L'outil d'IA peut préparer un brouillon à partir de l'outil de suivi, mais une personne vérifie les chiffres avant tout envoi au comité. Cette approche répond au besoin de la finance sans alourdir le travail des développeurs. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Rapport financier agile : mesurer le travail terminé et le coût par sprint ; tout rapport produit par l'IA est vérifié par une personne.",
+      "tags": [
+        "tailoring",
+        "ia",
+        "metriques-agiles"
+      ]
     }
   ]
 }

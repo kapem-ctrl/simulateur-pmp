@@ -1,0 +1,154 @@
+{
+  "id": "CASE-023",
+  "version": 1,
+  "title": "Fusion des concessions Arvanel et Mauduit",
+  "approach": "hybrid",
+  "scenario": "Le groupe Arvanel, qui exploite quatorze concessions automobiles dans le Centre-Est, a racheté Mauduit Automobiles, entreprise familiale de neuf concessions. Vous êtes chef de projet de la fusion des deux réseaux, sous l'autorité de la sponsor, Elena Varga, directrice générale d'Arvanel. Le projet est hybride : la migration de l'outil de gestion des concessions (DMS), le regroupement des ateliers et l'harmonisation de la rémunération des vendeurs suivent un plan prédictif avec jalons et revues de phase (phase gates) ; le portail de vente unifié est développé en sprints de trois semaines par une équipe agile dont le Product Owner est Hugo Lambert, responsable commercial.\n\nGérard Mauduit, fondateur de Mauduit Automobiles, siège désormais au conseil d'administration comme actionnaire minoritaire. Il attend que l'enseigne Mauduit soit conservée dans ses neuf concessions. Elena Varga, elle, prévoit une enseigne unique pour réduire les coûts de signalétique et de marketing de 1,2 M€ par an, comme l'indique la charte du projet. Les deux dirigeants ne se sont jamais parlé du sujet ; chacun vous a exposé sa position séparément.\n\nLes vendeurs Mauduit sont habitués à une grande autonomie et à des commissions calculées sur la marge. Arvanel fonctionne de manière centralisée, avec des objectifs de volume et un outil de gestion de la relation client obligatoire. Depuis le pilote du portail, 62 % des vendeurs Mauduit n'y saisissent aucune affaire et trois des meilleurs ont démissionné. Lors des revues de sprint, aucun vendeur Mauduit n'est présent.\n\nLa migration du DMS est imposée par le constructeur Velden, dont les deux réseaux vendent les véhicules : la bascule doit avoir lieu en un seul week-end, le 14 mars, après une certification de conformité des données d'immatriculation. Le portail doit ensuite s'y connecter pour proposer la prise de rendez-vous en atelier. Impressionnée par la cadence de l'équipe agile, Elena Varga vous demande de « passer aussi la migration en sprints pour aller plus vite ».\n\nEnfin, le regroupement des ateliers de Dole oppose les deux directeurs après-vente. Karim Belhadj (Arvanel) veut garder son atelier et ses procédures ; Joëlle Renaud (Mauduit) défend le sien, plus récent. Au dernier comité d'intégration, le ton est monté devant leurs équipes, en contradiction avec la charte de fonctionnement adoptée au lancement : traiter les désaccords en privé et décider à partir de données.",
+  "exhibits": [
+    {
+      "kind": "pi_matrix",
+      "title": "Grille pouvoir/intérêt des parties prenantes",
+      "probabilities": ["Faible", "Moyen", "Élevé"],
+      "impacts": ["Faible", "Moyen", "Élevé"],
+      "pAxis": "Pouvoir",
+      "iAxis": "Intérêt",
+      "items": [
+        { "label": "Elena Varga", "p": 2, "i": 2 },
+        { "label": "Gérard Mauduit", "p": 2, "i": 2 },
+        { "label": "Constructeur Velden", "p": 2, "i": 1 },
+        { "label": "Directeurs après-vente", "p": 1, "i": 2 },
+        { "label": "Vendeurs Mauduit", "p": 0, "i": 2 },
+        { "label": "Banque partenaire", "p": 1, "i": 0 }
+      ],
+      "note": "Grille mise à jour au lancement du projet."
+    },
+    {
+      "kind": "table",
+      "title": "Plan intégré de la fusion — extrait",
+      "columns": ["Volet", "Approche", "Caractéristiques", "Jalon", "État"],
+      "rows": [
+        ["Migration du DMS", "Prédictive", "Bascule unique en un week-end, certification Velden préalable, exigences figées par le constructeur", "Bascule le 14 mars", "Conception terminée, tests en cours"],
+        ["Portail de vente unifié", "Agile (sprints de 3 semaines)", "Besoins qui évoluent avec les retours des vendeurs et des clients", "Prise de rendez-vous atelier au sprint 9", "Sprint 5 en cours"],
+        ["Regroupement des ateliers", "Prédictive", "Choix du site, travaux, transfert des équipes", "Revue de phase en avril", "Choix du site de Dole bloqué"],
+        ["Rémunération des vendeurs", "Prédictive", "Nouvelle grille commune, consultation du comité social et économique", "Application en juin", "Non commencé"]
+      ],
+      "note": "La prise de rendez-vous atelier du portail dépend de la nouvelle interface du DMS."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-023-Q1",
+      "caseId": "CASE-023",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 5,
+      "enablers": [2, 3],
+      "approach": "hybrid",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Elena Varga et Gérard Mauduit vous ont chacun exposé leur position sur l'enseigne. D'après le scénario et la grille des parties prenantes, quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Appliquer la décision d'Elena Varga, sponsor et représentante de l'actionnaire majoritaire, et en informer Gérard Mauduit par écrit." },
+        { "id": "b", "text": "Proposer de conserver les deux enseignes pour satisfaire les deux dirigeants, puis ajuster le budget de signalétique en conséquence." },
+        { "id": "c", "text": "Réunir les deux dirigeants pour expliciter leurs attentes et les confronter aux objectifs inscrits dans la charte du projet." },
+        { "id": "d", "text": "Reporter la question de l'enseigne à la fin de la fusion, une fois les autres volets du projet stabilisés." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Trancher en faveur de la sponsor sans discussion ignore une partie prenante de pouvoir élevé et risque de transformer un désaccord en blocage au conseil d'administration.",
+        "b": "Garder les deux enseignes satisfait chacun en apparence, mais renonce à une partie des 1,2 M€ d'économies de la charte sans décision de la gouvernance.",
+        "d": "Différer le sujet laisse deux attentes incompatibles coexister alors que la signalétique et le marketing dépendent de cette décision."
+      },
+      "explanation": "La grille place Elena Varga et Gérard Mauduit dans la case pouvoir élevé et intérêt élevé : ce sont des parties prenantes à gérer de près. Leurs attentes sont contradictoires et ils ne se sont jamais parlé du sujet. Le chef de projet facilite donc une discussion commune où chacun explicite ses attentes et ses raisons, en les rapportant aux objectifs et aux bénéfices inscrits dans la charte du projet (project charter). Cette facilitation peut faire émerger une solution acceptable, par exemple une mention historique dans certaines concessions, ou une décision assumée par la gouvernance. Choisir un camp, tout accepter ou attendre laisse le désalignement intact. Domaine : Humain (People), tâche 5 : Aligner les attentes des parties prenantes.",
+      "rule": "Deux parties prenantes puissantes aux attentes opposées : les réunir et confronter leurs attentes aux objectifs du projet.",
+      "tags": []
+    },
+    {
+      "id": "CASE-023-Q2",
+      "caseId": "CASE-023",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Hugo Lambert s'inquiète du rejet du portail par les vendeurs Mauduit et vous demande comment réagir. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Analyser avec les chefs des ventes Mauduit les causes du rejet et associer des vendeurs relais aux revues de sprint." },
+        { "id": "b", "text": "Organiser pour tous les vendeurs Mauduit une formation obligatoire au portail avant la fin du sprint 6." },
+        { "id": "c", "text": "Demander aux directeurs de concession Mauduit de lier une part des commissions à la saisie des affaires." },
+        { "id": "d", "text": "Demander aux ressources humaines un plan de recrutement pour remplacer rapidement les vendeurs démissionnaires." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Une formation peut aider, mais elle suppose que le rejet vient d'un manque de compétence, alors que le scénario décrit un écart de culture et l'absence des vendeurs dans la conception.",
+        "c": "Contraindre par la rémunération traite le symptôme et renforce la perception d'une culture imposée ; la grille commune doit d'ailleurs passer par la consultation prévue en juin.",
+        "d": "Remplacer les démissionnaires ne traite pas la cause du rejet et laisse partir les vendeurs restants qui partagent les mêmes réticences."
+      },
+      "explanation": "Le scénario décrit un choc entre deux cultures : autonomie et commissions sur la marge chez Mauduit, centralisation et objectifs de volume chez Arvanel. La grille classe les vendeurs Mauduit avec un intérêt élevé mais un faible pouvoir, et aucun n'assiste aux revues de sprint. Pour soutenir le changement organisationnel, le chef de projet évalue d'abord la culture et les causes du rejet avec les chefs des ventes, puis donne une voix aux vendeurs en associant des relais du changement (change champions) aux revues de sprint, ce qui permet au Product Owner d'adapter le portail à leurs pratiques. La formation pourra suivre, une fois le produit et le discours ajustés. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Rejet d'un outil après une fusion : comprendre l'écart de culture et associer les utilisateurs avant de former ou de contraindre.",
+      "tags": ["changement-org", "backlog"]
+    },
+    {
+      "id": "CASE-023-Q3",
+      "caseId": "CASE-023",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 1,
+      "enablers": [2, 7],
+      "approach": "hybrid",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Elena Varga vous demande de passer la migration du DMS en sprints, comme le portail, pour gagner du temps. D'après le plan intégré, quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Accepter de découper la migration en sprints de trois semaines, en conservant la bascule du 14 mars comme jalon fixe." },
+        { "id": "b", "text": "Recommander de garder une approche prédictive pour la migration et aligner le plan de release du portail sur ses jalons." },
+        { "id": "c", "text": "Rappeler que le plan de management approuvé fixe l'approche de chaque volet et qu'il ne peut plus être modifié." },
+        { "id": "d", "text": "Porter la demande à la prochaine revue de phase pour que le comité de pilotage choisisse l'approche de la migration." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Des sprints n'apportent de valeur que si l'on peut livrer et ajuster par incréments. Une bascule unique aux exigences figées par Velden n'offre rien à livrer avant le 14 mars ; le découpage ajouterait des cérémonies sans accélérer.",
+        "c": "Le choix d'approche peut être revu si le contexte l'exige ; opposer le plan approuvé à la sponsor est un argument de procédure, pas une recommandation fondée sur les caractéristiques du travail.",
+        "d": "Recommander l'approche fait partie du rôle du chef de projet : renvoyer la question au comité sans analyse ni recommandation est une escalade prématurée."
+      },
+      "explanation": "Le plan intégré montre que la migration du DMS combine une bascule unique en un week-end, une certification préalable et des exigences figées par le constructeur : peu d'incertitude sur le besoin et aucun incrément livrable avant la bascule. Une approche prédictive reste la plus adaptée (tailoring). Le vrai risque est ailleurs : la prise de rendez-vous du portail dépend de la nouvelle interface du DMS. Le chef de projet explique son analyse à la sponsor et propose d'aligner le plan de release (release plan) du portail sur les jalons de la migration, en vérifiant que le sprint 9 tombe après la bascule du 14 mars. C'est cette synchronisation, et non un changement d'approche, qui protège les délais. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Hybride : choisir l'approche selon la nature du travail, puis synchroniser les volets agiles sur les jalons prédictifs.",
+      "tags": ["tailoring"]
+    },
+    {
+      "id": "CASE-023-Q4",
+      "caseId": "CASE-023",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "people",
+      "task": 2,
+      "enablers": [2, 3, 6],
+      "approach": "hybrid",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Après l'échange tendu entre Karim Belhadj et Joëlle Renaud au comité d'intégration, le choix de l'atelier de Dole reste bloqué. Quelles sont les DEUX actions à mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rencontrer chacun des deux directeurs en privé pour comprendre ce que recouvre leur désaccord sur l'atelier de Dole." },
+        { "id": "b", "text": "Demander à Elena Varga de choisir l'atelier conservé, puisque les deux directeurs ne parviennent pas à s'entendre." },
+        { "id": "c", "text": "Laisser chaque directeur appliquer ses propres procédures dans ses sites pour apaiser la tension jusqu'à la revue de phase." },
+        { "id": "d", "text": "Réunir ensuite les deux directeurs pour fixer ensemble des critères chiffrés de choix et les appliquer à leurs deux ateliers." },
+        { "id": "e", "text": "Rappeler la charte de fonctionnement au prochain comité d'intégration, devant les équipes, et consigner l'incident au compte rendu." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "L'escalade à la sponsor est prématurée : le chef de projet n'a pas encore cherché à résoudre le conflit avec les intéressés, et une décision imposée laisserait un perdant.",
+        "c": "Ce compromis évite le conflit sans le résoudre et contredit l'objectif de la fusion, qui suppose un atelier et des procédures communs à Dole.",
+        "e": "Rappeler les règles de base est utile, mais le faire devant les équipes humilie les deux directeurs ; la charte elle-même demande de traiter les désaccords en privé."
+      },
+      "explanation": "Le conflit porte sur un choix important, et la charte de fonctionnement adoptée au lancement prévoit deux règles de base (ground rules) : traiter les désaccords en privé et décider à partir de données. Le chef de projet commence par des entretiens individuels pour analyser le contexte du conflit : enjeux de poste, attachement aux équipes, craintes sur l'avenir. Il réunit ensuite les deux directeurs pour une résolution collaborative (collaborate / problem solve) : définir ensemble des critères objectifs, comme la capacité, l'état des équipements, l'accessibilité ou le coût de remise à niveau, et les appliquer aux deux ateliers. Le rappel public de la charte et l'escalade sont des réflexes compréhensibles, mais ils contredisent la charte ou court-circuitent la résolution. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Conflit entre responsables : entretiens privés d'abord, puis résolution collaborative sur des critères objectifs convenus.",
+      "tags": ["leadership"]
+    }
+  ]
+}

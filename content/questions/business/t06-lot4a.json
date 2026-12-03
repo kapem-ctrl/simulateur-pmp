@@ -163,6 +163,158 @@
       "explanation": "La bonne réponse est d. En prédictif, la transition entre deux phases est le moment naturel pour appliquer les retours d'expérience (lessons learned) : la revue de fin de phase autorise la phase suivante sur la base de son plan. Le chef de projet doit donc traduire les enseignements de la phase 1 en ajustements concrets du plan de la phase 2, ici des demandes d'autorisation de voirie groupées et anticipées, avec leurs effets sur l'échéancier, puis soumettre ce plan à l'approbation du comité. Il améliore ainsi le processus pendant le projet, et non seulement pour les projets futurs. Les sous-traitants ne commencent la zone sud qu'une fois la phase autorisée. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
       "rule": "Prédictif : les enseignements d'une phase alimentent le plan de la suivante, soumis à la revue de fin de phase.",
       "tags": ["gouvernance"]
+    },
+    {
+      "id": "BUS-T06-0307",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [3, 1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une chef de projet planifie, selon une approche prédictive, la mise en conformité d'un hangar de maintenance aéronautique. Son équipe découvre que la certification des nouveaux outillages par l'autorité de l'aviation civile prendra quatre mois, ce qui décale déjà l'échéancier. Or un projet comparable, clôturé l'an dernier par un collègue, avait rencontré le même obstacle et trouvé une solution efficace. Son rapport de clôture la décrit en détail, mais il est rangé dans le dossier du projet, sur le serveur de son service, et personne d'autre ne l'a consulté. Qu'aurait-il fallu faire à la clôture du projet précédent ?",
+      "options": [
+        { "id": "a", "text": "Rédiger un rapport de clôture plus détaillé, avec une annexe consacrée aux difficultés réglementaires et aux solutions retenues par l'équipe." },
+        { "id": "b", "text": "Demander au sponsor de rendre obligatoire la lecture des rapports de clôture des projets de maintenance avant toute nouvelle planification." },
+        { "id": "c", "text": "Verser les enseignements, classés par thème, dans le référentiel de l'organisation et les signaler au PMO et aux projets similaires." },
+        { "id": "d", "text": "Organiser avec l'équipe une séance de retours d'expérience pour valider collectivement les enseignements avant de les archiver au dossier." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le rapport décrivait déjà la solution en détail : le problème n'est pas son contenu, mais le fait qu'il reste introuvable hors du service qui l'a rédigé.",
+        "b": "Imposer la lecture de rapports dispersés sur des serveurs de service ne les rend ni accessibles ni faciles à retrouver ; c'est une mesure de contrôle qui ne traite pas la cause.",
+        "d": "Valider les enseignements en équipe est une bonne pratique, mais les archiver ensuite dans le seul dossier du projet reproduit exactement la situation décrite."
+      },
+      "explanation": "La bonne réponse est c. Le projet précédent avait bien produit ses retours d'expérience (lessons learned), et même une solution détaillée : la cause du problème est que ce savoir n'a jamais rejoint les actifs organisationnels (organizational process assets, OPA). Rangé dans le dossier d'un projet clôturé, il reste invisible pour les autres équipes. À la clôture, le chef de projet doit verser les enseignements dans le référentiel des retours d'expérience de l'organisation (lessons learned repository), sous une forme qui permet de les retrouver, par exemple par thème, et les signaler au PMO et aux projets comparables. C'est ce qui transforme l'expérience d'un projet en actif réutilisable : ici, la nouvelle chef de projet aurait pu anticiper le délai de certification dès sa planification. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Un retour d'expérience ne devient un actif que s'il est versé aux OPA, retrouvable et partagé.",
+      "tags": ["conformite"]
+    },
+    {
+      "id": "BUS-T06-0308",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [3, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes coach agile dans un éditeur de logiciels éducatifs qui compte cinq équipes Scrum. Il y a trois mois, l'une d'elles a adopté un assistant de programmation fondé sur l'IA générative. Au fil de ses rétrospectives, elle a ajouté à sa définition de terminé (Definition of Done) une revue humaine du code généré, guidée par une courte liste de contrôle : ses anomalies en production ont baissé de moitié. Deux autres équipes, qui utilisent le même assistant, voient au contraire leurs anomalies augmenter. L'organisation n'impose aucune Definition of Done commune. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Ajouter la revue humaine et la liste de contrôle à la Definition of Done des cinq équipes, puis en informer leurs Product Owners." },
+        { "id": "b", "text": "Faire présenter la pratique par l'équipe à la communauté de pratique et aider les équipes intéressées à l'expérimenter." },
+        { "id": "c", "text": "Consigner la pratique dans le compte rendu de rétrospective de l'équipe, que les autres équipes pourront consulter si elles le souhaitent." },
+        { "id": "d", "text": "Demander au directeur technique de suspendre l'assistant d'IA dans les deux équipes dont les anomalies en production augmentent." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Sans Definition of Done commune imposée par l'organisation, chaque équipe autogérée définit la sienne : la modifier à leur place prive les équipes de l'appropriation qui fait réussir la pratique.",
+        "c": "Consigner la pratique est utile, mais un compte rendu d'équipe que personne ne lit ne diffuse rien : les deux équipes en difficulté ont besoin du savoir maintenant.",
+        "d": "Suspendre l'outil est une escalade qui traite le symptôme ; une pratique qui a fait ses preuves dans la même organisation permet de garder le bénéfice de l'outil en maîtrisant le risque."
+      },
+      "explanation": "La bonne réponse est b. Une équipe a trouvé, par l'amélioration continue, une pratique qui maîtrise un risque lié à l'IA : la vérification humaine du code généré. Deux autres équipes subissent le problème. En agile, une bonne pratique se diffuse par le partage et l'expérimentation, pas par l'imposition : la communauté de pratique (community of practice) permet à l'équipe de présenter ses résultats, et le coach aide les équipes volontaires à l'adapter à leur contexte, puis à l'inscrire elles-mêmes dans leur Definition of Done. La liste de contrôle peut ensuite rejoindre la base de connaissances de l'organisation, l'un de ses actifs organisationnels (OPA), pour les équipes futures. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Entre équipes agiles, une bonne pratique se diffuse par le partage et l'essai volontaire, puis rejoint les OPA.",
+      "tags": ["ia", "changement-org"]
+    },
+    {
+      "id": "BUS-T06-0309",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 3,
+      "stem": "Vous dirigez, selon un plan prédictif détaillé, l'arrêt de maintenance de six semaines d'une centrale thermique. À la fin de la deuxième semaine, l'avancement accuse un retard de 8 %. Sur le terrain, vous constatez que les équipes de techniciens attendent chaque matin près de deux heures la délivrance de leurs permis de travail, et que des pièces détachées font plusieurs allers-retours entre le magasin et les zones de chantier. La procédure des permis relève du service sécurité de la centrale. Il reste quatre semaines d'arrêt. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "selectCount": 2,
+      "options": [
+        { "id": "a", "text": "Mesurer avec les chefs d'équipe les attentes et les déplacements sur quelques journées, afin de cibler les causes principales de ces gaspillages." },
+        { "id": "b", "text": "Demander au sous-traitant de mobiliser des techniciens supplémentaires pour rattraper le retard pris au cours des deux premières semaines." },
+        { "id": "c", "text": "Proposer au service sécurité de préparer les permis la veille pour une équipe pilote, mesurer l'effet, puis étendre si le gain se confirme." },
+        { "id": "d", "text": "Autoriser les chefs d'équipe à commencer les travaux à faible risque avant la signature du permis, afin de supprimer l'attente du matin." },
+        { "id": "e", "text": "Consigner ces gaspillages dans le registre des retours d'expérience afin d'organiser autrement le prochain arrêt de la centrale." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Ajouter des techniciens augmente le coût et ne réduit pas l'attente : les nouveaux venus attendraient eux aussi leurs permis et leurs pièces.",
+        "d": "Travailler sans permis signé contourne une procédure de sécurité qui relève d'un autre service : c'est un risque grave pour les personnes et une décision hors de l'autorité du chef de projet.",
+        "e": "Consigner l'enseignement est utile, mais quatre semaines d'arrêt restent à mener : l'amélioration doit profiter au projet en cours, pas seulement au prochain arrêt."
+      },
+      "explanation": "Les bonnes réponses sont a et c. L'attente et les transports inutiles sont deux des gaspillages (wastes) identifiés par le Lean. Avec quatre semaines restantes, l'amélioration doit servir le projet en cours. Il faut d'abord mesurer, avec ceux qui font le travail, l'ampleur et les causes de ces gaspillages, pour cibler les plus coûteux. Ensuite, le cycle PDCA (Plan-Do-Check-Act) s'applique : un changement est testé à petite échelle, ici la préparation des permis la veille pour une équipe pilote, son effet est mesuré, puis il est étendu s'il se confirme. Comme la procédure des permis relève du service sécurité, le chef de projet propose le changement à ce service au lieu de l'imposer ou de la contourner. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Gaspillage constaté en cours de projet : mesurer, tester un changement à petite échelle (PDCA), étendre, sans attendre le projet suivant.",
+      "tags": ["conformite"]
+    },
+    {
+      "id": "BUS-T06-0310",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le site d'information d'un groupe de presse en ligne. Depuis quinze sprints, la rétrospective suit toujours le même déroulé : chacun cite ce qui a bien marché et ce qui a moins bien marché, puis l'équipe vote. Les développeurs la jugent répétitive, les échanges restent généraux et personne ne se souvient des décisions prises la fois précédente. L'équipe vous demande de l'aider à rendre ce moment plus utile. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "selectCount": 2,
+      "options": [
+        { "id": "a", "text": "Varier les formats d'animation et appuyer la discussion sur des données du sprint, comme le temps de cycle ou les anomalies." },
+        { "id": "b", "text": "Supprimer la rétrospective lorsque le sprint s'est bien déroulé, afin de consacrer ce temps au développement." },
+        { "id": "c", "text": "Ouvrir chaque rétrospective par un bilan des actions décidées la fois précédente et de leurs effets mesurés." },
+        { "id": "d", "text": "Confier au Product Owner le choix de l'action d'amélioration à retenir, afin de gagner du temps en fin de séance." },
+        { "id": "e", "text": "Réduire la rétrospective à quinze minutes et la tenir juste après le Daily Scrum du dernier jour du sprint." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "La rétrospective est un événement de chaque sprint : un sprint réussi offre aussi des enseignements, et la supprimer arrête l'amélioration continue.",
+        "d": "L'équipe Scrum choisit elle-même ses améliorations ; confier ce choix au Product Owner la déresponsabilise et confond le quoi du produit avec le comment du travail.",
+        "e": "Raccourcir la séance ne la rend pas plus utile : le problème vient du format répétitif et de l'absence de suivi, pas de la durée."
+      },
+      "explanation": "Les bonnes réponses sont a et c. Une rétrospective qui tourne en rond a deux causes visibles dans l'énoncé : un format immuable qui produit des échanges généraux, et des décisions oubliées d'une séance à l'autre. Le Scrum Master, qui facilite cet événement, peut varier les formats et nourrir la discussion de faits, comme le temps de cycle (cycle time) ou les anomalies du sprint, pour passer des impressions aux causes. Ouvrir chaque séance par le bilan des actions précédentes boucle la démarche : l'équipe vérifie ce qui a fonctionné, exploite ses retours d'expérience et ajuste. Supprimer, raccourcir ou déléguer la rétrospective affaiblirait au contraire l'amélioration continue. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Rétrospective utile : format varié, discussion appuyée sur des données, et bilan des actions précédentes.",
+      "tags": ["metriques-agiles", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T06-0311",
+      "version": 1,
+      "domain": "business",
+      "task": 6,
+      "enablers": [2],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez un projet hybride de logements modulaires : fabrication et chantier suivent un plan prédictif, et la conception est affinée avec le client en itérations de deux semaines. Une demande de modification met en moyenne 20 jours à être intégrée. L'équipe a cartographié la chaîne de valeur (value stream mapping) de ce processus ; le bureau d'études propose d'acheter un logiciel de modélisation plus rapide. D'après le tableau, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "table",
+        "title": "Chaîne de valeur d'une demande de modification",
+        "columns": ["Étape", "Temps de traitement", "Attente avant l'étape suivante", "Remarque"],
+        "rows": [
+          ["1. Réception et enregistrement", "0,5 j", "2 j", "Saisie dans l'outil de suivi"],
+          ["2. Analyse technique", "2 j", "1 j", "Bureau d'études"],
+          ["3. Validation par l'architecte", "0,5 j", "9 j", "Validations groupées toutes les deux semaines"],
+          ["4. Chiffrage", "1 j", "2 j", "Requis pour la maîtrise des changements"],
+          ["5. Mise à jour de la maquette BIM", "1,5 j", "0,5 j", "Bureau d'études"]
+        ],
+        "note": "j = jours ouvrés, moyennes sur trois mois. Délai total moyen : 20 jours, dont 5,5 jours de traitement."
+      },
+      "options": [
+        { "id": "a", "text": "Acheter le logiciel proposé par le bureau d'études, qui réduira le temps de mise à jour de la maquette numérique." },
+        { "id": "b", "text": "Revoir avec l'architecte le rythme de ses validations, par exemple des créneaux courts chaque semaine, puis mesurer." },
+        { "id": "c", "text": "Renforcer le bureau d'études, car l'analyse technique est l'étape dont le temps de traitement est le plus long." },
+        { "id": "d", "text": "Supprimer l'étape de chiffrage, qui ajoute trois jours au délai total sans apporter de valeur directe au client." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La mise à jour de la maquette ne représente que 1,5 jour sur 20 : même divisée par deux, elle ne réduirait presque pas le délai, et l'investissement ne cible pas la cause.",
+        "c": "L'analyse technique est bien l'étape de traitement la plus longue, mais elle ne pèse que 2 jours ; le délai provient surtout des attentes, qui totalisent 14,5 jours.",
+        "d": "Le tableau indique que le chiffrage est requis par la maîtrise des changements du volet prédictif : le supprimer contournerait la gouvernance, pour un gain bien inférieur à celui de l'attente de validation."
+      },
+      "explanation": "La bonne réponse est b. La cartographie de la chaîne de valeur (value stream mapping) distingue le temps de traitement, qui ajoute de la valeur, des attentes, qui sont un gaspillage. Ici, sur 20 jours, seuls 5,5 jours sont du traitement : les attentes en représentent 14,5, dont 9 jours avant la validation de l'architecte, dus à des validations groupées toutes les deux semaines. C'est le principal levier : en revoyant ce rythme avec l'architecte, par exemple avec des créneaux courts et fréquents, l'équipe peut réduire le délai bien davantage qu'en accélérant une étape de traitement. Selon la logique PDCA, elle mesure ensuite le nouveau délai pour confirmer le gain avant de standardiser. Domaine : Environnement commercial (Business Environment), tâche 6 : Amélioration continue.",
+      "rule": "Cartographie de la chaîne de valeur : le gain se trouve souvent dans les attentes, pas dans les temps de traitement.",
+      "tags": ["tailoring"]
     }
   ]
 }

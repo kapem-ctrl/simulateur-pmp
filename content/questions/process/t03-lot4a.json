@@ -163,6 +163,156 @@
       "explanation": "Un bénéfice ne peut être suivi que si un système de mesure est en place avant la livraison : un indicateur défini, une valeur de départ (baseline) relevée avant les travaux et un moyen de mesure capable d'isoler l'effet du projet. Ici, la facture globale du site mélange l'effet des panneaux et celui de la nouvelle ligne de production : le bénéfice devient invérifiable, y compris pour le rapport de durabilité. Le plan de gestion des bénéfices (benefits management plan), établi dès la planification, aurait dû prévoir un comptage dédié et une consommation de référence. Le projet livre alors un dispositif qui permet à l'exploitation de démontrer la valeur obtenue. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
       "rule": "Pas de mesure sans valeur de départ ni comptage qui isole l'effet du projet : à prévoir dès la planification.",
       "tags": ["durabilite", "valeur"]
+    },
+    {
+      "id": "PRO-T03-0307",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe un logiciel de gestion des congés vendu par abonnement. Pour la dernière release, la Product Owner a privilégié un assistant d'IA qui propose automatiquement des plannings d'absences, très applaudi lors des démonstrations. La connexion unique (single sign-on) avec l'annuaire des entreprises clientes a été reportée. Depuis, plusieurs clients se plaignent de devoir gérer des mots de passe supplémentaires et deux menacent de résilier, sans même évoquer l'assistant. La Product Owner propose d'enrichir l'assistant pour regagner leur confiance. Selon le modèle de Kano, quelle est l'interprétation la plus juste ?",
+      "options": [
+        { "id": "a", "text": "La connexion unique est une attente de base : son absence crée une insatisfaction que l'assistant, même apprécié, ne compense pas." },
+        { "id": "b", "text": "La connexion unique est un attribut de performance : la satisfaction des clients augmentera à mesure que son intégration s'enrichira." },
+        { "id": "c", "text": "L'assistant d'IA est un facteur d'enthousiasme dont l'effet s'use vite : mieux vaut le retirer et se recentrer sur l'essentiel." },
+        { "id": "d", "text": "Les clients sont indifférents à l'assistant : leurs plaintes montrent qu'il n'a aucune valeur et qu'il faut cesser de l'enrichir." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Un attribut de performance fait croître la satisfaction proportionnellement ; ici, la connexion unique est tenue pour acquise et son seul effet visible est l'insatisfaction quand elle manque.",
+        "c": "Un facteur d'enthousiasme perd de son effet avec le temps, mais il garde de la valeur : le retirer ne réglerait pas le manque qui provoque les plaintes.",
+        "d": "Les clients ne parlent pas de l'assistant parce que l'attente de base non satisfaite domine leur perception, pas parce que l'assistant n'a aucune valeur."
+      },
+      "explanation": "Le modèle de Kano distingue les attentes de base (must-be), dont l'absence mécontente sans que leur présence enthousiasme, les attributs de performance, dont la satisfaction croît avec le niveau atteint, et les facteurs d'enthousiasme (delighters), qui ravissent sans être attendus. Pour un logiciel vendu aux entreprises, la connexion unique à l'annuaire est une attente de base : son absence provoque des plaintes et des menaces de résiliation que l'assistant d'IA, facteur d'enthousiasme, ne peut pas compenser. Le Scrum Master aide la Product Owner à recueillir ce retour des clients et à le traduire en priorité dans le backlog produit : traiter d'abord l'attente de base, puis seulement enrichir l'assistant. La décision d'ordonner le backlog reste celle de la Product Owner. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Kano : une attente de base manquante crée une insatisfaction qu'aucun facteur d'enthousiasme ne compense.",
+      "tags": ["ia", "backlog"]
+    },
+    {
+      "id": "PRO-T03-0308",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez, selon une approche prédictive, la refonte du portail de paiement des impôts locaux d'une région. Le dossier d'affaires (business case) vise deux objectifs : réduire de 40 % les appels au service des usagers et porter à 80 % la part des paiements en ligne. Pendant la collecte des exigences, cinq directions ont transmis 46 exigences. En les analysant, vous constatez qu'une quinzaine ne se rattache à aucun de ces objectifs, dont plusieurs demandées par le directeur des finances, partie prenante influente. La référence de base du périmètre (scope baseline) n'est pas encore établie. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Soumettre ces exigences au comité de contrôle des changements (CCB), qui décidera de leur maintien selon leur valeur." },
+        { "id": "b", "text": "Retirer de la liste les exigences sans lien avec les objectifs, puis expliquer à leurs auteurs que le périmètre suit le dossier d'affaires." },
+        { "id": "c", "text": "Relier chaque exigence à un objectif dans la matrice de traçabilité, puis revoir les exigences orphelines avec leurs auteurs et le sponsor." },
+        { "id": "d", "text": "Garder ces exigences dans le périmètre pour préserver l'adhésion du directeur des finances, en les plaçant en fin de planning." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le CCB arbitre les modifications d'une référence de base approuvée ; ici, le périmètre n'est pas encore établi : il s'agit de le définir avec les parties prenantes, pas de traiter un changement.",
+        "b": "Écarter seul des exigences, dont certaines viennent d'une partie prenante influente, risque d'ignorer une composante de la valeur que le dossier d'affaires aurait omise.",
+        "d": "Inclure des exigences sans lien avec la valeur attendue pour ménager une partie prenante gonfle le coût et le délai sans bénéfice démontré."
+      },
+      "explanation": "Avant d'établir la référence de base du périmètre, le chef de projet relie chaque exigence aux objectifs et bénéfices du dossier d'affaires grâce à la matrice de traçabilité des exigences (requirements traceability matrix). Les exigences non rattachées ne sont ni acceptées ni rejetées d'office : il les examine avec leurs auteurs et le sponsor. Soit elles révèlent une composante de la valeur que le dossier d'affaires n'avait pas prise en compte, et celui-ci est complété ; soit elles n'apportent pas de valeur, et elles sont écartées d'un commun accord. Le détail décisif est la phase du projet : sans référence de base approuvée, le CCB n'a pas encore de rôle à jouer. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Avant la baseline : tracer chaque exigence vers un objectif et revoir les orphelines avec les parties prenantes, pas avec le CCB.",
+      "tags": ["valeur", "gouvernance"]
+    },
+    {
+      "id": "PRO-T03-0309",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [3, 6],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Un distributeur d'électricité déploie des compteurs communicants dans 400 000 foyers. Le projet est hybride : la pose des compteurs suit un plan prédictif, département par département, tandis qu'une équipe agile développe l'application qui permet aux clients de suivre leur consommation. Après huit mois, le comité de pilotage s'interroge : les indicateurs d'avancement sont au vert, mais aucun bénéfice attendu (baisse des déplacements de techniciens, réduction de la consommation des foyers) n'a encore été constaté, car l'application ne doit être mise en service qu'à la fin de la pose. Quelles sont les DEUX actions les plus appropriées pour le chef de projet ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Présenter au comité les indices de performance des coûts et des délais (CPI et SPI), qui démontrent que le projet est maîtrisé." },
+        { "id": "b", "text": "Proposer de mesurer dès maintenant, dans un département déjà équipé, la baisse des déplacements de techniciens par rapport à l'avant-projet." },
+        { "id": "c", "text": "Accélérer la pose dans tous les départements pour atteindre plus vite le seuil à partir duquel les bénéfices deviennent mesurables." },
+        { "id": "d", "text": "Proposer, avec le Product Owner, de livrer une première version de l'application aux foyers déjà équipés et d'en mesurer l'usage." },
+        { "id": "e", "text": "Commander à un cabinet externe une étude qui estime, à partir de projets comparables, les bénéfices que le déploiement devrait produire." }
+      ],
+      "correct": ["b", "d"],
+      "distractorRationale": {
+        "a": "Le CPI et le SPI mesurent la performance du projet, pas la valeur produite : ils ne répondent pas à la question du comité.",
+        "c": "Accélérer la pose coûte cher, exige un changement approuvé et repousse simplement la question : la valeur peut être démontrée dès maintenant sur les zones équipées.",
+        "e": "Une estimation fondée sur d'autres projets reste théorique ; des mesures réelles sur les foyers déjà équipés sont plus probantes et moins coûteuses."
+      },
+      "explanation": "Le comité constate que l'avancement ne prouve pas la valeur. Le chef de projet évalue donc les options de livraison qui démontrent la valeur tôt. Côté prédictif, les départements déjà équipés permettent de mesurer un bénéfice réel, la baisse des déplacements de techniciens, par rapport à la situation de départ. Côté agile, une première version de l'application livrée aux foyers déjà équipés crée de la valeur de manière incrémentielle et fournit des données d'usage qui orienteront le backlog. Ces deux propositions, présentées au comité, remplacent une preuve d'avancement par une preuve de bénéfices, sans attendre la fin de la pose. Les indicateurs de valeur acquise, eux, ne mesurent que le respect du plan. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Avancement au vert ne veut pas dire valeur : mesurer de vrais bénéfices sur ce qui est déjà livré et livrer par incréments.",
+      "tags": ["valeur", "tailoring"]
+    },
+    {
+      "id": "PRO-T03-0310",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [5, 4],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "Vous dirigez, selon une approche prédictive, le déploiement d'un nouvel outil de gestion des sinistres chez un assureur. Le dossier d'affaires prévoit de ramener le délai moyen d'indemnisation de 21 à 12 jours, un bénéfice qui ne se mesurera qu'après un an d'exploitation. La responsable du service sinistres a été désignée propriétaire du bénéfice (benefit owner). La clôture du projet est prévue dans un mois ; l'équipe projet sera ensuite dissoute et vous serez affecté à un autre programme. Quelles sont les DEUX actions les plus appropriées pour que ce bénéfice reste suivi après la clôture ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Remettre à la responsable du service sinistres le registre des bénéfices, avec l'indicateur, la valeur de départ, la source des données et les dates de mesure." },
+        { "id": "b", "text": "Reporter la clôture administrative du projet jusqu'à la première mesure du délai d'indemnisation, afin de pouvoir confirmer le bénéfice." },
+        { "id": "c", "text": "Faire inscrire les revues de bénéfices à venir au calendrier de la gouvernance du portefeuille, qui en suivra la réalisation." },
+        { "id": "d", "text": "Vous engager auprès du sponsor à recalculer vous-même le délai d'indemnisation dans un an, puisque vous connaissez le mieux l'outil." },
+        { "id": "e", "text": "Archiver le registre des bénéfices avec les retours d'expérience (lessons learned), pour qu'il reste consultable par les futurs projets." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Garder le projet ouvert un an mobilise des ressources sans raison : la réalisation des bénéfices relève de l'exploitation et de la gouvernance, pas du projet.",
+        "d": "Vous serez affecté ailleurs et le bénéfice a déjà une propriétaire désignée : un engagement personnel du chef de projet ne remplace pas un suivi organisé.",
+        "e": "Archiver le registre est utile pour les futurs projets, mais c'est passif : personne n'est chargé de mesurer le bénéfice ni d'en rendre compte."
+      },
+      "explanation": "Un bénéfice qui se mesure après la clôture doit être confié à l'organisation permanente. Le chef de projet transmet d'abord le registre des bénéfices (benefits register) à la propriétaire du bénéfice, avec tout ce qu'il faut pour mesurer : indicateur, valeur de départ, source des données et calendrier. Il fait ensuite inscrire les revues de bénéfices dans la gouvernance du portefeuille ou du PMO, pour que la réalisation soit suivie et que des mesures correctives soient prises si le délai d'indemnisation ne baisse pas. Prolonger le projet ou s'engager personnellement confond la durée du projet avec la durée de vie de la valeur : la valeur entrepreneuriale continue d'être examinée après la clôture, mais par d'autres. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Valeur après la clôture : transmettre le registre des bénéfices à leur propriétaire et inscrire les revues dans la gouvernance.",
+      "tags": ["transition", "gouvernance"]
+    },
+    {
+      "id": "PRO-T03-0311",
+      "version": 1,
+      "domain": "process",
+      "task": 3,
+      "enablers": [6, 4],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "La Product Owner d'une enseigne de bricolage teste dans cinq magasins pilotes une hypothèse de valeur : au moins 15 % des commandes en ligne passeront par le retrait en magasin en deux heures. Ce seuil a été convenu avec les parties prenantes avant l'expérience. Le déploiement national coûterait 2 M€. D'après le graphique, quelle est la MEILLEURE interprétation ?",
+      "chart": {
+        "kind": "line",
+        "title": "Part des commandes en retrait 2 h (%)",
+        "xLabel": "Semaine",
+        "yLabel": "%",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Mesuré", "values": [2, 4, 5, 6, 6, 7, 6, 7] },
+          { "name": "Seuil convenu", "values": [15, 15, 15, 15, 15, 15, 15, 15], "style": "dashed" }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "La part progresse au fil des semaines : la tendance justifie de lancer le déploiement national pour accélérer l'adoption." },
+        { "id": "b", "text": "Huit semaines ne suffisent pas pour conclure : il faut prolonger le test de deux mois dans les cinq magasins pilotes avant de décider." },
+        { "id": "c", "text": "Le service n'apporte aucune valeur : la Product Owner doit le retirer des magasins pilotes et clore le produit." },
+        { "id": "d", "text": "La part plafonne vers 7 %, loin du seuil : l'hypothèse n'est pas validée, la Product Owner la revoit avec les parties prenantes." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La hausse ne dure que jusqu'à S4 ; ensuite la courbe stagne autour de 6 à 7 %, moitié moins que le seuil convenu : rien ne justifie d'investir 2 M€.",
+        "b": "La courbe est stable depuis quatre semaines : prolonger le test retarderait la décision sans apporter d'information nouvelle.",
+        "c": "L'hypothèse de 15 % n'est pas validée, mais 7 % des commandes représentent un usage réel : la Product Owner peut ajuster l'offre plutôt que tout abandonner."
+      },
+      "explanation": "Le graphique montre une montée initiale jusqu'à S4, puis un plateau entre 6 et 7 %, moins de la moitié du seuil de 15 % convenu avant l'expérience. Fixer ce seuil à l'avance permet justement de trancher sans débat : l'hypothèse de valeur n'est pas validée. Avant d'engager 2 M€ dans un déploiement national, la Product Owner analyse le résultat avec les parties prenantes et décide de la suite : comprendre les freins auprès des clients, ajuster l'offre (délai, magasins concernés) et tester une nouvelle hypothèse, ou abandonner l'option. Une expérience courte et mesurée est une façon peu coûteuse de démontrer, ou d'infirmer, la valeur avant d'investir. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Hypothèse de valeur : fixer le seuil avant le test, puis décider sur le résultat avant d'investir à grande échelle.",
+      "tags": ["valeur", "metriques-agiles"]
     }
   ]
 }

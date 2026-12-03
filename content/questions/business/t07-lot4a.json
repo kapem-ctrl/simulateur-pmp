@@ -7,17 +7,31 @@
       "version": 1,
       "domain": "business",
       "task": 7,
-      "enablers": [2],
+      "enablers": [
+        2
+      ],
       "approach": "predictive",
       "type": "single",
       "interaction": "single",
       "difficulty": 2,
       "stem": "Vous êtes chef de projet chez Laboratoires Ostrava, qui construit une nouvelle ligne de conditionnement stérile. Le plan de management du projet et les références de base (baselines) sont approuvés, et la qualification des équipements doit commencer dans trois mois. Le groupe Kanemura Pharma vient de finaliser le rachat d'Ostrava. Son directeur de l'intégration annonce que, d'ici six mois, les procédures qualité, la politique d'achats et le comité d'investissement d'Ostrava seront remplacés par ceux du groupe. Aucune consigne n'a encore été donnée sur les projets en cours, et deux fournisseurs vous demandent s'ils doivent poursuivre leurs livraisons. Que doit faire le chef de projet en PREMIER ?",
       "options": [
-        { "id": "a", "text": "Analyser avec le sponsor l'impact de la nouvelle gouvernance et des procédures du groupe sur la qualification et les achats." },
-        { "id": "b", "text": "Confirmer aux deux fournisseurs que les livraisons se poursuivent, puisque les contrats signés restent en vigueur jusqu'à nouvel ordre." },
-        { "id": "c", "text": "Commencer à aligner les protocoles de qualification sur les procédures du groupe, pour ne pas avoir à les refaire dans six mois." },
-        { "id": "d", "text": "Demander au directeur de l'intégration une décision écrite sur le maintien du projet avant tout nouvel engagement de dépenses." }
+        {
+          "id": "a",
+          "text": "Analyser avec le sponsor l'impact de la nouvelle gouvernance et des procédures du groupe sur la qualification et les achats."
+        },
+        {
+          "id": "b",
+          "text": "Confirmer aux deux fournisseurs que les livraisons se poursuivent, puisque les contrats signés restent en vigueur jusqu'à nouvel ordre."
+        },
+        {
+          "id": "c",
+          "text": "Commencer à aligner les protocoles de qualification sur les procédures du groupe, pour ne pas avoir à les refaire dans six mois."
+        },
+        {
+          "id": "d",
+          "text": "Demander au directeur de l'intégration une décision écrite sur le maintien du projet avant tout nouvel engagement de dépenses."
+        }
       ],
       "correct": "a",
       "distractorRationale": {
@@ -27,24 +41,43 @@
       },
       "explanation": "Une fusion ou un rachat en cours de projet est un changement organisationnel majeur. Le chef de projet ne l'ignore pas et ne réagit pas au coup par coup : il évalue d'abord, avec le sponsor, l'impact concret des nouvelles procédures qualité, de la politique d'achats et du nouveau comité d'investissement sur la qualification, les contrats fournisseurs et l'échéancier. Cette analyse permet ensuite de décider des actions : demandes de changement au comité de contrôle des changements (CCB), mise à jour du registre des risques, communication aux fournisseurs et à l'équipe. Aligner tout de suite les protocoles ou rassurer les fournisseurs sont des actions prises avant l'analyse ; attendre une décision écrite laisse le projet sans pilotage. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
       "rule": "Fusion ou rachat en cours de projet : analyser l'impact sur la gouvernance, les procédures et les contrats avant de modifier quoi que ce soit.",
-      "tags": ["changement-org", "conformite", "gouvernance"]
+      "tags": [
+        "changement-org",
+        "conformite",
+        "gouvernance"
+      ]
     },
     {
       "id": "BUS-T07-0302",
       "version": 1,
       "domain": "business",
       "task": 7,
-      "enablers": [1, 2],
+      "enablers": [
+        1,
+        2
+      ],
       "approach": "agile",
       "type": "single",
       "interaction": "single",
       "difficulty": 3,
       "stem": "Vous êtes chef de projet à la Banque Merivale, qui mène sa première transformation agile : trois équipes Scrum développent une application de crédit immobilier avec un Product Owner commun. Depuis vingt ans, la banque pilote ses projets par plans détaillés et comités mensuels. Le directeur des risques, Hamid Lefebvre-Osei, qui siège au comité d'investissement, exige un diagramme de Gantt sur douze mois avec une date fixe pour chaque fonctionnalité ; sans ce document, il bloquera le financement de la tranche suivante. Les développeurs estiment qu'un tel plan serait faux dès le deuxième sprint. Quelle est la MEILLEURE réponse ?",
       "options": [
-        { "id": "a", "text": "Expliquer au directeur des risques que Scrum ne prévoit pas de planning détaillé et l'inviter à suivre l'avancement en revue de sprint." },
-        { "id": "b", "text": "Produire le diagramme de Gantt demandé pour obtenir le financement, puis le réviser à chaque sprint en fonction des écarts constatés." },
-        { "id": "c", "text": "Comprendre avec le directeur des risques ce qu'il doit maîtriser, puis lui proposer une feuille de route de release en fourchettes." },
-        { "id": "d", "text": "Demander au sponsor de la transformation d'exempter les équipes agiles des exigences du comité d'investissement pendant le pilote." }
+        {
+          "id": "a",
+          "text": "Expliquer au directeur des risques que Scrum ne prévoit pas de planning détaillé et l'inviter à suivre l'avancement en revue de sprint."
+        },
+        {
+          "id": "b",
+          "text": "Produire le diagramme de Gantt demandé pour obtenir le financement, puis le réviser à chaque sprint en fonction des écarts constatés."
+        },
+        {
+          "id": "c",
+          "text": "Comprendre avec le directeur des risques ce qu'il doit maîtriser, puis lui proposer une feuille de route de release en fourchettes."
+        },
+        {
+          "id": "d",
+          "text": "Demander au sponsor de la transformation d'exempter les équipes agiles des exigences du comité d'investissement pendant le pilote."
+        }
       ],
       "correct": "c",
       "distractorRationale": {
@@ -54,14 +87,21 @@
       },
       "explanation": "Le détail décisif est la culture de la banque : vingt ans de plans détaillés, et un directeur des risques qui doit rendre compte au comité d'investissement. Sa demande de Gantt exprime un besoin réel (prévisibilité, maîtrise du financement par tranches), pas un caprice. Le chef de projet commence donc par comprendre ce besoin, puis propose un équivalent adapté à l'agilité : une feuille de route de release (release roadmap) avec des prévisions en fourchettes fondées sur la vélocité, mises à jour à chaque sprint. C'est de l'adaptation (tailoring) qui fait évoluer la culture sans la heurter. Produire le Gantt satisfait la demande mais repose sur des dates que l'équipe sait fausses ; refuser au nom de Scrum ou demander une exemption ignore la culture qu'il faut accompagner. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
       "rule": "Transformation agile : traduire le besoin de maîtrise de l'organisation en artefacts agiles plutôt que refuser ou reproduire l'ancien modèle.",
-      "tags": ["changement-org", "tailoring", "gouvernance"]
+      "tags": [
+        "changement-org",
+        "tailoring",
+        "gouvernance"
+      ]
     },
     {
       "id": "BUS-T07-0303",
       "version": 1,
       "domain": "business",
       "task": 7,
-      "enablers": [1, 2],
+      "enablers": [
+        1,
+        2
+      ],
       "approach": "hybrid",
       "type": "multiple",
       "interaction": "multiple",
@@ -69,13 +109,31 @@
       "difficulty": 2,
       "stem": "Vous êtes chef de projet à l'université de Saint-Aubrac, qui remplace sa plateforme d'enseignement en ligne. Le projet est hybride : la migration des cours suit un plan par vagues avec jalons, et les fonctionnalités sont livrées en itérations de quatre semaines, présentées aux utilisateurs. Les quatorze facultés ont des habitudes pédagogiques très différentes, et beaucoup d'enseignants se méfient des outils décidés par la présidence. Vous proposez de constituer un réseau d'ambassadeurs du changement (change champions). Quelles sont les DEUX meilleures façons de le mettre en place ? (Choisissez 2 réponses.)",
       "options": [
-        { "id": "a", "text": "Choisir dans chaque faculté des enseignants volontaires et respectés de leurs pairs, y compris certains sceptiques sur le projet." },
-        { "id": "b", "text": "Demander à chaque doyen de désigner un ambassadeur parmi ses responsables administratifs, pour garantir un relais hiérarchique." },
-        { "id": "c", "text": "Confier aux ambassadeurs l'ensemble des formations, ce qui permet de réduire le budget de la formation centrale prévue au plan." },
-        { "id": "d", "text": "Donner aux ambassadeurs un accès anticipé à chaque itération et un canal direct pour remonter les retours de leurs collègues." },
-        { "id": "e", "text": "Demander aux ambassadeurs de signaler à l'équipe projet les enseignants qui ne migrent pas leurs cours dans les délais prévus." }
+        {
+          "id": "a",
+          "text": "Choisir dans chaque faculté des enseignants volontaires et respectés de leurs pairs, y compris certains sceptiques sur le projet."
+        },
+        {
+          "id": "b",
+          "text": "Demander à chaque doyen de désigner un ambassadeur parmi ses responsables administratifs, pour garantir un relais hiérarchique."
+        },
+        {
+          "id": "c",
+          "text": "Confier aux ambassadeurs l'ensemble des formations, ce qui permet de réduire le budget de la formation centrale prévue au plan."
+        },
+        {
+          "id": "d",
+          "text": "Donner aux ambassadeurs un accès anticipé à chaque itération et un canal direct pour remonter les retours de leurs collègues."
+        },
+        {
+          "id": "e",
+          "text": "Demander aux ambassadeurs de signaler à l'équipe projet les enseignants qui ne migrent pas leurs cours dans les délais prévus."
+        }
       ],
-      "correct": ["a", "d"],
+      "correct": [
+        "a",
+        "d"
+      ],
       "distractorRationale": {
         "b": "Dans une culture méfiante envers les décisions de la présidence, un relais hiérarchique désigné renforce l'image d'un outil imposé ; un ambassadeur tire sa crédibilité de ses pairs.",
         "c": "Les ambassadeurs relaient et soutiennent, ils ne remplacent pas la formation : leur transférer toute la charge les épuiserait et affaiblirait l'accompagnement.",
@@ -83,14 +141,19 @@
       },
       "explanation": "Un réseau d'ambassadeurs du changement fonctionne parce que ses membres sont crédibles auprès de leurs pairs et proches du terrain. Dans une université où les enseignants se méfient des outils décidés par la présidence, il faut des volontaires respectés, et inclure quelques sceptiques donne au réseau une voix réelle et fait remonter les objections tôt. Le volet itératif du projet permet ensuite d'en faire un canal à double sens : accès anticipé aux itérations, retours qui alimentent les ajustements, ce qui montre aux enseignants que leur avis compte. Désigner des relais hiérarchiques, déléguer toute la formation ou demander de dénoncer les retardataires va à l'encontre de la culture observée et de la confiance nécessaire. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
       "rule": "Ambassadeurs du changement : des pairs crédibles et volontaires, et un canal de retours à double sens, jamais des contrôleurs.",
-      "tags": ["changement-org", "leadership"]
+      "tags": [
+        "changement-org",
+        "leadership"
+      ]
     },
     {
       "id": "BUS-T07-0304",
       "version": 1,
       "domain": "business",
       "task": 7,
-      "enablers": [2],
+      "enablers": [
+        2
+      ],
       "approach": "predictive",
       "type": "graphic",
       "interaction": "single",
@@ -101,17 +164,62 @@
         "title": "Usage de l'application mobile",
         "xLabel": "Semaine après le déploiement",
         "yLabel": "%",
-        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "x": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7",
+          "S8"
+        ],
         "series": [
-          { "name": "Techniciens connectés", "values": [35, 52, 68, 79, 86, 91, 93, 94] },
-          { "name": "Interventions clôturées dans l'app", "values": [20, 31, 38, 41, 40, 42, 41, 42] }
+          {
+            "name": "Techniciens connectés",
+            "values": [
+              35,
+              52,
+              68,
+              79,
+              86,
+              91,
+              93,
+              94
+            ]
+          },
+          {
+            "name": "Interventions clôturées dans l'app",
+            "values": [
+              20,
+              31,
+              38,
+              41,
+              40,
+              42,
+              41,
+              42
+            ]
+          }
         ]
       },
       "options": [
-        { "id": "a", "text": "Confirmer à la sponsor que le critère de réussite prévu au plan est atteint et préparer la clôture, en consignant l'écart dans les leçons apprises." },
-        { "id": "b", "text": "Montrer à la sponsor que l'usage réel stagne et analyser avec des techniciens pourquoi la plupart des interventions restent sur papier." },
-        { "id": "c", "text": "Organiser une nouvelle session de formation pour les techniciens qui n'ont encore clôturé aucune intervention dans l'application." },
-        { "id": "d", "text": "Demander aux chefs d'équipe de refuser les bons papier à partir de la semaine prochaine, afin d'ancrer l'usage de l'application." }
+        {
+          "id": "a",
+          "text": "Confirmer à la sponsor que le critère de réussite prévu au plan est atteint et préparer la clôture, en consignant l'écart dans les leçons apprises."
+        },
+        {
+          "id": "b",
+          "text": "Montrer à la sponsor que l'usage réel stagne et analyser avec des techniciens pourquoi la plupart des interventions restent sur papier."
+        },
+        {
+          "id": "c",
+          "text": "Organiser une nouvelle session de formation pour les techniciens qui n'ont encore clôturé aucune intervention dans l'application."
+        },
+        {
+          "id": "d",
+          "text": "Demander aux chefs d'équipe de refuser les bons papier à partir de la semaine prochaine, afin d'ancrer l'usage de l'application."
+        }
       ],
       "correct": "b",
       "distractorRationale": {
@@ -121,24 +229,42 @@
       },
       "explanation": "Le graphique montre deux courbes qui divergent : les connexions atteignent 94 %, mais la part d'interventions clôturées dans l'application plafonne autour de 41 % dès la quatrième semaine. Le critère du plan mesure l'accès à l'outil, pas son adoption : les techniciens ouvrent l'application puis terminent sur papier. Le chef de projet doit le dire honnêtement à la sponsor, car le bénéfice attendu (supprimer les bons papier) n'est pas obtenu, puis chercher les causes avec des techniciens : étape trop longue, absence de réseau, signature client impossible… La clôture et une éventuelle révision du critère se décideront ensuite. Clôturer est défendable sur la lettre du plan, mais pas sur la valeur ; former ou imposer agit avant de connaître la cause. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
       "rule": "Mesurer l'adoption par l'usage réel du nouveau processus, pas par les connexions : un critère atteint ne prouve pas un changement adopté.",
-      "tags": ["changement-org", "valeur", "transition"]
+      "tags": [
+        "changement-org",
+        "valeur",
+        "transition"
+      ]
     },
     {
       "id": "BUS-T07-0305",
       "version": 1,
       "domain": "business",
       "task": 7,
-      "enablers": [1],
+      "enablers": [
+        1
+      ],
       "approach": "agile",
       "type": "single",
       "interaction": "single",
       "difficulty": 2,
       "stem": "Vous êtes chef de projet chez Maison Pelletan, une enseigne de mode qui refond son site marchand avec une équipe Scrum. Il y a un mois, une mise en production a provoqué deux heures d'indisponibilité du site. Lors de la réunion mensuelle des managers, le directeur du e-commerce, Rui Albuquerque, a nommé devant tous le développeur à l'origine de l'incident. Depuis, les rétrospectives sont silencieuses, les développeurs ne proposent plus d'expérimentations et repoussent les mises en production. Le Scrum Master vous confie que l'équipe a peur de se tromper. Quelle est la MEILLEURE action ?",
       "options": [
-        { "id": "a", "text": "Proposer au Scrum Master un outil de rétrospective anonyme pour que les développeurs s'expriment sans crainte d'être identifiés." },
-        { "id": "b", "text": "Signaler aux ressources humaines le comportement du directeur, qui a mis en cause publiquement un membre de l'équipe." },
-        { "id": "c", "text": "Rappeler aux développeurs, lors du Daily Scrum, que l'erreur fait partie de l'apprentissage et que la direction soutient le projet." },
-        { "id": "d", "text": "Parler en privé au directeur de l'effet de sa remarque et lui proposer des analyses d'incident sans recherche de coupable." }
+        {
+          "id": "a",
+          "text": "Proposer au Scrum Master un outil de rétrospective anonyme pour que les développeurs s'expriment sans crainte d'être identifiés."
+        },
+        {
+          "id": "b",
+          "text": "Signaler aux ressources humaines le comportement du directeur, qui a mis en cause publiquement un membre de l'équipe."
+        },
+        {
+          "id": "c",
+          "text": "Rappeler aux développeurs, lors du Daily Scrum, que l'erreur fait partie de l'apprentissage et que la direction soutient le projet."
+        },
+        {
+          "id": "d",
+          "text": "Parler en privé au directeur de l'effet de sa remarque et lui proposer des analyses d'incident sans recherche de coupable."
+        }
       ],
       "correct": "d",
       "distractorRationale": {
@@ -148,24 +274,41 @@
       },
       "explanation": "L'équipe a perdu la sécurité psychologique (psychological safety) nécessaire à l'agilité : sans droit à l'erreur, elle n'expérimente plus et retarde les livraisons. La cause est identifiée : la mise en cause publique d'un développeur par le directeur du e-commerce. Le chef de projet traite cette cause en parlant d'abord, en privé, à la personne concernée : il lui montre l'effet concret de sa remarque (rétrospectives muettes, mises en production repoussées) et propose une pratique alternative, l'analyse d'incident sans recherche de coupable (blameless postmortem), centrée sur les causes systémiques. L'outil anonyme ou le discours rassurant ne traitent que le symptôme ; le signalement aux RH saute l'étape du dialogue direct. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
       "rule": "Culture de l'erreur : traiter la source de la peur en parlant d'abord en privé à la personne concernée, puis instaurer des analyses sans recherche de coupable.",
-      "tags": ["changement-org", "leadership"]
+      "tags": [
+        "changement-org",
+        "leadership"
+      ]
     },
     {
       "id": "BUS-T07-0306",
       "version": 1,
       "domain": "business",
       "task": 7,
-      "enablers": [2],
+      "enablers": [
+        2
+      ],
       "approach": "predictive",
       "type": "single",
       "interaction": "single",
       "difficulty": 1,
       "stem": "Vous êtes chef de projet pour la construction d'une ligne de tramway pour la métropole de Corvelle. Le plan de management du projet est approuvé et les travaux de voirie ont commencé. Le sponsor, qui portait le projet depuis son lancement, vient d'être nommé dans une autre collectivité. Sa successeure, Adaeze Morvan, arrive de la direction des finances et n'a pas participé aux arbitrages initiaux sur le tracé et le budget. Elle prend ses fonctions la semaine prochaine. Que doit faire le chef de projet en PREMIER ?",
       "options": [
-        { "id": "a", "text": "Rencontrer la nouvelle sponsor pour lui présenter l'analyse de rentabilité (business case) et l'état du projet, et recueillir ses attentes." },
-        { "id": "b", "text": "Lui transmettre le plan de management, le registre des risques et les derniers rapports d'avancement afin qu'elle les étudie avant le prochain comité." },
-        { "id": "c", "text": "Demander à l'ancien sponsor de rester associé aux décisions jusqu'à la fin des travaux de voirie, pour assurer la continuité." },
-        { "id": "d", "text": "Poursuivre l'exécution selon le plan, la charte du projet restant valide tant que la nouvelle sponsor ne la remet pas en cause." }
+        {
+          "id": "a",
+          "text": "Rencontrer la nouvelle sponsor pour lui présenter l'analyse de rentabilité (business case) et l'état du projet, et recueillir ses attentes."
+        },
+        {
+          "id": "b",
+          "text": "Lui transmettre le plan de management, le registre des risques et les derniers rapports d'avancement afin qu'elle les étudie avant le prochain comité."
+        },
+        {
+          "id": "c",
+          "text": "Demander à l'ancien sponsor de rester associé aux décisions jusqu'à la fin des travaux de voirie, pour assurer la continuité."
+        },
+        {
+          "id": "d",
+          "text": "Poursuivre l'exécution selon le plan, la charte du projet restant valide tant que la nouvelle sponsor ne la remet pas en cause."
+        }
       ],
       "correct": "a",
       "distractorRationale": {
@@ -175,7 +318,244 @@
       },
       "explanation": "Un changement de sponsor est un changement organisationnel à fort impact : le sponsor porte l'analyse de rentabilité, arbitre et défend le projet auprès de la direction. La nouvelle sponsor n'a pas participé aux arbitrages initiaux et vient des finances : elle aura probablement un regard différent sur le budget. Le chef de projet prend l'initiative d'une rencontre pour lui présenter les raisons du projet, son état, ses risques et les décisions passées, et pour comprendre ses attentes. Il met ensuite à jour le registre des parties prenantes et le plan de communication. Transmettre des documents seuls, prolonger l'ancien sponsor ou attendre sont des réponses passives ou confuses. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
       "rule": "Nouveau sponsor : le rencontrer rapidement pour lui transmettre le business case et l'état du projet, et comprendre ses attentes.",
-      "tags": ["changement-org", "gouvernance"]
+      "tags": [
+        "changement-org",
+        "gouvernance"
+      ]
+    },
+    {
+      "id": "BUS-T07-0307",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [
+        1,
+        2
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Paysolis, un éditeur de logiciels de paie. Votre équipe Scrum doit adopter un assistant de programmation fondé sur l'intelligence artificielle, choisi par le directeur technique, Lars Nkemelu, pour accélérer les livraisons. Après deux sprints, la moitié des développeurs ne l'utilisent pas. En rétrospective, ils évoquent une rumeur : le tableau de bord d'usage de l'outil servirait à comparer leur productivité individuelle lors des entretiens annuels, en vue d'une réduction d'effectifs. Personne à la direction n'a démenti ni confirmé. Quelle est la MEILLEURE action ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proposer aux développeurs de définir en rétrospective un accord de travail sur l'usage de l'assistant, testé pendant un sprint."
+        },
+        {
+          "id": "b",
+          "text": "Exposer ces craintes au directeur technique et lui demander de clarifier devant l'équipe l'usage prévu des données produites par l'outil."
+        },
+        {
+          "id": "c",
+          "text": "Organiser une formation avancée à l'assistant pour montrer aux développeurs, sur des cas réels, le temps qu'il leur ferait gagner."
+        },
+        {
+          "id": "d",
+          "text": "Laisser chaque développeur libre d'utiliser ou non l'assistant, l'équipe autogérée restant maîtresse de ses pratiques de travail."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "C'est une bonne pratique, mais elle vient trop tôt : tant que la rumeur sur l'évaluation individuelle n'est pas levée, les développeurs n'expérimenteront pas sincèrement un outil qui pourrait servir contre eux.",
+        "c": "Les développeurs ne doutent pas des capacités de l'outil : ils craignent l'usage de ses données. Une formation ne répond pas à cette crainte.",
+        "d": "L'autogestion porte sur le comment, mais l'adoption de l'outil est une décision de l'organisation ; renoncer à l'accompagner laisse aussi la rumeur intacte."
+      },
+      "explanation": "La résistance n'a rien à voir avec la maîtrise de l'outil : elle vient d'une crainte précise, l'utilisation des données d'usage de l'IA pour évaluer et peut-être licencier. Seul le directeur technique, qui a choisi l'outil, peut dire comment ces données seront utilisées. Le chef de projet, en leader-serviteur, lève l'obstacle : il lui expose les craintes et lui demande une clarification transparente devant l'équipe, ce qui touche aussi à l'éthique de l'usage des données. Une fois ce point clarifié, l'équipe pourra définir en rétrospective un accord de travail (working agreement) et expérimenter : c'est la bonne étape suivante, pas la première. Former ou laisser chacun libre ne traite pas la cause. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Crainte liée à un outil d'IA : faire clarifier par la direction l'usage des données avant de demander à l'équipe d'expérimenter.",
+      "tags": [
+        "ia",
+        "changement-org",
+        "ethique"
+      ]
+    },
+    {
+      "id": "BUS-T07-0308",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [
+        2
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une chef de projet, Ingrid Valdés, dirige pour l'ONG Terres Solidaires le déploiement d'un système de suivi des distributions alimentaires dans six pays. Le projet suit une approche prédictive, et le plan de transition prévoit le transfert du système au département des opérations terrain. Au quatrième mois, le conseil d'administration a annoncé une réorganisation qui répartit ce département entre trois directions régionales. Ingrid a poursuivi l'exécution sans modifier ses plans. Au moment du transfert, aucune direction régionale n'accepte de prendre en charge le système ni son budget de maintenance. Qu'aurait-il fallu faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accélérer la livraison du système afin d'achever le transfert au département des opérations terrain avant que sa répartition ne soit effective."
+        },
+        {
+          "id": "b",
+          "text": "Demander au conseil d'administration de reporter la réorganisation jusqu'à la fin du projet, pour préserver le plan de transition approuvé."
+        },
+        {
+          "id": "c",
+          "text": "Dès l'annonce, évaluer l'impact de la réorganisation sur les parties prenantes et la transition, et identifier les futurs responsables."
+        },
+        {
+          "id": "d",
+          "text": "Inscrire la réorganisation au registre des risques et constituer une réserve pour aléas destinée à financer la maintenance après le transfert du système."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Livrer plus vite à une entité appelée à disparaître ne crée pas de propriétaire durable : le problème de prise en charge réapparaîtrait quelques semaines plus tard.",
+        "b": "La réorganisation relève de la stratégie de l'ONG et dépasse l'autorité du projet : c'est au projet de s'adapter, pas l'inverse.",
+        "d": "La réorganisation annoncée n'est plus une incertitude mais un fait, et une réserve financière ne répond pas à la vraie question : qui prendra le système en charge."
+      },
+      "explanation": "L'erreur d'Ingrid est d'avoir traité la réorganisation comme un événement extérieur au projet. Or elle supprimait le bénéficiaire prévu par le plan de transition. Dès l'annonce, le chef de projet devait évaluer son impact : nouveaux interlocuteurs à inscrire au registre des parties prenantes (stakeholder register), futurs responsables du système et de son budget de maintenance, critères d'acceptation et plan de transition à revoir, au besoin par une demande de changement. Il aurait ainsi pu associer les trois directions régionales bien avant le transfert. Accélérer la livraison ou demander de reporter la réorganisation ne règle pas la question de la propriété ; une réserve pour aléas traite un fait comme un risque. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Réorganisation annoncée : vérifier tout de suite qui recevra et exploitera les livrables, et adapter le plan de transition.",
+      "tags": [
+        "changement-org",
+        "transition"
+      ]
+    },
+    {
+      "id": "BUS-T07-0309",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [
+        1,
+        2
+      ],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Fendral Automotive, un équipementier qui passe d'une organisation prédictive par services à des équipes produit agiles. Le programme de transformation avance par itérations de six semaines. Après deux itérations, chaque équipe produit a son Product Owner, mais les chefs de service continuent d'affecter les ingénieurs à des tâches urgentes, et les primes restent calculées sur le respect de jalons individuels. Plusieurs chefs de service disent ne plus savoir quel sera leur rôle. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Demander à la direction générale de retirer aux chefs de service toute autorité sur les ingénieurs affectés aux équipes produit."
+        },
+        {
+          "id": "b",
+          "text": "Associer les chefs de service à la définition de leur futur rôle, par exemple le développement des compétences et la levée des obstacles."
+        },
+        {
+          "id": "c",
+          "text": "Accélérer la transformation en convertissant tous les services restants lors de la prochaine itération, afin de clarifier l'organisation."
+        },
+        {
+          "id": "d",
+          "text": "Organiser pour les chefs de service une formation aux rôles Scrum afin qu'ils comprennent la place et les responsabilités du Product Owner."
+        },
+        {
+          "id": "e",
+          "text": "Proposer à la direction des ressources humaines de revoir le calcul des primes pour valoriser les résultats obtenus par les équipes produit."
+        }
+      ],
+      "correct": [
+        "b",
+        "e"
+      ],
+      "distractorRationale": {
+        "a": "Retirer l'autorité par décision de la direction renforce l'inquiétude des chefs de service et transforme leur incertitude en opposition, sans leur offrir de place dans la nouvelle organisation.",
+        "c": "Étendre la transformation alors que les freins culturels et structurels des premières équipes ne sont pas levés multiplierait les mêmes difficultés.",
+        "d": "Les chefs de service connaissent sans doute déjà le rôle du Product Owner ; leur difficulté est de savoir quel sera le leur, ce qu'une formation aux rôles Scrum ne règle pas."
+      },
+      "explanation": "Deux freins apparaissent. Le premier est humain : les chefs de service perdent leur rôle d'affectation sans savoir ce qui le remplace, et continuent donc d'agir comme avant. Les associer à la définition de leur futur rôle (développement des compétences, levée des obstacles, soutien aux équipes) transforme une menace en perspective. Le second est structurel : des primes fondées sur des jalons individuels contredisent le travail en équipe produit. Le chef de projet n'a pas autorité sur ce système de rémunération : il le signale et propose son évolution à la direction des ressources humaines, qui en est responsable. Retirer l'autorité, accélérer ou former au Scrum ne traite aucune de ces deux causes. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Transformation agile : donner un nouveau rôle aux managers intermédiaires et aligner les incitations sur le travail d'équipe.",
+      "tags": [
+        "changement-org",
+        "leadership",
+        "tailoring"
+      ]
+    },
+    {
+      "id": "BUS-T07-0310",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [
+        2
+      ],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Biovance, un laboratoire pharmaceutique qui remplace ses cahiers de laboratoire papier par un cahier de laboratoire électronique. Le projet est hybride : le déploiement se fait par vagues planifiées avec jalons, et les écrans sont ajustés en itérations de trois semaines. La première vague, dans le service d'analyse, démarre dans un mois. La sponsor souhaite pouvoir dire, trois mois après chaque vague, si le changement est réellement adopté. Quelle est la MEILLEURE action avant le démarrage de la vague ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prévoir une enquête de satisfaction à la fin de la formation de chaque vague pour mesurer l'accueil réservé au nouvel outil."
+        },
+        {
+          "id": "b",
+          "text": "Définir avec les responsables du service des indicateurs d'adoption, en mesurer le niveau de départ et fixer avec eux les cibles attendues."
+        },
+        {
+          "id": "c",
+          "text": "Attendre les premières semaines d'usage pour choisir les indicateurs les plus parlants à partir des données réellement disponibles."
+        },
+        {
+          "id": "d",
+          "text": "Demander à l'éditeur du logiciel le nombre de connexions par utilisateur, qui sera communiqué chaque mois à la sponsor."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La satisfaction après une formation mesure l'accueil de la formation, pas l'usage durable du cahier électronique trois mois plus tard.",
+        "c": "Sans niveau de départ mesuré avant la vague, il sera impossible de montrer une évolution ; choisir les indicateurs après coup expose aussi à retenir ceux qui arrangent.",
+        "d": "Le nombre de connexions indique un accès à l'outil, pas l'abandon du papier ni la qualité des saisies : c'est un indicateur d'adoption trompeur."
+      },
+      "explanation": "Pour pouvoir dire si un changement est adopté, il faut décider à l'avance de ce que l'on mesure et partir d'un point de référence. Le chef de projet définit donc, avec les responsables du service d'analyse qui connaissent le travail réel, des indicateurs d'adoption : part des essais consignés dans le cahier électronique, abandon des cahiers papier, complétude des saisies, recours au support. Il mesure leur niveau de départ avant la vague et fixe des cibles. Ces mesures serviront aussi à ajuster les écrans pendant les itérations et à préparer les vagues suivantes. Une enquête de satisfaction ou des connexions ne mesurent pas l'adoption, et attendre prive de point de comparaison. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Mesure de l'adoption : définir les indicateurs d'usage et leur niveau de départ avant le déploiement, avec les responsables métier.",
+      "tags": [
+        "changement-org",
+        "valeur",
+        "conformite"
+      ]
+    },
+    {
+      "id": "BUS-T07-0311",
+      "version": 1,
+      "domain": "business",
+      "task": 7,
+      "enablers": [
+        2
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Solvenna Énergies pour la construction d'une centrale photovoltaïque de 40 MW. Le plan de management est approuvé, et toute modification du périmètre doit être soumise au comité de contrôle des changements (CCB). Après la fusion de Solvenna avec le groupe Nordheim, un nouveau sponsor, Mikael Haddad, est nommé. Lors de votre premier entretien, il vous demande oralement de supprimer le module de stockage par batteries, qui selon lui fait doublon avec un site du groupe, et de réaffecter l'équipe concernée dès lundi. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Réaffecter l'équipe dès lundi comme demandé, le sponsor ayant l'autorité nécessaire pour arbitrer le périmètre du projet."
+        },
+        {
+          "id": "b",
+          "text": "Rappeler au sponsor que le périmètre a été validé avant la fusion et lui proposer de maintenir le module de stockage jusqu'à la fin du projet."
+        },
+        {
+          "id": "c",
+          "text": "Informer le comité de pilotage de la demande du nouveau sponsor afin qu'il confirme ou non ce changement d'orientation du projet."
+        },
+        {
+          "id": "d",
+          "text": "Analyser l'impact de la suppression sur les coûts, les délais, les risques et les bénéfices, puis soumettre une demande de changement au CCB."
+        }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le sponsor a de l'influence sur le périmètre, mais le plan impose le passage par le CCB : réaffecter l'équipe sur une demande orale contourne la maîtrise intégrée des changements.",
+        "b": "La fusion peut légitimement modifier la stratégie : défendre le périmètre initial par principe revient à résister au changement organisationnel au lieu de l'évaluer.",
+        "c": "Contourner le sponsor en saisissant le comité de pilotage est une escalade prématurée et lui retire la confiance qu'exige une relation qui commence."
+      },
+      "explanation": "Après une fusion, il est normal qu'un nouveau sponsor veuille aligner le projet sur la stratégie du groupe, et sa demande peut être fondée. Mais le plan de management fixe la règle : toute modification du périmètre passe par le comité de contrôle des changements. Le chef de projet soutient donc le changement sans le subir : il analyse l'impact de la suppression du stockage (coûts déjà engagés, contrats, délais, risques, bénéfices attendus, rentabilité de la centrale), puis soumet une demande de changement au CCB, qui décidera en connaissance de cause. Exécuter sur parole est la réponse la plus tentante, car le sponsor est légitime ; elle contourne pourtant le processus que le plan impose. Résister ou saisir le comité de pilotage sont inadaptés. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Même demandé par le sponsor après une fusion, un changement de périmètre en prédictif passe par l'analyse d'impact et le CCB.",
+      "tags": [
+        "changement-org",
+        "gouvernance",
+        "durabilite"
+      ]
     }
   ]
 }

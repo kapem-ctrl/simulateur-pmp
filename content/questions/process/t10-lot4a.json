@@ -163,6 +163,156 @@
       "explanation": "La bonne réponse est b. La libération des ressources fait partie de la clôture. En leader-serviteur, le chef de projet reconnaît le travail accompli, en particulier l'effort supplémentaire du dernier mois, par une célébration ou un moment de reconnaissance (recognition) avec l'équipe. Comme les membres ont été prêtés par leurs services, il transmet aussi aux responsables hiérarchiques un retour factuel sur la contribution de chacun, utile à leur évaluation et à leur évolution. Cette attention favorise la motivation et la disponibilité des personnes pour de futurs projets. Garder l'équipe sans besoin réel ou la libérer par simple courriel néglige cette dimension humaine de la clôture. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
       "rule": "Libérer l'équipe, c'est aussi reconnaître et célébrer, puis informer les managers de la contribution de chacun.",
       "tags": ["leadership"]
+    },
+    {
+      "id": "PRO-T10-0307",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [4],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez un producteur d'énergie pour la construction d'un parc éolien terrestre, piloté selon un plan de management du projet approuvé. Les éoliennes sont en service et le sponsor a signé l'acceptation du projet. Il reste à clore le contrat à prix forfaitaire du constructeur des fondations : ses travaux sont acceptés et sa facture de solde est arrivée, mais le bilan carbone du chantier, livrable exigé par une clause environnementale du contrat, n'a pas été remis. Le fournisseur promet de l'envoyer « d'ici quelques semaines ». Le service achats veut payer le solde pour clore le dossier avant la fin de l'exercice. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Payer le solde pour respecter l'exercice comptable, puis relancer le fournisseur par écrit jusqu'à la réception du bilan carbone." },
+        { "id": "b", "text": "Appliquer les pénalités prévues pour livrable manquant et clore le dossier, sans attendre le bilan carbone promis par le fournisseur." },
+        { "id": "c", "text": "Réclamer par écrit le bilan carbone avec une échéance et, selon les modalités du contrat, lier le paiement du solde et la clôture à sa remise." },
+        { "id": "d", "text": "Mener un audit des approvisionnements sur ce contrat afin de comprendre pourquoi le livrable environnemental n'a pas été remis." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Payer le solde avant d'avoir reçu tous les livrables fait perdre le principal levier pour obtenir le bilan carbone, et le contrat n'est pas réellement exécuté.",
+        "b": "Les pénalités ne remplacent pas le livrable : l'entreprise a besoin du bilan carbone pour ses engagements environnementaux. Clore le contrat sans lui laisse une obligation non remplie.",
+        "d": "L'audit des approvisionnements (procurement audit) est utile pour capitaliser, mais il intervient au moment de la clôture et ne règle pas le livrable manquant."
+      },
+      "explanation": "La bonne réponse est c. Avant de clore un contrat, le chef de projet vérifie que toutes les obligations sont remplies, y compris les livrables documentaires. Ici, le bilan carbone fait partie du périmètre contractuel du contrat à prix forfaitaire (firm fixed price) : son absence empêche la clôture du contrat. La démarche consiste à le réclamer formellement, avec une échéance, et à appliquer les modalités prévues au contrat, qui permettent en général de lier le paiement du solde à la remise de tous les livrables. Le souhait des achats de clore avant la fin de l'exercice est compréhensible, mais payer d'abord ferait perdre le levier. L'audit des approvisionnements et les pénalités viennent ensuite, si nécessaire. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Clôture de contrat : tous les livrables, documentaires compris, sont reçus avant le paiement du solde et la lettre de clôture.",
+      "tags": ["contrats", "durabilite"]
+    },
+    {
+      "id": "PRO-T10-0308",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [4],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Une équipe agile termine pour la mutuelle d'assurance Orvia une application de déclaration de sinistres. Pour préparer le rapport final de retours d'expérience, le Scrum Master, Kenji Morita, propose de copier les notes des douze rétrospectives dans un assistant d'IA générative grand public, qui en tirerait une synthèse en quelques minutes. Ces notes contiennent des noms de collègues, des remarques sur des tensions entre personnes et quelques extraits de dossiers d'assurés cités en exemple. La politique de l'entreprise réserve les données personnelles aux outils internes approuvés. Quelle est la MEILLEURE réponse du chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Accepter la proposition de Kenji en lui demandant de relire attentivement la synthèse produite avant de la publier dans l'espace documentaire de la mutuelle." },
+        { "id": "b", "text": "Renoncer à toute synthèse assistée et se contenter d'archiver les notes brutes des douze rétrospectives dans le dossier du projet." },
+        { "id": "c", "text": "Demander au délégué à la protection des données d'autoriser à titre exceptionnel l'outil grand public pour ce seul rapport de clôture." },
+        { "id": "d", "text": "Anonymiser les notes, passer par un outil approuvé, faire valider la synthèse par l'équipe et la verser au référentiel." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La relecture humaine est nécessaire, mais elle vient trop tard : les noms et les données d'assurés auraient déjà été transmis à un outil non approuvé.",
+        "b": "Des notes brutes, contenant des données personnelles et des remarques nominatives, sont difficilement exploitables et ne devraient pas être archivées telles quelles.",
+        "c": "Demander une dérogation pour contourner la politique n'est pas justifié, alors qu'il existe des outils approuvés et qu'on peut anonymiser les notes."
+      },
+      "explanation": "La bonne réponse est d. Les retours d'expérience (lessons learned) finaux doivent être exploitables par d'autres projets : c'est leur valeur en tant qu'actifs organisationnels. L'IA peut accélérer la synthèse, mais pas au prix de la conformité. Les notes contiennent des données d'assurés et des remarques nominatives : il faut les anonymiser, utiliser un outil approuvé par l'entreprise, faire vérifier la synthèse par l'équipe (contrôle humain des résultats de l'IA, qui préserve aussi la confiance construite en rétrospective), puis l'archiver dans le référentiel des retours d'expérience (lessons learned repository). Le chef de projet encourage ainsi l'usage de l'IA dans un cadre maîtrisé, au lieu de l'interdire ou de contourner la politique. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Retours d'expérience avec l'IA : données anonymisées, outil approuvé, validation humaine, puis archivage dans le référentiel.",
+      "tags": ["ia", "conformite"]
+    },
+    {
+      "id": "PRO-T10-0309",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [1, 2, 3],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "Une cheffe de projet, Marisol Quispe, conduit pour un groupe agroalimentaire le déploiement d'un système de traçabilité des lots dans quatre usines. Le projet est hybride : une usine par phase, avec une revue de phase (phase gate) à la fin de chacune, et un logiciel amélioré par itérations entre les phases. L'usine pilote utilise le système depuis trois semaines. Le contrat de l'intégrateur couvre les quatre usines. La revue de phase a lieu vendredi, et l'équipe de la deuxième usine attend le feu vert pour démarrer. Quelles sont les deux actions les plus appropriées pour clore cette phase ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Clore le contrat de l'intégrateur et le renégocier pour les trois usines suivantes, en y intégrant les enseignements du pilote." },
+        { "id": "b", "text": "Présenter à la revue de phase les résultats du pilote au regard des critères de sortie, et obtenir la décision formelle de passage." },
+        { "id": "c", "text": "Libérer l'ensemble de l'équipe projet, puisque le pilote fonctionne et que chaque usine disposera de sa propre équipe locale." },
+        { "id": "d", "text": "Organiser les retours d'expérience du pilote après le déploiement de la deuxième usine, afin de comparer deux sites." },
+        { "id": "e", "text": "Vérifier avec le directeur de l'usine pilote que ses équipes exploitent le système en autonomie avant le départ de l'équipe projet." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Le contrat couvre les quatre usines et reste en cours : le clore à la fin de la première phase créerait une rupture inutile. Les enseignements se traitent par la maîtrise des changements si besoin.",
+        "c": "Le projet n'est pas terminé : seule la phase pilote se clôt. L'équipe projet est nécessaire pour les trois usines suivantes.",
+        "d": "Les enseignements du pilote doivent servir dès la deuxième usine : les recueillir après coup ferait répéter les mêmes erreurs."
+      },
+      "explanation": "Les bonnes réponses sont b et e. Clore une phase n'est pas clore le projet. À la revue de phase, Marisol présente les résultats du pilote au regard des critères de sortie (exit criteria) convenus et obtient l'approbation formelle des parties prenantes, qui autorise ou non le passage à la deuxième usine. Elle valide aussi la préparation à la transition (transition readiness) du site pilote : ses équipes doivent exploiter le système en autonomie avant que l'équipe projet se concentre sur l'usine suivante. Le contrat de l'intégrateur, qui couvre les quatre usines, reste ouvert ; l'équipe projet reste mobilisée ; les retours d'expérience du pilote se recueillent maintenant pour servir dès la phase suivante. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Fin de phase : critères de sortie et décision de passage, transition du site validée ; contrats et équipe du projet restent en place.",
+      "tags": ["gouvernance", "transition"]
+    },
+    {
+      "id": "PRO-T10-0310",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [4],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet d'une équipe agile qui a livré à un réseau d'offices de tourisme une plateforme de réservation d'activités. Le Product Owner a accepté le dernier incrément, et le service informatique du réseau assure désormais l'exploitation. Deux développeurs indépendants ont travaillé jusqu'au bout sous contrat en temps et matériel (T&M). Quelques éléments de faible priorité restent dans le backlog produit, et le réseau envisage une seconde version l'an prochain. Il reste deux semaines avant la fin officielle du projet. Quelles sont les deux actions de clôture les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Animer une rétrospective finale sur l'ensemble du projet et verser ses enseignements dans le référentiel de l'organisation." },
+        { "id": "b", "text": "Supprimer les éléments restants du backlog produit, puisque le projet se termine et que l'équipe va être dissoute." },
+        { "id": "c", "text": "Prolonger de deux semaines les contrats des deux indépendants pour qu'ils restent disponibles en cas d'incident." },
+        { "id": "d", "text": "Vérifier les heures facturées par les indépendants et la remise de leur documentation, puis clore leurs contrats par écrit." },
+        { "id": "e", "text": "Demander à chaque membre de rédiger seul un bilan individuel, pour éviter qu'une rétrospective collective ne ravive des tensions." }
+      ],
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "Les éléments restants ont de la valeur pour la seconde version envisagée : le backlog se remet au Product Owner ou à l'organisation, il ne se supprime pas.",
+        "c": "L'exploitation est assurée par le service informatique : prolonger des contrats T&M sans besoin identifié engage des coûts inutiles.",
+        "e": "Des bilans isolés ne remplacent pas l'échange collectif qui fait émerger les enseignements ; le cadre de la rétrospective sert justement à traiter les tensions sereinement."
+      },
+      "explanation": "Les bonnes réponses sont a et d. La clôture conclut plusieurs volets. Volet connaissances : une rétrospective finale, qui porte sur l'ensemble du projet et non sur le seul dernier sprint, produit des retours d'expérience (lessons learned) à verser dans le référentiel de l'organisation, au bénéfice de la future seconde version. Volet approvisionnement : pour un contrat en temps et matériel, le chef de projet vérifie les heures facturées et la remise des livrables convenus, ici la documentation, puis clôt formellement chaque contrat. Le backlog restant n'est pas supprimé mais remis au Product Owner, et l'équipe n'est pas maintenue sans besoin. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Clôture agile : rétrospective finale sur tout le projet, contrats vérifiés et clos par écrit, backlog restant remis au PO.",
+      "tags": ["contrats", "backlog"]
+    },
+    {
+      "id": "PRO-T10-0311",
+      "version": 1,
+      "domain": "process",
+      "task": 10,
+      "enablers": [3],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez, selon un plan de management du projet, le déploiement d'un système de facturation chez un opérateur télécom. Le plan de transition fixe deux critères de fin de l'accompagnement : moins de 10 incidents critiques par semaine pendant deux semaines consécutives, et au moins 80 % des incidents résolus par l'exploitation seule. D'après le graphique, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "line",
+        "title": "Accompagnement après mise en service",
+        "xLabel": "Semaine",
+        "yLabel": "Nombre ou %",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+        "series": [
+          { "name": "Incidents critiques", "values": [42, 30, 21, 14, 9, 11, 8, 7] },
+          { "name": "% résolus par l'exploitation", "values": [10, 20, 35, 50, 60, 62, 64, 65] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Prononcer la fin de l'accompagnement et transférer le système, puisque les incidents critiques sont sous le seuil depuis deux semaines." },
+        { "id": "b", "text": "Analyser avec l'exploitation pourquoi son autonomie plafonne, cibler la formation et informer le sponsor de l'effet sur la date." },
+        { "id": "c", "text": "Prolonger de quatre semaines l'accompagnement par toute l'équipe projet, le temps que le taux de résolution atteigne 80 %." },
+        { "id": "d", "text": "Proposer à l'exploitation d'abaisser le seuil d'autonomie à 65 %, puisque la tendance des incidents critiques est favorable." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Seul le premier critère est atteint (S7 et S8). L'autonomie de l'exploitation, à 65 %, reste loin des 80 % convenus : la transition n'est pas prête.",
+        "c": "Prolonger sans comprendre pourquoi le taux stagne depuis S5 risque de ne rien changer, et mobiliser toute l'équipe est disproportionné.",
+        "d": "Abaisser le critère pour l'atteindre masque le problème : l'exploitation resterait dépendante de l'équipe projet après son départ."
+      },
+      "explanation": "La bonne réponse est b. Le graphique montre deux tendances distinctes. Les incidents critiques passent sous 10 en S7 et S8 : le premier critère est atteint. En revanche, la part d'incidents résolus par l'exploitation seule progresse vite jusqu'en S4, puis plafonne entre 60 et 65 % depuis S5, loin des 80 % fixés. La préparation à la transition (transition readiness) n'est donc pas validée. Le chef de projet cherche la cause du plafonnement avec le responsable d'exploitation (lacunes de formation, procédures, accès), met en place une action ciblée et informe le sponsor de l'effet sur la date de fin de l'accompagnement, plutôt que de transférer trop tôt ou de modifier le critère. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Transition : tous les critères convenus doivent être atteints ; si l'un plafonne, chercher la cause avant de prolonger ou de transférer.",
+      "tags": ["transition"]
     }
   ]
 }
