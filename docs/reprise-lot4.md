@@ -13,6 +13,16 @@ Chaque fichier existe déjà avec une partie de ses questions.
 - **Ajoute** les questions manquantes à la suite, avec les ids indiqués.
 - La composition finale du fichier doit correspondre à la cible ; la colonne « À ajouter » donne la différence.
 
+**Attention, le tableau date du 3 décembre.** Claude a peut-être complété certains fichiers depuis. Avant d'écrire, compte ce que contient chaque fichier et compare-le à sa **cible finale** :
+
+| Fichier | Dernier id | Cible finale (types) | Cible finale (approches) |
+|---|---|---|---|
+| people t02, process t10, business t06 | 0311 | 8 s, 2 m, 1 g | 4 p, 5 a, 2 h |
+| people t07, process t01, process t03, business t07 | 0311 | 8 s, 2 m, 1 g | 5 p, 4 a, 2 h |
+| process t06, business t04 | 0314 | 10 s, 3 m, 1 g | 5 p, 6 a, 3 h |
+
+Un fichier qui a déjà atteint sa cible et passe le validateur est terminé : n'y touche pas. Même chose pour les études de cas : n'écris que celles dont le fichier n'existe pas encore.
+
 « s » = QCM unique (`single`), « m » = réponses multiples (`multiple`), « g » = QCM sur graphique ou tableau (`graphic`). Approches : p = `predictive`, a = `agile`, h = `hybrid`.
 
 | Fichier | Ids à ajouter | À ajouter (types) | À ajouter (approches) |
