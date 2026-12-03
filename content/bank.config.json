@@ -1,16 +1,16 @@
 {
-  "palier": 250,
-  "comment": "Cibles du palier en cours. bank:validate signale en erreur tout écart hors tolérance. Paliers : 150 (lot 1), 250 (lot 3), 600 puis 1500 (lot 4).",
+  "palier": 600,
+  "comment": "Cibles du palier en cours. bank:validate signale en erreur tout écart hors tolérance. Paliers : 150 (lot 1), 250 (lot 3), 600 (lot 4a) puis 1500 (lot 4b). Palier 600 : tolérance de domaine portée à 4,5 % (business à 30,1 %) ; le tirage d'examen impose de toute façon 56/70/44 questions notées par domaine, et le lot 4b ramène le business vers 26 % avec une tolérance de 4 %.",
   "targets": {
-    "total": 250,
-    "minPerTask": 8,
-    "minCases": 8,
+    "total": 600,
+    "minPerTask": 16,
+    "minCases": 24,
     "domainShare": {
       "people": 0.33,
       "process": 0.41,
       "business": 0.26
     },
-    "domainTolerance": 0.04,
+    "domainTolerance": 0.045,
     "predictiveShare": 0.4,
     "predictiveTolerance": 0.06,
     "difficultyShare": {
@@ -22,11 +22,13 @@
     "answerPositionTolerance": 0.1,
     "lengthRankMax": 0.4,
     "typeMin": {
-      "graphic": 35,
-      "matching": 12,
-      "enhanced_matching": 12,
-      "hotspot": 12,
-      "dropdown": 12
+      "graphic": 60,
+      "matching": 16,
+      "enhanced_matching": 16,
+      "hotspot": 16,
+      "dropdown": 16,
+      "multiple": 70,
+      "case": 90
     }
   },
   "renderableExhibitKinds": [

@@ -1,0 +1,319 @@
+{
+  "domain": "business",
+  "task": 2,
+  "questions": [
+    {
+      "id": "BUS-T02-0301",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [2, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Laboratoires Vescari, qui agrandit son unité de production d'injectables stériles. Le projet est piloté en prédictif et vous terminez le plan de management avant l'approbation des références de base (baselines). Le service juridique vient de vous transmettre, sous forme d'une liste non triée, 64 obligations : bonnes pratiques de fabrication, rejets atmosphériques, sécurité des opérateurs, stockage de produits inflammables, déclarations à l'autorité sanitaire. Certaines s'appliquent pendant le chantier, d'autres seulement à la mise en exploitation. Aucune n'a encore de responsable. Quelle est la MEILLEURE façon d'intégrer ces obligations au plan ?",
+      "options": [
+        { "id": "a", "text": "Les consigner dans un registre de conformité, classées par catégorie, avec source, responsable, preuve attendue et moment de vérification." },
+        { "id": "b", "text": "Les inscrire au registre des risques avec une probabilité et un impact, afin de concentrer l'effort sur les obligations les plus exposées." },
+        { "id": "c", "text": "Confier la liste au service assurance qualité du site, qui vérifiera l'ensemble des obligations lors de la qualification finale de l'unité." },
+        { "id": "d", "text": "Soumettre la liste au sponsor pour qu'il indique celles que le projet doit respecter, compte tenu du budget déjà validé." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Une obligation légale n'est pas une incertitude à pondérer : elle s'impose. Ce sont les menaces de non-respect qui vont au registre des risques, pas les obligations elles-mêmes.",
+        "c": "Une vérification unique en fin de projet découvre les écarts trop tard, alors que plusieurs obligations s'appliquent dès le chantier.",
+        "d": "Le sponsor ne peut pas choisir quelles lois respecter. Le budget doit intégrer les obligations, et non l'inverse."
+      },
+      "explanation": "Une liste brute de 64 obligations n'est pas gérable. Le chef de projet la transforme en registre de conformité (compliance register) : chaque obligation est classée par catégorie (qualité pharmaceutique, environnement, santé et sécurité, réglementaire), reliée à sa source, à un responsable, à la preuve attendue et au moment où elle sera vérifiée (chantier ou mise en exploitation). Ce classement permet ensuite de rattacher les obligations aux exigences et à la WBS, d'en tirer les menaces de non-respect pour le registre des risques et de planifier les contrôles. Le registre des risques seul ne convient pas : une obligation n'est pas facultative selon sa probabilité. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Obligations de conformité : un registre classé par catégorie, avec responsable, preuve et moment de vérification.",
+      "tags": ["conformite", "gouvernance"]
+    },
+    {
+      "id": "BUS-T02-0302",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [1, 4],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet d'une équipe Scrum qui développe le portail de demandes d'aides sociales du département de Haute-Cèze. La loi impose que le service soit accessible aux personnes handicapées (niveau AA des règles d'accessibilité) dès sa mise en ligne, prévue dans huit sprints. Lors d'un projet précédent, un audit réalisé un mois avant l'ouverture avait imposé de reprendre 40 % des écrans. Ingrid, la Product Owner, prévoit de nouveau un audit externe avant le lancement. Les développeurs disposent d'outils de test automatisé de l'accessibilité qu'ils n'utilisent pas encore. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Recommander à Ingrid d'avancer l'audit externe au prochain sprint pour obtenir plus tôt la liste complète des écarts sur les écrans existants." },
+        { "id": "b", "text": "Proposer à l'équipe Scrum d'ajouter les critères d'accessibilité, tests automatisés compris, à sa définition de terminé (Definition of Done)." },
+        { "id": "c", "text": "Rédiger des user stories d'accessibilité pour chaque écran et les ajouter au sprint en cours afin de rattraper le retard dès maintenant." },
+        { "id": "d", "text": "Suggérer à Ingrid de réserver les deux derniers sprints à un sprint de durcissement consacré à l'accessibilité avant la mise en ligne." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un audit plus précoce est utile, mais il ne fait que constater les écarts : sans changement de pratique, les écrans des sept sprints suivants accumuleront de nouveaux défauts.",
+        "c": "Le chef de projet n'ajoute pas d'éléments au sprint en cours : le contenu du backlog produit relève de la Product Owner et le sprint backlog des développeurs.",
+        "d": "Repousser l'accessibilité en fin de projet reproduit exactement la situation du projet précédent : la reprise massive arrive au moment le plus coûteux."
+      },
+      "explanation": "L'accessibilité est ici une exigence légale qui s'applique dès l'ouverture. Le précédent projet montre qu'une vérification tardive produit une reprise massive. La meilleure technique de conformité en agile consiste à l'intégrer au travail de chaque incrément : critères d'accessibilité dans la Definition of Done et tests automatisés, pour qu'aucun élément ne soit « terminé » s'il n'est pas accessible. Le chef de projet le propose à l'équipe Scrum, qui est propriétaire de sa Definition of Done ; l'audit externe reste utile pour attester la conformité avant la mise en ligne, mais il devient une confirmation et non la découverte des écarts. Avancer l'audit est une bonne pratique, mais elle ne change pas la façon de produire. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "En agile, la conformité s'intègre à la Definition of Done de chaque incrément ; l'audit final confirme, il ne découvre pas.",
+      "tags": ["conformite", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T02-0303",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [3, 5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet de l'arrêt technique d'une unité de Chimeral, un site chimique classé. L'échéancier de référence prévoit six semaines de travaux. Le sponsor, Rafael Monteiro, vous demande de gagner neuf jours en faisant travailler les équipes de maintenance en postes de 12 heures, sept jours sur sept, pendant trois semaines. Le plan de management de la santé et de la sécurité rappelle que plusieurs interventions se font en espace confiné et que la réglementation limite la durée du travail et impose un repos hebdomadaire. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Accepter la demande du sponsor, qui a autorité sur l'échéancier, en renforçant les briefings sécurité au début de chaque poste." },
+        { "id": "b", "text": "Demander au sous-traitant de maintenance d'organiser lui-même les horaires de ses équipes, puisque le respect du droit du travail relève de sa responsabilité d'employeur." },
+        { "id": "c", "text": "Analyser l'impact de ce rythme sur les limites légales de durée du travail et sur le risque de fatigue, puis présenter au sponsor des options conformes." },
+        { "id": "d", "text": "Refuser la demande et signaler la proposition du sponsor au service des ressources humaines et à l'inspection du travail." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Des briefings ne rendent pas légal un rythme qui dépasse les limites de durée du travail ; ils réduisent à peine un risque de fatigue accru en espace confiné.",
+        "b": "Le donneur d'ordre reste coresponsable de la sécurité sur son site : déléguer l'organisation des horaires ne transfère pas la menace de non-conformité.",
+        "d": "Aucune infraction n'a été commise : signaler une simple proposition est une escalade prématurée, alors que le chef de projet peut proposer des solutions."
+      },
+      "explanation": "La compression demandée est une menace de conformité : elle dépasserait la durée légale du travail, supprimerait le repos hebdomadaire et augmenterait la fatigue sur des interventions à haut risque. Le chef de projet ne l'accepte pas en l'état, mais il ne la refuse pas non plus sans proposer d'alternative. Il analyse les conséquences du non-respect (accident grave, sanctions, arrêt du chantier par l'administration) et présente au sponsor des options conformes : équipes supplémentaires en rotation, réordonnancement des tâches, travail en parallèle (fast tracking) de certaines activités. La décision retenue suit ensuite la maîtrise intégrée des changements, car elle modifie l'échéancier de référence. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Compression d'échéancier : vérifier sa conformité (durée du travail, sécurité) avant de l'accepter, et proposer des options conformes.",
+      "tags": ["conformite", "risk-responses"]
+    },
+    {
+      "id": "BUS-T02-0304",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [1, 6],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Maison Lunel, une enseigne de prêt-à-porter dont l'équipe Scrum fait évoluer l'application de fidélité. Le backlog produit (product backlog) contient une nouvelle fonctionnalité : envoyer des offres personnalisées selon l'historique d'achat et la géolocalisation des clients en magasin. Nadia, déléguée à la protection des données (DPO), rappelle que ce traitement exige une analyse d'impact sur la protection des données (AIPD), un consentement explicite pour la géolocalisation et une durée de conservation limitée. Thibault, le Product Owner, veut démarrer les premières stories au prochain sprint. Quelles sont les DEUX meilleures actions ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Ajouter dès aujourd'hui au sprint en cours des stories de recueil du consentement, afin que les développeurs prennent de l'avance." },
+        { "id": "b", "text": "Inviter Nadia à l'affinage du backlog (backlog refinement) pour traduire ses exigences en critères d'acceptation des stories concernées." },
+        { "id": "c", "text": "Suspendre les sprints de l'équipe jusqu'à ce qu'un dossier complet de conformité au RGPD soit rédigé et validé." },
+        { "id": "d", "text": "Livrer la fonctionnalité en bêta à des clients volontaires, puis soumettre les résultats à Nadia avant l'ouverture générale." },
+        { "id": "e", "text": "Demander à Thibault d'ordonner l'analyse d'impact avant les stories qui traitent les données de géolocalisation." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Le chef de projet ne modifie pas le sprint en cours : le contenu et l'ordre du backlog relèvent du Product Owner, et le sprint backlog des développeurs.",
+        "c": "Geler toute l'équipe pour produire un dossier exhaustif est une réponse prédictive disproportionnée : les autres éléments du backlog peuvent avancer pendant l'analyse.",
+        "d": "Une bêta auprès de vrais clients traite déjà leurs données personnelles : l'analyse d'impact et le consentement doivent précéder le traitement, pas le suivre."
+      },
+      "explanation": "En agile, les exigences du règlement général sur la protection des données (RGPD, GDPR) ne s'ajoutent pas à la fin : elles entrent dans le backlog. La DPO participe à l'affinage du backlog pour que consentement, minimisation et durée de conservation deviennent des critères d'acceptation vérifiables. Le Product Owner, qui décide de l'ordre du backlog, place l'analyse d'impact avant les stories qui traitent la géolocalisation : le traitement ne doit pas commencer avant qu'elle soit faite. Le reste du travail peut avancer pendant ce temps. Le chef de projet facilite ces échanges sans prendre la place du Product Owner. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "RGPD en agile : exigences en critères d'acceptation, analyse d'impact ordonnée par le PO avant le traitement des données.",
+      "tags": ["conformite", "backlog", "securite-it"]
+    },
+    {
+      "id": "BUS-T02-0305",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour la rénovation de douze hôtels du groupe Alvora. Les travaux suivent des phases prédictives validées par un comité de contrôle des changements (CCB), et l'application de réservation est développée en sprints. La direction du groupe vient de diffuser une note : pour tenir ses engagements de durabilité publiés dans son rapport ESG, elle vise une réduction de 25 % du carbone incorporé des matériaux, « sur les projets en cours lorsque c'est possible ». Aucune loi ne l'impose aujourd'hui. Le CCB se réunit dans dix jours. Que doit faire le chef de projet en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Soumettre au CCB une demande de changement qui intègre l'objectif de 25 % aux exigences des phases de travaux restantes." },
+        { "id": "b", "text": "Considérer la note comme indicative, puisqu'aucune obligation légale ne s'applique, et poursuivre selon les références de base." },
+        { "id": "c", "text": "Demander aux conducteurs de travaux de commander dès maintenant des matériaux bas carbone pour les hôtels pas encore démarrés." },
+        { "id": "d", "text": "Clarifier avec la direction de la durabilité si l'objectif s'applique au projet, puis analyser son impact." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La demande de changement viendra probablement, mais la soumettre avant de savoir si l'objectif s'applique et ce qu'il coûte prive le CCB de l'analyse d'impact dont il a besoin.",
+        "b": "Une politique interne publiée peut engager l'organisation vis-à-vis de ses investisseurs : la classer d'office comme facultative, sans vérifier, est une erreur de catégorie.",
+        "c": "Changer les achats sans passer par la maîtrise des changements est une action unilatérale qui modifie le coût et le périmètre de référence."
+      },
+      "explanation": "Le chef de projet doit d'abord confirmer et classer l'exigence. Elle ne vient pas de la loi, mais d'un engagement ESG publié par le groupe : c'est une exigence de conformité interne qui peut engager la réputation et la relation avec les investisseurs. La formule « lorsque c'est possible » est ambiguë : il faut savoir auprès de la direction de la durabilité si le projet est concerné, sur quels hôtels et avec quelle méthode de mesure. Vient ensuite l'analyse d'impact (coût, délais, fournisseurs), puis la demande de changement au CCB. Soumettre la demande tout de suite est tentant à dix jours du comité, mais une demande sans périmètre ni impact clair ne permet pas une décision éclairée. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Nouvelle exigence ESG : confirmer son applicabilité et sa catégorie, analyser l'impact, puis passer par le CCB.",
+      "tags": ["conformite", "durabilite", "tailoring"]
+    },
+    {
+      "id": "BUS-T02-0306",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Recrutis, éditeur d'un logiciel de recrutement en mode SaaS. Une équipe Scrum prépare une fonctionnalité qui classe automatiquement les candidatures grâce à un modèle d'IA fourni par un partenaire. Wen, le Product Owner, estime que la conformité relève du partenaire, qui a fourni une attestation sur son modèle. L'équipe propose de consacrer le prochain sprint à des tests de biais sur des candidatures anonymisées. Or la réglementation européenne sur l'IA impose des obligations renforcées aux systèmes utilisés pour le recrutement, y compris pour l'entreprise qui les intègre et les commercialise. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Soutenir la proposition de l'équipe : les tests de biais réduisent le principal risque éthique et produisent des preuves utiles pour la conformité." },
+        { "id": "b", "text": "Proposer à Wen de remplacer le modèle d'IA par des règles de tri fixes, afin de placer la fonctionnalité hors du champ de la réglementation." },
+        { "id": "c", "text": "Faire déterminer avec le service juridique et Wen la catégorie de risque du système et les obligations qui s'imposent à Recrutis." },
+        { "id": "d", "text": "Demander au partenaire une attestation plus détaillée couvrant l'usage du modèle pour le recrutement." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Les tests de biais sont une bonne pratique, mais ils ne couvrent qu'une partie des obligations : sans classement préalable, l'équipe ignore ce qu'elle doit prouver (supervision humaine, documentation, information des candidats).",
+        "b": "Le choix de la solution relève du Product Owner, et ce changement de produit est décidé sur la seule base d'une hypothèse réglementaire non vérifiée.",
+        "d": "Une attestation plus complète du partenaire ne libère pas Recrutis de ses propres obligations de fournisseur du système auprès de ses clients."
+      },
+      "explanation": "Le Product Owner part d'une hypothèse fausse : intégrer et vendre un système d'IA de recrutement crée des obligations propres à l'entreprise, quelle que soit l'origine du modèle. Avant de choisir des techniques (tests de biais, supervision humaine, documentation), il faut classer le système selon la réglementation sur l'IA et identifier les obligations qui s'appliquent à Recrutis. Le chef de projet fait réaliser ce classement avec le service juridique et le Product Owner, qui pourra ensuite ordonner le backlog en conséquence. Les tests de biais restent utiles, mais ils deviennent une partie d'un ensemble de mesures, au lieu d'être pris pour une preuve suffisante. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "IA réglementée : classer d'abord le système et ses obligations, choisir ensuite les techniques de conformité.",
+      "tags": ["conformite", "ia", "env-externe"]
+    },
+    {
+      "id": "BUS-T02-0307",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour Aqualis Loisirs, qui construit un centre aquatique selon un plan de management prédictif. Deux semaines avant l'ouverture au public, la commission de sécurité constate que le désenfumage du hall ne respecte pas une norme révisée pendant le chantier et applicable à la date d'ouverture : l'autorisation d'ouvrir ne sera pas délivrée en l'état. Les travaux correctifs, estimés à 180 000 €, dépassent la réserve pour aléas (contingency reserve) restante et votre seuil d'autorité. Le directeur général, sponsor du projet, propose d'ouvrir à la date prévue et de corriger pendant l'été. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Exposer au sponsor les conséquences d'une ouverture non autorisée, puis soumettre au CCB une demande de changement fondée sur les options correctives." },
+        { "id": "b", "text": "Suivre l'arbitrage du sponsor, qui porte la responsabilité de la date d'ouverture, en consignant vos réserves par écrit dans le journal des décisions." },
+        { "id": "c", "text": "Engager les travaux correctifs cette semaine en mobilisant la réserve pour aléas, puis faire régulariser le dépassement par le CCB." },
+        { "id": "d", "text": "Faire prévoir par l'exploitant une surveillance incendie renforcée du hall pour ouvrir à la date prévue en attendant les travaux d'été." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Consigner des réserves ne dégage pas la responsabilité du chef de projet : il ne peut pas cautionner l'ouverture au public d'un établissement sans autorisation, qui expose des personnes à un danger.",
+        "c": "Agir vite est tentant, mais le coût dépasse la réserve et le seuil d'autorité : engager la dépense avant la décision du CCB contourne la maîtrise intégrée des changements.",
+        "d": "Une mesure compensatoire peut accompagner une correction, mais elle ne remplace pas l'autorisation d'ouvrir : l'établissement resterait non conforme et ouvert illégalement."
+      },
+      "explanation": "La non-conformité découverte en fin de projet a des conséquences graves : sans autorisation, ouvrir au public engage la responsabilité pénale de l'entreprise et de ses dirigeants, peut entraîner une fermeture administrative et un refus de garantie de l'assureur, et surtout expose les usagers en cas d'incendie. Le chef de projet commence donc par exposer clairement ces conséquences au sponsor, de façon honnête et documentée. Comme la correction dépasse la réserve pour aléas et son seuil d'autorité, il analyse les options avec la maîtrise d'œuvre (solutions techniques, coût, nouvelle date) et soumet une demande de changement au CCB. Le point est inscrit au journal des points à traiter (issue log), et l'absence de veille sur les normes révisées alimente les retours d'expérience. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Non-conformité de sécurité en fin de projet : exposer les conséquences, puis corriger via la maîtrise des changements si le seuil d'autorité est dépassé.",
+      "tags": ["conformite", "gouvernance", "ethique"]
+    },
+    {
+      "id": "BUS-T02-0308",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [3, 4, 6],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 3,
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Aérolis, équipementier qui développe un calculateur de cabine pour un avionneur. Le matériel suit des phases prédictives avec revues de conception, et le logiciel embarqué est développé en itérations. Le contrat avec l'avionneur impose la traçabilité de chaque composant, l'interdiction de certaines substances chimiques et le respect des règles de contrôle des exportations. Vous préparez le contrat de sous-traitance des cartes électroniques avec Fabrelec, qui achète elle-même ses composants à plusieurs fournisseurs. Quelles mesures devez-vous prévoir pour soutenir la conformité ? (Choisissez 3 réponses.)",
+      "options": [
+        { "id": "a", "text": "Reporter dans le contrat de Fabrelec les exigences du contrat principal, en l'obligeant à les imposer à ses propres fournisseurs." },
+        { "id": "b", "text": "Exiger un certificat de conformité et les preuves de traçabilité pour chaque lot livré, avec un droit d'audit chez Fabrelec." },
+        { "id": "c", "text": "Obliger Fabrelec à notifier et à faire approuver tout changement de composant ou de fournisseur avant sa mise en œuvre." },
+        { "id": "d", "text": "Prévoir des pénalités élevées qui transfèrent à Fabrelec la responsabilité des non-conformités, afin d'alléger le suivi." },
+        { "id": "e", "text": "Choisir un contrat en temps et matériel (T&M) pour pouvoir ajouter des exigences de conformité en cours de projet." },
+        { "id": "f", "text": "S'appuyer sur la déclaration de conformité annuelle de Fabrelec, dont la certification qualité couvre ces exigences." }
+      ],
+      "correct": ["a", "b", "c"],
+      "distractorRationale": {
+        "d": "Les pénalités dédommagent après coup mais ne transfèrent pas la responsabilité d'Aérolis envers l'avionneur ni ne préviennent l'écart : le suivi reste indispensable.",
+        "e": "Le type de contrat ne crée pas la conformité : un contrat T&M ferait porter le risque de coût à Aérolis sans imposer aucune exigence de traçabilité ni de substances.",
+        "f": "Une déclaration annuelle générale ne prouve rien lot par lot, et les sous-fournisseurs de Fabrelec ne sont pas couverts par sa certification."
+      },
+      "explanation": "Une sous-traitance en cascade est une menace classique pour la conformité : l'exigence se perd d'un niveau à l'autre, un sous-fournisseur change de composant sans prévenir. Le contrat doit donc répercuter les exigences du contrat principal (clauses de répercussion, flow-down clauses) jusqu'aux fournisseurs de Fabrelec, exiger des preuves pour chaque lot (certificats de conformité, traçabilité) avec un droit d'audit, et soumettre tout changement de composant ou de fournisseur à notification et approbation préalables. Ces mesures permettent de mesurer la conformité pendant le projet. Les pénalités et la certification générale du sous-traitant ne remplacent pas ce contrôle : Aérolis reste responsable devant l'avionneur. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Sous-traitance : répercuter les exigences, exiger des preuves par lot et contrôler tout changement de composant ou de fournisseur.",
+      "tags": ["conformite", "contrats"]
+    },
+    {
+      "id": "BUS-T02-0309",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [4, 7],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet à l'ONG Terre Commune, dont l'équipe agile développe en itérations de deux semaines une application d'enregistrement des bénéficiaires d'une distribution alimentaire. Le bailleur de fonds impose ses règles de protection des données et exige un rapport de conformité à chaque version livrée. Aujourd'hui, la vérification se fait à la main la veille de chaque livraison, et personne ne sait dire, en cours d'itération, où en est la conformité des fonctionnalités. Quelle est la MEILLEURE façon de mesurer et de rendre visible le niveau de conformité ?",
+      "options": [
+        { "id": "a", "text": "Rédiger chaque mois un rapport de conformité détaillé, envoyé au bailleur et à l'équipe après la clôture des itérations du mois." },
+        { "id": "b", "text": "Commander un audit externe de l'application à la fin du projet, pour disposer d'une évaluation indépendante et complète." },
+        { "id": "c", "text": "Demander à chaque développeur de confirmer par courriel, avant la livraison, que ses fonctionnalités respectent les règles du bailleur." },
+        { "id": "d", "text": "Vérifier les règles du bailleur à chaque itération et en afficher le résultat sur un radiateur d'information." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Un rapport mensuel arrive après les itérations : il constate l'état passé sans donner à l'équipe une information utile pendant son travail.",
+        "b": "Un audit final est trop tardif pour corriger à temps, et le bailleur demande un rapport à chaque version, pas seulement à la fin.",
+        "c": "Une auto-déclaration individuelle ne mesure rien d'objectif et ne rend pas l'état de conformité visible à l'équipe."
+      },
+      "explanation": "Pour mesurer la conformité en continu, l'équipe vérifie les règles du bailleur à chaque itération, idéalement par des contrôles automatisés et des critères d'acceptation, et affiche leur résultat sur un radiateur d'information (information radiator) visible de tous. Chacun sait alors, en cours d'itération, quelles fonctionnalités respectent les règles et lesquelles doivent être corrigées. Le rapport demandé par le bailleur se produit ensuite à partir de ces résultats, sans effort de dernière minute. Les rapports mensuels, l'audit final et les auto-déclarations arrivent trop tard ou ne mesurent rien d'objectif. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Mesurer la conformité en agile : vérification à chaque itération, résultat visible de toute l'équipe.",
+      "tags": ["conformite", "metriques-agiles"]
+    },
+    {
+      "id": "BUS-T02-0310",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [3, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Amara Diallo, cheffe de projet chez Ventelia, pilote en prédictif la construction d'un parc éolien terrestre. L'échéancier de référence prévoyait le montage des éoliennes en avril. Le chantier a pourtant été arrêté six semaines : l'autorisation environnementale imposait de suspendre les travaux pendant la nidification d'une espèce protégée et de faire valider un suivi écologique avant la reprise. Cette obligation figurait bien dans le dossier d'autorisation, mais elle n'avait été reprise ni dans l'échéancier ni dans les responsabilités de l'équipe. Qu'aurait-il fallu faire pour éviter cette situation ?",
+      "options": [
+        { "id": "a", "text": "Souscrire une assurance couvrant les pertes liées aux arrêts de chantier imposés par l'administration pendant les travaux." },
+        { "id": "b", "text": "Traduire chaque obligation de l'autorisation en contrainte de l'échéancier, avec un responsable désigné." },
+        { "id": "c", "text": "Ajouter à l'échéancier une marge globale de six semaines pour absorber les aléas administratifs et environnementaux du chantier." },
+        { "id": "d", "text": "Confier au bureau d'études environnemental la surveillance de l'ensemble des obligations de l'autorisation pendant les travaux." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "L'assurance transfère une partie des pertes financières, mais elle n'évite ni l'arrêt du chantier ni le non-respect de l'obligation.",
+        "c": "Une marge forfaitaire masque le problème : l'obligation était connue et datée, elle devait être planifiée, pas absorbée par une réserve générale.",
+        "d": "Le bureau d'études peut aider, mais sans intégration à l'échéancier ni responsable dans l'équipe, l'obligation reste invisible pour ceux qui planifient le montage."
+      },
+      "explanation": "L'obligation était connue : la menace venait de ce qu'elle n'avait été ni planifiée ni confiée à quelqu'un. Le chef de projet doit relire les autorisations et permis dès la planification, traduire chaque obligation en exigence ou en contrainte de l'échéancier (période d'interdiction de travaux, validation préalable à la reprise) et lui attribuer un responsable qui en suit le respect. Le montage aurait alors été planifié hors de la période de nidification, et le suivi écologique préparé à temps. L'assurance, la marge globale ou la délégation à un tiers ne remplacent pas cette intégration au plan. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Obligation réglementaire connue : la planifier comme une contrainte et lui donner un responsable.",
+      "tags": ["conformite", "durabilite"]
+    },
+    {
+      "id": "BUS-T02-0311",
+      "version": 1,
+      "domain": "business",
+      "task": 2,
+      "enablers": [5, 7],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet de l'équipe Scrum qui développe l'espace client en ligne de l'assureur Mutelia. Des analyses automatiques détectent, à chaque sprint, les écarts aux exigences de sécurité et de protection des données. L'objectif de sprint (Sprint Goal) a été atteint à chacun des six sprints. La mise en production est prévue après le sprint 8. D'après le graphique, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Écarts de conformité par sprint",
+        "xLabel": "Sprint",
+        "yLabel": "Nombre d'écarts",
+        "x": ["S1", "S2", "S3", "S4", "S5", "S6"],
+        "series": [
+          { "name": "Nouveaux écarts", "values": [7, 8, 9, 9, 10, 11] },
+          { "name": "Écarts corrigés", "values": [6, 5, 4, 3, 3, 2] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Saluer l'atteinte régulière du Sprint Goal et continuer à suivre la tendance des écarts lors des prochains sprints." },
+        { "id": "b", "text": "Demander au Product Owner de geler toute nouvelle fonctionnalité jusqu'à ce que l'ensemble des écarts soit corrigé." },
+        { "id": "c", "text": "Présenter la tendance à la rétrospective pour en chercher la cause avec l'équipe et le Product Owner, et décider de la place des corrections." },
+        { "id": "d", "text": "Signaler au responsable de la sécurité des systèmes d'information que l'équipe ne respecte plus les exigences de l'assureur." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le Sprint Goal masque une dette croissante : les écarts non corrigés s'accumulent (31 en six sprints) et compromettent la mise en production. Attendre aggrave la situation.",
+        "b": "Le gel total est une réaction disproportionnée décidée sans analyse, et l'ordre du backlog relève du Product Owner, pas d'une injonction du chef de projet.",
+        "d": "L'équipe peut traiter le problème elle-même avec les bonnes informations : alerter la sécurité avant toute analyse est une escalade prématurée qui ressemble à une dénonciation."
+      },
+      "explanation": "Le graphique montre deux tendances opposées : les nouveaux écarts augmentent de 7 à 11 par sprint, tandis que les corrections baissent de 6 à 2. Le stock d'écarts ouverts grandit à chaque sprint et atteint 31 après le sprint 6. À ce rythme, l'incrément ne sera pas conforme à la mise en production, malgré des Sprint Goals atteints. Le chef de projet rend cette tendance visible à la rétrospective (Sprint Retrospective) pour que l'équipe en cherche la cause (exigences absentes de la Definition of Done, capacité absorbée par les nouvelles fonctionnalités) et que le Product Owner décide, avec les développeurs, de la place des corrections dans le backlog. La conséquence du non-respect, un refus de mise en production ou une fuite de données, justifie d'agir maintenant. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Écarts de conformité qui s'accumulent : rendre la tendance visible et en traiter la cause avec l'équipe et le PO.",
+      "tags": ["conformite", "securite-it", "metriques-agiles"]
+    }
+  ]
+}

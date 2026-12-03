@@ -211,3 +211,20 @@ Le candidat glisse des étiquettes (`tokens`, 2 à 6) sur des emplacements du gr
 
 ### Contrôle
 `npx tsx scripts/bank-validate.ts --file questions/<domaine>/tNN-lot3.json` vérifie les zones (cohérence avec le graphique, absence de chevauchement), les correspondances, les trous et les longueurs. Pour les QCM, `npx tsx scripts/length-ranks.ts questions/<domaine>/tNN-lot3.json` montre le rang de longueur de la bonne réponse : varie-le (la bonne réponse ne doit pas être systématiquement la plus longue ni la 2ᵉ plus longue).
+
+## 14. Lot 4 : questions plus exigeantes
+
+La relecture à l'aveugle montre qu'un expert trouve la bonne réponse dans 99 % des cas : les questions sont nettes, mais souvent plus faciles que le vrai examen. Au lot 4 :
+
+- **Difficulté 3** : deux options sont de bonnes pratiques réelles ; une seule est la meilleure **dans ce contexte précis** (ordre des actions, seuil d'autorité, approche, phase du projet, rôle de la personne qui agit). Le détail décisif est dans l'énoncé, pas dans la formulation de l'option.
+- **Pas d'indice de forme** : pas de mot absolu réservé aux mauvaises options (« immédiatement », « toujours », « sans consulter ») ; les mauvaises options sont aussi nuancées et professionnelles que la bonne ; varie le rang de longueur de la bonne réponse.
+- **Distracteurs plus fins** :
+  - la bonne action au mauvais moment (par exemple mettre à jour le registre avant d'avoir analysé) ;
+  - la bonne action par la mauvaise personne (le PM qui priorise à la place du PO, le SM qui décide du périmètre) ;
+  - une action correcte en prédictif mais pas en agile, ou l'inverse ;
+  - une escalade justifiée sur le fond mais prématurée.
+- **Énoncés variés** :
+  - d'autres formulations que « Que doit faire le chef de projet en PREMIER ? », par exemple « Quelle est la MEILLEURE réponse ? », « Qu'aurait-il fallu faire ? », « Quelle est la cause la plus probable ? » ou « Quelle action le PM doit-il ÉVITER ? » (rarement) ;
+  - des situations où le PM n'est pas le seul acteur.
+- **Pas de doublon** : lis les questions existantes de ta tâche (`tNN.json`, `tNN-lot3.json`) et change de situation, de secteur et d'angle.
+- **Écriture par étapes** : écris d'abord le fichier avec la moitié des questions et valide-le, puis réécris-le en entier avec toutes les questions. Une interruption ne perd alors qu'une partie du travail.

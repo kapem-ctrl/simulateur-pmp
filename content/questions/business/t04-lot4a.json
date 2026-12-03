@@ -1,0 +1,403 @@
+{
+  "domain": "business",
+  "task": 4,
+  "questions": [
+    {
+      "id": "BUS-T04-0301",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [3, 4],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'application de virement instantané de la Banque Arvel, une banque fictive. Depuis trois jours, la chaîne d'intégration continue (continuous integration) échoue de façon aléatoire et ralentit toutes les stories du sprint. Au Daily Scrum, les développeurs (Developers) inscrivent le problème au tableau des obstacles et vous demandent de « le prendre en charge ». Théo, l'un d'eux, a écrit la plupart des scripts de cette chaîne, et aucune équipe extérieure n'intervient sur cet outil. Vous avez vous-même été développeur et pourriez corriger les scripts en une soirée. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Rappeler que la correction relève des développeurs, puis les aider à décider ensemble qui s'en charge et comment l'intégrer à leur plan du sprint." },
+        { "id": "b", "text": "Corriger vous-même les scripts dans la soirée afin que l'équipe retrouve une chaîne stable le lendemain matin, sans perdre de capacité." },
+        { "id": "c", "text": "Demander au Product Owner de retirer du sprint les stories les plus touchées, le temps que l'équipe stabilise la chaîne d'intégration." },
+        { "id": "d", "text": "Signaler le problème au responsable de l'infrastructure pour qu'il affecte un ingénieur à la stabilisation de la chaîne d'intégration." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le Scrum Master ferait le travail technique à la place de l'équipe : le problème serait réglé, mais l'équipe resterait dépendante de lui et perdrait la maîtrise de son propre outil.",
+        "c": "Le périmètre du sprint se négocie entre les développeurs et le Product Owner, et retirer des stories traite le symptôme sans lever l'obstacle, que l'équipe peut résoudre elle-même.",
+        "d": "Aucune équipe extérieure n'intervient sur la chaîne : l'escalade transfère hors de l'équipe un problème qu'elle a les compétences et la responsabilité de résoudre."
+      },
+      "explanation": "Le Scrum Master aide à faire lever les obstacles, mais il ne fait pas le travail des développeurs à leur place. Le détail décisif est dans l'énoncé : l'obstacle est interne à l'équipe, Théo connaît les scripts et aucune équipe extérieure n'est concernée. Une équipe Scrum autogérée (self-managing) décide qui fait quoi et comment ; le rôle du Scrum Master est alors de coacher, de rendre le problème visible et de vérifier qu'il est réellement traité dans le plan du sprint. Corriger lui-même les scripts serait rapide, mais créerait une dépendance et priverait l'équipe de la compétence. Le Scrum Master intervient directement lorsque l'obstacle dépasse ce que l'équipe peut résoudre seule : autre service, décision de l'organisation, ressource externe. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Obstacle que l'équipe peut résoudre : le Scrum Master coache, il ne fait pas le travail à sa place.",
+      "tags": ["scrum-roles", "leadership"]
+    },
+    {
+      "id": "BUS-T04-0302",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [2, 6],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le système de traçabilité des lots de Pharmalis, un laboratoire pharmaceutique fictif. En milieu de sprint, la responsable des affaires réglementaires et le directeur commercial sollicitent chacun directement deux développeurs : la première veut des écrans d'audit pour une inspection prévue dans deux mois, le second un export de données pour un client majeur. Les développeurs vous demandent quelle demande traiter d'abord, car chacun des deux demandeurs affirme que la sienne est « la plus urgente ». Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Trancher en faveur des écrans d'audit, car une exigence réglementaire passe avant une demande commerciale, puis l'expliquer aux deux demandeurs." },
+        { "id": "b", "text": "Orienter les deux demandeurs vers le Product Owner, qui ordonne le backlog produit, et faciliter au besoin un échange entre eux trois." },
+        { "id": "c", "text": "Laisser les deux développeurs choisir la demande qu'ils jugent la plus simple, puisque l'équipe Scrum est autogérée sur son travail." },
+        { "id": "d", "text": "Escalader le différend au sponsor, puisque deux directions se disputent la capacité de l'équipe et qu'aucune ne veut céder." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "L'argument réglementaire est sérieux, mais ordonner le travail est la responsabilité du Product Owner : le Scrum Master qui tranche prend une décision de priorité qui ne lui appartient pas.",
+        "c": "L'autogestion porte sur le comment et sur le sprint backlog, pas sur la priorité des nouvelles demandes, qui relève du Product Owner et passe par le backlog produit.",
+        "d": "L'escalade est prématurée : le cadre Scrum prévoit déjà la personne qui arbitre entre les demandes, et elle n'a pas encore été sollicitée."
+      },
+      "explanation": "Deux demandes concurrentes de parties prenantes constituent un obstacle de priorisation. En Scrum, c'est le Product Owner qui décide de l'ordre du backlog produit (product backlog) et donc de la valeur à livrer en premier ; les nouvelles demandes ne s'imposent pas aux développeurs en milieu de sprint. Le Scrum Master protège l'équipe des sollicitations directes, explique le fonctionnement aux demandeurs et peut faciliter une discussion entre eux et le Product Owner pour éclairer la décision, par exemple sur l'échéance de l'inspection. Il ne tranche pas lui-même, même avec un argument de conformité convaincant, et ne renvoie pas le choix aux développeurs. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Conflit de priorités entre demandeurs : le Scrum Master les oriente vers le Product Owner, qui ordonne le backlog.",
+      "tags": ["scrum-roles", "backlog", "conformite"]
+    },
+    {
+      "id": "BUS-T04-0303",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [3, 4],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master de l'une des quatre équipes Scrum qui développent la plateforme d'apprentissage en ligne de l'Université de Lunel, une université fictive. Chaque mise en production attend la validation des licences des composants libres (open source) par le service juridique, qui traite les demandes une fois par mois. Depuis trois sprints, des incréments terminés restent bloqués plusieurs semaines, et les trois autres Scrum Masters constatent le même blocage. Vos échanges avec la juriste chargée des validations n'ont rien changé : elle applique une procédure fixée par sa direction. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander aux développeurs de remplacer les composants libres par du code écrit en interne, pour ne plus dépendre de la validation juridique." },
+        { "id": "b", "text": "Inscrire le blocage à l'ordre du jour de la prochaine rétrospective de votre équipe, afin qu'elle propose des améliorations de son processus." },
+        { "id": "c", "text": "Porter le sujet, avec les autres Scrum Masters, auprès de la direction juridique et du management pour revoir ensemble la procédure." },
+        { "id": "d", "text": "Demander au Product Owner de reporter à la fin du semestre les stories qui reposent sur des composants libres encore non validés." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le choix technique appartient aux développeurs, pas au Scrum Master, et réécrire des composants éprouvés coûterait cher sans corriger la procédure qui bloque les quatre équipes.",
+        "b": "La rétrospective améliore le fonctionnement de l'équipe, mais la procédure est fixée par une autre direction : l'équipe n'a pas le levier pour la changer.",
+        "d": "Reporter des stories est une décision de valeur du Product Owner ; elle contourne l'obstacle sans le lever, et il réapparaîtra à chaque mise en production."
+      },
+      "explanation": "L'obstacle est organisationnel : il touche les quatre équipes, il résulte d'une procédure d'une autre direction, et le contact direct avec la juriste a déjà été tenté sans effet. L'escalade est donc justifiée : le Scrum Master aide l'organisation à lever ce qui freine la livraison de valeur, en portant le sujet au niveau qui a l'autorité de le changer, ici la direction juridique et le management. Le faire avec les autres Scrum Masters montre l'ampleur du problème, chiffrée par les incréments en attente, et permet de proposer un processus adapté, par exemple une liste de licences préapprouvées ou une validation au fil de l'eau. C'est aussi un levier de conduite du changement organisationnel. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Obstacle organisationnel hors de portée de l'équipe, contact direct épuisé : le Scrum Master le porte au niveau qui peut le lever.",
+      "tags": ["escalade", "scrum-roles", "changement-org"]
+    },
+    {
+      "id": "BUS-T04-0304",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master chez Brisa Labs, une jeune entreprise fictive qui édite un logiciel de facturation. Au quatrième jour du sprint, l'équipe de sécurité informatique coupe l'accès à l'assistant de programmation fondé sur l'IA que les développeurs (Developers) utilisent : elle a découvert que des extraits de code contenant des données de clients y étaient envoyés. Les développeurs estiment que leur rythme va baisser et que l'objectif de sprint (Sprint Goal) pourrait être compromis. Quelles actions relèvent de votre rôle ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Organiser un échange entre les développeurs et l'équipe de sécurité pour comprendre l'exigence et les conditions d'un usage conforme de l'outil." },
+        { "id": "b", "text": "Répartir à nouveau les tâches du sprint entre les développeurs en fonction de leur aisance à coder sans l'assistant d'IA." },
+        { "id": "c", "text": "Rendre l'obstacle visible au tableau des obstacles et en suivre la résolution avec l'équipe jusqu'à ce qu'il soit levé." },
+        { "id": "d", "text": "Renégocier vous-même avec le Product Owner le périmètre du sprint au nom des développeurs, afin de protéger l'objectif de sprint." },
+        { "id": "e", "text": "Réactiver l'outil sur un poste isolé du réseau de l'entreprise, le temps que l'équipe de sécurité rende sa décision définitive." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "La répartition du travail du sprint appartient aux développeurs, qui s'organisent eux-mêmes : le Scrum Master ne distribue pas les tâches.",
+        "d": "Si l'objectif de sprint est menacé, ce sont les développeurs qui renégocient le périmètre avec le Product Owner ; le Scrum Master peut faciliter, pas parler à leur place.",
+        "e": "Contourner une mesure de sécurité prise pour protéger des données de clients expose l'entreprise et viole la décision de l'équipe de sécurité, qui a l'autorité sur ce sujet."
+      },
+      "explanation": "Le blocage vient d'une décision légitime d'une autre équipe, motivée par la confidentialité des données de clients. Le Scrum Master aide à lever cet obstacle sans contourner la règle : il met en relation les développeurs et l'équipe de sécurité pour comprendre l'exigence et définir les conditions d'un usage conforme de l'IA (anonymisation, outil hébergé en interne, paramétrage). Il rend aussi l'obstacle visible (impediment board) et en suit la résolution jusqu'au bout, plutôt que de le laisser s'enliser. En revanche, la façon de s'organiser sans l'outil et la renégociation éventuelle du périmètre avec le Product Owner appartiennent aux développeurs. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Le Scrum Master facilite et rend visible l'obstacle ; les développeurs s'organisent et négocient eux-mêmes leur sprint avec le PO.",
+      "tags": ["ia", "securite-it", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T04-0305",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [1, 3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le logiciel embarqué d'un système de freinage pour Kovalen Automotive, un équipementier fictif. Nadia, la Product Owner, est mobilisée cette semaine par des essais sur piste et ne répond plus aux messages de l'équipe. Les développeurs (Developers) doivent choisir entre deux variantes du freinage d'urgence : toutes deux sont réalisables, mais elles n'apportent pas la même valeur aux constructeurs clients. Deux stories du sprint sont bloquées. Vous avez travaillé dix ans dans le freinage et l'équipe vous demande votre avis. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Indiquer à l'équipe la variante que vous recommandez d'après votre expérience du freinage, pour que les deux stories avancent dès aujourd'hui." },
+        { "id": "b", "text": "Inviter les développeurs à consulter l'ingénieur système du client, qui connaît les attentes des constructeurs, puis à informer Nadia de leur choix." },
+        { "id": "c", "text": "Signaler au responsable de Nadia qu'elle n'est pas assez disponible pour l'équipe et lui demander de désigner un autre Product Owner." },
+        { "id": "d", "text": "Joindre Nadia pour obtenir un court créneau de décision, et l'aider à organiser sa disponibilité pour l'équipe pendant les essais." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le choix porte sur la valeur pour les clients, donc sur le quoi : c'est une décision du Product Owner, pas du Scrum Master, quelle que soit son expertise du domaine.",
+        "b": "Échanger avec les parties prenantes est utile, mais l'ingénieur client éclaire la décision sans la prendre : arbitrer la valeur entre deux variantes reste la responsabilité de Nadia.",
+        "c": "L'escalade est prématurée : l'indisponibilité est ponctuelle et Nadia n'a même pas été sollicitée sur la manière de rester joignable pendant les essais."
+      },
+      "explanation": "Le détail décisif est la nature de la question bloquante : les deux variantes sont réalisables, elles diffèrent par la valeur apportée aux clients. C'est donc une décision de produit, qui appartient au Product Owner, et non une question technique que les développeurs ou le Scrum Master pourraient trancher. L'obstacle à lever est l'indisponibilité de la Product Owner : le Scrum Master évalue son impact (deux stories bloquées), obtient rapidement un créneau de décision et aide Nadia à organiser sa disponibilité, par exemple avec un point quotidien de dix minutes ou un expert à qui elle confie les clarifications tout en gardant la décision. Donner son propre avis, même éclairé, ferait du Scrum Master un décideur du périmètre. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Question de valeur bloquée : le Scrum Master rend le Product Owner disponible, il ne décide pas à sa place.",
+      "tags": ["scrum-roles", "backlog"]
+    },
+    {
+      "id": "BUS-T04-0306",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [3, 4],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe l'application de suivi des distributions alimentaires de Terre Partagée, une ONG fictive. Au Daily Scrum, Aïcha, développeuse, indique que l'interface de programmation (API) d'une association partenaire, indispensable à l'une des stories du sprint, ne répond plus depuis deux jours. Elle a laissé un message au support du partenaire, resté sans réponse. Le reste du sprint backlog peut avancer normalement. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Proposer au Product Owner d'annuler le sprint, puisque l'une des stories ne pourra pas être terminée sans l'interface du partenaire." },
+        { "id": "b", "text": "Joindre l'interlocuteur technique du partenaire pour faire lever le blocage, pendant que l'équipe avance sur le reste du sprint." },
+        { "id": "c", "text": "Attendre la rétrospective de sprint pour analyser avec l'équipe pourquoi la dépendance au partenaire n'avait pas été anticipée." },
+        { "id": "d", "text": "Demander à Aïcha de relancer le support chaque jour et de vous tenir informé de l'évolution lors du prochain Daily Scrum." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "L'annulation d'un sprint est réservée au cas où l'objectif de sprint devient obsolète ; une story bloquée sur un sprint qui avance par ailleurs ne la justifie pas.",
+        "c": "La rétrospective servira à tirer les leçons, mais attendre laisse la story bloquée : l'obstacle doit être traité maintenant.",
+        "d": "Le blocage dépend d'une organisation extérieure et les relances d'Aïcha n'ont rien donné : laisser la charge à la développeuse revient à ne pas jouer le rôle du Scrum Master."
+      },
+      "explanation": "L'obstacle vient d'un acteur extérieur à l'équipe et la développeuse a déjà tenté de le résoudre sans succès : c'est précisément le type d'obstacle (impediment) que le Scrum Master aide à lever. Il prend contact avec un interlocuteur du partenaire capable d'agir, suit la résolution et en informe l'équipe, qui continue à travailler sur le reste du sprint backlog. Cette répartition protège la concentration des développeurs et l'objectif de sprint. La question de l'anticipation des dépendances pourra être traitée ensuite en rétrospective. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Obstacle externe que l'équipe n'arrive pas à lever : le Scrum Master le prend en charge, l'équipe continue le sprint.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "BUS-T04-0307",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [1, 5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'un groupe scolaire de 14 classes pour la commune de Saint-Aurèle, en approche prédictive avec des références de base (baselines) approuvées. Le registre des risques (risk register) mentionnait le risque « découverte de vestiges archéologiques lors du terrassement », accepté passivement : aucune réserve ni plan de réponse n'avaient été prévus, la probabilité étant jugée très faible. Ce matin, le conducteur de travaux vous annonce que des fondations anciennes ont été mises au jour et que le service régional d'archéologie a suspendu le terrassement d'une partie du terrain. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Inscrire l'événement au journal des points à traiter (issue log), en évaluer l'impact avec l'équipe et définir une solution de contournement." },
+        { "id": "b", "text": "Puiser dans la réserve pour aléas (contingency reserve) pour financer les fouilles et réorganiser le terrassement des autres zones du chantier." },
+        { "id": "c", "text": "Mettre à jour le registre des risques pour relever la probabilité du risque et planifier une réponse d'atténuation pour la suite du chantier." },
+        { "id": "d", "text": "Soumettre au comité de contrôle des changements (CCB) une demande de changement pour décaler la date de livraison du groupe scolaire." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Un risque accepté passivement n'a pas de réserve pour aléas dédiée : le financement éventuel se décidera après l'analyse d'impact, au besoin sur la réserve de management avec l'accord du sponsor.",
+        "c": "Le risque s'est réalisé : il ne s'agit plus d'en relever la probabilité ni de l'atténuer, mais de le traiter comme un point à traiter.",
+        "d": "La demande de changement peut devenir nécessaire, mais elle vient après l'évaluation de l'impact et des options : la soumettre maintenant serait agir avant d'analyser."
+      },
+      "explanation": "Un risque qui se produit devient un point à traiter (issue). Ici, le risque avait été accepté passivement : il n'existe ni plan de réponse ni réserve pour aléas. Le chef de projet l'inscrit donc au journal des points à traiter avec un responsable, en évalue l'impact avec l'équipe et les parties concernées (zone suspendue, chemin critique, coûts), puis définit une solution de contournement (workaround), par exemple réorganiser le phasage pour terrasser d'abord les zones non concernées. Si l'analyse montre un effet sur les références de base, une demande de changement suivra. Le registre des risques est ensuite mis à jour, et l'événement nourrit les retours d'expérience. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Risque accepté passivement qui se réalise : point à traiter, analyse d'impact, solution de contournement.",
+      "tags": ["risk-responses"]
+    },
+    {
+      "id": "BUS-T04-0308",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [4, 6],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 3,
+      "difficulty": 2,
+      "stem": "Vous reprenez la direction du projet de dématérialisation des demandes de permis de construire d'une préfecture fictive, conduit en approche prédictive. L'audit interne relève que le journal des points à traiter (issue log) compte 38 lignes, dont la moitié sont ouvertes depuis plus de deux mois. Beaucoup portent la mention « équipe » ou « à voir » dans la colonne Responsable, et plusieurs points résolus n'ont jamais été clôturés. Le sponsor vous demande de rendre ce journal à nouveau utile pour piloter le projet. Quelles actions devez-vous mener ? (Choisissez 3 réponses.)",
+      "options": [
+        { "id": "a", "text": "Attribuer chaque point ouvert à une personne nommée, avec une date cible de résolution convenue avec elle." },
+        { "id": "b", "text": "Confier la tenue du journal au sponsor, qui a l'autorité nécessaire pour débloquer les points ouverts depuis longtemps." },
+        { "id": "c", "text": "Passer le journal en revue à chaque réunion d'avancement et y mettre à jour le statut des points avec leurs responsables." },
+        { "id": "d", "text": "Supprimer les points ouverts depuis plus de deux mois, qui ne sont visiblement plus prioritaires pour les parties prenantes." },
+        { "id": "e", "text": "Clôturer les points résolus après vérification avec les parties concernées, en consignant la solution retenue." },
+        { "id": "f", "text": "Transférer les points ouverts au registre des risques, déjà examiné à chaque séance par le comité de pilotage." }
+      ],
+      "correct": ["a", "c", "e"],
+      "distractorRationale": {
+        "b": "Le journal des points à traiter est un outil du chef de projet, qui le tient et le pilote ; le sponsor intervient pour les points qui dépassent l'autorité du chef de projet.",
+        "d": "Un point ancien n'est pas pour autant résolu : le supprimer fait disparaître un problème réel et la trace de sa gestion, ce qui va à l'encontre de l'audit.",
+        "f": "Le registre des risques suit des événements incertains ; un point à traiter s'est déjà produit et doit être suivi au journal jusqu'à sa résolution."
+      },
+      "explanation": "Le journal des points à traiter appartient au chef de projet, qui le tient à jour, mais chaque point doit avoir un responsable nommé, une personne et non « l'équipe », ainsi qu'une date cible : sans cela, personne ne se sent tenu d'agir. Le journal n'est utile que s'il est revu régulièrement avec les responsables, ce qui permet de réévaluer les points ouverts, de les relancer et, au besoin, d'escalader ceux qui dépassent votre autorité. Enfin, un point se clôture après vérification avec les parties concernées, et la solution retenue est consignée, ce qui alimente les retours d'expérience (lessons learned) et répond aux attentes de l'audit. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Journal des points à traiter : tenu par le PM, un responsable nommé et une date par point, revue régulière, clôture vérifiée.",
+      "tags": ["gouvernance", "conformite"]
+    },
+    {
+      "id": "BUS-T04-0309",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [3, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet pour l'agrandissement d'un hangar de maintenance d'Aerovia Services, une société fictive de maintenance aéronautique, en approche prédictive. La charte du projet vous autorise des écarts de deux semaines sur le délai et de 3 % sur le budget ; au-delà, la décision revient au comité de pilotage. L'autorité de l'aviation civile impose une nouvelle norme de protection incendie des hangars. Vous avez rencontré son représentant, qui a confirmé que la norme s'applique à votre chantier sans dérogation possible. Avec l'équipe, vous avez chiffré trois options : toutes entraînent un retard de cinq à huit semaines. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Retenir l'option la moins coûteuse, qui limite le retard à cinq semaines, puis présenter ce choix au comité de pilotage lors de sa prochaine séance." },
+        { "id": "b", "text": "Demander une nouvelle rencontre à l'autorité de l'aviation civile pour négocier un calendrier d'application plus souple de la norme." },
+        { "id": "c", "text": "Soumettre au comité de pilotage les trois options, leurs impacts et votre recommandation, pour qu'il décide de la réponse à retenir." },
+        { "id": "d", "text": "Poursuivre l'analyse avec l'équipe jusqu'à trouver une option qui reste dans votre tolérance de deux semaines, puis informer le comité." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Choisir une option qui entraîne cinq semaines de retard dépasse votre tolérance de deux semaines : la décision revient au comité, qui ne peut pas simplement entériner un choix déjà fait.",
+        "b": "Le représentant de l'autorité a déjà confirmé qu'aucune dérogation n'est possible : relancer la négociation retarde la décision sans perspective réelle.",
+        "d": "Les trois options chiffrées dépassent toutes la tolérance ; prolonger l'analyse retarde une escalade désormais justifiée et prive le comité du temps de décider."
+      },
+      "explanation": "L'escalade est justifiée lorsque le point à traiter dépasse le seuil d'autorité du chef de projet et que ses leviers sont épuisés. Les deux conditions sont réunies : la norme est confirmée sans dérogation par l'autorité, ce qui ferme la piste de la négociation, et toutes les options dépassent la tolérance de deux semaines fixée dans la charte. Le chef de projet ne transmet pas pour autant un problème brut : il présente au comité de pilotage (steering committee) les options analysées, leurs effets sur le délai, le coût et la conformité, et sa recommandation. Après la décision, il met à jour les plans, le journal des points à traiter et la communication. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Toutes les options dépassent votre tolérance et vos leviers sont épuisés : escaladez avec les options et une recommandation.",
+      "tags": ["escalade", "gouvernance", "env-externe"]
+    },
+    {
+      "id": "BUS-T04-0310",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [1, 3, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une cheffe de projet dirige, en approche prédictive, la migration du système de gestion des crédits d'Orsenne Banque, une banque fictive organisée en matrice. Lucas, le responsable du service des données, a réaffecté pour trois semaines l'analyste chargé de la reprise des données à une demande urgente de la direction des risques. Le jour même, la cheffe de projet a écrit au sponsor pour lui demander de faire revenir l'analyste. Le sponsor a répondu qu'il ignorait la position de Lucas et lui a demandé de régler le sujet à son niveau. Qu'aurait dû faire la cheffe de projet ?",
+      "options": [
+        { "id": "a", "text": "Demander à l'équipe de se répartir les tâches de l'analyste pendant trois semaines, afin d'éviter un conflit avec le responsable des données." },
+        { "id": "b", "text": "Inscrire la réaffectation au registre des risques et attendre la fin des trois semaines pour mesurer son impact réel sur l'échéancier." },
+        { "id": "c", "text": "Demander au service des ressources humaines de remplacer l'analyste par un prestataire externe pour la durée de son absence." },
+        { "id": "d", "text": "Rencontrer Lucas pour comprendre la demande urgente, évaluer l'impact et chercher une solution avec lui, puis escalader si besoin." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Répartir le travail sans en parler à Lucas évite le dialogue et surcharge l'équipe, sans que l'impact sur le projet ait été évalué ni partagé.",
+        "b": "La réaffectation est déjà effective : c'est un point à traiter, pas un risque, et attendre trois semaines laisse le projet subir l'obstacle.",
+        "c": "Recourir à un prestataire peut faire partie de la solution, mais le décider sans avoir parlé au responsable de la ressource contourne la personne directement concernée."
+      },
+      "explanation": "Dans une organisation matricielle, le responsable fonctionnel dispose de ses ressources ; un conflit d'affectation se règle d'abord avec lui. La cheffe de projet aurait dû rencontrer Lucas pour comprendre l'urgence de la direction des risques, lui présenter l'impact de l'absence sur le projet et chercher ensemble une solution : partage du temps de l'analyste, report d'une partie de la tâche, renfort temporaire. L'escalade au sponsor ne vient qu'ensuite, si aucun accord n'est trouvé et que l'impact dépasse ses tolérances, avec les éléments de l'analyse. En escaladant d'emblée, elle a placé le sponsor dans une position inconfortable et abîmé la relation avec un partenaire clé. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Conflit de ressource en matrice : d'abord le responsable fonctionnel, puis le sponsor si le désaccord persiste.",
+      "tags": ["escalade", "leadership"]
+    },
+    {
+      "id": "BUS-T04-0311",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [3, 5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet pour l'organisation du salon international de l'agroéquipement de Rivasol Expo, un organisateur d'événements fictif. Le projet suit un plan prédictif avec un échéancier de référence approuvé. À cinq jours de l'ouverture, une grève nationale des transporteurs routiers, que personne n'avait envisagée lors de l'identification des risques, bloque la livraison des structures de quarante stands. Les exposants concernés commencent à vous appeler pour connaître la suite. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Ajouter la grève au registre des risques (risk register) et planifier une réponse d'atténuation à présenter lors de la prochaine réunion d'avancement." },
+        { "id": "b", "text": "Inscrire le point au journal des points à traiter et élaborer avec l'équipe une solution de contournement (workaround) pour livrer les stands." },
+        { "id": "c", "text": "Informer le sponsor de la situation et lui demander de décider s'il faut reporter l'ouverture du salon ou maintenir la date prévue." },
+        { "id": "d", "text": "Engager la réserve pour aléas (contingency reserve) pour affréter des transporteurs étrangers, la livraison des stands étant critique." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La grève est déjà survenue : ce n'est plus un risque à atténuer mais un point à traiter, qui exige une réponse maintenant.",
+        "c": "Le sponsor doit être informé, mais lui demander de décider avant d'avoir cherché une solution revient à escalader un problème que le chef de projet peut d'abord traiter.",
+        "d": "La réserve pour aléas couvre les risques identifiés ; cet événement imprévu relève d'une solution de contournement, financée au besoin par la réserve de management avec l'accord du sponsor."
+      },
+      "explanation": "Un événement imprévu, absent du registre des risques, qui survient appelle une solution de contournement (workaround) : une réponse non planifiée, élaborée sur le moment pour limiter l'impact. Le chef de projet inscrit le point au journal des points à traiter avec un responsable, puis cherche avec l'équipe des options concrètes : transport ferroviaire, transporteurs non concernés par la grève, structures louées sur place. Il informe ensuite le sponsor et les exposants de la solution retenue. Une fois la crise passée, ce type d'événement externe sera ajouté au registre des risques et aux retours d'expérience pour les prochains salons. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Événement imprévu qui survient : journal des points à traiter et solution de contournement, pas de réserve pour aléas.",
+      "tags": ["risk-responses", "env-externe"]
+    },
+    {
+      "id": "BUS-T04-0312",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [3, 6],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Medivia, un fabricant fictif de dispositifs médicaux, pour le développement d'un tensiomètre connecté. Le projet est hybride : le logiciel est développé en sprints par une équipe Scrum dont Jonas est le Scrum Master, tandis que la validation clinique suit un plan prédictif avec un laboratoire externe, sous un contrat que vous gérez. Le laboratoire, qui devait fournir à chaque sprint des jeux de mesures de référence, a cessé de les livrer sans explication. Les développeurs ne peuvent plus vérifier l'algorithme et Jonas vous signale l'obstacle. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Traiter l'obstacle avec le laboratoire dans le cadre du contrat, en tenant informé Jonas, qui continue d'accompagner l'équipe dans le sprint." },
+        { "id": "b", "text": "Demander à Jonas de contacter le laboratoire pour obtenir les jeux de mesures, puisque lever les obstacles de l'équipe relève du Scrum Master." },
+        { "id": "c", "text": "Demander au Product Owner de reporter les stories de l'algorithme à un sprint ultérieur, le temps que la situation du laboratoire s'éclaircisse." },
+        { "id": "d", "text": "Proposer aux développeurs de produire des jeux de mesures simulés, afin de poursuivre la vérification de l'algorithme sans le laboratoire." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le Scrum Master aide à lever les obstacles de l'équipe, mais celui-ci relève d'un contrat que vous gérez : Jonas n'a pas l'autorité contractuelle pour agir auprès du laboratoire.",
+        "c": "Reporter les stories est une décision de valeur du Product Owner ; elle contourne l'obstacle sans le lever, alors que la validation clinique en dépend aussi.",
+        "d": "Le choix de la méthode de vérification appartient aux développeurs, et des données simulées ne remplacent pas les mesures de référence exigées pour un dispositif médical."
+      },
+      "explanation": "Le Scrum Master est bien placé pour lever la plupart des obstacles de son équipe, mais pas tous. Le détail décisif est le contrat : le laboratoire est un fournisseur sous contrat géré par le chef de projet, qui a l'autorité pour lui demander des explications, rappeler ses obligations et convenir d'un plan de rattrapage, au besoin avec le service achats. Dans un projet hybride, le chef de projet traite les obstacles qui touchent la gouvernance, les contrats ou les interfaces entre la partie prédictive et la partie agile, tandis que le Scrum Master continue de protéger l'équipe et de l'aider à avancer sur le reste du sprint. Les deux se tiennent informés. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Obstacle lié à un contrat fournisseur : le chef de projet le traite, le Scrum Master continue d'accompagner l'équipe.",
+      "tags": ["contrats", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T04-0313",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [5, 6],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "Vous dirigez le déploiement de la fibre optique dans une vallée rurale pour Altifibre, un opérateur de télécommunications fictif. Le projet est hybride : le génie civil suit un plan prédictif, et une équipe agile développe en itérations l'outil de suivi des raccordements. Le registre des risques prévoyait un refus possible de traverser une zone naturelle protégée ; ce risque, confié à Marc (risk owner), avait une réponse prévue : un tracé alternatif le long de la route départementale. L'office de l'environnement vient de refuser l'autorisation, et le maire conteste le tracé alternatif, qui gênerait la circulation pendant les travaux. Quelles actions devez-vous mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Clôturer le risque dans le registre et retirer le sujet des rapports d'avancement, puisqu'une réponse a déjà été prévue." },
+        { "id": "b", "text": "Inscrire le refus au journal des points à traiter (issue log), avec Marc comme responsable et une date cible de décision." },
+        { "id": "c", "text": "Confier le sujet à l'équipe agile, qui est autogérée, pour qu'elle propose un nouveau tracé lors de sa prochaine itération." },
+        { "id": "d", "text": "Réunir Marc, le maire et l'office de l'environnement pour convenir des modalités du tracé alternatif ou de son ajustement." },
+        { "id": "e", "text": "Lancer le tracé alternatif tel qu'il figure au plan, puisque la réponse au risque a été approuvée en amont par le comité." }
+      ],
+      "correct": ["b", "d"],
+      "distractorRationale": {
+        "a": "Un risque qui se réalise devient un point à traiter : il reste suivi et rapporté jusqu'à sa résolution, d'autant que la réponse prévue est contestée.",
+        "c": "L'équipe agile développe l'outil de suivi ; le tracé du génie civil et la négociation avec les autorités ne relèvent ni de ses compétences ni de son périmètre.",
+        "e": "La réponse prévue est légitime, mais l'appliquer sans tenir compte de l'opposition du maire, qui délivre les autorisations de voirie, exposerait le chantier à un nouveau blocage."
+      },
+      "explanation": "Le risque s'est réalisé : il devient un point à traiter (issue), inscrit au journal avec un responsable, ici le propriétaire du risque Marc, et une date cible. La réponse prévue existe, mais elle se heurte à une partie prenante clé : le maire. La gestion du point à traiter passe alors par la collaboration avec les parties concernées sur l'approche à retenir, pour mettre en œuvre le tracé alternatif dans des conditions acceptables (horaires de chantier, phasage, circulation alternée) ou l'ajuster en tenant compte des exigences environnementales. Appliquer mécaniquement le plan approuvé ou déléguer le sujet à une équipe qui n'en a ni le mandat ni les compétences ne lèverait pas l'obstacle. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Risque réalisé dont la réponse est contestée : point à traiter avec responsable, puis approche convenue avec les parties prenantes.",
+      "tags": ["risk-responses", "durabilite"]
+    },
+    {
+      "id": "BUS-T04-0314",
+      "version": 1,
+      "domain": "business",
+      "task": 4,
+      "enablers": [1, 2, 3],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Assurys, un assureur fictif, pour la refonte hybride du parcours de déclaration de sinistres : les jalons sont pilotés en prédictif et le développement avance en sprints. Le tableau ci-dessus présente les obstacles relevés cette semaine, leur impact évalué et le responsable proposé lors de la réunion de coordination. D'après le tableau, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "table",
+        "title": "Obstacles de la semaine et responsables proposés",
+        "columns": ["ID", "Obstacle", "Impact évalué", "Responsable proposé"],
+        "rows": [
+          ["O1", "Tests automatisés instables dans la chaîne d'intégration de l'équipe", "Ralentit toutes les stories ; menace l'objectif de sprint", "Yasmine (Scrum Master), qui corrigera les scripts de test"],
+          ["O2", "Demandes contradictoires du service client et du marketing sur le parcours", "Deux stories en attente d'arbitrage", "Ruben (Product Owner)"],
+          ["O3", "Budget des licences de l'outil de test de charge non validé", "Jalon de mise en service menacé ; dépasse la délégation du chef de projet", "Chef de projet, avec escalade au comité de pilotage"],
+          ["O4", "Salle de l'équipe souvent réservée par d'autres services", "Gêne modérée", "Yasmine (Scrum Master)"]
+        ],
+        "note": "Les développeurs ont écrit eux-mêmes les scripts de test de la chaîne d'intégration."
+      },
+      "options": [
+        { "id": "a", "text": "Confier O2 à Yasmine, car un désaccord entre deux services est un obstacle que la Scrum Master doit lever pour l'équipe." },
+        { "id": "b", "text": "Confier O3 aux développeurs, puisque l'outil de test de charge sert directement à leur travail et qu'ils en connaissent le besoin." },
+        { "id": "c", "text": "Revoir O1 : les développeurs prennent en charge la stabilisation des tests, et Yasmine les accompagne et suit la levée de l'obstacle." },
+        { "id": "d", "text": "Conserver les affectations proposées et traiter les quatre obstacles dans l'ordre de leur numéro au fil de la semaine." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Arbitrer entre des demandes de parties prenantes est une décision de priorité qui revient au Product Owner : l'affectation de O2 à Ruben est correcte.",
+        "b": "Les développeurs peuvent préciser le besoin, mais la validation d'un budget qui dépasse la délégation du chef de projet relève de la gouvernance du projet.",
+        "d": "O1 est l'obstacle au plus fort impact, et son affectation fait faire à la Scrum Master un travail technique qui revient à l'équipe : il faut la corriger."
+      },
+      "explanation": "Le tableau sert à vérifier deux choses : la priorité des obstacles selon leur impact, et la bonne personne pour lever chacun. O1 a l'impact le plus fort, puisqu'il ralentit toutes les stories et menace l'objectif de sprint, et son affectation est erronée : les développeurs ont écrit les scripts, la correction leur revient. La Scrum Master ne fait pas ce travail à leur place ; elle les aide à le planifier et suit la levée de l'obstacle. Les autres affectations sont cohérentes : arbitrage de priorités par le Product Owner (O2), budget hors délégation traité par le chef de projet avec escalade à la gouvernance (O3), obstacle organisationnel simple pris en charge par la Scrum Master (O4). Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Chaque obstacle à son niveau : équipe pour le technique, PO pour la priorité, SM pour l'organisationnel, PM pour la gouvernance.",
+      "tags": ["scrum-roles", "gouvernance"]
+    }
+  ]
+}

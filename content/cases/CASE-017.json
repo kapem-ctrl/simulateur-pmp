@@ -1,0 +1,154 @@
+{
+  "id": "CASE-017",
+  "version": 1,
+  "title": "Centrale de cogénération biomasse de Sarvignac",
+  "approach": "predictive",
+  "scenario": "Thermivert, filiale énergie d'un groupe coopératif, construit à Sarvignac une centrale de cogénération biomasse de 12 MW électriques et 30 MW thermiques. Elle alimentera le réseau de chaleur de la ville : 8 000 logements, un hôpital et deux lycées. Vous êtes chef de projet. Le projet suit une approche prédictive : plan de management du projet approuvé, références de base (baselines) du périmètre, des coûts et de l'échéancier, et comité de contrôle des changements (CCB) mensuel présidé par la sponsor, Ingrid Lambrecht, directrice générale. Le contrat de vente de chaleur signé avec la ville impose une mise en service industrielle au plus tard en semaine 52, début de la saison de chauffe, sous peine de pénalités journalières.\n\nNous sommes en semaine 30. Kessling Kraft, fabricant de la chaudière à grille, annonce cinq semaines de retard : le collecteur haute pression, forgé par un sous-traitant, doit être refait après un contrôle non conforme. Son contrat est à prix forfaitaire ferme (firm fixed price, FFP) ; il prévoit des pénalités de retard plafonnées à 5 % du montant et oblige le fournisseur à remettre un plan de rattrapage dans les dix jours suivant tout retard notifié. Le même jour, le fournisseur de la turbine prévient que sa livraison glissera de quatre semaines.\n\nLa subvention régionale de 9 M€ n'est versée que si la biomasse respecte des critères de durabilité vérifiés : bois tracé, certifié et issu de forêts situées à moins de 100 km. Hugo Delorme, responsable des achats, veut signer la semaine prochaine un contrat d'approvisionnement de quinze ans avec la Coopérative forestière du Vernois, la moins chère des trois offres. La coopérative n'a encore fourni aucun certificat de traçabilité ; Hugo estime qu'« on régularisera après la signature ».\n\nEnfin, Rachid Benali, responsable de l'ingénierie, et Solveig Arnesen, future directrice d'exploitation, s'opposent sur l'essai de fiabilité avant réception : 24 heures pour lui, afin de gagner du temps, 72 heures pour elle, comme le recommande l'assureur. Le plan de management de la qualité mentionne cet essai sans en fixer la durée. Lors de la dernière réunion d'équipe, devant tous, Rachid a lancé à Solveig qu'elle « protège surtout son futur poste ». La charte d'équipe, signée au lancement, pose pour règle de base : « on critique les idées, jamais les personnes ». Depuis, Solveig ne vient plus aux réunions techniques et envoie ses remarques par écrit.",
+  "exhibits": [
+    {
+      "kind": "gantt",
+      "title": "Échéancier de référence (extrait) — semaine 30",
+      "unit": "semaines",
+      "tasks": [
+        { "id": "T1", "name": "Génie civil chaudière", "start": 0, "duration": 20, "progress": 100, "critical": true },
+        { "id": "T2", "name": "Fabrication chaudière", "start": 4, "duration": 30, "progress": 75, "critical": true },
+        { "id": "T3", "name": "Montage chaudière", "start": 34, "duration": 12, "deps": ["T1", "T2"], "critical": true },
+        { "id": "T4", "name": "Livraison turbine", "start": 10, "duration": 22, "progress": 85 },
+        { "id": "T5", "name": "Montage turbine", "start": 38, "duration": 8, "deps": ["T4"] },
+        { "id": "T6", "name": "Raccordement électrique", "start": 20, "duration": 18, "progress": 55 },
+        { "id": "T7", "name": "Extension réseau de chaleur", "start": 16, "duration": 26, "progress": 50 },
+        { "id": "T8", "name": "Essais et mise en service", "start": 46, "duration": 6, "deps": ["T3", "T5", "T6", "T7"], "critical": true },
+        { "id": "T9", "name": "Mise en service industrielle", "start": 52, "duration": 0, "deps": ["T8"], "milestone": true, "critical": true }
+      ],
+      "today": 30,
+      "note": "Le montage de la turbine (T5) ne peut commencer qu'en semaine 38, quand la plateforme de la salle des machines est libérée par le génie civil. Les tâches marquées critiques sont sur le chemin critique."
+    },
+    {
+      "kind": "table",
+      "title": "Registre de conformité (extrait)",
+      "columns": ["ID", "Exigence", "Source", "Responsable", "Statut"],
+      "rows": [
+        ["C-03", "Rejets de poussières inférieurs à 10 mg/Nm³", "Arrêté préfectoral d'autorisation", "Responsable environnement", "Conforme à la conception, à mesurer aux essais"],
+        ["C-07", "Bois tracé et certifié, issu de forêts à moins de 100 km", "Convention de subvention régionale (9 M€)", "Responsable des achats", "Non vérifié : aucun certificat reçu de la Coopérative du Vernois"],
+        ["C-09", "Déclaration des équipements sous pression avant mise en service", "Réglementation des équipements sous pression", "Responsable ingénierie", "Dossier en cours"],
+        ["C-11", "Plan de circulation des camions de bois hors horaires scolaires", "Convention avec la ville", "Chef de projet", "Validé"]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-017-Q1",
+      "caseId": "CASE-017",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 8,
+      "enablers": [7, 8],
+      "approach": "predictive",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Ingrid Lambrecht vous demande si l'annonce du fournisseur de la turbine menace la mise en service de la semaine 52. D'après l'échéancier, quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Le retard est absorbé par la marge de la livraison : mettre à jour l'échéancier prévisionnel et suivre la marge restante." },
+        { "id": "b", "text": "Le retard touche le chemin critique : soumettre au CCB une demande de changement pour décaler la mise en service." },
+        { "id": "c", "text": "Le retard menace le jalon : demander au fournisseur de la turbine un transport express pour tenir la date initiale." },
+        { "id": "d", "text": "Le retard est sérieux : alerter la ville d'un possible décalage de la livraison de chaleur prévue au contrat." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "La livraison de la turbine n'est pas sur le chemin critique : décaler le jalon de référence n'est pas justifié et cette demande ferait perdre du temps au CCB.",
+        "c": "Payer un transport express accélère une tâche qui a de la marge : on dépense de l'argent sans aucun gain sur la date de mise en service.",
+        "d": "Le retard de la turbine ne menace pas la livraison de chaleur ; alerter la ville sur cette base serait une information inexacte et inquiéterait inutilement le client."
+      },
+      "explanation": "La livraison de la turbine (T4) se termine en semaine 32, mais son montage (T5) ne peut commencer qu'en semaine 38, quand la plateforme est libérée. Cette tâche dispose donc d'une marge totale (total float) de six semaines. Un retard de quatre semaines reporte la fin de livraison en semaine 36, avant le début du montage : le chemin critique et le jalon de la semaine 52 ne bougent pas. Le chef de projet analyse l'écart, met à jour l'échéancier prévisionnel (sans toucher à la référence de base) et surveille la marge restante, réduite à deux semaines, car un nouveau glissement pourrait rendre la tâche critique. Les actions qui supposent un impact sur le jalon (accélération coûteuse, demande de changement, alerte au client) reposent sur une mauvaise lecture de l'échéancier. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Retard sur une tâche avec marge : vérifier la marge totale avant d'agir ; si elle absorbe l'écart, mettre à jour la prévision et surveiller.",
+      "tags": []
+    },
+    {
+      "id": "CASE-017-Q2",
+      "caseId": "CASE-017",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 2,
+      "enablers": [3, 5, 6],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Hugo Delorme vous transmet le projet de contrat avec la Coopérative forestière du Vernois pour une signature la semaine prochaine. En tenant compte du registre de conformité, que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Laisser Hugo signer le contrat, puisque l'offre est la moins chère, et inscrire au registre une relance de la coopérative pour les certificats." },
+        { "id": "b", "text": "Faire de la remise des certificats de traçabilité une condition préalable du contrat, vérifiée avec le responsable environnement avant signature." },
+        { "id": "c", "text": "Écarter la coopérative et retenir l'offre suivante, celle d'un négociant en granulés importés déjà certifiés, pour éliminer le risque." },
+        { "id": "d", "text": "Demander à la région de confirmer par écrit que la subvention sera versée même si les certificats arrivent après la signature." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Signer un engagement de quinze ans sans preuve de conformité expose la subvention de 9 M€ ; une relance après signature laisse le fournisseur sans incitation à fournir les certificats.",
+        "c": "Exclure la coopérative sans lui demander ses preuves est prématuré, et des granulés importés risquent de ne pas respecter le critère des 100 km imposé par la subvention.",
+        "d": "Cette démarche cherche à assouplir l'exigence au lieu de s'y conformer ; elle déplace le problème vers la région sans traiter le manque de preuves."
+      },
+      "explanation": "L'exigence C-07 conditionne une subvention de 9 M€ et son statut est « non vérifié ». Signer un contrat de quinze ans sans preuves ferait d'une menace pour la conformité (compliance) une non-conformité durable, aux conséquences financières lourdes. Le chef de projet détermine les mesures nécessaires : la remise des certificats de traçabilité devient une condition du contrat, vérifiée avant signature avec le responsable environnement, et le registre de conformité est mis à jour. La coopérative reste ainsi candidate si elle prouve sa conformité, ce qui préserve l'offre la moins chère. Écarter le fournisseur sans vérification ou chercher une dérogation auprès de la région sont des réactions qui ne traitent pas la cause : l'absence de preuves. Domaine : Environnement commercial (Business Environment), tâche 2 : Planifier et gérer la conformité du projet.",
+      "rule": "Exigence de conformité non vérifiée avant un engagement : faire de la preuve une condition contractuelle, vérifiée avant signature.",
+      "tags": ["conformite", "durabilite", "contrats"]
+    },
+    {
+      "id": "CASE-017-Q3",
+      "caseId": "CASE-017",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 2,
+      "enablers": [2, 6],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Le désaccord entre Rachid Benali et Solveig Arnesen bloque la rédaction de la procédure d'essai, attendue dans trois semaines. Quelle est la MEILLEURE façon de traiter ce conflit ?",
+      "options": [
+        { "id": "a", "text": "Réunir sans attendre Rachid, Solveig et l'assureur pour fixer la durée de l'essai sur des critères techniques objectifs et la consigner." },
+        { "id": "b", "text": "Retenir une durée intermédiaire de 48 heures, l'inscrire au plan qualité et demander aux deux responsables de l'appliquer." },
+        { "id": "c", "text": "Rencontrer chacun en privé pour revenir sur la règle de la charte et comprendre ses intérêts, puis les réunir pour trancher sur des critères objectifs." },
+        { "id": "d", "text": "Signaler à la sponsor le comportement de Rachid et lui demander d'arbitrer la durée de l'essai entre l'ingénierie et l'exploitation." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La résolution sur données est la bonne méthode pour le désaccord technique, mais elle ignore la violation publique de la charte et la rupture de confiance : Solveig ne vient plus aux réunions, et une réunion à trois risque de raviver l'affrontement.",
+        "b": "Imposer un compromis arbitraire ne repose sur aucun critère et ne traite ni la règle de base enfreinte ni les intérêts des deux parties ; le conflit reviendra.",
+        "d": "Le chef de projet dispose encore de tous ses leviers ; escalader à la sponsor est prématuré et dépossède l'équipe de la solution."
+      },
+      "explanation": "Le conflit a deux dimensions. La première est technique : la durée de l'essai, que le plan qualité ne fixe pas. La seconde est relationnelle : Rachid a enfreint en public la règle de base de la charte d'équipe (team charter), et Solveig s'est retirée des réunions. Le chef de projet analyse d'abord le contexte du conflit et gère la violation de la règle : il s'entretient en privé avec chacun, rappelle la règle à Rachid et comprend les intérêts de chacun (délai pour l'un, fiabilité et exigences de l'assureur pour l'autre). Il les réunit ensuite pour une résolution collaborative (problem solving) fondée sur des critères objectifs. Réunir tout de suite les parties avec l'assureur serait légitime sur le fond, mais trop tôt : la relation dégradée compromettrait l'échange. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Conflit technique doublé d'une règle de base enfreinte : traiter d'abord la relation en privé, puis résoudre le fond ensemble sur des critères objectifs.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "CASE-017-Q4",
+      "caseId": "CASE-017",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "process",
+      "task": 5,
+      "enablers": [4, 6, 8],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Après l'annonce de Kessling Kraft, et compte tenu de son contrat et de l'échéancier, quelles sont les DEUX actions à mener en priorité ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Notifier formellement le retard à Kessling Kraft selon le contrat et exiger le plan de rattrapage dû sous dix jours." },
+        { "id": "b", "text": "Proposer à Kessling Kraft un supplément financé par la réserve pour aléas afin qu'il ajoute des équipes de fabrication." },
+        { "id": "c", "text": "Analyser avec Kessling Kraft la cause du retard et négocier des mesures de rattrapage, comme une livraison en modules." },
+        { "id": "d", "text": "Appliquer dès maintenant les pénalités de retard prévues et attendre la nouvelle date de livraison du fournisseur." },
+        { "id": "e", "text": "Préparer la résiliation du contrat et consulter les deux autres fabricants de chaudières à grille du marché." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Avec un prix forfaitaire ferme, le coût du rattrapage incombe au fournisseur ; payer un supplément avant d'avoir utilisé les leviers du contrat transfère ce risque à l'acheteur.",
+        "d": "Les pénalités, plafonnées à 5 %, ne compensent pas les pénalités dues à la ville et ne récupèrent aucune semaine ; attendre est passif alors que la tâche est critique.",
+        "e": "Changer de fabricant en semaine 30 ajouterait des mois de retard ; la résiliation est un dernier recours, pas une réponse à un premier retard."
+      },
+      "explanation": "La fabrication de la chaudière (T2) est sur le chemin critique : cinq semaines de retard décalent la mise en service au-delà de la semaine 52 et exposent Thermivert aux pénalités du contrat de chaleur. Le chef de projet gère d'abord le fournisseur par le contrat : il notifie formellement le retard, ce qui déclenche l'obligation de remettre un plan de rattrapage sous dix jours. Il évalue ensuite avec Kessling Kraft la cause (le collecteur forgé par un sous-traitant) et négocie des mesures concrètes, comme une livraison en modules qui permettrait de commencer le montage plus tôt. Avec un contrat à prix forfaitaire ferme, le risque de coût du rattrapage pèse sur le vendeur : proposer de payer, appliquer seulement les pénalités ou résilier sont des réponses moins efficaces à ce stade. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Retard d'un fournisseur au forfait sur le chemin critique : activer les clauses du contrat, puis négocier un rattrapage à sa charge.",
+      "tags": ["contrats"]
+    }
+  ]
+}

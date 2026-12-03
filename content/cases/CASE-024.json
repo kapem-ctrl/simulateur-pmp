@@ -1,0 +1,149 @@
+{
+  "id": "CASE-024",
+  "version": 1,
+  "title": "Refonte du site des Nuits de Cassagne",
+  "approach": "agile",
+  "scenario": "Les Nuits de Cassagne, festival de musique de quatre jours qui accueille 85 000 spectateurs chaque juillet, sont organisées par une association de quatorze salariés. Le site actuel, vieillissant, renvoie vers une billetterie externe. La directrice du festival, Yasmina Ferhat, sponsor du projet, a lancé sa refonte : billetterie intégrée, programme personnalisé, plan interactif du site et espace bénévoles. Vous êtes chef de projet agile et Scrum Master d'une équipe Scrum de cinq développeurs (Developers). La Product Owner est Clémence Aubert, responsable de la communication. Les sprints durent deux semaines ; l'ouverture de la billetterie, le 1er mars, tombe à la fin du sprint 8. Le sprint 5 vient de s'achever.\n\nDepuis six jours, Tomás, développeur, signale au Daily Scrum que la story de paiement en trois fois attend les clés de test du prestataire de paiement Paynord. Il les a demandées par le formulaire d'assistance générique, sans réponse. Le contrat avec Paynord est géré par l'administrateur de l'association, Bernard Kouyaté, que personne n'a prévenu.\n\nClémence souhaite confier le plan interactif à un studio externe. Ses besoins évolueront avec les retours des festivaliers testeurs à chaque revue de sprint. Le service des achats de l'association propose un contrat à prix forfaitaire sur la base d'un cahier des charges détaillé, comme pour l'impression des affiches.\n\nUne association de festivaliers en situation de handicap vous écrit que le parcours d'achat de billets, déjà terminé, est inutilisable avec un lecteur d'écran. Elle rappelle que la réglementation impose désormais l'accessibilité des services de vente en ligne, billetterie comprise, et que l'autorité de contrôle a annoncé des contrôles ce printemps, avec des sanctions possibles. Clémence préfère garder en tête du backlog l'intégration des playlists des artistes, prévue au sprint 6 et très attendue du public, et traiter l'accessibilité après l'ouverture de la billetterie.\n\nEnfin, Yasmina Ferhat exige chaque lundi un tableau détaillé du pourcentage d'avancement de chaque page, qui occupe l'équipe environ quatre heures par semaine. Elle n'a assisté à aucune revue de sprint. Elle vient de vous demander si « tout sera prêt pour le 1er mars », car elle doit confirmer la date aux partenaires et aux artistes la semaine prochaine.",
+  "exhibits": [
+    {
+      "kind": "kanban",
+      "title": "Tableau de l'équipe — début du sprint 6",
+      "columns": [
+        { "name": "À faire", "cards": ["Playlists des artistes", "Espace bénévoles : planning", "Programme personnalisé"] },
+        { "name": "En cours", "wip": 3, "cards": ["Plan interactif : maquette", "Page artiste"] },
+        { "name": "Bloqué", "cards": ["Paiement en 3 fois (6 jours)"] },
+        { "name": "En test", "wip": 2, "cards": ["Billets famille"] },
+        { "name": "Terminé", "cards": ["Parcours d'achat de billets", "Compte festivalier", "Page d'accueil"] }
+      ],
+      "note": "Entre parenthèses : durée du blocage."
+    },
+    {
+      "kind": "burnup",
+      "title": "Release billetterie — burnup",
+      "xLabel": "Sprint",
+      "yLabel": "Points",
+      "x": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8"],
+      "series": [
+        { "name": "Terminé", "values": [18, 38, 55, 74, 92, null, null, null] },
+        { "name": "Périmètre total", "values": [160, 165, 180, 195, 210, null, null, null], "style": "dashed" }
+      ],
+      "note": "Relevé à la fin du sprint 5. Ouverture de la billetterie à la fin du sprint 8."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-024-Q1",
+      "caseId": "CASE-024",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 4,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Au premier Daily Scrum du sprint 6, Tomás signale encore que la story de paiement est bloquée. D'après le tableau et le scénario, quelle est la MEILLEURE action du Scrum Master ?",
+      "options": [
+        { "id": "a", "text": "Conseiller à Tomás de relancer Paynord par le même formulaire et de prendre une autre story en attendant la réponse." },
+        { "id": "b", "text": "Demander à Clémence Aubert de retirer la story de paiement du sprint, puisqu'elle dépend d'un acteur externe." },
+        { "id": "c", "text": "Signaler le blocage à Yasmina Ferhat pour qu'elle intervienne auprès de la direction de Paynord." },
+        { "id": "d", "text": "Contacter Bernard Kouyaté, qui gère le contrat Paynord, pour obtenir les clés et suivre l'obstacle jusqu'à sa levée." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Relancer par le canal qui n'a rien donné en six jours laisse l'obstacle en l'état ; changer de story évite l'attente mais ne lève pas le blocage.",
+        "b": "Retirer la story abandonne une fonction de la billetterie alors que le blocage peut sans doute être levé par le bon interlocuteur ; c'est traiter le symptôme.",
+        "c": "Faire intervenir la sponsor est prématuré : le Scrum Master n'a pas encore sollicité la personne qui gère le contrat avec Paynord."
+      },
+      "explanation": "Le tableau montre une seule carte bloquée, depuis six jours, sur une fonction de la billetterie qui doit ouvrir le 1er mars. Le Scrum Master a pour rôle de lever les obstacles (impediments) que l'équipe ne peut pas résoudre seule. Ici, le canal utilisé est inadapté : le contrat avec Paynord est géré par Bernard Kouyaté, qui n'a pas été prévenu. Le Scrum Master le contacte pour activer le bon interlocuteur chez le prestataire, rend l'obstacle visible et le suit jusqu'à sa levée. L'escalade à la sponsor ne viendrait qu'en cas d'échec de cette démarche. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Obstacle externe qui dure : le Scrum Master active le bon interlocuteur et suit l'obstacle jusqu'à sa levée.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "CASE-024-Q2",
+      "caseId": "CASE-024",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 5,
+      "enablers": [1, 3],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Le service des achats vous demande de valider son projet de contrat à prix forfaitaire avec le studio chargé du plan interactif. Quelle est la MEILLEURE recommandation ?",
+      "options": [
+        { "id": "a", "text": "Valider le prix forfaitaire, qui fixe le budget, et traiter les évolutions issues des revues de sprint par avenants successifs." },
+        { "id": "b", "text": "Proposer un contrat en temps et matériel plafonné, avec un périmètre revu à chaque sprint avec Clémence Aubert." },
+        { "id": "c", "text": "Laisser les développeurs choisir le studio et convenir avec lui des modalités, puisqu'ils travailleront ensemble au quotidien." },
+        { "id": "d", "text": "Rédiger un cahier des charges plus détaillé du plan interactif avant de lancer la consultation au prix forfaitaire." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un prix forfaitaire convient à un besoin stable, comme l'impression des affiches. Ici, chaque revue de sprint fera évoluer le besoin : les avenants se multiplieront et ralentiront la livraison.",
+        "c": "Les développeurs peuvent donner leur avis sur les compétences du studio, mais le choix du fournisseur et du contrat relève du processus d'approvisionnement de l'association.",
+        "d": "Détailler davantage un besoin qui doit évoluer avec les retours des festivaliers figerait des choix trop tôt, sans réduire l'incertitude réelle."
+      },
+      "explanation": "Le type de contrat doit correspondre au degré de certitude du besoin. Le plan interactif évoluera avec les retours des festivaliers à chaque revue de sprint : un contrat à prix forfaitaire (firm fixed price) sur cahier des charges détaillé reporterait sur chaque changement une négociation d'avenant. Un contrat en temps et matériel (time and materials) avec un plafond protège le budget de l'association tout en laissant la Product Owner réordonner le travail du studio sprint après sprint, au vu des incréments livrés. Le chef de projet recommande cette option au service des achats, qui reste responsable du processus d'approvisionnement. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Besoin qui évolue à chaque sprint : préférer un contrat souple et plafonné au prix forfaitaire sur cahier des charges figé.",
+      "tags": ["contrats"]
+    },
+    {
+      "id": "CASE-024-Q3",
+      "caseId": "CASE-024",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 8,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Après le courrier de l'association de festivaliers, Clémence maintient les playlists en tête du backlog pour le sprint 6. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Proposer à l'équipe d'ajouter les critères d'accessibilité à la Definition of Done pour toutes les stories des prochains sprints." },
+        { "id": "b", "text": "Demander aux développeurs d'intégrer au sprint 6 la mise en conformité du parcours d'achat en plus des playlists." },
+        { "id": "c", "text": "Analyser avec Clémence l'impact de l'exigence d'accessibilité sur la billetterie et l'aider à réordonner le backlog avant le sprint 6." },
+        { "id": "d", "text": "Commander un audit complet d'accessibilité à un cabinet spécialisé et attendre ses conclusions avant de modifier le backlog." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Ajouter l'accessibilité à la Definition of Done est une bonne pratique pour la suite, mais le parcours d'achat est déjà terminé et non conforme : sans réordonner le backlog, il ouvrira le 1er mars en l'état.",
+        "b": "Le Scrum Master n'impose ni le contenu ni la charge du sprint : ajouter du travail en plus des playlists ignore la capacité des développeurs et contourne la Product Owner.",
+        "d": "Un audit peut préciser les corrections, mais attendre ses conclusions risque de repousser la mise en conformité après l'ouverture, alors que le défaut principal est déjà connu."
+      },
+      "explanation": "Le courrier signale un changement de l'environnement externe : une obligation réglementaire d'accessibilité, des contrôles annoncés pour le printemps et un parcours d'achat déjà livré mais inutilisable avec un lecteur d'écran. Ouvrir la billetterie le 1er mars en l'état exposerait le festival à des sanctions et exclurait des spectateurs. La priorité reste la décision de la Product Owner, mais le chef de projet doit l'éclairer : il analyse avec Clémence l'impact de l'exigence et l'aide à réordonner le backlog produit (product backlog) avant le Sprint Planning du sprint 6, quitte à décaler les playlists. La Definition of Done et l'audit sont utiles ensuite, mais ne corrigent pas à temps le parcours existant. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Nouvelle exigence externe en agile : en évaluer l'impact avec le PO et réordonner le backlog avant le prochain sprint.",
+      "tags": ["env-externe", "conformite", "backlog"]
+    },
+    {
+      "id": "CASE-024-Q4",
+      "caseId": "CASE-024",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "people",
+      "task": 8,
+      "enablers": [2, 4, 5],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Yasmina Ferhat veut savoir si tout sera prêt pour le 1er mars avant de confirmer la date aux partenaires. D'après le burnup et le scénario, quelles sont les DEUX actions à mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Lui présenter le burnup commenté à la place du tableau par page, après avoir vérifié qu'il répond à ses besoins de décision." },
+        { "id": "b", "text": "Continuer à fournir chaque lundi le tableau par page, puisque c'est le format de rapport demandé par la sponsor." },
+        { "id": "c", "text": "L'inviter à la prochaine revue de sprint pour voir l'incrément et arbitrer avec Clémence le périmètre de l'ouverture." },
+        { "id": "d", "text": "Lui confirmer que tout sera prêt, puisque l'équipe a terminé autant de points au sprint 5 qu'au sprint 4." },
+        { "id": "e", "text": "Demander aux développeurs de remplir eux-mêmes le tableau chaque vendredi pour libérer du temps au Scrum Master." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Respecter le format demandé est légitime, mais ce tableau coûte quatre heures par semaine et ne répond pas à la vraie question de la sponsor : la date d'ouverture est-elle tenable ?",
+        "d": "Le burnup montre l'inverse : il reste 118 points pour trois sprints, alors que l'équipe en termine environ 18 par sprint. Annoncer que tout sera prêt serait contraire à l'honnêteté.",
+        "e": "Transférer la charge aux développeurs ne réduit pas le coût du rapport, et un pourcentage par page ne mesure pas la valeur livrée."
+      },
+      "explanation": "Le burnup montre environ 18 points terminés par sprint, alors que le périmètre total est passé de 160 à 210 points : il reste 118 points pour trois sprints. Le périmètre complet ne sera pas prêt le 1er mars, et la sponsor doit le savoir avant de s'engager auprès des partenaires. Le chef de projet adapte donc le rapport aux besoins de décision de la sponsor : un burnup commenté, plus transparent et moins coûteux que le tableau par page (radiateur d'information, information radiator). Il l'invite aussi à la revue de sprint (Sprint Review), où elle verra l'incrément et pourra arbitrer avec la Product Owner ce qui doit absolument ouvrir le 1er mars. Promettre la date ou maintenir le tableau actuel ne répondrait pas à son besoin. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Rapport à la sponsor : adapter le format à ses décisions, montrer l'écart réel et l'associer aux arbitrages de périmètre.",
+      "tags": ["metriques-agiles", "ethique"]
+    }
+  ]
+}

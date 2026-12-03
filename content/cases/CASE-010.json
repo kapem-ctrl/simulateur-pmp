@@ -1,0 +1,149 @@
+{
+  "id": "CASE-010",
+  "version": 1,
+  "title": "Optimisation des tournées par IA chez Colivo",
+  "approach": "agile",
+  "scenario": "Colivo est une jeune entreprise de livraison du dernier kilomètre : 140 livreurs à vélo-cargo desservent les commerces et les particuliers de Marvane. Elle développe Tourneo, une application qui calcule les tournées grâce à un modèle d'intelligence artificielle (IA) entraîné sur deux ans d'historique de livraisons. Le projet suit Scrum avec des sprints de deux semaines (dix jours ouvrés). Inès Dalloul est Product Owner, vous êtes Scrum Master, et l'équipe compte sept développeurs (Developers), dont deux data scientists. L'objectif de produit (Product Goal) est de réduire de 15 % la durée moyenne des tournées avant la saison des fêtes.\n\nNous sommes au huitième jour du sprint 7. Le sixième jour, le fondateur, Bastien Morel, a demandé directement à la développeuse Yuki Tanaka d'ajouter un « créneau express de 30 minutes » promis à Halvora, un grand client de la distribution. Yuki a accepté sans en parler à Inès, qui découvre la demande en regardant le tableau. Le burndown du sprint est joint.\n\nKwame Asante, data scientist senior, est très respecté. Depuis deux sprints, il répartit lui-même les tâches pendant le Daily Scrum, tranche seul les choix techniques et reprend le code des plus jeunes sans leur expliquer pourquoi. Deux développeurs juniors ne prennent presque plus la parole ; l'un d'eux a confié qu'il attend désormais « que Kwame décide ».\n\nUn pilote de quatre semaines a comparé les tournées proposées par l'IA à la réalité du terrain (voir le tableau). Lors de la dernière revue de sprint (Sprint Review), Lucía Ferraz, responsable des opérations, a affirmé devant les investisseurs invités que « l'algorithme fait n'importe quoi » ; la data scientist Selin Aydın a répliqué que les livreurs « ne suivent pas les itinéraires ». Depuis, les deux femmes ne se parlent plus que par courriel, en copie du fondateur.\n\nEnfin, la juriste externe de Colivo signale que la transposition de la directive européenne sur le travail via des plateformes s'appliquera à Colivo dans quatre mois : l'entreprise devra informer les livreurs des critères utilisés par les systèmes automatisés qui organisent leur travail, garantir une supervision humaine de ces décisions et permettre aux livreurs de les contester. Aucun élément du backlog produit ne couvre aujourd'hui ces exigences.",
+  "exhibits": [
+    {
+      "kind": "burndown",
+      "title": "Burndown du sprint 7 — jour 8",
+      "xLabel": "Jour du sprint",
+      "yLabel": "Points restants",
+      "x": ["J0", "J1", "J2", "J3", "J4", "J5", "J6", "J7", "J8", "J9", "J10"],
+      "series": [
+        { "name": "Travail restant", "values": [40, 40, 39, 38, 38, 37, 45, 44, 42, null, null] },
+        { "name": "Idéal", "values": [40, 36, 32, 28, 24, 20, 16, 12, 8, 4, 0], "style": "dashed" }
+      ],
+      "note": "Capacité prévue au Sprint Planning : 40 points."
+    },
+    {
+      "kind": "table",
+      "title": "Pilote de l'optimisation des tournées (4 semaines)",
+      "columns": ["Quartier", "Durée estimée par l'IA", "Durée réelle moyenne", "Livraisons à l'heure", "Remarque des livreurs"],
+      "rows": [
+        ["Nord", "2 h 05", "2 h 10", "94 %", "Itinéraires fiables"],
+        ["Gare", "1 h 50", "1 h 58", "91 %", "Quelques détours"],
+        ["Centre historique", "2 h 10", "2 h 55", "68 %", "Rues piétonnes et escaliers absents de la carte"],
+        ["Quais", "1 h 40", "2 h 20", "72 %", "Accès de livraison des immeubles inconnus"]
+      ],
+      "note": "Les écarts sont concentrés dans les quartiers où la carte utilisée par le modèle ignore les contraintes d'accès."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-010-Q1",
+      "caseId": "CASE-010",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 9,
+      "enablers": [5, 6, 7],
+      "approach": "agile",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Inès vous demande ce que montre le burndown du sprint 7 au jour 8. Quelle est la MEILLEURE interprétation ?",
+      "options": [
+        { "id": "a", "text": "L'équipe a retrouvé un bon rythme depuis le jour 6, puisque le travail restant diminue chaque jour : l'objectif du sprint sera atteint sans ajustement." },
+        { "id": "b", "text": "L'avancement est lent depuis le début et du travail a été ajouté au jour 6 : l'objectif du sprint est compromis s'il n'est pas renégocié avec la PO." },
+        { "id": "c", "text": "La ligne idéale a été mal construite au Sprint Planning : il faut réestimer toutes les stories du sprint avant de tirer la moindre conclusion." },
+        { "id": "d", "text": "La hausse du jour 6 montre que la vélocité de l'équipe dépasse sa capacité prévue : elle pourra accepter davantage de stories au prochain sprint." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le travail restant baisse de 1 à 2 points par jour alors qu'il en reste 42 pour deux jours : au rythme actuel, l'objectif ne sera pas atteint.",
+        "c": "La ligne idéale relie simplement la capacité de 40 points à zéro ; le problème vient de l'ajout de travail et du rythme, pas de sa construction.",
+        "d": "Une hausse du travail restant traduit un ajout de périmètre, pas une vélocité supérieure : c'est même le signe inverse d'un dépassement de capacité."
+      },
+      "explanation": "Le burndown montre une courbe presque plate du jour 0 au jour 5 (40 à 37 points), puis un saut à 45 points au jour 6, le jour où le créneau express a été ajouté hors du processus. Au jour 8, il reste 42 points pour deux jours, contre 8 sur la ligne idéale. Le Scrum Master rend cette situation transparente : l'équipe en parle au Daily Scrum, et la Product Owner renégocie avec les développeurs le périmètre du sprint pour préserver l'objectif du sprint (Sprint Goal). La demande du fondateur doit rejoindre le backlog produit, où Inès la priorisera. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Burndown qui remonte : du travail a été ajouté ; rendre l'écart visible et renégocier le périmètre du sprint avec la PO.",
+      "tags": ["metriques-agiles", "scrum-roles"]
+    },
+    {
+      "id": "CASE-010-Q2",
+      "caseId": "CASE-010",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 3,
+      "enablers": [1, 2, 5],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Le comportement de Kwame pendant les Daily Scrum et les revues de code inquiète plusieurs membres de l'équipe. En tant que Scrum Master, quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Répartir vous-même les tâches au Daily Scrum de façon équitable, pour que chaque junior reçoive un travail adapté et que Kwame cesse de décider seul." },
+        { "id": "b", "text": "Proposer au fondateur de nommer officiellement Kwame responsable technique, afin de clarifier qu'il est le seul à arbitrer les choix d'architecture." },
+        { "id": "c", "text": "Demander à Kwame de ne plus assister aux Daily Scrum pendant un sprint, le temps que les juniors reprennent confiance et s'organisent sans lui." },
+        { "id": "d", "text": "Parler en privé avec Kwame de son influence, puis amener l'équipe en rétrospective à convenir de règles sur le partage des tâches et des choix techniques." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le Scrum Master qui distribue le travail remplace un chef par un autre : l'équipe reste dépendante au lieu de devenir autogérée.",
+        "b": "Officialiser un arbitre unique renforce la dépendance constatée et contredit le principe d'une équipe Scrum autogérée qui décide ensemble du comment.",
+        "c": "Exclure un développeur d'un événement de l'équipe est une sanction qui ne traite pas la cause et prive les juniors de l'expertise de Kwame."
+      },
+      "explanation": "L'équipe Scrum est autogérée (self-managing) : les développeurs décident ensemble de la manière de réaliser le travail. Kwame, par son expertise, a pris ce rôle à lui seul et les juniors se désengagent. Le Scrum Master, leader-serviteur (servant leader), commence par un échange privé avec Kwame : il reconnaît sa compétence et l'aide à voir l'effet de son comportement. Il facilite ensuite une rétrospective où l'équipe établit ses accords de travail (working agreements) : prise de tâches volontaire, revues de code expliquées, binômage (pair programming) pour diffuser l'expertise. L'équipe gagne en autonomie sans perdre le savoir de Kwame. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Un expert qui décide pour tous : échange privé, puis accords de travail définis par l'équipe pour restaurer l'autogestion.",
+      "tags": ["leadership", "scrum-roles"]
+    },
+    {
+      "id": "CASE-010-Q3",
+      "caseId": "CASE-010",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 8,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Vous recevez l'alerte de la juriste externe sur la transposition de la directive relative au travail via des plateformes. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Organiser avec Inès et la juriste une analyse de l'impact sur Tourneo, afin qu'Inès transforme les exigences en éléments du backlog et les priorise." },
+        { "id": "b", "text": "Inscrire la directive au registre des risques avec une probabilité élevée et la suivre à chaque sprint jusqu'à la publication des textes d'application." },
+        { "id": "c", "text": "Demander aux développeurs d'ajouter dès ce sprint une story sur la transparence de l'algorithme, l'échéance légale ne laissant que quatre mois." },
+        { "id": "d", "text": "Soumettre une demande de changement au fondateur, qui valide toute évolution du périmètre, avant de modifier le backlog produit de Tourneo." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Suivre un risque est utile quand l'événement est incertain ; ici l'obligation est certaine et datée, elle doit devenir du travail priorisé dans le backlog.",
+        "c": "Ajouter une story au sprint en cours contourne la Product Owner et l'objectif du sprint, déjà fragilisé par un ajout non planifié.",
+        "d": "En Scrum, le backlog produit absorbe les changements sous la responsabilité de la PO ; une demande de changement au fondateur est un réflexe prédictif inadapté."
+      },
+      "explanation": "La juriste annonce une obligation certaine, applicable dans quatre mois, soit environ huit sprints : informer les livreurs des critères de l'algorithme, garantir une supervision humaine et un droit de contestation. Le Scrum Master facilite l'analyse de cet élément de l'environnement externe avec la Product Owner et la juriste, afin d'évaluer l'impact sur le produit. Inès, qui décide du quoi et de la priorité, traduit ensuite ces exigences en éléments du backlog produit (product backlog) et les ordonne pour qu'elles soient livrées avant l'échéance. L'inscription au registre des risques serait défendable pour une réglementation encore incertaine, mais le scénario précise que la directive s'appliquera à une date connue. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Nouvelle réglementation certaine en agile : analyser l'impact avec la PO, qui l'intègre et la priorise dans le backlog produit.",
+      "tags": ["env-externe", "ia", "backlog"]
+    },
+    {
+      "id": "CASE-010-Q4",
+      "caseId": "CASE-010",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "people",
+      "task": 2,
+      "enablers": [1, 2, 3],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Le désaccord entre Lucía Ferraz et Selin Aydın s'envenime et le fondateur vous demande d'y mettre fin. D'après le scénario et les résultats du pilote, quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rencontrer séparément Lucía et Selin pour comprendre leurs positions et partager avec chacune les résultats du pilote par quartier." },
+        { "id": "b", "text": "Demander au fondateur de trancher entre les opérations et l'équipe de données, puisque les deux responsables le mettent en copie." },
+        { "id": "c", "text": "Donner raison à Selin, les quartiers Nord et Gare prouvant que le modèle fonctionne quand les livreurs suivent les itinéraires." },
+        { "id": "d", "text": "Réunir Lucía, Selin et des livreurs pour analyser ensemble les écarts du Centre et des Quais et convenir d'actions sur la carte." },
+        { "id": "e", "text": "Laisser le conflit s'apaiser de lui-même d'ici la prochaine revue, pour ne pas l'amplifier devant les investisseurs." }
+      ],
+      "correct": ["a", "d"],
+      "distractorRationale": {
+        "b": "Faire arbitrer le fondateur est une escalade prématurée et produit un gagnant et un perdant, sans traiter la cause du désaccord.",
+        "c": "Le pilote donne en partie raison aux deux : le modèle est fiable au Nord et à la Gare, mais la carte ignore les contraintes d'accès du Centre et des Quais.",
+        "e": "Le conflit s'est déjà installé (échanges par courriel, fondateur en copie) : l'ignorer laisse la relation se dégrader et bloque l'amélioration du produit."
+      },
+      "explanation": "Le chef de projet commence par identifier les sources du conflit et analyser son contexte : des échanges séparés permettent à chacune de s'exprimer sans public, après une confrontation devant les investisseurs. Le tableau du pilote montre que la cause est factuelle : les tournées sont fiables au Nord et à la Gare, mais la carte utilisée par le modèle ignore les rues piétonnes, les escaliers et les accès des immeubles du Centre et des Quais. Il réunit ensuite Lucía, Selin et des livreurs pour résoudre le problème ensemble (collaborer, résoudre le problème : collaborate/problem solve) et convenir d'actions, par exemple enrichir la carte avec les retours terrain. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Conflit installé : écouter chaque partie en privé, puis résoudre le problème ensemble à partir des faits.",
+      "tags": ["ia", "escalade"]
+    }
+  ]
+}

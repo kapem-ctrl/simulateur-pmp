@@ -1,0 +1,320 @@
+{
+  "domain": "process",
+  "task": 7,
+  "questions": [
+    {
+      "id": "PRO-T07-0301",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Transalpe Logistique pour l'aménagement d'un entrepôt frigorifique, piloté selon un plan de management de projet et des références de base (baselines) approuvés. Le cahier des charges signé par le client prévoit des rayonnages en acier galvanisé standard, d'une charge admissible de 1,2 tonne par alvéole. L'inspection de réception montre que tous les rayonnages livrés respectent cette exigence, sans aucune non-conformité. Lors de la visite du site, le directeur des opérations du client se plaint pourtant d'une « qualité médiocre » : il s'attendait à des rayonnages à revêtement époxy, comme sur un autre entrepôt du groupe. Quelle est la MEILLEURE interprétation de la situation ?",
+      "options": [
+        { "id": "a", "text": "Il s'agit d'un défaut de qualité : le projet n'a pas satisfait les attentes du client et les rayonnages doivent être remplacés par le fournisseur." },
+        { "id": "b", "text": "Il s'agit d'un oubli de périmètre que le chef de projet doit corriger en faisant poser le revêtement, puis en régularisant le budget." },
+        { "id": "c", "text": "Les livrables sont de qualité conforme mais d'un grade inférieur aux attentes ; un grade supérieur relève d'une demande de changement." },
+        { "id": "d", "text": "Les critères de réception étaient incomplets : il faut refaire l'inspection en y ajoutant l'aspect et la finition des revêtements." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La qualité est le degré de conformité aux exigences : ici, toutes sont satisfaites. Le fournisseur a livré ce que le contrat prévoyait ; exiger un remplacement à ses frais n'est pas fondé.",
+        "b": "Faire poser le revêtement sans analyse d'impact ni décision formelle contourne la maîtrise intégrée des changements et crée un dépassement non approuvé.",
+        "d": "Les critères de réception reflétaient les exigences signées. Les élargir après coup ne change pas le fait que le grade attendu n'a jamais été spécifié."
+      },
+      "explanation": "Il faut distinguer la qualité (quality), degré auquel un livrable satisfait les exigences, et le grade, catégorie attribuée à des produits de même usage mais aux caractéristiques techniques différentes. Les rayonnages sont conformes à 100 % au cahier des charges : la qualité est bonne, le grade (galvanisé standard plutôt qu'époxy) est simplement inférieur à ce qu'imaginait le directeur des opérations. Un grade bas n'est pas un problème en soi ; une qualité basse, si. En prédictif, si le client veut désormais un grade supérieur, le chef de projet l'aide à formuler une demande de changement, en analyse l'impact sur le coût et le délai et la soumet à la décision prévue par la gouvernance. Ce cas rappelle aussi l'intérêt de recueillir et de faire valider les attentes de grade dès la définition des exigences de qualité. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Qualité = conformité aux exigences ; grade = catégorie de caractéristiques. Un grade supérieur se demande par un changement.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T07-0302",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [3, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Éolis Énergie pour la construction d'un parc éolien terrestre de 14 machines, piloté selon un plan de management de la qualité (quality management plan) approuvé. Trois sous-traitants réalisent les fondations, le montage des mâts et le raccordement électrique. Jusqu'ici, toutes les inspections de réception des livrables sont conformes. Vous souhaitez néanmoins vérifier que les sous-traitants appliquent réellement les procédures prévues par le plan : étalonnage des clés dynamométriques, traçabilité des boulons, enregistrement des contrôles. Quelle est la MEILLEURE démarche ?",
+      "options": [
+        { "id": "a", "text": "Planifier un audit qualité (quality audit) des processus des trois sous-traitants, avec des constats partagés et des actions correctives suivies." },
+        { "id": "b", "text": "Doubler la fréquence des inspections de réception sur les fondations et les mâts afin de détecter plus tôt d'éventuels défauts." },
+        { "id": "c", "text": "Demander à chaque sous-traitant une attestation écrite confirmant qu'il respecte les procédures du plan de management de la qualité." },
+        { "id": "d", "text": "Mettre en place une carte de contrôle du couple de serrage des boulons pour suivre la stabilité du processus de montage." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "L'inspection examine les livrables, pas le respect des procédures. Plus d'inspections augmentent le coût d'évaluation sans répondre à la question posée.",
+        "c": "Une auto-déclaration n'apporte aucune preuve indépendante ; elle ne remplace pas une vérification structurée des pratiques réelles.",
+        "d": "Une carte de contrôle suit la stabilité d'une mesure de produit ; elle ne dit pas si l'étalonnage, la traçabilité et l'enregistrement sont appliqués."
+      },
+      "explanation": "Le chef de projet ne cherche pas à savoir si les livrables sont conformes (les inspections le montrent déjà), mais si les processus définis par le plan de management de la qualité sont appliqués. C'est l'objet de l'audit qualité (quality audit) : un examen structuré et indépendant des pratiques, qui relève les écarts, identifie les bonnes pratiques à diffuser et débouche sur des actions correctives suivies. L'audit relève de l'assurance qualité, qui donne confiance dans le fait que les exigences seront satisfaites de façon durable, alors que l'inspection relève de la maîtrise de la qualité, qui contrôle le produit. Mené en collaboration avec les sous-traitants, il sert aussi l'amélioration continue. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Inspection = vérifier le livrable ; audit qualité = vérifier que les processus prévus sont appliqués.",
+      "tags": ["contrats"]
+    },
+    {
+      "id": "PRO-T07-0303",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [7],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master de l'équipe qui développe la plateforme de correction numérique des copies du réseau d'écoles Savoria. Depuis quatre sprints, un même défaut revient : après certaines mises à jour, des moyennes calculées automatiquement sont fausses. En rétrospective (Sprint Retrospective), les hypothèses fusent : jeux de données de test incomplets, environnement de recette différent de la production, revues de code expédiées, règles de calcul mal comprises, outil de migration instable. Chacun défend sa piste et la discussion tourne en rond. Quelle technique devez-vous proposer pour structurer l'analyse ?",
+      "options": [
+        { "id": "a", "text": "Un diagramme de Pareto pour classer les défauts par fréquence et concentrer l'effort sur la catégorie la plus représentée." },
+        { "id": "b", "text": "Un diagramme d'Ishikawa (fishbone) pour classer les causes possibles par catégorie, puis vérifier les plus probables." },
+        { "id": "c", "text": "La technique des 5 pourquoi (5 Whys), appliquée à la première hypothèse citée, pour remonter jusqu'à sa cause racine." },
+        { "id": "d", "text": "Une carte de contrôle du nombre de moyennes erronées par sprint, afin de savoir si le processus de livraison est stable." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le Pareto hiérarchise plusieurs types de défauts selon leur fréquence. Ici, il n'y a qu'un seul défaut récurrent ; le problème est de trier ses causes possibles.",
+        "c": "Les 5 pourquoi suivent une seule chaîne causale. Les appliquer à la première hypothèse venue écarte arbitrairement les autres pistes au lieu de les comparer.",
+        "d": "Une carte de contrôle montrerait que le défaut se répète, ce que l'équipe sait déjà ; elle n'aide pas à en identifier la cause."
+      },
+      "explanation": "L'équipe fait face à un seul effet (des moyennes fausses) et à de nombreuses causes possibles, de nature différente : données, environnement, méthode, compétences, outils. Le diagramme d'Ishikawa, ou diagramme en arêtes de poisson (fishbone diagram), sert précisément à organiser ces hypothèses par catégorie, à rendre la discussion visuelle et à repérer les causes les plus probables, que l'équipe vérifie ensuite avec des faits (reproduction du défaut, comparaison des environnements). Les 5 pourquoi pourront approfondir ensuite la ou les branches retenues. Le Scrum Master, en leader-serviteur, apporte la technique et facilite ; ce sont les développeurs qui analysent et choisissent les actions d'amélioration, inscrites au backlog. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Un effet, beaucoup de causes possibles : Ishikawa pour les structurer, puis vérification par les faits.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T07-0304",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [6, 7],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une équipe Scrum de la Banque Coralis analyse en rétrospective un incident : pendant deux heures, les virements instantanés ont été refusés en production. Elle applique les 5 pourquoi (5 Whys). Pourquoi les virements ont-ils été refusés ? Un certificat de sécurité avait expiré. Pourquoi ? Il n'a pas été renouvelé à temps. Pourquoi ? Le développeur qui s'en charge habituellement était en congé. L'équipe conclut à une erreur humaine, demande à ce développeur d'être plus vigilant et propose d'ajouter un rappel dans l'agenda partagé. Quelle est la MEILLEURE recommandation du Scrum Master ?",
+      "options": [
+        { "id": "a", "text": "Valider la conclusion, puisque l'équipe a identifié la cause et retenu une action simple, et suivre le rappel d'agenda au prochain sprint." },
+        { "id": "b", "text": "Demander au Product Owner de placer en tête du backlog une story de supervision automatique des certificats, puis clore l'analyse." },
+        { "id": "c", "text": "Compléter l'analyse par un diagramme de Pareto des incidents de l'année pour vérifier que les certificats en sont la première cause." },
+        { "id": "d", "text": "Inviter l'équipe à poursuivre les pourquoi au-delà de l'absence d'une personne, jusqu'à la faille de processus." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "L'analyse s'arrête sur une personne : la cause racine n'est pas atteinte. La vigilance individuelle et un rappel manuel ne protègent pas contre la prochaine absence.",
+        "b": "La supervision automatique est peut-être la bonne solution, mais la retenir avant d'avoir trouvé la cause racine traite peut-être un symptôme ; et c'est à l'équipe d'analyser, pas au Scrum Master de faire décider le PO.",
+        "c": "Le Pareto aide à prioriser entre plusieurs types d'incidents ; il ne répond pas à la question de savoir pourquoi celui-ci s'est produit."
+      },
+      "explanation": "Les 5 pourquoi ne s'arrêtent pas sur une personne : « erreur humaine » n'est presque jamais une cause racine. La vraie question est pourquoi le processus a permis qu'un renouvellement critique dépende de la mémoire d'un seul individu. En poursuivant (pas d'inventaire des certificats, pas d'alerte automatique, tâche absente de la Definition of Done ou des procédures d'exploitation), l'équipe atteint une cause de processus et peut choisir une action pérenne, par exemple une supervision automatisée. Le Scrum Master facilite une analyse sans blâme (blameless) ; le choix de la solution et sa priorisation viennent ensuite, avec le Product Owner. La supervision proposée en b est plausible, mais elle intervient trop tôt : on décide de la solution après avoir trouvé la cause. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "5 pourquoi : on ne s'arrête pas à « erreur humaine » ; on remonte jusqu'à la faille du processus, sans blâme.",
+      "tags": ["securite-it"]
+    },
+    {
+      "id": "PRO-T07-0305",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le portail client de l'opérateur télécom Nexalis. Pour gagner du temps, les développeurs utilisent un assistant d'IA qui génère automatiquement les tests unitaires. La couverture de code atteint 92 %, mais plusieurs erreurs de facturation ont échappé aux tests et ont été signalées par des clients. En examinant un échantillon, l'équipe constate que les tests générés vérifient le comportement actuel du code, erreurs comprises, plutôt que les règles métier. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Faciliter l'ajout à la Definition of Done d'une revue humaine des tests générés au regard des critères d'acceptation." },
+        { "id": "b", "text": "Interdire l'usage de l'assistant d'IA pour les tests et revenir à une rédaction entièrement manuelle jusqu'à la fin de la release." },
+        { "id": "c", "text": "Demander à la Product Owner de vérifier elle-même chaque règle de facturation en recette avant d'accepter les stories du sprint." },
+        { "id": "d", "text": "Porter l'objectif de couverture de code à 98 % pour que les tests générés finissent par couvrir les cas de facturation manqués." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "L'outil n'est pas en cause en lui-même : c'est l'absence de vérification humaine. L'interdire supprime un gain de productivité sans corriger le processus.",
+        "c": "La Product Owner accepte les stories selon les critères d'acceptation ; elle n'est pas testeuse. La qualité est l'affaire de toute l'équipe.",
+        "d": "Des tests qui valident le comportement existant, erreurs comprises, restent inefficaces quelle que soit la couverture. L'indicateur n'est pas le problème."
+      },
+      "explanation": "Le problème révélé est que des tests produits par une IA ont été considérés comme fiables sans vérification humaine : ils confirment ce que fait le code au lieu de vérifier ce qu'il doit faire. La réponse PMI est d'intégrer la qualité au processus de l'équipe, et non d'interdire l'outil ou d'ajouter un contrôle extérieur. Ajouter à la définition de terminé (Definition of Done) une revue humaine des tests générés, confrontés aux critères d'acceptation et aux règles métier, garde le gain de productivité tout en restaurant leur valeur. Le Scrum Master facilite cette décision ; les développeurs, autogérés, l'adoptent. Le taux de couverture (code coverage) n'est qu'un indicateur : il ne mesure pas la pertinence des assertions. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Ce que produit l'IA se vérifie par un humain : la revue des tests générés entre dans la Definition of Done.",
+      "tags": ["ia"]
+    },
+    {
+      "id": "PRO-T07-0306",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [4],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez chez Medisphère le développement d'un logiciel d'aide au dosage d'insuline, classé dispositif médical. Le logiciel est développé en sprints de deux semaines ; le dossier technique destiné à l'organisme notifié doit être prêt pour une revue de passage de phase (phase gate) dans neuf mois. La réglementation exige une traçabilité complète entre exigences, risques, code et tests. Les développeurs proposent de reconstituer cette documentation lors de deux sprints dédiés juste avant la revue, pour ne pas ralentir la livraison des fonctionnalités. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Accepter la proposition et réserver les deux sprints de documentation dans la feuille de route, en informant l'organisme notifié du calendrier." },
+        { "id": "b", "text": "Intégrer avec l'équipe la traçabilité réglementaire à la Definition of Done, pour que chaque incrément produise ses preuves." },
+        { "id": "c", "text": "Faire auditer le dossier par un consultant réglementaire trois mois avant la revue de phase, afin d'en vérifier la complétude et la cohérence." },
+        { "id": "d", "text": "Demander au sponsor de décaler la revue de phase afin que les développeurs disposent du temps nécessaire pour reconstituer les preuves." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Reconstituer la traçabilité après coup est risqué : les décisions et résultats de tests de plusieurs mois sont difficiles à retrouver, et les écarts découverts tard coûtent cher à corriger.",
+        "c": "Un audit avant la revue est une bonne pratique, mais seul il détecte les lacunes tardivement. Il complète la conformité intégrée à chaque sprint, il ne la remplace pas.",
+        "d": "Rien ne justifie encore de modifier un jalon : le problème se règle par la façon de travailler. L'escalade est prématurée."
+      },
+      "explanation": "La conformité réglementaire d'un dispositif médical ne se rajoute pas en fin de projet : la traçabilité entre exigences, risques, code et tests doit être produite au fil de l'eau, quand l'information est disponible et vérifiable. Dans ce projet hybride, la manière la plus efficace est de l'inscrire dans la définition de terminé (Definition of Done) : une story n'est terminée que si ses liens de traçabilité et ses preuves de test sont à jour. Le dossier se construit ainsi incrément après incrément, et la revue de phase devient une vérification plutôt qu'un rattrapage. Un audit préalable par un spécialiste reste utile, mais en complément. Le chef de projet décide avec l'équipe, qui reste maîtresse de sa façon de travailler. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Conformité réglementaire en agile : les preuves se produisent à chaque incrément, via la Definition of Done, pas en rattrapage final.",
+      "tags": ["conformite"]
+    },
+    {
+      "id": "PRO-T07-0307",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [5],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Ferrovia Composants pour l'industrialisation d'un support de batterie destiné à un constructeur automobile, pilotée selon un plan de management de projet approuvé. Pour tenir le budget, le directeur financier propose de supprimer la formation des opérateurs au nouveau procédé et les audits des fournisseurs de résine, deux postes prévus au plan de management de la qualité. Sur le produit précédent, les rebuts, les reprises et les retours sous garantie avaient représenté près de 9 % du coût de production, et les pièces rebutées finissaient en décharge. Quelle est la MEILLEURE réponse du chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Accepter la suppression, qui relève de l'arbitrage budgétaire du directeur financier, et renforcer en compensation les inspections finales." },
+        { "id": "b", "text": "Refuser la suppression en rappelant que le plan de management de la qualité est approuvé et ne peut plus être modifié en cours de projet." },
+        { "id": "c", "text": "Chiffrer le coût de la qualité (cost of quality) du produit précédent pour montrer ce que la prévention évite en rebuts, reprises et retours." },
+        { "id": "d", "text": "Soumettre le désaccord au sponsor pour qu'il arbitre entre le respect du budget et le maintien des activités de qualité prévues." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Remplacer de la prévention par de l'inspection déplace la dépense vers l'évaluation et laisse les défauts se produire ; les coûts de non-conformité risquent d'augmenter.",
+        "b": "Un plan approuvé peut évoluer par une demande de changement. Opposer un refus de principe ferme le dialogue au lieu d'éclairer la décision.",
+        "d": "L'arbitrage pourra revenir au sponsor, mais l'escalade est prématurée tant que le chef de projet n'a pas apporté les données qui permettent de décider."
+      },
+      "explanation": "Le coût de la qualité (cost of quality) additionne les coûts de conformité (prévention et évaluation) et les coûts de non-conformité (défaillances internes et externes). Les données du produit précédent montrent des coûts de non-conformité élevés : 9 % du coût de production en rebuts, reprises et garantie, sans compter l'impact environnemental des pièces mises en décharge. Supprimer la formation et les audits fournisseurs, deux dépenses de prévention, ferait probablement économiser peu pour perdre beaucoup. Le chef de projet doit donc éclairer la décision avec un chiffrage objectif du coût de la qualité. Si la suppression est maintenue, elle passera par une demande de changement analysée et décidée selon la gouvernance ; à ce stade, l'escalade ou le refus de principe sont prématurés. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Coût de la qualité : la prévention coûte en général moins que la non-conformité ; chiffrer avant de couper.",
+      "tags": ["durabilite"]
+    },
+    {
+      "id": "PRO-T07-0308",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [6],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une équipe Kanban de l'assureur Mutualis traite les demandes d'évolution du logiciel de gestion des sinistres. Elle suit le temps de cycle (cycle time) de chaque demande sur une carte de contrôle (control chart) : moyenne de 4 jours, limites de contrôle à 1 et 7 jours. Les huit dernières demandes terminées ont toutes un temps de cycle compris entre 4,5 et 6,5 jours. Aucune n'a dépassé la limite supérieure et le métier n'a exprimé aucune plainte. Lors de la revue des métriques, un développeur estime qu'il n'y a « rien à signaler ». Quelle est la MEILLEURE interprétation ?",
+      "options": [
+        { "id": "a", "text": "Le processus est sous contrôle, car tous les points restent entre les limites ; il suffit de continuer à surveiller la carte." },
+        { "id": "b", "text": "Le processus est hors contrôle : l'équipe doit réduire sans attendre sa limite de WIP pour ramener le temps de cycle à la moyenne." },
+        { "id": "c", "text": "La moyenne historique n'est plus représentative : il faut recalculer les limites de contrôle à partir des huit dernières demandes." },
+        { "id": "d", "text": "Huit points consécutifs au-dessus de la moyenne forment une série non aléatoire : l'équipe doit en chercher la cause spéciale." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Rester entre les limites ne suffit pas : sept points consécutifs ou plus du même côté de la moyenne signalent une cause spéciale, même sans dépassement.",
+        "b": "Le diagnostic hors contrôle est juste, mais réduire le WIP avant d'en connaître la cause est une action au hasard : la dérive peut venir d'ailleurs (dépendance, demandes plus complexes).",
+        "c": "Recalculer les limites sur la période anormale intégrerait la dérive dans la norme et masquerait le problème au lieu de l'expliquer."
+      },
+      "explanation": "Sur une carte de contrôle, un processus peut être hors contrôle sans qu'aucun point ne franchisse une limite. La règle des sept (rule of seven) dit qu'au moins sept points consécutifs du même côté de la moyenne, ou en tendance continue, forment une série non aléatoire révélant une cause spéciale (assignable cause). Ici, huit demandes d'affilée dépassent la moyenne de 4 jours : le temps de cycle a dérivé. L'absence de plainte ne change rien, l'objectif est de détecter la dérive avant qu'elle n'atteigne le client. L'équipe, autogérée, analyse la cause (blocage, demandes plus volumineuses, dépendance externe) puis choisit l'action, éventuellement un ajustement du WIP. Agir avant d'analyser, ou recalculer les limites, serait prématuré. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Règle des sept : sept points consécutifs du même côté de la moyenne = hors contrôle, même entre les limites ; chercher la cause.",
+      "tags": ["kanban", "metriques-agiles"]
+    },
+    {
+      "id": "PRO-T07-0309",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master de l'équipe qui développe, pour l'ONG Terra Solidaire, une application mobile d'enregistrement des bénéficiaires d'une aide alimentaire. L'application stocke des données personnelles sensibles. Un test d'intrusion confié à un prestataire avant la première mise en production a révélé onze vulnérabilités, dont plusieurs présentes dans des fonctionnalités livrées depuis des mois ; leur correction a retardé le lancement de six semaines. La Product Owner souhaite éviter que cela se reproduise, sans casser le rythme des sprints. Quelles pratiques l'équipe doit-elle privilégier pour intégrer la sécurité à la qualité du produit ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Automatiser l'analyse de sécurité du code et des dépendances dans le pipeline d'intégration continue, avec blocage en cas de faille critique." },
+        { "id": "b", "text": "Programmer un test d'intrusion complet une fois par an, juste avant la mise en production de chaque version majeure." },
+        { "id": "c", "text": "Ajouter à la Definition of Done une revue de code par un pair, appuyée sur une liste de contrôle de sécurité." },
+        { "id": "d", "text": "Confier à la Product Owner la validation de la sécurité de chaque story au moment de la revue de sprint." },
+        { "id": "e", "text": "Prévoir un sprint de durcissement (hardening sprint) consacré à la sécurité toutes les quatre itérations." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Un test d'intrusion reste utile, mais s'il est le seul contrôle, les failles sont encore découvertes des mois après leur introduction, comme lors du lancement.",
+        "d": "La Product Owner accepte selon les critères d'acceptation ; elle n'a ni le rôle ni l'expertise pour valider la sécurité. La qualité est l'affaire des développeurs.",
+        "e": "Un sprint de durcissement regroupe les corrections à intervalles réguliers : il réduit le retard, mais laisse les failles s'accumuler entre deux sprints au lieu de les éviter."
+      },
+      "explanation": "Le problème vient de ce que la sécurité n'était vérifiée qu'en fin de parcours : les vulnérabilités se sont accumulées pendant des mois et leur correction a coûté six semaines. En agile, la qualité se construit dans chaque incrément (built-in quality). Deux pratiques complémentaires le permettent sans ralentir les sprints : l'analyse automatisée de sécurité dans le pipeline d'intégration continue (continuous integration), qui détecte les failles connues à chaque modification, et la revue de code par un pair, guidée par une liste de contrôle de sécurité et inscrite dans la définition de terminé (Definition of Done), qui détecte les erreurs de conception que les outils ne voient pas. Les données personnelles des bénéficiaires rendent cette exigence d'autant plus forte. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Sécurité en agile : outils automatisés dans le pipeline et revue de code dans la DoD, à chaque incrément.",
+      "tags": ["securite-it"]
+    },
+    {
+      "id": "PRO-T07-0310",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "Vous dirigez pour la régie des transports de Valbourg le déploiement d'un système de billettique. Les valideurs installés dans 300 bus suivent un plan prédictif avec essais de réception en usine puis sur site ; l'application mobile d'achat de titres est développée en sprints par une équipe agile. Vous rédigez le plan de management de la qualité (quality management plan) commun aux deux volets. La régie exige un taux de validation réussie d'au moins 99,5 % et le respect du référentiel national d'accessibilité numérique. Quels éléments devez-vous inclure dans ce plan ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Des métriques de qualité (quality metrics) mesurables pour chaque volet, avec tolérances, méthode de mesure et responsable, issues des exigences de la régie." },
+        { "id": "b", "text": "Le principe d'une Definition of Done de l'équipe agile qui intègre les exigences du plan, accessibilité comprise, à chaque incrément." },
+        { "id": "c", "text": "Une procédure unique d'inspection par échantillonnage, appliquée de la même façon aux valideurs et aux fonctionnalités de l'application." },
+        { "id": "d", "text": "Une recette globale unique en fin de projet, pour valider en une seule fois l'ensemble du système, matériel et logiciel compris." },
+        { "id": "e", "text": "Le détail des cas de test de chaque story de l'application, rédigés à l'avance pour toute la durée du développement." }
+      ],
+      "correct": ["a", "b"],
+      "distractorRationale": {
+        "c": "Le plan doit être adapté (tailoring) : l'échantillonnage convient à une production de matériel, pas à un logiciel livré en incréments, qui se vérifie par des tests continus.",
+        "d": "Une recette unique en fin de projet découvre les défauts au moment où ils coûtent le plus cher et ignore la livraison incrémentale du volet agile.",
+        "e": "Cette précision paraît rigoureuse, mais les stories émergent et s'affinent au fil des sprints : les tests se définissent avec elles, pas tous au démarrage."
+      },
+      "explanation": "Un plan de management de la qualité hybride doit traduire les exigences du client en critères mesurables et adapter les moyens de contrôle à chaque volet. Les métriques de qualité (quality metrics), avec tolérances, méthode de mesure et responsable, rendent vérifiables le taux de validation de 99,5 % pour les valideurs comme les exigences d'accessibilité de l'application. Côté agile, le plan n'écrit pas les tests à l'avance ; il pose le principe d'une définition de terminé (Definition of Done) qui intègre ces exigences, afin que chaque incrément les respecte. L'option e est tentante, car elle ressemble à une planification rigoureuse, mais elle plaque une logique prédictive sur un volet itératif. Les procédures identiques ou la recette finale unique ignorent le tailoring. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Plan qualité hybride : des métriques mesurables pour chaque volet, et une DoD qui porte les exigences côté agile.",
+      "tags": ["tailoring"]
+    },
+    {
+      "id": "PRO-T07-0311",
+      "version": 1,
+      "domain": "process",
+      "task": 7,
+      "enablers": [6],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Bâtiplan pour la construction d'un pont routier, pilotée selon un plan de management de la qualité approuvé. La carte de contrôle (control chart) ci-dessus suit la résistance des éprouvettes de béton de chaque gâchée. Le chef de chantier propose de réajuster le dosage de la centrale à béton après chaque résultat inférieur à la moyenne. D'après le graphique, quelle est la MEILLEURE réponse ?",
+      "chart": {
+        "kind": "line",
+        "title": "Carte de contrôle : résistance du béton par gâchée",
+        "xLabel": "Gâchée",
+        "yLabel": "MPa",
+        "x": ["G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G10", "G11", "G12"],
+        "series": [
+          { "name": "Résistance mesurée", "values": [36, 33, 38, 34, 31, 37, 35, 39, 32, 36, 34, 37] },
+          { "name": "Limite sup. de contrôle", "values": [41, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41], "style": "dashed" },
+          { "name": "Limite inf. de contrôle", "values": [29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29], "style": "dashed" }
+        ],
+        "note": "Moyenne du processus : 35 MPa. Exigence minimale du cahier des charges : 25 MPa."
+      },
+      "options": [
+        { "id": "a", "text": "Accepter la proposition, car plusieurs gâchées sont nettement sous la moyenne et la résistance doit être corrigée au plus tôt." },
+        { "id": "b", "text": "Ne pas réajuster : les variations sont aléatoires et dans les limites, le processus est stable ; continuer à surveiller la carte." },
+        { "id": "c", "text": "Analyser la cause de la gâchée G5, la plus faible, car elle signale une dérive du processus de fabrication du béton." },
+        { "id": "d", "text": "Arrêter le bétonnage et faire contrôler la centrale, car la résistance mesurée ne respecte pas l'exigence du cahier des charges." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Réajuster après chaque point sous la moyenne revient à réagir à des causes communes (tampering) : cela augmente la variation au lieu de la réduire.",
+        "c": "G5 (31 MPa) reste au-dessus de la limite inférieure de contrôle et n'appartient à aucune série : c'est une variation normale, pas une dérive.",
+        "d": "Toutes les gâchées dépassent largement l'exigence de 25 MPa : rien ne justifie d'interrompre le chantier."
+      },
+      "explanation": "Tous les points sont compris entre les limites de contrôle (29 et 41 MPa) et se répartissent de part et d'autre de la moyenne sans série de sept points ni tendance : la variation est due à des causes communes (common causes), le processus est sous contrôle statistique. Toutes les gâchées dépassent aussi l'exigence de 25 MPa. Modifier le dosage après chaque résultat inférieur à la moyenne serait une sur-correction (tampering) : on réagit au bruit normal et on rend le processus plus instable. La bonne réponse est de laisser le processus tel quel et de poursuivre la surveillance prévue par le plan de management de la qualité ; seule une cause spéciale (point hors limites, série, tendance) justifierait une analyse et une action. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Processus sous contrôle : on n'ajuste pas à chaque point ; on n'agit que sur une cause spéciale.",
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "CASE-018",
+  "version": 1,
+  "title": "Lancement d'un patch cardiaque connecté",
+  "approach": "hybrid",
+  "scenario": "Medvia, une medtech grenobloise de 140 salariés, lance CardioLien : un patch électrocardiographique connecté qui transmet en continu le rythme cardiaque des patients sortis de chirurgie cardiaque, une application mobile et une plateforme cloud consultée par les cardiologues. Vous êtes chef de projet. L'approche est hybride : le matériel et le dossier réglementaire suivent des phases prédictives, avec des revues de phase (phase gates), un gel de la conception matérielle validé à la phase 2 et un comité de contrôle des changements (CCB) présidé par la sponsor, la Dre Farida Ouedraogo, directrice médicale. L'application et la plateforme sont développées en sprints de deux semaines par une équipe Scrum dont Kenji Morel est le Product Owner. L'audit de l'organisme notifié, préalable au marquage CE, aura lieu dans dix semaines.\n\nLa norme de cycle de vie du logiciel médical impose que chaque exigence logicielle soit reliée à un test de vérification. Le tableau de suivi qualité montre que cette traçabilité baisse à chaque sprint. Les développeurs expliquent qu'ils « rattraperont la documentation avant l'audit » ; la définition de terminé (Definition of Done) de l'équipe ne mentionne ni la traçabilité ni la vérification formelle.\n\nNordelec, fournisseur unique de la puce radio du patch, annonce un rationnement de ses livraisons pour les six prochains mois. Aucun propriétaire n'a encore été désigné pour ce risque, coté R5 dans la matrice probabilité-impact.\n\nTomasz Wierzbicki, ingénieur logiciel embarqué, est le seul à maîtriser l'algorithme de filtrage du signal cardiaque. Il rejoint dans six semaines une autre filiale du groupe et consacre encore 40 % de son temps au projet. Ses notes techniques sont éparses. Inès Haddad, développeuse, propose de charger le dépôt de code et quelques enregistrements d'essais cliniques dans un assistant d'IA grand public pour générer la documentation en une soirée.\n\nEnfin, deux demandes arrivent la même semaine. Léa Fontaine, directrice marketing, veut ajouter au patch un capteur d'oxygénation du sang, un concurrent venant d'annoncer cette fonction. Trois hôpitaux pilotes demandent de leur côté un export des tracés au format PDF pour les dossiers patients, une fonction de l'application qui ne modifie ni le patch ni l'usage médical prévu.",
+  "exhibits": [
+    {
+      "kind": "table",
+      "title": "Suivi qualité de l'équipe logicielle",
+      "columns": ["Sprint", "Stories terminées", "Exigences reliées à un test", "Défauts trouvés en intégration", "Couverture des tests"],
+      "rows": [
+        ["Sprint 5", "9", "88 %", "3", "81 %"],
+        ["Sprint 6", "11", "79 %", "5", "77 %"],
+        ["Sprint 7", "10", "70 %", "8", "72 %"],
+        ["Sprint 8", "12", "62 %", "11", "68 %"]
+      ],
+      "note": "L'organisme notifié attend 100 % des exigences logicielles reliées à un test de vérification lors de l'audit, dans dix semaines (cinq sprints)."
+    },
+    {
+      "kind": "pi_matrix",
+      "title": "Matrice probabilité-impact des risques",
+      "probabilities": ["Très faible", "Faible", "Moyenne", "Élevée", "Très élevée"],
+      "impacts": ["Très faible", "Faible", "Moyen", "Fort", "Très fort"],
+      "items": [
+        { "label": "R1", "p": 2, "i": 1 },
+        { "label": "R2", "p": 1, "i": 2 },
+        { "label": "R3", "p": 2, "i": 4 },
+        { "label": "R4", "p": 1, "i": 1 },
+        { "label": "R5", "p": 4, "i": 3 }
+      ],
+      "note": "R1 : interférences Bluetooth à l'hôpital. R2 : irritation cutanée due à l'adhésif. R3 : fuite des données de santé hébergées. R4 : report du créneau d'audit. R5 : rationnement de la puce radio (fournisseur unique). Score = probabilité × impact, chaque axe noté de 1 à 5."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-018-Q1",
+      "caseId": "CASE-018",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 7,
+      "enablers": [3, 4, 7],
+      "approach": "hybrid",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "D'après le tableau de suivi qualité, que doit faire le chef de projet pour aborder l'audit de l'organisme notifié dans de bonnes conditions ?",
+      "options": [
+        { "id": "a", "text": "Planifier avec l'équipe un sprint de stabilisation juste avant l'audit, consacré à compléter la traçabilité des exigences." },
+        { "id": "b", "text": "Demander au Product Owner de contrôler lui-même, à chaque revue de sprint, la traçabilité des stories terminées." },
+        { "id": "c", "text": "Affecter un ingénieur qualité à la rédaction a posteriori des liens entre exigences et tests des sprints passés." },
+        { "id": "d", "text": "Faciliter avec l'équipe l'ajout de la traçabilité et de la vérification à la Definition of Done, puis résorber le retard." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Repousser la traçabilité à la fin accumule une dette croissante (de 88 % à 62 % en quatre sprints) et fait reposer le marquage CE sur un seul sprint, sans traiter la cause.",
+        "b": "Le Product Owner accepte les stories selon les critères d'acceptation ; la qualité et la conformité relèvent de toute l'équipe, à travers la Definition of Done.",
+        "c": "Une rédaction a posteriori par une seule personne traite le symptôme : chaque nouveau sprint continuerait de produire des stories non tracées."
+      },
+      "explanation": "Le tableau montre une dégradation régulière : la traçabilité passe de 88 % à 62 %, les défauts trouvés en intégration de 3 à 11 et la couverture des tests baisse. La cause est identifiée dans le scénario : la Definition of Done ne contient ni la traçabilité ni la vérification formelle exigées par la norme. Le chef de projet facilite avec l'équipe l'intégration de ces exigences réglementaires dans la Definition of Done : chaque story n'est « terminée » que si elle est reliée à un test vérifié. La qualité est ainsi construite en continu (built-in quality) et le retard accumulé peut être résorbé de façon planifiée sur les cinq sprints restants. Un sprint de stabilisation tardif ou une rédaction a posteriori laissent la cause intacte. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Exigence réglementaire en agile : l'intégrer à la Definition of Done pour la satisfaire à chaque sprint, pas en fin de projet.",
+      "tags": ["conformite"]
+    },
+    {
+      "id": "CASE-018-Q2",
+      "caseId": "CASE-018",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 5,
+      "enablers": [2, 6],
+      "approach": "hybrid",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "D'après la matrice probabilité-impact et le scénario, quel risque faut-il traiter en priorité, et avec quelle réponse ?",
+      "options": [
+        { "id": "a", "text": "R5 : atténuer, en constituant un stock de puces pour la série pilote et en désignant un propriétaire chargé d'étudier une seconde source." },
+        { "id": "b", "text": "R3 : transférer, en souscrivant une cyberassurance qui couvre les fuites de données de santé hébergées sur la plateforme cloud." },
+        { "id": "c", "text": "R5 : accepter de façon active, en constituant une réserve pour aléas qui permettra d'acheter les puces sur le marché au comptant." },
+        { "id": "d", "text": "R1 : éviter, en remplaçant la liaison Bluetooth par une liaison filaire pendant toute la durée de l'hospitalisation." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "R3 a un impact très fort, mais son score (3 × 5 = 15) est inférieur à celui de R5 (5 × 4 = 20) ; de plus, une assurance ne réduit pas la probabilité d'une fuite ni les obligations réglementaires de Medvia.",
+        "c": "Une réserve financière ne garantit pas l'approvisionnement : en période de rationnement, la puce peut tout simplement être introuvable. L'acceptation est trop passive pour un risque de cette criticité.",
+        "d": "R1 est un risque modéré ; modifier la liaison radio remettrait en cause la conception gelée et le principe même d'une surveillance sans fil."
+      },
+      "explanation": "Sur la matrice, R5 se situe en probabilité très élevée et impact fort : c'est le score le plus élevé (5 × 4 = 20), devant R3 (15). Le rationnement annoncé par Nordelec, fournisseur unique, menace directement la fabrication de la série pilote. La réponse la plus adaptée à une menace de cette criticité est d'atténuer (mitigate) : constituer un stock de sécurité réduit l'impact à court terme, et l'étude d'une seconde source réduit la dépendance. Il faut aussi désigner un propriétaire du risque (risk owner), qui manque encore. Si la seconde source modifie le matériel gelé, elle passera par une demande de changement au CCB. L'acceptation active avec réserve financière est tentante, mais l'argent ne crée pas des puces indisponibles. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Menace la plus critique de la matrice : la traiter en premier par une réponse qui agit sur sa cause ou son impact, avec un propriétaire désigné.",
+      "tags": ["risk-responses"]
+    },
+    {
+      "id": "CASE-018-Q3",
+      "caseId": "CASE-018",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 7,
+      "enablers": [1, 2, 3],
+      "approach": "hybrid",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Le départ de Tomasz Wierzbicki dans six semaines inquiète l'équipe. Quelle est la MEILLEURE façon de préserver sa connaissance de l'algorithme de filtrage ?",
+      "options": [
+        { "id": "a", "text": "Lui demander de consacrer ses six dernières semaines à rédiger un dossier complet de conception de l'algorithme, relu par un développeur." },
+        { "id": "b", "text": "Le faire travailler en binôme avec un développeur sur les prochaines stories, en consignant les choix clés dans le dossier de conception." },
+        { "id": "c", "text": "Accepter la proposition d'Inès et faire relire par Tomasz la documentation générée par l'assistant d'IA avant son départ." },
+        { "id": "d", "text": "Demander à la direction des ressources humaines de repousser son départ de trois mois, le temps d'achever l'algorithme." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La documentation est nécessaire, mais elle ne capte que la connaissance explicite ; le savoir-faire tacite de Tomasz se transmet mieux en travaillant ensemble, et il n'a que 40 % de son temps.",
+        "c": "Charger le code et des enregistrements d'essais cliniques dans un outil d'IA grand public expose des données de santé et la propriété intellectuelle ; la relecture ne corrige pas cette fuite.",
+        "d": "Cette escalade ne transfère aucune connaissance et ne fait que reporter le problème ; le départ relève d'une décision du groupe hors du projet."
+      },
+      "explanation": "Le projet dépend d'une seule personne pour un savoir critique. La connaissance de Tomasz est en grande partie tacite : raisonnements, essais écartés, réglages fins de l'algorithme. Le chef de projet favorise un environnement propice au transfert des connaissances (knowledge transfer) : le travail en binôme (pairing) sur les prochaines stories transmet ce savoir-faire en situation réelle, et la consignation des choix clés dans le dossier de conception capte la partie explicite qu'exige aussi le dossier réglementaire. Rédiger seul un dossier complet est une bonne pratique, mais elle ne transmet pas le tacite et absorberait tout le temps disponible de Tomasz. L'option de l'assistant d'IA grand public est exclue : elle exposerait des données d'essais cliniques et le code source. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Savoir critique détenu par une seule personne : transférer le tacite en travaillant ensemble et consigner l'explicite.",
+      "tags": ["ia", "securite-it"]
+    },
+    {
+      "id": "CASE-018-Q4",
+      "caseId": "CASE-018",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Comment traiter les deux demandes reçues cette semaine, celle de Léa Fontaine et celle des hôpitaux pilotes ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Demander à Kenji Morel d'inscrire le capteur d'oxygénation au backlog produit pour qu'il soit priorisé au prochain affinage." },
+        { "id": "b", "text": "Soumettre l'ajout du capteur au CCB sous forme de demande de changement, avec son impact réglementaire, financier et sur les délais." },
+        { "id": "c", "text": "Refuser le capteur d'oxygénation sans analyse, puisque la conception matérielle a été gelée lors de la revue de phase 2." },
+        { "id": "d", "text": "Transmettre la demande d'export PDF à Kenji Morel, qui l'évaluera et la priorisera dans le backlog produit." },
+        { "id": "e", "text": "Soumettre aussi la demande d'export PDF au CCB, pour que toutes les évolutions suivent le même circuit de décision." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "d"],
+      "distractorRationale": {
+        "a": "Le capteur modifie le patch, dont la conception est gelée et gérée en prédictif ; le backlog logiciel ne peut pas absorber un changement matériel et réglementaire.",
+        "c": "Un gel de conception n'interdit pas les changements : il impose de les analyser et de les faire décider par le CCB. Refuser sans analyse peut faire perdre une valeur commerciale réelle.",
+        "e": "L'export PDF ne touche ni le patch ni l'usage prévu : il relève de la partie agile, où le Product Owner décide du contenu et de la priorité. Le CCB alourdirait le flux sans raison."
+      },
+      "explanation": "Dans ce projet hybride, chaque partie a son propre mécanisme de maîtrise des changements. Le capteur d'oxygénation touche le matériel, dont la conception est gelée, et pourrait modifier l'usage médical prévu, donc le dossier de marquage CE : il suit la maîtrise intégrée des changements (integrated change control), avec une demande de changement analysée puis décidée par le CCB présidé par la sponsor. L'export PDF est une fonction de l'application, développée en sprints, qui ne modifie ni le patch ni l'usage prévu : le Product Owner l'évalue et la priorise dans le backlog produit, au regard de la valeur pour les hôpitaux. Appliquer le même circuit à tout, ou confondre les deux, revient à mal adapter la gouvernance (tailoring). Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "En hybride, le changement suit le circuit de sa partie : CCB pour ce qui est gelé, backlog et PO pour ce qui est itératif.",
+      "tags": ["tailoring", "backlog", "gouvernance"]
+    }
+  ]
+}

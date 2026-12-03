@@ -1,0 +1,542 @@
+{
+  "domain": "process",
+  "task": 1,
+  "questions": [
+    {
+      "id": "PRO-T01-0301",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        1,
+        2
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet à l'Agence intercommunale de l'eau du Val d'Arly, qui doit moderniser sa station d'épuration pour respecter de nouveaux seuils de rejet fixés par arrêté préfectoral. Les exigences sont précises et stables, chaque étape (études, permis, travaux, mise en service) doit être validée par les services de l'État, et les entreprises de travaux seront retenues par appel d'offres public à prix forfaitaire. Le bureau des projets (PMO) vous demande une recommandation argumentée sur l'approche avant la rédaction du plan de management du projet. Un membre du comité de direction suggère de « passer en agile pour gagner du temps ». Quelle est la MEILLEURE recommandation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une approche prédictive dont les revues de phase reprennent les validations de l'État, avec une documentation au niveau exigé."
+        },
+        {
+          "id": "b",
+          "text": "Une approche agile avec des sprints de deux semaines, en invitant les services de l'État aux revues de sprint pour accélérer leurs validations."
+        },
+        {
+          "id": "c",
+          "text": "La méthodologie standard du PMO appliquée telle quelle, puisque ses modèles couvrent déjà les livrables d'un projet d'infrastructure."
+        },
+        {
+          "id": "d",
+          "text": "Une approche hybride, avec des itérations courtes pour les études, puis des phases prédictives pour les travaux et la mise en service."
+        }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Les exigences sont stables et chaque étape dépend d'une validation formelle de l'État : des sprints n'apportent pas de retour utile et ne raccourcissent pas les délais d'instruction.",
+        "c": "Appliquer un modèle sans l'adapter n'est pas un choix d'approche argumenté : l'adaptation (tailoring) consiste justement à dimensionner les processus et documents selon le contexte.",
+        "d": "Les études répondent ici à des exigences fixées par arrêté et ne présentent pas l'incertitude qui justifierait des itérations ; l'hybride ajoute de la complexité sans bénéfice."
+      },
+      "explanation": "La bonne réponse est a. Le choix de l'approche part de l'évaluation des besoins et du contexte : des exigences claires et stables, une forte contrainte réglementaire avec des validations formelles à chaque étape, et des marchés publics à prix forfaitaire qui demandent un périmètre défini. Tout cela oriente vers une approche prédictive. Le chef de projet l'adapte (tailoring) en calant les revues de phase (phase gates) sur les validations de l'État et en dimensionnant la documentation selon ce que les autorités exigent, ni plus ni moins. La suggestion de « passer en agile » n'est pas un dogme à suivre : l'agilité apporte de la valeur quand l'incertitude sur le besoin ou la solution est forte, ce qui n'est pas le cas ici. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Exigences stables et validations réglementaires par étape : approche prédictive, adaptée au juste niveau de formalisme exigé.",
+      "tags": [
+        "tailoring",
+        "conformite"
+      ]
+    },
+    {
+      "id": "PRO-T01-0302",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        1,
+        2
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet à la banque en ligne Norvane, où une équipe Scrum développe un nouveau parcours d'ouverture de compte sur mobile. Le comportement des clients est très incertain : le taux d'abandon dépend de choix d'ergonomie que seuls des tests auprès d'utilisateurs permettront de trancher. Le parcours doit aussi respecter les obligations de connaissance du client (Know Your Customer, KYC), et l'audit interne rappelle qu'il faudra prouver, pour chaque exigence réglementaire, comment elle a été mise en œuvre et testée. La responsable de la conformité, Mme Okafor, propose de figer toutes les spécifications avant le premier sprint. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Passer le projet en approche prédictive, car la réglementation impose une traçabilité qu'un cahier des charges validé en amont garantit mieux."
+        },
+        {
+          "id": "b",
+          "text": "Garder l'agile en intégrant les exigences KYC aux critères d'acceptation et à la Definition of Done, avec une traçabilité par incrément."
+        },
+        {
+          "id": "c",
+          "text": "Laisser le Product Owner décider seul de la place des exigences de conformité dans le backlog, puisque le quoi et la priorité relèvent de son rôle."
+        },
+        {
+          "id": "d",
+          "text": "Demander au sponsor d'arbitrer entre la proposition de la conformité et celle de l'équipe, afin de ne pas retarder le premier sprint."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La contrainte réelle est de prouver la mise en œuvre et les tests de chaque exigence, pas de tout spécifier d'avance. Figer l'ergonomie alors qu'elle est très incertaine ferait perdre l'apprentissage par les tests utilisateurs.",
+        "c": "Le PO priorise bien le backlog, mais les exigences réglementaires ne sont pas négociables : elles doivent être intégrées au cadre de travail (critères, DoD) avec la conformité, pas laissées à un arbitrage isolé.",
+        "d": "L'escalade est prématurée : le chef de projet peut proposer une adaptation qui répond à la fois au besoin de preuve de la conformité et à l'incertitude du produit."
+      },
+      "explanation": "La bonne réponse est b. Deux facteurs pèsent sur l'approche : une forte incertitude sur le besoin (l'ergonomie qui réduit l'abandon) et une contrainte réglementaire de preuve. L'incertitude plaide pour l'agile ; la réglementation n'impose pas de spécifications figées, mais une traçabilité vérifiable. Le chef de projet adapte donc l'approche (tailoring) : les exigences KYC deviennent des critères d'acceptation, la Definition of Done inclut les preuves de test attendues, une matrice de traçabilité est tenue à jour à chaque incrément et la conformité participe aux revues. L'option a semble prudente, mais elle répond au mauvais problème : elle sacrifie l'apprentissage nécessaire sans apporter plus de preuve que l'agile bien outillé. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Réglementation ne veut pas dire prédictif : intégrer les exigences de preuve à la DoD et à la traçabilité quand le besoin reste incertain.",
+      "tags": [
+        "tailoring",
+        "conformite"
+      ]
+    },
+    {
+      "id": "PRO-T01-0303",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        1,
+        5
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une chef de projet, Aïssata Diallo, dirige à la clinique Saint-Lunel le réaménagement de la salle d'attente des urgences : trois mois de travaux, quatre intervenants, un budget modeste et un seul fournisseur de mobilier. Les urgences restent ouvertes pendant le chantier. Le modèle du bureau des projets (PMO) prévoit quatorze plans subsidiaires (subsidiary plans) distincts pour tout projet. Son adjoint propose de les remplir à partir de ceux d'un ancien projet de construction de bloc opératoire, afin que le dossier soit complet. Que doit faire Aïssata ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reprendre les quatorze plans du projet de bloc opératoire, comme le propose son adjoint, puis les soumettre à la validation du PMO."
+        },
+        {
+          "id": "b",
+          "text": "Se limiter à un échéancier et à un budget, les autres plans n'ayant pas d'utilité pour un projet de cette taille."
+        },
+        {
+          "id": "c",
+          "text": "Adapter le plan : regrouper ou alléger les plans subsidiaires, garder ceux qui comptent ici et justifier ce choix auprès du PMO."
+        },
+        {
+          "id": "d",
+          "text": "Demander au PMO une dérogation complète à son modèle, puis rédiger le plan de management du projet selon ses propres pratiques."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Des plans copiés d'un projet bien plus complexe donnent un dossier complet en apparence, mais inadapté et peu utilisé ; ils ne reflètent ni les risques ni les parties prenantes de ce chantier.",
+        "b": "Le chantier se déroule dans des urgences ouvertes : la sécurité des patients, les risques et les communications méritent d'être planifiés, même de façon légère.",
+        "d": "Le modèle du PMO reste la référence de l'organisation : on l'adapte de façon justifiée plutôt que de s'en affranchir entièrement."
+      },
+      "explanation": "La bonne réponse est c. Le plan de management du projet intégré rassemble les plans subsidiaires et les références de base, mais son contenu se dimensionne selon la taille, la complexité et les risques du projet. Pour un petit chantier, Aïssata peut regrouper plusieurs plans en un document court et en alléger d'autres. Elle conserve ce qui compte vraiment : la sécurité et les risques liés aux urgences ouvertes, les communications avec le personnel et les patients, l'achat du mobilier. Elle documente cette adaptation (tailoring) auprès du PMO, qui garde ainsi la cohérence de sa méthodologie. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Plans subsidiaires : les dimensionner selon la taille et les risques du projet, et justifier l'adaptation auprès du PMO.",
+      "tags": [
+        "tailoring",
+        "gouvernance"
+      ]
+    },
+    {
+      "id": "PRO-T01-0304",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        5,
+        8
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Fonderies Marbach pour l'installation d'une nouvelle ligne de moulage. Le plan de management du projet et ses références de base (baselines) ont été approuvés il y a deux semaines. En préparant le premier rapport de valeur acquise (earned value), le contrôleur de gestion constate que la référence de base des coûts a été répartie dans le temps à partir d'une version de l'échéancier antérieure à celle qui a été approuvée. Le budget total est identique, mais plusieurs dépenses sont placées deux mois trop tôt. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Corriger la répartition mensuelle de la référence de base des coûts, puisque le budget total approuvé reste inchangé."
+        },
+        {
+          "id": "b",
+          "text": "Conserver la référence de base telle quelle et neutraliser l'écart chaque mois dans les rapports, avec une note explicative pour le sponsor."
+        },
+        {
+          "id": "c",
+          "text": "Signaler l'anomalie au sponsor et lui proposer de redéfinir l'ensemble des références de base à partir d'un plan entièrement revu."
+        },
+        {
+          "id": "d",
+          "text": "Soumettre une demande de changement pour réaligner les coûts sur l'échéancier approuvé, en précisant l'effet sur les indicateurs."
+        }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La correction est juste sur le fond, mais une référence de base approuvée ne se modifie que par la maîtrise intégrée des changements, même quand le total ne bouge pas.",
+        "b": "Garder une référence de base incohérente fausserait la valeur planifiée et donc le SPI et le SV pendant tout le projet ; des retraitements manuels sont sources d'erreurs et d'opacité.",
+        "c": "Seule la répartition des coûts est en cause : refaire toutes les références de base serait disproportionné et ferait perdre un plan par ailleurs valide."
+      },
+      "explanation": "La bonne réponse est d. Les références de base du périmètre, de l'échéancier et des coûts forment la référence de base de mesure de la performance (performance measurement baseline) : elles doivent être cohérentes entre elles. Ici, la valeur planifiée (PV) suit un ancien échéancier, si bien que les indicateurs de valeur acquise seraient faussés dès le premier rapport. Le chef de projet doit corriger cette incohérence, mais la référence de base est approuvée : il passe par une demande de changement qui explique l'erreur, la correction proposée et son effet sur les indicateurs. L'option a vise le bon résultat par un chemin unilatéral. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Référence de base approuvée mais incohérente : la corriger par demande de changement, même si le budget total ne change pas.",
+      "tags": [
+        "evm",
+        "gouvernance"
+      ]
+    },
+    {
+      "id": "PRO-T01-0305",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        3
+      ],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Maisons Clervy, enseigne de décoration, pour la rénovation de douze magasins. Les travaux suivent des phases prédictives, tandis que l'affichage numérique des magasins est développé en itérations par une équipe interne. La direction de la responsabilité sociétale (RSE) annonce que le conseil d'administration recevra chaque trimestre l'empreinte carbone des chantiers, y compris celle des matériaux achetés et de leur transport. Le plan de management du projet est en cours de rédaction et ne prévoit rien sur ce point. Quelle est la MEILLEURE action ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prévoir un bilan carbone global à la clôture du projet et l'intégrer aux retours d'expérience (lessons learned) de l'enseigne."
+        },
+        {
+          "id": "b",
+          "text": "Laisser la direction RSE recueillir elle-même les données auprès des fournisseurs, ce reporting étant extérieur au périmètre du projet."
+        },
+        {
+          "id": "c",
+          "text": "Demander au Product Owner de l'affichage d'ajouter au backlog une story qui mesure la consommation électrique des écrans."
+        },
+        {
+          "id": "d",
+          "text": "Définir avec la RSE les données, sources et fréquences, puis les intégrer aux plans des communications, des achats et de la qualité."
+        }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le conseil attend un suivi trimestriel : un bilan à la clôture arrive trop tard et les données des achats passés seraient difficiles à reconstituer.",
+        "b": "Les données viennent des achats et des chantiers du projet : sans clauses fournisseurs ni collecte prévue dans le plan, la RSE ne pourra pas les obtenir de façon fiable.",
+        "c": "La consommation des écrans est un autre sujet : l'exigence porte sur l'empreinte des chantiers, matériaux et transport compris."
+      },
+      "explanation": "La bonne réponse est d. Une exigence de durabilité est une exigence d'information indispensable : elle doit être prise en compte dès la planification, car elle touche plusieurs plans à la fois. Le chef de projet précise avec la RSE les indicateurs attendus, les sources (fournisseurs, transporteurs, entreprises de travaux), la fréquence et le format. Il les intègre ensuite au plan des communications (reporting trimestriel au conseil), au plan des approvisionnements (clauses de transmission des données dans les contrats) et au plan qualité (contrôle de la fiabilité des données). Sans cela, le reporting serait incomplet ou impossible à produire à temps. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Exigence de durabilité : définir les données à recueillir dès la planification et les intégrer aux plans concernés, contrats compris.",
+      "tags": [
+        "durabilite"
+      ]
+    },
+    {
+      "id": "PRO-T01-0306",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        6
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous accompagnez comme chef de projet agile une équipe Scrum de la mutuelle Assuréa qui développe un portail de déclaration de sinistres. Le directeur commercial veut savoir en combien de sprints les 40 éléments restants du backlog produit (product backlog) seront livrés, afin de planifier le lancement. La Product Owner, Mei Lin, vous demande des éléments de réponse pour demain. L'équipe a déjà réalisé quatre sprints et sa vélocité est stable. L'architecte principal propose d'estimer seul les éléments restants pour aller plus vite. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faire estimer les éléments par les développeurs, en points relatifs, puis projeter une fourchette avec la vélocité."
+        },
+        {
+          "id": "b",
+          "text": "Retenir la proposition de l'architecte, qui connaît le mieux la solution, et convertir ses estimations en nombre de sprints."
+        },
+        {
+          "id": "c",
+          "text": "Estimer les éléments en heures à partir d'un projet analogue de la mutuelle, puis annoncer une date de lancement ferme."
+        },
+        {
+          "id": "d",
+          "text": "Expliquer à la Product Owner que le périmètre évolue en agile et qu'il vaut mieux attendre plusieurs sprints pour se prononcer."
+        }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "L'architecte est rapide, mais une estimation faite par une seule personne n'engage pas l'équipe et ignore les connaissances des autres développeurs ; ce sont eux qui réaliseront le travail.",
+        "c": "Un projet analogue ne remplace pas la vélocité réelle de cette équipe, et une date ferme sur un backlog encore évolutif crée une fausse certitude.",
+        "d": "La vélocité est déjà stable après quatre sprints : l'équipe dispose des données nécessaires pour donner une prévision utile, sous forme de fourchette."
+      },
+      "explanation": "La bonne réponse est a. En agile, l'effort est estimé par ceux qui font le travail : le chef de projet facilite une estimation relative (story points, par exemple avec le planning poker) par les développeurs. La vélocité stable observée sur quatre sprints permet ensuite de projeter le nombre de sprints nécessaires, présenté comme une fourchette (vélocité basse et haute) plutôt que comme une date unique. La Product Owner peut alors en discuter avec le directeur commercial et ajuster le contenu du lancement selon la valeur. Cette prévision se met à jour à chaque sprint, à mesure que le backlog et la vélocité évoluent. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Estimation agile : les développeurs estiment en relatif, la vélocité observée donne une fourchette, pas une date ferme.",
+      "tags": [
+        "estimation",
+        "scrum-roles"
+      ]
+    },
+    {
+      "id": "PRO-T01-0307",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        7
+      ],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet aux Laboratoires Vexin-Pharma pour le remplacement du système de gestion des données de laboratoire (LIMS). La qualification et la validation réglementaire suivent des phases prédictives, tandis que l'éditeur réalise le paramétrage en itérations. En consolidant les plans avant de les soumettre au comité de pilotage, vous constatez que la reprise de quinze ans de résultats d'analyses n'apparaît nulle part : l'équipe de validation pensait qu'elle relevait de l'éditeur, et l'éditeur qu'elle relevait de l'informatique interne. Quelle est la MEILLEURE action ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inscrire la reprise des données au registre des risques (risk register) et désigner un propriétaire chargé d'en suivre l'évolution."
+        },
+        {
+          "id": "b",
+          "text": "Demander à l'éditeur d'ajouter la reprise des données à son backlog, puisque son équipe réalise déjà le paramétrage en itérations."
+        },
+        {
+          "id": "c",
+          "text": "Réunir les responsables pour attribuer la reprise, puis l'intégrer au plan en évaluant son effet sur délais et ressources."
+        },
+        {
+          "id": "d",
+          "text": "Proposer à l'acheteur un avenant au contrat de l'éditeur pour lui confier la reprise et clarifier au plus tôt la responsabilité."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La reprise n'est pas un événement incertain : c'est un travail certain qui manque au plan. L'inscrire comme risque laisserait la lacune ouverte au lieu de la combler.",
+        "b": "Confier la reprise à l'éditeur est peut-être la bonne solution, mais c'est une décision de responsabilité et de contrat à prendre avec les parties concernées, pas un simple ajout au backlog.",
+        "d": "Un avenant peut être une issue, mais il est prématuré : il faut d'abord établir avec les responsables qui doit faire ce travail et ce qu'il implique, y compris pour la validation."
+      },
+      "explanation": "La bonne réponse est c. Évaluer les plans consolidés sert précisément à repérer les dépendances et les lacunes entre plans avant de figer les références de base. Ici, un livrable indispensable n'a pas de responsable : chaque équipe pensait qu'il relevait d'une autre. Le chef de projet réunit les responsables concernés (validation, éditeur, informatique interne) pour attribuer la reprise, puis l'intègre au plan : activités, effort, ressources, effets sur l'échéancier et sur la validation réglementaire des données reprises. Ce n'est qu'ensuite qu'une option contractuelle ou un ajustement du backlog se décide en connaissance de cause. L'option a est tentante, mais un risque décrit un événement incertain, alors qu'il s'agit ici d'un travail certain qui manque. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Lacune entre plans : attribuer le travail manquant et l'intégrer au plan avant la soumission ; ce n'est pas un risque, c'est un oubli.",
+      "tags": [
+        "conformite"
+      ]
+    },
+    {
+      "id": "PRO-T01-0308",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        9
+      ],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Chez l'éditeur de logiciels Pixelnord, une équipe Scrum prépare la version présentée à un salon professionnel dans cinq sprints. Il reste 150 points dans le périmètre prévu pour cette version. La Product Owner vous demande, en tant que chef de projet, d'interpréter les données avant le prochain Sprint Planning. D'après le graphique, quelle est la MEILLEURE réponse ?",
+      "chart": {
+        "kind": "bar",
+        "title": "Vélocité de l'équipe (points terminés par sprint)",
+        "xLabel": "Sprint",
+        "yLabel": "Points",
+        "x": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ],
+        "series": [
+          {
+            "name": "Vélocité",
+            "values": [
+              22,
+              30,
+              18,
+              26,
+              24,
+              25
+            ]
+          }
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Proposer à l'équipe de viser 30 points par sprint, la vélocité déjà atteinte au sprint 2, pour livrer les 150 points."
+        },
+        {
+          "id": "b",
+          "text": "Ajouter un développeur dès le prochain sprint afin de porter la vélocité au niveau nécessaire pour livrer toute la version."
+        },
+        {
+          "id": "c",
+          "text": "Présenter une prévision d'environ 120 à 125 points sur les cinq sprints restants, pour que la Product Owner priorise le contenu."
+        },
+        {
+          "id": "d",
+          "text": "Attendre deux sprints de plus avant toute prévision, car la vélocité des premiers sprints reste trop irrégulière."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Le sprint 2 est un pic isolé : la moyenne est d'environ 24 points. Fixer un objectif de vélocité pousse à surestimer ou à baisser la qualité, et la capacité relève des développeurs.",
+        "b": "Un nouvel arrivant réduit souvent la vélocité à court terme (intégration, coordination) : sur cinq sprints, ce n'est pas un levier fiable.",
+        "d": "Depuis le sprint 4, la vélocité se stabilise entre 24 et 26 points : les données suffisent pour une prévision utile, et attendre réduirait la marge de manœuvre de la Product Owner."
+      },
+      "explanation": "La bonne réponse est c. Le graphique montre une vélocité moyenne d'environ 24 points sur six sprints, et une stabilisation autour de 25 points sur les trois derniers. Sur cinq sprints, l'équipe peut donc raisonnablement terminer 120 à 125 points, et non 150. Une décision éclairée par les données consiste à présenter cette prévision à la Product Owner, qui décide du quoi et de la priorité : elle peut choisir les éléments à plus forte valeur pour le salon et en reporter d'autres. Le chef de projet ne cherche pas à « faire rentrer » le périmètre en forçant la vélocité, qui est une mesure de capacité et non un objectif. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Vélocité : une base de prévision, pas un objectif ; l'écart avec le périmètre se traite par la priorisation du PO.",
+      "tags": [
+        "metriques-agiles",
+        "backlog"
+      ]
+    },
+    {
+      "id": "PRO-T01-0309",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        8
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Fibralys pour le déploiement de la fibre optique dans quarante communes rurales, financé en partie par une subvention publique. Le plan de management du projet est approuvé ; son plan de management des changements précise que toute modification d'un plan subsidiaire approuvé passe par le comité de contrôle des changements (CCB). L'autorité de régulation impose désormais aux opérateurs subventionnés un rapport d'avancement mensuel au lieu de trimestriel. Ce changement n'a d'effet ni sur le périmètre, ni sur le budget, ni sur l'échéancier. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mettre à jour le plan de management des communications, puisque le changement ne touche aucune référence de base, puis informer les parties prenantes."
+        },
+        {
+          "id": "b",
+          "text": "Soumettre au CCB une demande de changement du plan des communications, puis diffuser la version approuvée."
+        },
+        {
+          "id": "c",
+          "text": "Inscrire la nouvelle obligation au registre des risques et attendre le prochain rapport trimestriel pour en mesurer l'effet."
+        },
+        {
+          "id": "d",
+          "text": "Transmettre la décision au sponsor pour qu'il choisisse entre une application rapide et une demande de délai à l'autorité."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La mise à jour est nécessaire, mais le plan de management des changements du projet soumet toute modification d'un plan subsidiaire au CCB, même sans effet sur les références de base.",
+        "c": "L'obligation est certaine et s'applique déjà : ce n'est pas un risque, et attendre le prochain trimestre mettrait le projet en défaut vis-à-vis de l'autorité.",
+        "d": "Une obligation réglementaire ne se négocie pas au niveau du projet ; le chef de projet dispose d'un processus pour l'intégrer sans escalader la décision."
+      },
+      "explanation": "La bonne réponse est b. Maintenir le plan de management du projet intégré, c'est l'adapter aux évolutions de l'environnement externe, ici une nouvelle obligation de reporting. Le plan des communications doit donc changer. Mais le projet a défini ses propres règles : son plan de management des changements soumet toute modification d'un plan subsidiaire approuvé au CCB. Le chef de projet respecte ce processus de maîtrise intégrée des changements (Perform Integrated Change Control), puis diffuse la version approuvée aux parties prenantes. L'option a serait acceptable dans un projet dont les règles laissent le chef de projet modifier seul les plans subsidiaires, mais pas avec la règle décrite dans l'énoncé. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Modifier un plan subsidiaire approuvé : suivre le plan de management des changements du projet, même sans effet sur les baselines.",
+      "tags": [
+        "conformite",
+        "env-externe",
+        "gouvernance"
+      ]
+    },
+    {
+      "id": "PRO-T01-0310",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        6
+      ],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Solarvent pour la construction d'une centrale photovoltaïque au sol, conduite selon une approche prédictive. La structure de découpage du projet (Work Breakdown Structure, WBS) vient d'être validée et vous devez estimer l'effort et les ressources nécessaires pour établir l'échéancier et le budget. Le sponsor indique qu'un projet comparable avait demandé « environ 20 000 heures ». Un assistant d'IA de l'entreprise propose une estimation détaillée générée à partir de documents publics. Quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faire estimer chaque lot de travail (work package) par les responsables qui le réaliseront, puis agréger les estimations de façon ascendante."
+        },
+        {
+          "id": "b",
+          "text": "Retenir les 20 000 heures du sponsor comme contrainte et répartir ce total entre les lots de travail au prorata de leur coût."
+        },
+        {
+          "id": "c",
+          "text": "Comparer les estimations aux données historiques de l'entreprise et documenter les hypothèses, les fourchettes et le niveau de confiance."
+        },
+        {
+          "id": "d",
+          "text": "Adopter l'estimation de l'assistant d'IA, plus détaillée et plus rapide à obtenir que des estimations recueillies auprès des équipes."
+        },
+        {
+          "id": "e",
+          "text": "Ajouter une marge de 20 % à chaque estimation de lot, sans la faire apparaître, afin de protéger l'équipe des dépassements."
+        }
+      ],
+      "selectCount": 2,
+      "correct": [
+        "a",
+        "c"
+      ],
+      "distractorRationale": {
+        "b": "Le chiffre du sponsor est une estimation par analogie utile pour vérifier l'ordre de grandeur, pas une contrainte : le répartir ne dit rien de l'effort réel de chaque lot.",
+        "d": "Une estimation générée par IA à partir de documents publics peut servir de point de comparaison, mais elle doit être vérifiée par des personnes qui connaissent le projet ; l'adopter telle quelle serait risqué.",
+        "e": "Des marges cachées faussent les estimations et nuisent à la transparence ; l'incertitude se traite par des fourchettes documentées et une réserve pour aléas (contingency reserve) explicite."
+      },
+      "explanation": "Les bonnes réponses sont a et c. En prédictif, une WBS validée permet une estimation ascendante (bottom-up) : les responsables qui réaliseront chaque lot de travail estiment l'effort et les ressources, puis le chef de projet agrège ces estimations. Il les confronte ensuite aux données historiques de l'organisation (actifs organisationnels, OPA) et au chiffre du sponsor pour vérifier l'ordre de grandeur, et il documente la base des estimations (basis of estimates) : hypothèses, fourchettes, niveau de confiance. Un outil d'IA peut aider à comparer, mais ses résultats restent soumis à une vérification humaine. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "WBS validée : estimation ascendante par ceux qui font le travail, confrontée à l'historique, avec hypothèses et fourchettes documentées.",
+      "tags": [
+        "estimation",
+        "ia"
+      ]
+    },
+    {
+      "id": "PRO-T01-0311",
+      "version": 1,
+      "domain": "process",
+      "task": 1,
+      "enablers": [
+        4,
+        7
+      ],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet à l'ONG Terres Solidaires, où une équipe Scrum développe une application mobile de distribution d'aide alimentaire, financée par trois bailleurs. Les besoins des bénévoles sur le terrain restent mal connus, la connexion internet est irrégulière dans plusieurs régions, et un autre service de l'ONG fournit le module d'enregistrement des bénéficiaires. Avec la Product Owner, Nadia, vous préparez la stratégie de livraison et la feuille de route (product roadmap). Quels sont les TROIS éléments à y inclure ? (Choisissez 3 réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une première version minimale (MVP) testée dans une région à faible connexion, pour valider la valeur avant d'étendre le déploiement."
+        },
+        {
+          "id": "b",
+          "text": "Des jalons de livraison alignés sur les rapports attendus par les bailleurs, revus avec Nadia à chaque Sprint Review."
+        },
+        {
+          "id": "c",
+          "text": "La dépendance au module d'enregistrement, avec un point de synchronisation régulier entre les deux équipes concernées."
+        },
+        {
+          "id": "d",
+          "text": "Une spécification complète des fonctionnalités, validée par les trois bailleurs avant le premier sprint de l'équipe."
+        },
+        {
+          "id": "e",
+          "text": "Un déploiement simultané dans toutes les régions en fin de projet, afin de présenter aux bailleurs un produit complet."
+        },
+        {
+          "id": "f",
+          "text": "Un contenu de sprint fixé par le chef de projet pour chaque échéance des bailleurs, afin de sécuriser les financements."
+        }
+      ],
+      "selectCount": 3,
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "distractorRationale": {
+        "d": "Les besoins des bénévoles sont mal connus : figer une spécification complète avant le premier sprint priverait l'équipe des retours du terrain qui justifient l'approche agile.",
+        "e": "Un déploiement unique en fin de projet retarde la valeur et concentre le risque, notamment sur la connexion irrégulière, au lieu de l'apprendre tôt dans une région pilote.",
+        "f": "Le contenu des sprints se décide avec la Product Owner (le quoi) et les développeurs (leur capacité) ; le chef de projet aide à aligner la feuille de route sur les échéances, sans imposer le contenu."
+      },
+      "explanation": "Les bonnes réponses sont a, b et c. La stratégie de livraison répond au contexte : face à des besoins incertains et à une connexion irrégulière, une première version minimale (minimum viable product, MVP) testée dans une région difficile permet d'apprendre tôt et de valider la valeur avant d'étendre. Les jalons alignés sur les rapports des bailleurs rendent la feuille de route utile à la gouvernance, et leur revue à chaque Sprint Review permet de vérifier que le produit continue d'apporter de la valeur. Enfin, la consolidation des plans fait apparaître une dépendance externe, le module d'enregistrement, qui doit être planifiée et synchronisée entre équipes. Domaine : Processus (Process), tâche 1 : Développer un plan de management du projet intégré et planifier la livraison.",
+      "rule": "Stratégie de livraison agile : MVP pour apprendre tôt, jalons alignés sur la gouvernance et dépendances externes rendues visibles.",
+      "tags": [
+        "valeur",
+        "backlog"
+      ]
+    }
+  ]
+}

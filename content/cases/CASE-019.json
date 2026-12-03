@@ -1,0 +1,149 @@
+{
+  "id": "CASE-019",
+  "version": 1,
+  "title": "Application de covoiturage rural du Pays de Lisière",
+  "approach": "agile",
+  "scenario": "Mobicampagne, jeune entreprise de douze personnes, développe RouleVoisin, une application de covoiturage destinée aux 34 villages du Pays de Lisière, une communauté de communes rurale sans réseau de bus régulier. La communauté de communes finance 60 % du projet. Vous êtes chef de projet agile et Scrum Master d'une équipe de six développeurs (Developers). Aïcha Diallo est la Product Owner. Les sprints durent deux semaines ; la vélocité moyenne des trois derniers sprints est de 30 points.\n\nUne version bêta circule depuis un mois dans trois villages. Le backlog produit avait été construit autour des trajets domicile-gare des actifs, et le prochain gros élément prévu est le paiement en ligne entre passagers et conducteurs. Les premiers résultats de la bêta, présentés dans le tableau de bord, surprennent l'équipe.\n\nL'équipe est nouvelle dans Scrum. Jusqu'à l'an dernier, le fondateur, Bastien Rouvier, répartissait lui-même les tâches chaque matin. Lors des Daily Scrums, les développeurs se tournent vers vous et attendent que vous leur disiez quoi prendre ; à la dernière rétrospective, ils ont pourtant écrit qu'ils voulaient « plus d'autonomie » sans savoir comment s'y prendre. Bastien vous suggère de leur affecter les tâches « le temps qu'ils apprennent ».\n\nAu cinquième jour du sprint en cours, le cabinet de Gérard Pommier, vice-président chargé des mobilités, a appelé directement deux développeurs pour leur demander un module de réservation du transport scolaire. Ceux-ci, ne voulant pas froisser le principal financeur, ont ajouté au sprint une story de 13 points sans en parler à Aïcha. L'objectif du sprint (Sprint Goal) porte sur la messagerie entre covoitureurs.\n\nM. Pommier, qui doit présenter RouleVoisin aux maires lors de la fête du printemps, dans huit semaines, attend une application « complète » : paiement, transport scolaire, notation des conducteurs et réservation de trajets réguliers. Les éléments correspondants du backlog représentent 260 points. Il n'a jamais assisté à une revue de sprint et suit le projet par les courriels de Bastien, qui lui répète que « tout sera prêt ».",
+  "exhibits": [
+    {
+      "kind": "dashboard",
+      "title": "Bêta de RouleVoisin — trois villages, quatre semaines",
+      "tiles": [
+        { "label": "Téléchargements", "value": "420", "status": "ok" },
+        { "label": "Trajets réalisés", "value": "38", "status": "bad" },
+        { "label": "Recherches sans conducteur trouvé", "value": "71 %", "status": "bad" },
+        { "label": "Recherches vers la maison de santé ou le marché", "value": "64 %", "note": "Le plus souvent le mardi et le jeudi, en journée, chaque semaine" },
+        { "label": "Recherches domicile-gare", "value": "29 %" },
+        { "label": "Fonction la plus demandée dans les avis", "value": "Trajets réguliers programmés", "status": "warn" }
+      ],
+      "note": "Les trajets réguliers programmés sont au bas du backlog produit, après le paiement en ligne et la notation des conducteurs."
+    },
+    {
+      "kind": "burndown",
+      "title": "Burndown du sprint 9 — fin du jour 7",
+      "xLabel": "Jour du sprint",
+      "yLabel": "Points restants",
+      "x": ["J0", "J1", "J2", "J3", "J4", "J5", "J6", "J7", "J8", "J9", "J10"],
+      "series": [
+        { "name": "Travail restant", "values": [40, 37, 33, 30, 27, 38, 35, 32, null, null, null] },
+        { "name": "Idéal", "values": [40, 36, 32, 28, 24, 20, 16, 12, 8, 4, 0], "style": "dashed" }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-019-Q1",
+      "caseId": "CASE-019",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 3,
+      "enablers": [2, 4],
+      "approach": "agile",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Aïcha Diallo vous demande votre lecture des résultats de la bêta avant l'affinage du backlog. Quelle est la MEILLEURE suite à donner ?",
+      "options": [
+        { "id": "a", "text": "Poursuivre la feuille de route prévue en livrant le paiement en ligne, socle indispensable à l'adoption de l'application." },
+        { "id": "b", "text": "Lancer une campagne de communication dans les trois villages pour augmenter le nombre de conducteurs inscrits." },
+        { "id": "c", "text": "Aider Aïcha à réordonner le backlog en faveur des trajets réguliers de journée, puis mesurer l'effet sur les trajets réalisés." },
+        { "id": "d", "text": "Étendre sans attendre la bêta aux 34 villages pour obtenir assez d'utilisateurs avant de modifier le backlog." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La bêta montre que la valeur attendue n'est pas là où le backlog la plaçait : livrer le paiement pour 38 trajets réalisés n'apporte presque rien aux utilisateurs.",
+        "b": "Les téléchargements sont satisfaisants ; le problème est l'inadéquation entre l'offre et les trajets recherchés, qu'une campagne ne corrige pas.",
+        "d": "Étendre un produit qui ne répond pas encore au besoin principal multiplierait les recherches sans résultat et pourrait décourager durablement les habitants."
+      },
+      "explanation": "Le tableau de bord montre que 64 % des recherches portent sur des trajets réguliers de journée (maison de santé, marché) et que la fonction la plus demandée, les trajets réguliers programmés, est au bas du backlog. Les hypothèses de départ (domicile-gare, paiement) sont démenties par le retour des utilisateurs. Le chef de projet aide la Product Owner, qui décide de l'ordre du backlog, à prioriser le travail selon la valeur et le retour des parties prenantes, puis à vérifier l'effet au moyen d'un indicateur de résultat (trajets réalisés) plutôt que de volume (téléchargements). C'est le principe de la livraison incrémentale guidée par la valeur (value-driven delivery) : apprendre vite et ajuster. Domaine : Processus (Process), tâche 3 : Garantir une livraison axée sur la valeur.",
+      "rule": "Retour d'usage qui contredit les hypothèses : la PO réordonne le backlog selon la valeur observée, puis on mesure le résultat.",
+      "tags": ["valeur", "backlog"]
+    },
+    {
+      "id": "CASE-019-Q2",
+      "caseId": "CASE-019",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 3,
+      "enablers": [2, 6],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Pendant les Daily Scrums, les développeurs attendent toujours que vous leur attribuiez le travail. Quelle attitude adopter ?",
+      "options": [
+        { "id": "a", "text": "Suivre la suggestion de Bastien et répartir les tâches ce sprint-ci pour sécuriser l'objectif, avant de leur laisser la main au suivant." },
+        { "id": "b", "text": "Ne plus assister aux Daily Scrums afin que les développeurs soient contraints de s'organiser entre eux sans votre présence." },
+        { "id": "c", "text": "Demander à Aïcha d'attribuer les stories aux développeurs lors du Sprint Planning, puisqu'elle connaît le mieux les priorités." },
+        { "id": "d", "text": "Les coacher : renvoyer les questions vers l'équipe, et les aider à convenir de règles pour choisir eux-mêmes leur travail." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Un style directif peut sembler adapté à une équipe débutante, mais il reproduit l'ancien fonctionnement et retarde l'autonomie que l'équipe demande elle-même ; « le temps qu'ils apprennent » tend à durer.",
+        "b": "Se retirer brutalement laisse une équipe qui ne sait pas comment faire sans accompagnement ; ce n'est pas du coaching mais un abandon.",
+        "c": "La Product Owner décide du quoi et de la priorité, pas de qui fait quoi : la répartition du travail appartient aux développeurs."
+      },
+      "explanation": "Le Scrum Guide 2020 décrit une équipe autogérée (self-managing) : les développeurs décident qui fait quoi et comment. Cette équipe sort d'un management très directif et a exprimé en rétrospective le souhait d'être plus autonome, sans savoir comment. Le style de leadership approprié est donc le coaching, celui d'un leader-serviteur (servant leader) : renvoyer les questions à l'équipe, l'aider à établir des accords de travail (working agreements) sur la manière de choisir les tâches, et réduire progressivement son accompagnement. Attribuer soi-même les tâches, même provisoirement, entretiendrait la dépendance ; disparaître du jour au lendemain priverait l'équipe du soutien dont elle a besoin. Domaine : Humain (People), tâche 3 : Diriger l'équipe de projet.",
+      "rule": "Équipe qui attend des ordres mais veut de l'autonomie : la coacher vers l'autogestion, ni lui imposer les tâches, ni l'abandonner.",
+      "tags": ["leadership", "scrum-roles"]
+    },
+    {
+      "id": "CASE-019-Q3",
+      "caseId": "CASE-019",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 9,
+      "enablers": [5, 6],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "D'après le burndown du sprint 9, quelle est l'interprétation la plus juste de la situation, et la réponse qui convient le MIEUX ?",
+      "options": [
+        { "id": "a", "text": "Du travail a été ajouté en cours de sprint : en parler avec Aïcha et les développeurs, pour qu'elle décide du sort de la story au regard de l'objectif." },
+        { "id": "b", "text": "L'équipe a surestimé sa capacité au Sprint Planning : l'aider à réduire son engagement au prochain sprint selon sa vélocité réelle." },
+        { "id": "c", "text": "Le rythme de l'équipe ralentit depuis le jour 5 : analyser au Daily Scrum les obstacles qui freinent chaque développeur." },
+        { "id": "d", "text": "L'écart ne sera pas rattrapé d'ici le jour 10 : proposer à Aïcha de prolonger le sprint de trois jours pour atteindre l'objectif." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Jusqu'au jour 4, l'équipe suivait presque la ligne idéale ; c'est la hausse brutale de 11 points au jour 5 qui crée l'écart, pas une surestimation initiale.",
+        "c": "Après le jour 5, la pente reste de 3 points par jour, comme avant : l'équipe ne ralentit pas, le travail restant a augmenté.",
+        "d": "Un sprint a une durée fixe ; le prolonger masque le problème au lieu de traiter l'ajout de travail non validé par la Product Owner."
+      },
+      "explanation": "Le burndown montre une progression régulière d'environ 3 points par jour jusqu'au jour 4, puis une hausse de 27 à 38 points au jour 5 : du travail a été ajouté. Le scénario en donne la cause : deux développeurs ont intégré une story de 13 points demandée par le cabinet de M. Pommier, sans la Product Owner et hors de l'objectif du sprint. Le Scrum Master rend la situation transparente avec Aïcha et les développeurs : la PO décide si la story retourne au backlog produit ou si l'objectif du sprint est renégocié, et l'équipe convient de la façon de recevoir les demandes des parties prenantes. Lire la courbe comme une surestimation de capacité est tentant, mais la pente inchangée après le jour 5 l'exclut. Domaine : Processus (Process), tâche 9 : Évaluer l'état du projet.",
+      "rule": "Burndown qui remonte en cours de sprint : du travail a été ajouté ; c'est le PO qui décide de son sort, pas le demandeur.",
+      "tags": ["metriques-agiles", "scrum-roles"]
+    },
+    {
+      "id": "CASE-019-Q4",
+      "caseId": "CASE-019",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "people",
+      "task": 6,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Quelles sont les DEUX actions qui permettent le mieux de gérer les attentes de Gérard Pommier avant la fête du printemps ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "L'inviter, avec Aïcha, à la prochaine revue de sprint pour qu'il voie l'incrément réel et donne son avis sur les priorités." },
+        { "id": "b", "text": "Demander à l'équipe de prévoir des heures supplémentaires sur les quatre prochains sprints afin de livrer les 260 points attendus." },
+        { "id": "c", "text": "Lui présenter, avec Aïcha, une prévision fondée sur la vélocité réelle et choisir avec lui ce qui compte le plus pour la présentation aux maires." },
+        { "id": "d", "text": "Remplacer les courriels de Bastien par un rapport hebdomadaire détaillé de l'avancement de chaque story, envoyé à son cabinet." },
+        { "id": "e", "text": "Demander à Bastien de renégocier la convention de financement pour reporter la présentation aux maires à l'automne." }
+      ],
+      "selectCount": 2,
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Avec une vélocité de 30 points, quatre sprints donnent environ 120 points : les heures supplémentaires ne combleront pas l'écart et épuiseront l'équipe, sans corriger l'attente irréaliste.",
+        "d": "Un rapport plus détaillé améliore l'information, mais il reste à sens unique : il ne crée pas de boucle de retour ni d'arbitrage sur ce qui sera livré.",
+        "e": "Reporter l'échéance avant même d'avoir présenté la prévision et cherché un contenu de valeur pour le printemps est une escalade prématurée."
+      },
+      "explanation": "M. Pommier attend 260 points de fonctions en huit semaines, alors que la vélocité observée (30 points par sprint) permet d'en livrer environ 120. Ses attentes reposent sur des courriels rassurants et non sur l'observation du produit. Pour gérer ces attentes, le chef de projet agile mise sur la transparence et la collaboration : il l'invite à la revue de sprint (sprint review), où il voit l'incrément réel et donne un retour, et il lui présente avec la Product Owner une prévision fondée sur la vélocité, afin de choisir ensemble les éléments de plus forte valeur pour la présentation aux maires. Ces deux actions remplacent aussi le canal informel qui a conduit son cabinet à solliciter directement les développeurs. Domaine : Humain (People), tâche 6 : Gérer les attentes des parties prenantes.",
+      "rule": "Attente irréaliste d'un financeur en agile : montrer l'incrément en revue et arbitrer le contenu sur une prévision fondée sur la vélocité.",
+      "tags": ["estimation", "valeur"]
+    }
+  ]
+}

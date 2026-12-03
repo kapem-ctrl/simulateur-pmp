@@ -1,0 +1,152 @@
+{
+  "id": "CASE-012",
+  "version": 1,
+  "title": "Rénovation du musée des Beaux-Arts de Castelrive",
+  "approach": "predictive",
+  "scenario": "Le musée des Beaux-Arts de Castelrive occupe l'ancien palais épiscopal de la ville, édifice du XVIIe siècle classé monument historique. La Ville, propriétaire, a fermé le musée pour une rénovation de 26 M€ sur 30 mois en deux phases : la restauration du clos et couvert (charpente, couverture en plomb, façades), puis l'aménagement muséographique et la réouverture. Vous êtes chef de projet à la direction du patrimoine de la Ville. Le projet suit une approche prédictive : plan de management du projet, références de base (baselines) du périmètre, des coûts et de l'échéancier, et comité de contrôle des changements (CCB) présidé par le sponsor, Victor Anselme, adjoint au maire chargé de la culture. Toute intervention sur l'édifice exige l'accord de l'architecte en chef des monuments historiques, Claire Duvivier.\n\nNous sommes au mois 14. La revue de fin de phase 1 est prévue dans trois semaines ; le sponsor souhaite pourtant déclarer la phase close dès la semaine prochaine pour lancer la phase 2, dont l'équipe est déjà constituée. La liste de contrôle de clôture est jointe.\n\nOusmane Diallo, restaurateur des plafonds peints employé par la Ville, part à la retraite dans deux mois. Il a relevé seul l'état des quarante plafonds et mis au point le protocole de consolidation des peintures que la phase 2 appliquera dans les salles d'exposition. Ses observations figurent pour l'essentiel dans ses carnets personnels.\n\nLa directrice du musée, Héloïse Marchetti, a obtenu le prêt d'une collection d'un musée étranger pour l'exposition de réouverture. Le prêteur exige deux salles climatisées, absentes du programme. Elle a demandé directement à l'entreprise de génie climatique de « prévoir les gaines », qui traverseraient des murs classés.\n\nEnfin, la revue des risques de la phase 2 a produit la matrice jointe. La reprise de la charpente et des noues en plomb impose des soudures par points chauds ; Claire Duvivier refuse toute technique de substitution à froid sur cet édifice. Le registre indique pour l'incendie la réponse « accepter », justifiée par sa faible probabilité, et une assurance tous risques chantier est en place. Lors de la réunion, le conducteur de travaux a proposé de concentrer les efforts sur le risque le plus probable.",
+  "exhibits": [
+    {
+      "kind": "pi_matrix",
+      "title": "Matrice probabilité-impact — phase 2",
+      "probabilities": ["Très faible", "Faible", "Moyenne", "Élevée", "Très élevée"],
+      "impacts": ["Très faible", "Faible", "Moyen", "Fort", "Très fort"],
+      "items": [
+        { "label": "R1 Retard des pierres", "p": 3, "i": 1 },
+        { "label": "R2 Décors peints découverts", "p": 2, "i": 2 },
+        { "label": "R3 Amiante des enduits", "p": 1, "i": 2 },
+        { "label": "R4 Incendie points chauds", "p": 1, "i": 4 },
+        { "label": "R5 Grue près des vitraux", "p": 2, "i": 3 }
+      ],
+      "note": "Réponse actuellement inscrite au registre pour R4 : accepter (passif)."
+    },
+    {
+      "kind": "table",
+      "title": "Liste de contrôle de clôture de la phase 1",
+      "columns": ["Élément", "Statut", "Commentaire"],
+      "rows": [
+        ["Réception des travaux de couverture", "Prononcée avec 14 réserves", "Réserves non levées, dont 3 sur l'étanchéité des noues"],
+        ["Accord de l'architecte en chef sur la phase 1", "En attente", "Subordonné à la levée des réserves"],
+        ["Dossier des ouvrages exécutés", "Incomplet", "Plans de la charpente reprise manquants"],
+        ["Marché de couverture (Toitures Ferrand)", "Ouvert", "Solde et retenue de garantie de 5 % non traités"],
+        ["Retours d'expérience de la phase 1", "Non réalisés", "Le conducteur de travaux de la phase 1 quitte le projet dans 3 semaines"],
+        ["Équipe de la phase 2", "Constituée", "Démarrage souhaité par le sponsor la semaine prochaine"]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-012-Q1",
+      "caseId": "CASE-012",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 7,
+      "enablers": [1, 2, 3],
+      "approach": "predictive",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Ousmane Diallo vous confirme la date de son départ à la retraite. Que devez-vous faire pour préparer la phase 2 ?",
+      "options": [
+        { "id": "a", "text": "Lui demander de reporter son départ jusqu'à la fin de la phase 2, sa présence étant la seule garantie de la bonne application de son protocole." },
+        { "id": "b", "text": "Lui demander un rapport de fin de mission résumant ses carnets, qui sera transmis à l'équipe de la phase 2 au moment du démarrage des salles." },
+        { "id": "c", "text": "Prévoir le recrutement d'un restaurateur externe au démarrage de la phase 2, qui refera le relevé des plafonds avec sa propre méthode de travail." },
+        { "id": "d", "text": "Organiser dès maintenant avec lui un binôme avec son successeur sur des plafonds témoins et la mise en forme partagée de ses relevés et du protocole." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le départ à la retraite est un choix personnel : faire reposer le projet sur un report est irréaliste et ne règle pas la dépendance à une seule personne.",
+        "b": "Un rapport écrit capte une partie des connaissances explicites, mais pas le savoir-faire pratique ; transmis au démarrage, il arrive trop tard pour poser des questions.",
+        "c": "Refaire le relevé coûte du temps et de l'argent et perd l'expertise acquise sur l'édifice ; le savoir existe et peut encore être transmis."
+      },
+      "explanation": "Ousmane détient des connaissances essentielles au projet : l'état des quarante plafonds et un protocole de consolidation, dont une grande partie est tacite et consignée dans des carnets personnels. Le chef de projet identifie ces connaissances et organise leur transfert avant le départ : travail en binôme (shadowing) avec un successeur sur des plafonds témoins pour transmettre le savoir-faire tacite (tacit knowledge), et mise en forme des relevés et du protocole dans un référentiel partagé du projet pour le savoir explicite. Le rapport écrit seul ne suffit pas pour un geste technique ; le report de la retraite ne relève pas du projet. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Expert sur le départ : transférer tôt le savoir tacite par le binôme et le savoir explicite par un référentiel partagé.",
+      "tags": ["transition"]
+    },
+    {
+      "id": "CASE-012-Q2",
+      "caseId": "CASE-012",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 3,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "L'entreprise de génie climatique vous transmet un devis pour les gaines demandées par Héloïse Marchetti et propose de commencer les percements le mois prochain. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Refuser la demande, la climatisation de ces deux salles ne figurant pas dans la référence de base du périmètre approuvée pour le projet." },
+        { "id": "b", "text": "Analyser avec l'architecte en chef et l'entreprise l'impact technique, patrimonial et financier, puis présenter une demande de changement au CCB." },
+        { "id": "c", "text": "Accepter le devis sur la réserve pour aléas, l'exposition de réouverture justifiant la dépense, puis mettre à jour les plans au prochain CCB." },
+        { "id": "d", "text": "Demander à Héloïse Marchetti de présenter elle-même sa demande au sponsor, puisqu'elle a sollicité l'entreprise sans passer par vous." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un changement hors périmètre n'est pas refusé d'office : il peut apporter de la valeur, et c'est au CCB de décider après analyse d'impact.",
+        "c": "La réserve pour aléas couvre des risques identifiés, pas un ajout de périmètre ; engager la dépense avant la décision du CCB contourne la maîtrise des changements.",
+        "d": "Renvoyer la directrice vers le sponsor esquive le rôle du chef de projet, qui doit instruire la demande et la porter dans le processus formel."
+      },
+      "explanation": "La climatisation de deux salles est un changement de périmètre qui touche des murs classés, le coût et sans doute le délai. En approche prédictive, le chef de projet applique la maîtrise intégrée des changements (integrated change control) : il demande à l'entreprise de ne rien engager, analyse l'impact avec l'architecte en chef (faisabilité patrimoniale, coût, délai, risques) et avec la directrice (valeur de l'exposition), puis présente une demande de changement (change request) au CCB présidé par le sponsor. Si le changement est approuvé, il met à jour les références de base et communique la décision. Domaine : Environnement commercial (Business Environment), tâche 3 : Gérer et maîtriser les changements.",
+      "rule": "Demande hors périmètre en prédictif : rien ne s'engage avant l'analyse d'impact et la décision du CCB.",
+      "tags": ["gouvernance", "conformite"]
+    },
+    {
+      "id": "CASE-012-Q3",
+      "caseId": "CASE-012",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 5,
+      "enablers": [2, 3, 6],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Lors de la revue des risques de la phase 2, le conducteur de travaux maintient sa proposition. D'après la matrice et le scénario, quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Concentrer l'effort sur R1, le risque le plus probable de la matrice, en avançant la commande des pierres auprès de la carrière." },
+        { "id": "b", "text": "Transférer R4 en vérifiant que l'assurance tous risques chantier couvre bien l'incendie, la faible probabilité ne justifiant pas davantage." },
+        { "id": "c", "text": "Revoir la réponse à R4 : l'atténuer par des permis de feu, une surveillance après chaque soudure et une détection temporaire, avec un propriétaire désigné." },
+        { "id": "d", "text": "Éviter R4 en interdisant toute soudure par points chauds sur la toiture et en adaptant les techniques de couverture prévues au programme." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "R1 est probable mais d'impact très faible ; la priorité se fixe sur la combinaison probabilité-impact, et R4 a un impact très fort.",
+        "b": "L'assurance compense une perte financière, mais une charpente classée du XVIIe siècle est irremplaçable : le transfert seul laisse l'essentiel du risque.",
+        "d": "L'évitement serait idéal, mais l'architecte en chef refuse toute technique de substitution à froid : les points chauds sont imposés."
+      },
+      "explanation": "La matrice place R4 (incendie lors des travaux par points chauds) en probabilité faible mais impact très fort : sur un édifice classé, ce risque est prioritaire malgré sa faible probabilité, et la réponse « accepter (passif) » est inadaptée. L'évitement est exclu par le scénario, puisque l'architecte en chef impose les soudures traditionnelles. L'assurance est un transfert utile, mais elle ne rend pas un patrimoine détruit. La meilleure réponse est d'atténuer (mitigate) : permis de feu, surveillance après chaque intervention, détection et moyens d'extinction temporaires, avec un propriétaire du risque (risk owner) désigné et le registre mis à jour. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Menace à impact extrême qu'on ne peut éviter : l'atténuer activement ; l'assurance ne remplace pas un actif irremplaçable.",
+      "tags": ["risk-responses", "durabilite"]
+    },
+    {
+      "id": "CASE-012-Q4",
+      "caseId": "CASE-012",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "process",
+      "task": 10,
+      "enablers": [1, 2, 4],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Le sponsor vous demande de déclarer la phase 1 close dès la semaine prochaine. D'après la liste de contrôle de clôture, quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Déclarer la phase 1 close comme le souhaite le sponsor, la levée des réserves pouvant se poursuivre en parallèle de la phase 2." },
+        { "id": "b", "text": "Faire lever les réserves, puis obtenir la réception sans réserve et l'accord de l'architecte en chef, critères de sortie de la phase 1." },
+        { "id": "c", "text": "Verser dès maintenant la retenue de garantie à Toitures Ferrand, afin de préserver de bonnes relations avant les travaux de la phase 2." },
+        { "id": "d", "text": "Conduire les retours d'expérience avant le départ du conducteur de travaux et compléter le dossier des ouvrages exécutés, puis les archiver." },
+        { "id": "e", "text": "Reporter les retours d'expérience à la fin du projet, pour tirer en une seule fois les enseignements des deux phases de la rénovation." }
+      ],
+      "correct": ["b", "d"],
+      "distractorRationale": {
+        "a": "Les critères de clôture ne sont pas remplis : trois réserves portent sur l'étanchéité, dont dépend la protection des salles aménagées en phase 2.",
+        "c": "La retenue de garantie couvre justement la levée des réserves : la verser avant supprime le principal levier contractuel du maître d'ouvrage.",
+        "e": "Le conducteur de travaux part dans trois semaines : attendre la fin du projet ferait perdre ses enseignements, utiles dès la phase 2."
+      },
+      "explanation": "Une phase se clôt sur des critères convenus, pas sur une date souhaitée. La liste montre une réception prononcée avec 14 réserves, dont trois sur l'étanchéité, et un accord de l'architecte en chef subordonné à leur levée : le chef de projet fait lever les réserves et obtient l'acceptation formelle (formal acceptance) avant la revue de phase. Il conclut aussi les activités de clôture : retours d'expérience (lessons learned) avec le conducteur de travaux avant son départ et dossier des ouvrages exécutés complet, archivés dans les actifs organisationnels. Le marché de Toitures Ferrand sera soldé après la levée des réserves. Il explique au sponsor que lancer la phase 2 sur une toiture non étanche ferait peser un risque sur les salles. Domaine : Processus (Process), tâche 10 : Gérer la clôture du projet.",
+      "rule": "Clôture de phase : critères de sortie remplis et acceptation formelle, puis retours d'expérience et archivage avant de passer à la suite.",
+      "tags": ["transition", "contrats"]
+    }
+  ]
+}

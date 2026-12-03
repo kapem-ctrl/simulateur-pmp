@@ -1,0 +1,157 @@
+{
+  "id": "CASE-022",
+  "version": 1,
+  "title": "Construction du pont de la Sérène",
+  "approach": "predictive",
+  "scenario": "Le département de la Haute-Valdière remplace le vieux pont suspendu de Port-Sérène, fermé aux poids lourds depuis trois ans, par un pont à tablier métallique de 420 mètres. Vous êtes chef de projet côté maître d'ouvrage. Le projet suit une approche prédictive : plan de management approuvé, références de base (baselines) du périmètre, des coûts et de l'échéancier, et comité de contrôle des changements (CCB) mensuel. Le budget à terminaison (BAC) est de 38 M€ sur 19 mois, démolition de l'ancien pont comprise. Le plan de gouvernance vous laisse gérer les écarts tant que l'estimation à terminaison reste à moins de 5 % du BAC ; au-delà, le comité de pilotage présidé par le vice-président du département, Jérôme Albaret, décide. Il détient aussi une réserve de management de 1,5 M€.\n\nNous sommes à la fin du mois 8. Les travaux de génie civil sont confiés au groupement Tessier-Brun dans le cadre d'un marché à prix unitaires. Lors des fondations, aujourd'hui achevées, les foreurs ont rencontré un rocher bien plus dur que ne l'indiquaient les sondages : les quantités de forage ont doublé. L'économiste du projet confirme que cet écart est propre aux fondations et que les estimations des travaux restants demeurent valables. La réserve pour aléas (contingency reserve) prévue pour ce risque, 0,4 M€, est épuisée ; il reste 2,1 M€ de réserve pour les autres risques identifiés.\n\nL'atelier de Lorient qui fabrique les tronçons du tablier annonce que leur livraison complète aura trois semaines de retard sur la date prévue, à cause d'une panne de sa ligne de soudage.\n\nLe lançage du tablier au-dessus de la rivière, prévu aux mois 9 à 11, impose un débit inférieur à 300 m³/s. Le registre des risques classe le risque de crue pendant le lançage en probabilité faible, avec une réponse « accepter (passif) ». Or le service de prévision des crues vient de publier une note : à cause d'un automne exceptionnellement pluvieux, la probabilité de dépasser ce débit pendant ces mois est désormais jugée élevée.\n\nEnfin, le lançage oblige à fermer l'ancien pont pendant quatre week-ends. Au registre des parties prenantes, l'association des commerçants du quai de Port-Sérène est classée « faible pouvoir, intérêt élevé » et reçoit la lettre d'information trimestrielle. Sa présidente, Nadia Benkirane, a recueilli 2 800 signatures contre ces fermetures et les a remises à Jérôme Albaret lors d'une permanence ; personne de l'équipe ne l'a encore rencontrée.",
+  "exhibits": [
+    {
+      "kind": "gantt",
+      "title": "Échéancier de référence et avancement — fin du mois 8",
+      "unit": "mois",
+      "tasks": [
+        { "id": "T1", "name": "Installation de chantier", "start": 0, "duration": 1, "progress": 100, "critical": true },
+        { "id": "T2", "name": "Fondations des piles", "start": 1, "duration": 4, "deps": ["T1"], "progress": 100, "critical": true },
+        { "id": "T3", "name": "Piles et culées", "start": 5, "duration": 4, "deps": ["T2"], "progress": 75, "critical": true },
+        { "id": "T4", "name": "Fabrication du tablier", "start": 2, "duration": 6, "deps": ["T1"], "progress": 85 },
+        { "id": "T5", "name": "Lançage du tablier", "start": 9, "duration": 3, "deps": ["T3", "T4"], "critical": true },
+        { "id": "T6", "name": "Étanchéité et chaussée", "start": 12, "duration": 3, "deps": ["T5"], "critical": true },
+        { "id": "T7", "name": "Garde-corps et éclairage", "start": 12, "duration": 2, "deps": ["T5"] },
+        { "id": "T8", "name": "Épreuve de chargement", "start": 15, "duration": 1, "deps": ["T6", "T7"], "critical": true },
+        { "id": "T9", "name": "Mise en service", "start": 16, "duration": 0, "deps": ["T8"], "milestone": true, "critical": true },
+        { "id": "T10", "name": "Démolition de l'ancien pont", "start": 16, "duration": 3, "deps": ["T9"], "critical": true }
+      ],
+      "today": 8,
+      "note": "Les barres marquées critiques forment le chemin critique de la référence de base."
+    },
+    {
+      "kind": "dashboard",
+      "title": "Valeur acquise — fin du mois 8",
+      "tiles": [
+        { "label": "BAC (budget à terminaison)", "value": "38,0 M€" },
+        { "label": "PV (valeur planifiée)", "value": "15,2 M€" },
+        { "label": "EV (valeur acquise)", "value": "14,0 M€", "status": "warn" },
+        { "label": "AC (coût réel)", "value": "16,8 M€", "status": "bad" },
+        { "label": "CPI (indice de performance des coûts)", "value": "0,83", "status": "bad" },
+        { "label": "SPI (indice de performance des délais)", "value": "0,92", "status": "warn" }
+      ],
+      "note": "Valeurs cumulées. Le dépassement de coût provient des fondations (T2)."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-022-Q1",
+      "caseId": "CASE-022",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 8,
+      "enablers": [7, 8],
+      "approach": "predictive",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "L'ingénieure travaux vous demande quel effet aura le retard de trois semaines annoncé par l'atelier de Lorient sur la date de mise en service. D'après l'échéancier, quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "La mise en service recule de trois semaines, car tout retard du tablier se reporte sur le lançage et la suite." },
+        { "id": "b", "text": "Aucun effet sur la mise en service : la fabrication garde environ un mois de marge, mais elle devient presque critique." },
+        { "id": "c", "text": "Il faut d'abord soumettre au CCB une demande de changement pour décaler la référence de base de l'échéancier." },
+        { "id": "d", "text": "Il faut renforcer les équipes des piles et culées pour compenser les trois semaines perdues par l'atelier." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La fabrication du tablier n'est pas sur le chemin critique : elle finit au mois 8 alors que le lançage ne commence qu'au mois 9, après les piles et culées.",
+        "c": "Un retard absorbé par la marge ne modifie pas la date de mise en service : aucune révision de la référence de base n'est nécessaire à ce stade.",
+        "d": "Accélérer les piles, qui sont dans les temps, coûterait de l'argent sans rien gagner : le lançage dépend aussi du tablier, qui ne bloque pas la date."
+      },
+      "explanation": "Le diagramme de Gantt montre que la fabrication du tablier (T4) se termine au mois 8 alors que le lançage (T5) attend aussi la fin des piles et culées, au mois 9 : T4 dispose d'environ un mois de marge totale (total float). Un retard de trois semaines est donc absorbé sans toucher la mise en service. En revanche, cette marge devient presque nulle : le chef de projet suit de près l'atelier, met à jour ses prévisions et signale ce chemin quasi critique dans le rapport d'avancement. Il n'y a ni demande de changement ni accélération à engager tant que la date du jalon n'est pas menacée. Domaine : Processus (Process), tâche 8 : Planifier et gérer l'échéancier.",
+      "rule": "Retard sur une activité qui a de la marge : pas d'effet sur la fin si le retard est inférieur à la marge, mais surveiller le chemin quasi critique.",
+      "tags": []
+    },
+    {
+      "id": "CASE-022-Q2",
+      "caseId": "CASE-022",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 5,
+      "enablers": [2, 3, 7],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Après la note du service de prévision des crues, l'ingénieur méthodes du groupement propose d'attendre de voir comment évoluera le débit de la rivière. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Conserver la réponse prévue et préparer une solution de contournement à déclencher si la crue survient pendant le lançage." },
+        { "id": "b", "text": "Souscrire une assurance couvrant les dommages au tablier en cas de crue, afin de transférer le risque au marché." },
+        { "id": "c", "text": "Demander au comité de pilotage de mobiliser la réserve de management pour couvrir un éventuel décalage du lançage." },
+        { "id": "d", "text": "Réévaluer le risque avec son propriétaire, définir une réponse d'atténuation et mettre à jour le registre des risques." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Une solution de contournement sert à traiter un risque non identifié qui survient. Ici le risque est connu et sa probabilité vient de monter : il faut revoir la réponse avant qu'il ne se produise.",
+        "b": "L'assurance couvrirait une partie des dommages matériels, mais pas le report du lançage sur le chemin critique ; elle ne peut venir qu'après une analyse du risque réévalué.",
+        "c": "La réserve de management couvre les inconnus inconnus, pas un risque déjà inscrit au registre ; la demander avant toute analyse serait de plus une escalade prématurée."
+      },
+      "explanation": "La note du service de prévision fait passer le risque de crue d'une probabilité faible à élevée, sur une activité du chemin critique. La réponse « accepter (passif) » ne convient plus. Le chef de projet réévalue le risque avec son propriétaire (risk owner), analyse son impact sur l'échéancier et choisit une réponse adaptée, par exemple une atténuation : méthode de lançage par tronçons compatible avec un débit plus fort, fenêtres de lançage de repli, surveillance renforcée du débit. Il met ensuite à jour le registre des risques (risk register) et communique la nouvelle exposition au CCB. Attendre, assurer ou demander des fonds sans analyse revient à subir le risque. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Probabilité d'un risque connu en hausse : réévaluer avec le propriétaire, adapter la réponse, mettre à jour le registre.",
+      "tags": ["risk-responses", "env-externe"]
+    },
+    {
+      "id": "CASE-022-Q3",
+      "caseId": "CASE-022",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 4,
+      "enablers": [2, 4, 6],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Jérôme Albaret vous transmet la pétition des commerçants et vous demande de « régler la question avant qu'elle n'arrive dans la presse ». Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Rencontrer Nadia Benkirane et quelques commerçants pour comprendre leurs contraintes, puis revoir avec eux le plan d'implication." },
+        { "id": "b", "text": "Organiser une réunion publique où le groupement présentera les itinéraires de déviation et le calendrier des fermetures." },
+        { "id": "c", "text": "Reclasser l'association en « gérer de près » au registre des parties prenantes et revoir sa stratégie au prochain cycle." },
+        { "id": "d", "text": "Préparer pour Jérôme Albaret une réponse écrite rappelant que les fermetures sont imposées par la sécurité du lançage." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Une réunion publique est utile pour informer, mais elle reste descendante : elle présente une solution sans avoir compris ce que les fermetures coûtent aux commerçants ni ce qui pourrait les atténuer.",
+        "c": "La reclassification est justifiée, puisque l'association a gagné du pouvoir en mobilisant l'élu, mais l'attendre au prochain cycle laisse la situation se dégrader ; elle vient après le contact direct.",
+        "d": "Une réponse écrite défensive, portée par le vice-président, ne crée pas le dialogue avec l'association et risque de durcir son opposition."
+      },
+      "explanation": "En réunissant 2 800 signatures et en atteignant directement le vice-président, l'association a gagné en pouvoir : sa classification et sa stratégie d'implication sont dépassées. Le scénario précise que personne ne l'a rencontrée. La meilleure action consiste à aller vers elle : écouter les contraintes des commerçants (week-ends choisis, signalétique, accès piétons, communication sur l'ouverture des boutiques) et chercher avec eux des aménagements compatibles avec la sécurité du lançage, puis mettre à jour le registre et le plan d'implication des parties prenantes (stakeholder engagement plan). La réunion publique et la reclassification sont de bonnes pratiques, mais elles viennent ensuite, et une réponse écrite défensive fermerait le dialogue. Domaine : Humain (People), tâche 4 : Impliquer les parties prenantes.",
+      "rule": "Partie prenante qui gagne en pouvoir et s'oppose : la rencontrer d'abord, puis adapter le registre et le plan d'implication.",
+      "tags": []
+    },
+    {
+      "id": "CASE-022-Q4",
+      "caseId": "CASE-022",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "process",
+      "task": 6,
+      "enablers": [5, 6, 7],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Vous préparez le volet financier du rapport du mois 8 à partir du tableau de bord de la valeur acquise. Quelles sont les DEUX actions à mener ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Retenir une estimation à terminaison de BAC / CPI, soit environ 45,8 M€, car le CPI de 0,83 traduit la performance la plus récente." },
+        { "id": "b", "text": "Couvrir l'écart avec les 2,1 M€ de réserve pour aléas restants afin de rester sous le seuil d'escalade fixé par la gouvernance." },
+        { "id": "c", "text": "Retenir une estimation à terminaison de AC + (BAC − EV), soit environ 40,8 M€, puisque l'écart vient des seules fondations." },
+        { "id": "d", "text": "Demander au groupement de réduire le coût des travaux restants pour ramener le CPI à 1 avant la fin du lançage." },
+        { "id": "e", "text": "Présenter cette prévision au comité de pilotage, car elle dépasse le seuil de 5 %, avec des options de financement." }
+      ],
+      "selectCount": 2,
+      "correct": ["c", "e"],
+      "distractorRationale": {
+        "a": "La formule BAC / CPI suppose que la performance actuelle se poursuivra. Or l'économiste confirme que l'écart est ponctuel et que les estimations restantes sont valables.",
+        "b": "Les 2,1 M€ restants couvrent d'autres risques identifiés et ne suffisent pas pour un écart de 2,8 M€ ; les consommer pour éviter le comité contournerait la gouvernance.",
+        "d": "Dans un marché à prix unitaires, le groupement est payé selon les quantités réalisées ; exiger une baisse des coûts n'a pas de base contractuelle et ne corrige pas un écart déjà constaté."
+      },
+      "explanation": "L'écart de coût vient d'un événement ponctuel, le rocher des fondations désormais achevées, et les estimations des travaux restants restent valables : l'estimation à terminaison (EAC) se calcule par AC + (BAC − EV) = 16,8 + (38 − 14) = 40,8 M€. L'écart à terminaison (VAC) atteint donc − 2,8 M€, soit 7,4 % du BAC, au-delà du seuil de 5 % fixé par le plan de gouvernance. Le chef de projet présente cette prévision au comité de pilotage, seul habilité à décider, avec des options : mobiliser la réserve de management, trouver un financement complémentaire ou réduire le périmètre par la maîtrise des changements. La formule BAC / CPI, plus alarmante, ne convient pas à un écart non récurrent. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Écart ponctuel et estimations restantes valables : EAC = AC + (BAC − EV) ; au-delà du seuil, la gouvernance décide.",
+      "tags": ["evm", "gouvernance", "escalade"]
+    }
+  ]
+}

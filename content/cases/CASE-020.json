@@ -1,0 +1,149 @@
+{
+  "id": "CASE-020",
+  "version": 1,
+  "title": "Déménagement du datacenter de la Banque Arvéa",
+  "approach": "predictive",
+  "scenario": "La Banque Arvéa, banque régionale de 140 agences, déménage son datacenter principal : les équipements du site historique de Montchal, vieillissant, migrent vers un centre d'hébergement en colocation situé à 40 km. Vous êtes chef de projet. Le projet suit une approche prédictive : plan de management du projet approuvé, références de base (baselines) du périmètre, des coûts et de l'échéancier, et migration en quatre vagues pendant des fenêtres de week-end. Le budget à terminaison (BAC) est de 18 M€ sur douze mois. La sponsor est Margaux Lindqvist, directrice des systèmes d'information. La date de la bascule finale, prévue au mois 11, a été notifiée à l'autorité de supervision bancaire au titre de la résilience opérationnelle numérique ; le plan de gouvernance fixe les seuils de décision présentés en pièce jointe.\n\nNous sommes à la fin du mois 6. Au mois 5, le constructeur des baies de stockage a annoncé la fin du support de ses modèles anciens : il a fallu acheter en urgence de nouvelles baies pour 1,6 M€. Ce risque n'avait pas été identifié et l'achat ne se reproduira pas. Hors cet achat, les coûts des lots de travail sont conformes aux estimations. La courbe en S montre la situation cumulée.\n\nLors de la répétition de la vague 2, le week-end dernier, le lien en fibre de l'opérateur principal entre les deux sites a perdu jusqu'à 3 % des paquets, et la réplication des bases de données a pris quatre heures de retard. Le registre des risques contenait le risque R-11, « instabilité du lien inter-sites », avec pour réponse prévue de basculer sur le lien de secours d'un second opérateur, déjà sous contrat et activable en 48 heures. La vague 3, qui déplace les services de banque en ligne, a lieu dans trois semaines.\n\nLe responsable de la sécurité, Idriss Benhamou, demande une répétition générale supplémentaire de la bascule complète. Elle coûterait 80 k€ et décalerait la bascule finale de deux semaines.\n\nEnfin, pendant la vague 1, l'outil de consultation des comptes utilisé en agence a été indisponible quatre heures un samedi matin. Les directeurs d'agence n'avaient pas été prévenus et ont reçu des clients mécontents ; plusieurs ont écrit à la direction générale. Le plan de gestion des communications ne prévoit d'informer que les équipes informatiques et la sponsor.",
+  "exhibits": [
+    {
+      "kind": "scurve",
+      "title": "Courbe en S de la valeur acquise (M€ cumulés)",
+      "xLabel": "Mois",
+      "yLabel": "M€ cumulés",
+      "x": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M10", "M11", "M12"],
+      "series": [
+        { "name": "PV", "values": [0.6, 1.4, 2.6, 4.2, 6.4, 9.0, 11.6, 13.8, 15.6, 16.8, 17.6, 18.0], "style": "dashed" },
+        { "name": "EV", "values": [0.6, 1.3, 2.4, 3.9, 5.9, 8.1, null, null, null, null, null, null] },
+        { "name": "AC", "values": [0.6, 1.3, 2.4, 3.9, 7.5, 9.7, null, null, null, null, null, null] }
+      ],
+      "note": "Fin du mois 6 : PV 9,0 M€ ; EV 8,1 M€ ; AC 9,7 M€ ; BAC 18,0 M€."
+    },
+    {
+      "kind": "table",
+      "title": "Seuils de gouvernance et d'escalade",
+      "columns": ["Instance", "Changement ponctuel", "Prévision de coût (EAC)", "Échéancier"],
+      "rows": [
+        ["Chef de projet", "Jusqu'à 100 k€", "Jusqu'à BAC + 3 %", "Glissement d'une semaine au plus, sans toucher aux jalons"],
+        ["Comité de pilotage (présidé par la sponsor)", "Jusqu'à 500 k€", "De BAC + 3 % à BAC + 10 %", "Jalons internes, dont les dates des vagues 1 à 3"],
+        ["Comité des risques du conseil d'administration", "Au-delà de 500 k€", "Au-delà de BAC + 10 %", "Toute modification de la date de bascule finale notifiée au superviseur"]
+      ],
+      "note": "Toute décision est prise sur la base d'une demande de changement analysée par le chef de projet."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-020-Q1",
+      "caseId": "CASE-020",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 4,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "Au lendemain de la répétition de la vague 2, l'équipe réseau vous transmet ses mesures sur le lien inter-sites. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Proposer de reporter la vague 3 de plusieurs semaines pour laisser à l'opérateur principal le temps de réparer son lien." },
+        { "id": "b", "text": "Inscrire le problème au journal des points à traiter, désigner un responsable et activer le lien de secours prévu pour R-11." },
+        { "id": "c", "text": "Relever la probabilité de R-11 dans le registre des risques et renforcer la surveillance du lien jusqu'à la vague 3." },
+        { "id": "d", "text": "Exiger de l'opérateur principal une analyse écrite des causes avant de prendre toute décision sur le lien inter-sites." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Reporter la vague 3 est une décision lourde, prise sans analyse, alors qu'une réponse prête existe ; elle déplacerait des jalons sans nécessité.",
+        "c": "Le risque ne relève plus de la probabilité : il s'est produit. Le surveiller davantage ne protège pas la vague 3.",
+        "d": "Une analyse des causes est utile, mais attendre le rapport de l'opérateur consomme le délai de trois semaines alors que la réponse prévue peut être activée en 48 heures."
+      },
+      "explanation": "R-11 était identifié au registre des risques et il s'est produit pendant la répétition : c'est désormais un point à traiter (issue). Le chef de projet l'inscrit au journal des points à traiter (issue log), désigne un responsable et exécute la réponse planifiée, le lien de secours du second opérateur, déjà contractualisé et activable en 48 heures. Il vérifie ensuite son efficacité par un nouveau test de réplication avant la vague 3 et met à jour le registre des risques. Une analyse des causes peut être demandée à l'opérateur principal en parallèle, mais elle ne doit pas retarder la réponse. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Risque identifié qui se produit : il devient un point à traiter ; on l'inscrit au journal et on exécute la réponse prévue.",
+      "tags": ["risk-responses"]
+    },
+    {
+      "id": "CASE-020-Q2",
+      "caseId": "CASE-020",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 6,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Margaux Lindqvist vous demande votre prévision de coût à terminaison et la suite à donner. D'après la courbe en S et les seuils de gouvernance, quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "EAC d'environ 21,6 M€ (BAC/CPI) : saisir le comité des risques du conseil, l'écart dépassant BAC + 10 %." },
+        { "id": "b", "text": "EAC de 18 M€ : l'achat des baies étant exceptionnel, poursuivre le projet sans signaler l'écart à la gouvernance." },
+        { "id": "c", "text": "EAC d'environ 19,6 M€ (AC + BAC − EV) : présenter cette prévision et ses causes au comité de pilotage." },
+        { "id": "d", "text": "EAC d'environ 19,6 M€ : l'écart reste dans votre tolérance et sera couvert par la réserve pour aléas du projet." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "La formule BAC/CPI suppose que la sous-performance va se poursuivre ; or l'écart vient d'un achat ponctuel qui ne se reproduira pas, et les coûts des lots sont conformes.",
+        "b": "Le dépassement de 1,6 M€ est déjà dépensé : il ne disparaît pas. Ne pas le signaler priverait la gouvernance d'une information qui relève de sa décision.",
+        "d": "Un dépassement d'environ 9 % dépasse la tolérance de 3 % du chef de projet ; de plus, la réserve pour aléas couvre les risques identifiés, alors que cette fin de support ne l'était pas."
+      },
+      "explanation": "À la fin du mois 6, le CPI vaut EV/AC = 8,1/9,7 ≈ 0,84 et le SPI vaut EV/PV = 8,1/9,0 = 0,90. L'écart de coût (CV = −1,6 M€) correspond exactement à l'achat imprévu des baies, que le scénario présente comme ponctuel ; hors cet achat, les coûts sont conformes. L'estimation à terminaison (estimate at completion, EAC) se calcule donc par AC + (BAC − EV) = 9,7 + 9,9 = 19,6 M€, soit environ 9 % au-dessus du BAC. Ce niveau dépasse la tolérance de 3 % du chef de projet mais reste sous 10 % : c'est le comité de pilotage qui décide, par exemple d'un recours à la réserve de management (management reserve) pour ce risque non identifié. Le chef de projet signale aussi le SPI de 0,90. Domaine : Processus (Process), tâche 6 : Planifier et gérer les finances.",
+      "rule": "Écart de coût ponctuel : EAC = AC + (BAC − EV), puis instance de décision choisie selon les seuils de gouvernance.",
+      "tags": ["evm", "gouvernance"]
+    },
+    {
+      "id": "CASE-020-Q3",
+      "caseId": "CASE-020",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 1,
+      "enablers": [3],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Vous jugez fondée la demande de répétition générale d'Idriss Benhamou. Selon les seuils de gouvernance, comment devez-vous la traiter ?",
+      "options": [
+        { "id": "a", "text": "L'approuver vous-même, puisque son coût de 80 k€ reste sous votre seuil de 100 k€, puis mettre à jour l'échéancier." },
+        { "id": "b", "text": "La soumettre au comité de pilotage, compétent pour les jalons et pour les changements allant jusqu'à 500 k€." },
+        { "id": "c", "text": "Informer directement l'autorité de supervision du nouveau calendrier, puis faire approuver la répétition en interne." },
+        { "id": "d", "text": "L'analyser dans une demande de changement et la faire porter par la sponsor devant le comité des risques du conseil." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Le coût est bien sous votre seuil, mais la répétition décale de deux semaines la bascule finale notifiée au superviseur : ce critère fait sortir la décision de votre autorité.",
+        "b": "Le comité de pilotage décide des jalons internes, mais la date de bascule finale notifiée au superviseur relève explicitement du comité des risques du conseil.",
+        "c": "Informer le superviseur avant que l'instance compétente ait décidé revient à engager la banque sans autorisation ; la communication réglementaire suit la décision."
+      },
+      "explanation": "La demande comporte deux dimensions : un coût de 80 k€, sous le seuil de 100 k€ du chef de projet, et un décalage de deux semaines de la bascule finale, dont la date a été notifiée à l'autorité de supervision. La matrice de gouvernance réserve toute modification de cette date au comité des risques du conseil d'administration. C'est le critère le plus contraignant qui détermine l'instance de décision, non le montant. Le chef de projet analyse donc la demande de changement (change request), avec l'impact sur le délai, le coût et le risque de bascule, et la sponsor la porte devant le comité des risques. Si la décision est favorable, la banque informe ensuite le superviseur. Domaine : Environnement commercial (Business Environment), tâche 1 : Définir et établir la gouvernance du projet.",
+      "rule": "Seuils d'escalade : c'est le critère le plus contraignant (coût, délai, engagement externe) qui désigne l'instance de décision.",
+      "tags": ["gouvernance", "escalade", "conformite"]
+    },
+    {
+      "id": "CASE-020-Q4",
+      "caseId": "CASE-020",
+      "type": "case",
+      "interaction": "multiple",
+      "domain": "people",
+      "task": 8,
+      "enablers": [1, 3],
+      "approach": "predictive",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Après l'incident de la vague 1 dans les agences, quelles sont les DEUX actions à mener avant la vague 3 ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Envoyer à chaque directeur d'agence le dossier technique complet de la vague 3, pour qu'il dispose de toute l'information disponible." },
+        { "id": "b", "text": "Mettre à jour le plan de gestion des communications avec le réseau d'agences et le service clients : besoins, messages, canaux et calendrier." },
+        { "id": "c", "text": "Confier toute la communication avec les agences à la direction de la communication, pour recentrer l'équipe projet sur la technique." },
+        { "id": "d", "text": "Prévoir pendant la vague 3 un point de contact joignable par les agences, puis recueillir leur retour d'expérience après la bascule." },
+        { "id": "e", "text": "Limiter l'annonce de la vague 3 aux équipes informatiques, pour ne pas inquiéter les agences avant une intervention de nuit." }
+      ],
+      "selectCount": 2,
+      "correct": ["b", "d"],
+      "distractorRationale": {
+        "a": "Un dossier technique complet ne répond pas aux besoins des agences : elles ont besoin de savoir ce qui sera indisponible, quand, et quoi dire aux clients.",
+        "c": "La direction de la communication peut aider à rédiger les messages, mais le chef de projet reste responsable de la stratégie de communication du projet.",
+        "e": "C'est précisément le défaut qui a causé l'incident de la vague 1 : les agences, non prévenues, ont subi la gêne et le mécontentement des clients."
+      },
+      "explanation": "L'incident de la vague 1 révèle une lacune du plan de gestion des communications (communications management plan) : il n'a pas identifié le réseau d'agences et le service clients, pourtant directement touchés par les indisponibilités. Le chef de projet adapte d'abord la stratégie de communication : besoins d'information de ces parties prenantes, messages compréhensibles (services indisponibles, horaires, réponses aux clients), canaux et calendrier. Il établit ensuite une boucle de retour d'information (feedback loop) : un point de contact joignable pendant la vague 3 et un recueil de retours après la bascule pour ajuster les vagues suivantes. Diffuser une documentation technique brute, déléguer toute la communication ou se taire ne règle pas le problème. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Partie prenante oubliée par le plan de communication : l'y intégrer selon ses besoins et ouvrir une boucle de retour.",
+      "tags": ["transition"]
+    }
+  ]
+}

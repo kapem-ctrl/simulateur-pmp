@@ -1,0 +1,150 @@
+{
+  "id": "CASE-016",
+  "version": 1,
+  "title": "Jeu mobile Archipel Rush au studio Lagune Bleue",
+  "approach": "agile",
+  "scenario": "Le studio indépendant Lagune Bleue développe Archipel Rush, un jeu mobile gratuit avec achats intégrés, distribué par l'éditeur Kumo Games. Le contrat d'édition prévoit la sortie d'un grand événement, « Saison des pirates », dans trois sprints. L'équipe suit Scrum avec des sprints de deux semaines : un Product Owner, Tomás Ribeiro, et neuf développeurs (Developers), dont des programmeurs, des artistes et une testeuse. Vous êtes Scrum Master. Le flux du sprint est suivi sur un tableau Kanban avec des limites de travail en cours (WIP).\n\nLa carte des achats intégrés est bloquée depuis huit jours : l'équipe attend les clés du kit de développement (SDK) de paiement que doit fournir Kumo Games. Léa Moreau, la programmeuse concernée, l'a signalé deux fois en Daily Scrum, mais personne n'a relancé l'éditeur. Chez Kumo Games, l'interlocuteur chargé de l'intégration technique est Daniel Osei.\n\nLors de la dernière Daily Scrum, Nadia Benali, directrice artistique, et Hiroshi Tanaka, programmeur principal, se sont disputés devant l'équipe. Hiroshi juge les nouveaux décors 3D trop lourds pour les téléphones modestes ; Nadia rappelle que la direction artistique a été validée par l'éditeur et reproche à Hiroshi de compresser ses textures sans la prévenir. Depuis, deux artistes évitent de travailler avec les programmeurs.\n\nLa qualité se dégrade depuis le sprint 2. Les plantages (crashes) se concentrent sur les téléphones Android d'entrée de gamme, qui équipent la majorité des joueurs des marchés visés, au Brésil et en Indonésie. La définition de terminé (Definition of Done) n'exige que des tests manuels sur les deux téléphones haut de gamme du studio. Kumo Games prévient qu'au-delà de 2 % de sessions avec plantage, les stores réduisent la visibilité d'un jeu. Tomás souhaite pourtant conserver toutes les fonctions prévues pour l'événement.\n\nEnfin, Hiroshi a annoncé qu'il quittera le studio dans six semaines pour s'installer à l'étranger. Il est le seul à connaître le module de synchronisation réseau des parties en équipage et les optimisations du moteur du jeu. Ce module n'est presque pas documenté, et une tentative de rédaction d'un manuel complet, l'an dernier, a été abandonnée faute de temps.",
+  "exhibits": [
+    {
+      "kind": "kanban",
+      "title": "Tableau Kanban du sprint 6 (jour 8 sur 10)",
+      "columns": [
+        { "name": "À faire", "cards": ["Boutique de saison", "Quête du kraken", "Classement des équipages", "Skins pirates"] },
+        { "name": "En développement", "wip": 4, "cards": ["Combat naval v2", "Décors 3D île 4", "Coffres quotidiens", "Chat d'équipage"] },
+        { "name": "En test", "wip": 3, "cards": ["Décors 3D île 2", "Décors 3D île 3", "Défis du jour", "Carte au trésor", "Notifications", "Pêche au large"] },
+        { "name": "Bloqué", "cards": ["Achats intégrés : clés SDK de l'éditeur (8 jours)"] },
+        { "name": "Terminé", "cards": ["Écran d'accueil", "Sons d'ambiance", "Profil du joueur"] }
+      ],
+      "note": "La colonne « En test » dépasse sa limite de WIP depuis le jour 3."
+    },
+    {
+      "kind": "dashboard",
+      "title": "Tableau de bord qualité et livraison (fin du sprint 5)",
+      "tiles": [
+        { "label": "Sessions avec plantage", "value": "1,9 %", "status": "bad", "note": "0,4 % au sprint 2" },
+        { "label": "Plantages sur Android d'entrée de gamme", "value": "88 %", "status": "bad" },
+        { "label": "Joueurs sur Android d'entrée de gamme", "value": "64 %" },
+        { "label": "Note moyenne sur les stores", "value": "3,6 / 5", "status": "bad", "note": "4,5 au sprint 2" },
+        { "label": "Vélocité", "value": "36 points", "status": "ok", "note": "24 au sprint 2" },
+        { "label": "Cartes en test", "value": "6 pour une limite de 3", "status": "warn" }
+      ],
+      "note": "Definition of Done actuelle : tests manuels sur les deux téléphones haut de gamme du studio."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-016-Q1",
+      "caseId": "CASE-016",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 4,
+      "enablers": [1, 3, 4],
+      "approach": "agile",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "D'après le tableau Kanban, une carte est bloquée depuis huit jours dans l'attente de l'éditeur. En tant que Scrum Master, quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Demander à Léa de coder une version simulée du paiement en attendant les clés, afin que la carte puisse passer en colonne « Terminé »." },
+        { "id": "b", "text": "Laisser la carte dans la colonne « Bloqué » jusqu'à l'envoi des clés par Kumo Games, l'équipe pouvant avancer sur d'autres cartes." },
+        { "id": "c", "text": "Signaler le blocage au directeur du studio pour qu'il intervienne auprès de la direction de Kumo Games au titre du contrat d'édition." },
+        { "id": "d", "text": "Contacter Daniel Osei pour obtenir les clés en lui expliquant l'impact sur l'événement, puis suivre le blocage jusqu'à sa levée." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Une version simulée ne satisfait pas la Definition of Done : marquer la carte comme terminée masquerait le blocage au lieu de le lever.",
+        "b": "Attendre sans agir laisse un obstacle connu bloquer une fonction clé de l'événement ; le Scrum Master doit au contraire le traiter de façon proactive.",
+        "c": "Faire intervenir la direction est prématuré tant que l'interlocuteur technique de l'éditeur n'a pas été sollicité."
+      },
+      "explanation": "Le blocage est connu depuis huit jours, signalé deux fois en Daily Scrum, mais personne ne l'a pris en charge. Lever les obstacles (impediments) qui dépassent la capacité des développeurs est une responsabilité du Scrum Master. La réponse la plus directe consiste à contacter l'interlocuteur technique de Kumo Games, Daniel Osei, à lui expliquer l'impact sur la « Saison des pirates » et à suivre le sujet jusqu'à la livraison des clés, en gardant le blocage visible sur le tableau. Une escalade vers la direction ne se justifierait que si ce premier contact échouait. Domaine : Environnement commercial (Business Environment), tâche 4 : Éliminer les obstacles et gérer les points à traiter.",
+      "rule": "Obstacle externe signalé en Daily : le Scrum Master le prend en charge auprès du bon interlocuteur et le suit jusqu'à sa levée.",
+      "tags": ["kanban", "scrum-roles"]
+    },
+    {
+      "id": "CASE-016-Q2",
+      "caseId": "CASE-016",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 2,
+      "enablers": [1, 2, 3],
+      "approach": "agile",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Après la dispute entre Nadia et Hiroshi, artistes et programmeurs travaillent de moins en moins ensemble. Quelle est la MEILLEURE réponse du Scrum Master ?",
+      "options": [
+        { "id": "a", "text": "Trancher en faveur de Hiroshi, la stabilité du jeu sur tous les téléphones primant sur la richesse visuelle des nouveaux décors." },
+        { "id": "b", "text": "Rencontrer Nadia et Hiroshi, séparément puis ensemble, pour chercher avec eux une solution fondée sur des mesures de performance." },
+        { "id": "c", "text": "Demander à Tomás de choisir, en tant que Product Owner, entre la direction artistique validée et la compression des textures." },
+        { "id": "d", "text": "Rappeler à toute l'équipe en Daily Scrum les règles de respect mutuel et demander aux deux intéressés de régler leur différend entre eux." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Imposer une solution crée un gagnant et un perdant et ne règle pas la cause : l'absence de règle commune sur le poids des décors.",
+        "c": "Le Product Owner décide de la priorité du backlog, mais ce désaccord porte sur le comment et sur la relation de travail : renvoyer la décision ne règle pas le conflit.",
+        "d": "Rappeler les règles est utile, mais laisser les deux personnes seules face à un conflit déjà visible et qui s'étend à l'équipe revient à l'éviter."
+      },
+      "explanation": "Le conflit a une source technique réelle (le poids des décors sur les téléphones modestes) et une source relationnelle : les textures compressées sans prévenir. Il s'étend déjà à l'équipe. Le Scrum Master analyse d'abord le contexte en écoutant chacun en privé, puis facilite une rencontre axée sur la résolution de problème (collaborate/problem solve) : partir de données objectives, comme les mesures de performance sur les téléphones visés, pour convenir ensemble d'un budget de performance des décors. Il les aide aussi à fixer une règle de travail commune : on ne modifie pas le travail d'un collègue sans l'en informer. Trancher ou déléguer la décision ferait taire le conflit sans le résoudre. Domaine : Humain (People), tâche 2 : Gérer les conflits.",
+      "rule": "Conflit d'équipe : écouter chaque partie, puis faciliter une solution commune fondée sur des faits plutôt que trancher.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "CASE-016-Q3",
+      "caseId": "CASE-016",
+      "type": "case",
+      "interaction": "single",
+      "domain": "process",
+      "task": 7,
+      "enablers": [1, 6, 7],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Tomás veut conserver toutes les fonctions prévues pour l'événement. D'après le tableau de bord et le scénario, quelle est la MEILLEURE réponse pour améliorer la qualité du jeu ?",
+      "options": [
+        { "id": "a", "text": "Demander à Kumo Games de financer un laboratoire de test externe qui certifiera chaque version du jeu avant sa publication sur les stores." },
+        { "id": "b", "text": "Geler toute nouvelle fonctionnalité jusqu'au retour du taux de plantage sous 0,5 %, en fixant vous-même le contenu des deux prochains sprints." },
+        { "id": "c", "text": "Analyser avec l'équipe et Tomás les causes des plantages et proposer d'étendre la Definition of Done aux téléphones d'entrée de gamme." },
+        { "id": "d", "text": "Automatiser les tests de non-régression sur les deux téléphones de référence du studio, pour détecter les plantages plus tôt dans chaque sprint." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Une certification externe en fin de chaîne inspecte la qualité au lieu de l'intégrer au travail de l'équipe, et elle ajoute un délai avant chaque publication.",
+        "b": "Le Scrum Master ne décide pas du contenu des sprints : c'est au Product Owner de prioriser les corrections au regard de la valeur et des risques.",
+        "d": "Automatiser les tests est une bonne pratique, mais sur les téléphones haut de gamme, qui ne concentrent pas les plantages : la cause resterait invisible."
+      },
+      "explanation": "Le tableau de bord révèle l'écart : 88 % des plantages surviennent sur les téléphones d'entrée de gamme, qui équipent 64 % des joueurs, alors que la Definition of Done n'exige des tests que sur deux téléphones haut de gamme. Le taux de 1,9 % approche le seuil de 2 % au-delà duquel les stores réduisent la visibilité du jeu. La réponse d'amélioration continue consiste à analyser la cause avec l'équipe et le Product Owner, à intégrer les exigences de qualité réelles dans la définition de terminé (Definition of Done) et à laisser Tomás prioriser les corrections dans le backlog. L'automatisation des tests est le distracteur le plus attirant, mais elle porterait sur les mauvais appareils : la qualité dépend d'abord des bonnes exigences. Domaine : Processus (Process), tâche 7 : Planifier et optimiser la qualité des produits/livrables.",
+      "rule": "Défauts qui augmentent : chercher la cause avec l'équipe et intégrer les vraies exigences de qualité à la Definition of Done.",
+      "tags": ["metriques-agiles", "scrum-roles"]
+    },
+    {
+      "id": "CASE-016-Q4",
+      "caseId": "CASE-016",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "people",
+      "task": 7,
+      "enablers": [1, 2, 3],
+      "approach": "agile",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "Il reste six semaines avant le départ de Hiroshi. Quelles sont les DEUX actions les plus appropriées pour préserver ses connaissances au sein de l'équipe ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Proposer dès ce sprint un travail en binôme tournant entre Hiroshi et deux autres programmeurs sur le module de synchronisation réseau." },
+        { "id": "b", "text": "Lui demander de consacrer sa dernière semaine à rédiger une documentation complète du module, pour qu'elle soit disponible après son départ." },
+        { "id": "c", "text": "Identifier avec l'équipe les connaissances critiques qu'il détient et les consigner au fil des sprints dans le wiki, sous forme de schémas courts." },
+        { "id": "d", "text": "Prévoir le recours à un prestataire spécialiste du moteur, qui reprendra le module après le départ de Hiroshi si des problèmes apparaissent." },
+        { "id": "e", "text": "Demander à Tomás d'ajouter au backlog une story « documenter le module réseau », assignée à Hiroshi et à terminer avant son départ." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Une documentation écrite seul, la dernière semaine, arrive trop tard pour être vérifiée par l'équipe ; la tentative de manuel complet a d'ailleurs déjà échoué.",
+        "d": "Un prestataire repris après coup ne remplace pas le transfert de connaissances pendant que Hiroshi est encore là, et il découvrirait le module sans aide.",
+        "e": "Le Product Owner n'assigne pas le travail aux développeurs, et une tâche confiée à Hiroshi seul ne transfère pas la connaissance aux autres."
+      },
+      "explanation": "La connaissance du module réseau est concentrée sur une seule personne qui part dans six semaines : c'est un risque majeur pour le produit. Le transfert de connaissances (knowledge transfer) commence par l'identification des connaissances critiques, puis combine connaissance tacite et explicite. Le travail en binôme (pair programming) tournant transmet le savoir-faire tacite pendant que Hiroshi est encore là ; la consignation progressive, sprint après sprint et par l'équipe, des décisions et schémas essentiels rend cette connaissance explicite et vérifiée par ceux qui la reprendront. Le manuel de dernière semaine reproduit l'échec de l'an dernier, et la story assignée par le Product Owner confond les rôles tout en laissant Hiroshi seul. Domaine : Humain (People), tâche 7 : Assurer le transfert des connaissances.",
+      "rule": "Départ d'un expert : identifier les connaissances critiques, puis les transmettre tôt par binômes et documentation légère partagée.",
+      "tags": ["leadership", "transition"]
+    }
+  ]
+}

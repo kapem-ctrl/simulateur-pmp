@@ -1,0 +1,152 @@
+{
+  "id": "CASE-015",
+  "version": 1,
+  "title": "Dématérialisation des démarches de Montclaire-sur-Lys",
+  "approach": "hybrid",
+  "scenario": "La ville de Montclaire-sur-Lys, 68 000 habitants, dématérialise douze démarches municipales sur un portail citoyen : état civil, inscriptions scolaires, autorisations d'urbanisme, réservation de salles, etc. Vous êtes chef de projet. L'approche est hybride : le socle suit un plan prédictif (marché public de la plateforme, migration des données, conformité au règlement sur la protection des données et à l'accessibilité), avec des jalons validés par un comité de pilotage que préside la sponsor, Rosa Delgado, adjointe au maire chargée du numérique ; les démarches sont développées en sprints de trois semaines, avec une Product Owner issue du service à la population, Fatoumata Diallo.\n\nLa plateforme est fournie par la société Civitek dans le cadre d'un marché à prix forfaitaire (firm fixed price) qui couvre le socle et les quatre premières démarches, en ligne depuis la fin avril. Les huit démarches restantes seront construites de façon itérative à partir des retours des usagers ; leur contenu exact n'est pas encore connu et le marché actuel ne les couvre pas. Le service des marchés publics rappelle que tout nouvel achat doit respecter le code de la commande publique.\n\nLes 42 agents des guichets s'inquiètent. Le directeur général des services a annoncé par un courriel de trois lignes que « les guichets fermeront progressivement », sans plus de précisions, et le syndicat réclame des garanties. Aucun agent n'a participé à la conception des démarches. Plusieurs refusent d'utiliser l'outil de traitement des demandes en ligne et ressaisissent les dossiers sur papier. La culture de la mairie est hiérarchique et très attachée au contact direct avec les habitants.\n\nLe plan de communication prévoit un rapport mensuel de 25 pages, identique pour tous, envoyé par courriel au comité de pilotage, aux chefs de service, aux agents et au syndicat. Rosa Delgado reconnaît ne pas avoir le temps de le lire : elle a appris par la presse locale le retard de la démarche d'urbanisme. Les agents disent ne rien comprendre à ce document très technique.\n\nEnfin, la direction des systèmes d'information (DSI) vient d'apprendre que l'éditeur de l'annuaire municipal d'authentification, utilisé par tous les services de la ville, cessera de le maintenir dans six mois. Le remplacement de cet annuaire relève du schéma directeur informatique de la ville, hors du périmètre et du budget du projet ; le portail ne peut pas fonctionner sans lui.",
+  "exhibits": [
+    {
+      "kind": "pi_matrix",
+      "title": "Matrice probabilité-impact du registre des risques",
+      "probabilities": ["Rare", "Possible", "Probable", "Quasi certaine"],
+      "impacts": ["Mineur", "Modéré", "Majeur", "Critique"],
+      "items": [
+        { "label": "R1 Faible usage du portail par les seniors", "p": 3, "i": 1 },
+        { "label": "R2 Retard de migration de l'état civil", "p": 1, "i": 2 },
+        { "label": "R3 Pannes répétées du portail", "p": 2, "i": 1 },
+        { "label": "R4 Fin du support de l'annuaire municipal", "p": 3, "i": 3 },
+        { "label": "R5 Recours d'un candidat évincé du marché", "p": 0, "i": 2 },
+        { "label": "R6 Fuite de données personnelles", "p": 1, "i": 3 }
+      ],
+      "note": "Positions mises à jour par la DSI et l'équipe projet cette semaine."
+    },
+    {
+      "kind": "table",
+      "title": "Suivi du marché Civitek (prix forfaitaire)",
+      "columns": ["Engagement", "Niveau contractuel", "Réalisé (3 derniers mois)", "Clause prévue au marché"],
+      "rows": [
+        ["Disponibilité du portail", "99,5 %", "97,8 %", "Pénalités et plan d'amélioration exigible"],
+        ["Correction d'une anomalie critique", "4 heures", "19 heures en moyenne", "Plan d'amélioration exigible sous 15 jours"],
+        ["Mise en ligne des 4 premières démarches", "31 mars", "28 avril", "Pénalités de retard"],
+        ["Démarches 5 à 12", "Non prévu", "—", "Hors du marché actuel"]
+      ],
+      "note": "Aucune évaluation formelle des performances du titulaire n'a encore été réalisée."
+    }
+  ],
+  "questions": [
+    {
+      "id": "CASE-015-Q1",
+      "caseId": "CASE-015",
+      "type": "case",
+      "interaction": "single",
+      "domain": "people",
+      "task": 8,
+      "enablers": [1, 4, 5],
+      "approach": "hybrid",
+      "difficulty": 1,
+      "version": 1,
+      "stem": "La sponsor a appris un retard par la presse et les agents ne comprennent pas le rapport mensuel. Quelle est la MEILLEURE action pour le chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Adapter les formats aux besoins de chaque public : synthèse courte pour le comité, échange oral pour les agents, rapport complet pour les chefs de service." },
+        { "id": "b", "text": "Envoyer le rapport plus tôt chaque mois et y ajouter un sommaire détaillé, afin que chaque destinataire trouve plus vite les informations qui le concernent." },
+        { "id": "c", "text": "Demander à Rosa Delgado de désigner un collaborateur de son cabinet chargé de lire le rapport mensuel et de lui en présenter un résumé." },
+        { "id": "d", "text": "Organiser chaque mois une réunion commune à tous les destinataires du rapport pour le présenter page par page et répondre aux questions." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Un sommaire améliore un peu la lecture, mais le document reste unique, long et technique : il ne répond toujours pas aux besoins de publics très différents.",
+        "c": "Faire résumer le rapport par un tiers reporte sur la sponsor un problème de conception de la communication, qui relève du chef de projet.",
+        "d": "Une réunion commune page par page mobilise tout le monde sur un contenu inadapté à chacun et ne règle pas l'information de la sponsor entre deux réunions."
+      },
+      "explanation": "Le plan de communication envoie le même rapport de 25 pages à tous les publics. Résultat : la sponsor apprend un retard par la presse et les agents ne comprennent pas le document. Le chef de projet doit adapter la stratégie de communication aux besoins de chaque partie prenante : contenu, niveau de détail, format, fréquence et canal. Il interroge les destinataires, puis prévoit par exemple une synthèse d'une page avec les alertes pour le comité de pilotage, un échange oral pour les agents et le rapport complet pour les chefs de service. Une boucle de retour (feedback loop) vérifie ensuite que chacun reçoit ce dont il a besoin, et le plan de management des communications (communications management plan) est mis à jour. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Communication : adapter contenu, format et canal à chaque public, puis vérifier par une boucle de retour qu'elle est comprise.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "CASE-015-Q2",
+      "caseId": "CASE-015",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 7,
+      "enablers": [1, 2],
+      "approach": "hybrid",
+      "difficulty": 2,
+      "version": 1,
+      "stem": "Plusieurs agents des guichets refusent l'outil de traitement en ligne et ressaisissent les dossiers sur papier. Quelle est la MEILLEURE approche pour soutenir ce changement ?",
+      "options": [
+        { "id": "a", "text": "Demander au directeur général des services d'imposer l'usage de l'outil par une note de service, avec un suivi hebdomadaire des dossiers traités." },
+        { "id": "b", "text": "Suspendre la mise en ligne des démarches suivantes jusqu'à ce que le syndicat ait donné son accord écrit sur l'évolution des postes." },
+        { "id": "c", "text": "Évaluer l'impact du changement sur le travail des agents, clarifier avec la direction l'avenir des postes et les associer à la conception." },
+        { "id": "d", "text": "Diffuser aux agents une vidéo de la sponsor sur les bénéfices du portail pour les habitants et pour la modernisation des services de la ville." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Imposer l'outil traite le symptôme sans répondre à l'inquiétude sur les postes ; dans une culture hiérarchique, l'usage contraint risque de rester de façade.",
+        "b": "Suspendre le projet en attendant un accord écrit est une réaction excessive qui fige la situation ; le dialogue avec le syndicat peut se mener sans arrêter la livraison.",
+        "d": "Un message descendant sur les bénéfices pour les habitants ne répond pas à la crainte principale des agents, la disparition de leur poste."
+      },
+      "explanation": "Le refus de l'outil n'est qu'un symptôme : les agents redoutent la fermeture des guichets, annoncée sans explication, et n'ont jamais été associés au projet. Pour soutenir le changement organisationnel, le chef de projet évalue d'abord la culture (hiérarchique, attachée au contact direct) et l'impact concret du changement sur les métiers. Il obtient ensuite de la direction une information claire et honnête sur l'avenir des postes, puis implique des agents dans la conception des démarches, par exemple comme relais du changement (change champions) dans les sprints, avec un plan de formation. Cette approche réduit la résistance au lieu de la contraindre et s'appuie sur leur connaissance des habitants. Domaine : Environnement commercial (Business Environment), tâche 7 : Soutenir le changement organisationnel.",
+      "rule": "Résistance au changement : en comprendre la cause, clarifier l'impact sur les personnes et les associer, plutôt qu'imposer.",
+      "tags": ["changement-org", "transition"]
+    },
+    {
+      "id": "CASE-015-Q3",
+      "caseId": "CASE-015",
+      "type": "case",
+      "interaction": "single",
+      "domain": "business",
+      "task": 5,
+      "enablers": [2, 3, 6],
+      "approach": "hybrid",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "D'après la matrice et le scénario, quel risque le chef de projet doit-il traiter en priorité, et avec quelle réponse ?",
+      "options": [
+        { "id": "a", "text": "R6, en le transférant par une assurance cyber, une fuite de données personnelles ayant l'impact le plus grave pour la ville et ses habitants." },
+        { "id": "b", "text": "R4, en l'escaladant à la DSI et au comité de pilotage, qui en deviennent responsables, tout en suivant ses effets sur le portail." },
+        { "id": "c", "text": "R4, en l'atténuant : l'équipe développerait pour le portail son propre module d'authentification avant la fin du support de l'annuaire." },
+        { "id": "d", "text": "R1, aussi probable que R4, en l'atténuant par des ateliers d'accompagnement des seniors organisés dans les mairies de quartier." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "R6 a un impact critique mais une probabilité faible ; R4 est plus prioritaire. L'assurance ne réduirait d'ailleurs ni la probabilité ni l'atteinte aux personnes.",
+        "c": "Atténuer serait une bonne réponse pour un risque interne au projet, mais l'annuaire sert toute la ville et son remplacement est hors du périmètre et du budget du projet.",
+        "d": "R1 est quasi certain, mais son impact est modéré ; R4, quasi certain et critique, passe avant. Les ateliers resteront utiles ensuite."
+      },
+      "explanation": "Sur la matrice, R4 cumule la probabilité la plus forte et l'impact le plus fort : il est prioritaire. Reste la réponse. Atténuer en développant un module d'authentification propre au portail paraît proactif, mais le scénario précise que l'annuaire sert tous les services de la ville et que son remplacement relève du schéma directeur informatique, hors du périmètre et du budget du projet. Quand un risque dépasse le périmètre ou l'autorité du projet, la réponse adaptée est l'escalade (escalate) vers le niveau qui peut le traiter, ici la DSI et le comité de pilotage, qui en acceptent la responsabilité. Le chef de projet continue de suivre son effet sur le portail et de communiquer son statut. Domaine : Environnement commercial (Business Environment), tâche 5 : Planifier et gérer les risques.",
+      "rule": "Menace hors du périmètre ou de l'autorité du projet : l'escalader au niveau qui peut la traiter, et continuer d'en suivre l'effet.",
+      "tags": ["risk-responses", "escalade"]
+    },
+    {
+      "id": "CASE-015-Q4",
+      "caseId": "CASE-015",
+      "type": "case",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "domain": "process",
+      "task": 5,
+      "enablers": [3, 4, 8],
+      "approach": "hybrid",
+      "difficulty": 3,
+      "version": 1,
+      "stem": "D'après le suivi du marché Civitek et le scénario, quelles sont les DEUX actions les plus appropriées pour les approvisionnements du projet ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Résilier le marché de Civitek pour faute et confier la plateforme à un autre prestataire avant la mise en ligne des démarches suivantes." },
+        { "id": "b", "text": "Demander à Civitek de développer les huit démarches restantes dans le cadre du forfait actuel, en échange de l'abandon des pénalités." },
+        { "id": "c", "text": "Évaluer formellement les performances de Civitek au regard des niveaux de service et, avec le service des marchés, appliquer les clauses prévues." },
+        { "id": "d", "text": "Négocier directement avec Civitek, qui connaît déjà la plateforme et les besoins, un avenant de gré à gré pour les huit démarches restantes." },
+        { "id": "e", "text": "Préparer avec le service des marchés un contrat adapté à un contenu évolutif, par exemple un accord-cadre à bons de commande par sprint, plafonné." }
+      ],
+      "correct": ["c", "e"],
+      "distractorRationale": {
+        "a": "La résiliation est disproportionnée tant que les clauses prévues (pénalités, plan d'amélioration) n'ont pas été appliquées, et elle mettrait en péril un portail déjà en service.",
+        "b": "Un forfait se prête mal à un contenu encore inconnu, et échanger des pénalités contre du travail supplémentaire sort du cadre du marché et de la commande publique.",
+        "d": "Civitek peut être un bon candidat, mais le chef de projet ne peut pas contourner les règles de la commande publique : tout nouvel achat passe par le service des marchés."
+      },
+      "explanation": "Le tableau montre des écarts nets sur la disponibilité, la correction des anomalies critiques et la date de livraison, sans aucune évaluation formelle du titulaire. Le chef de projet évalue les performances du fournisseur au regard des niveaux de service (service level agreement) et, avec le service des marchés, applique les clauses prévues : plan d'amélioration et pénalités. Pour les huit démarches suivantes, dont le contenu évoluera au fil des sprints, un forfait global est inadapté : un accord-cadre à bons de commande, passé selon les règles de la commande publique et plafonné, permet d'acheter sprint après sprint. Négocier directement avec Civitek est le piège principal : l'idée semble efficace, mais elle contourne la procédure. Domaine : Processus (Process), tâche 5 : Planifier et gérer les approvisionnements.",
+      "rule": "Fournisseur sous ses engagements : évaluer et appliquer le contrat ; contenu évolutif : contrat flexible et plafonné, passé selon les règles d'achat.",
+      "tags": ["contrats", "conformite", "tailoring"]
+    }
+  ]
+}

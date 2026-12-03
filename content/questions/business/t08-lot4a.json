@@ -1,0 +1,320 @@
+{
+  "domain": "business",
+  "task": 8,
+  "questions": [
+    {
+      "id": "BUS-T08-0301",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous êtes chef de projet chez Valdoria Pharma pour la construction d'une unité de production de vaccins dans un pays où l'entreprise n'a jamais opéré. Le projet est mené en mode prédictif et la planification est en cours : la charte est approuvée, mais les références de base (baselines) ne le sont pas encore. Le sponsor, le Dr Mensah, vous demande de lui présenter avant la revue de planification les facteurs externes susceptibles d'affecter le projet : contexte politique, fiscalité locale, attentes sociales, évolutions technologiques, droit du travail et exigences environnementales. Quelle est la MEILLEURE démarche ?",
+      "options": [
+        { "id": "a", "text": "Mener une analyse PESTLE avec des experts locaux et reporter ses conclusions dans les registres des risques et des hypothèses." },
+        { "id": "b", "text": "Reprendre le registre des risques du dernier site construit par Valdoria, déjà validé, et l'adapter au nouveau calendrier." },
+        { "id": "c", "text": "Demander au service juridique local une note sur la réglementation pharmaceutique, principal facteur externe de ce projet." },
+        { "id": "d", "text": "Recenser ces facteurs au fil de l'exécution, à mesure que leurs effets deviennent mesurables sur le chantier." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Les actifs organisationnels (OPA) sont utiles, mais un registre conçu pour un autre pays ne couvre ni la fiscalité, ni le droit du travail, ni le contexte politique de ce nouveau territoire.",
+        "c": "La réglementation n'est qu'une des six dimensions demandées par le sponsor : une note juridique laisse de côté les facteurs politiques, économiques, sociaux, technologiques et environnementaux.",
+        "d": "Attendre que les effets soient mesurables, c'est subir les changements au lieu de les anticiper, alors que les baselines ne sont pas encore fixées et peuvent encore les intégrer."
+      },
+      "explanation": "La bonne réponse est a. La liste du sponsor correspond exactement aux six dimensions de l'analyse PESTLE : politique, économique, sociale, technologique, légale et environnementale. Cette grille structurée, menée avec des experts du pays, évite d'oublier un facteur externe dans un contexte que l'organisation ne connaît pas. Ses conclusions alimentent le registre des risques (risk register) et le registre des hypothèses (assumption log), puis les références de base encore en préparation. C'est le bon moment : en planification, intégrer un facteur externe coûte bien moins cher qu'en exécution. Les actifs organisationnels d'un autre site et une note juridique isolée ne couvrent qu'une partie du sujet. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Nouveau contexte externe : une analyse PESTLE structurée, dont les conclusions nourrissent registres et baselines.",
+      "tags": ["env-externe", "durabilite"]
+    },
+    {
+      "id": "BUS-T08-0302",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Assuralis et accompagnez une équipe Scrum, aux sprints de deux semaines, qui développe un module de tarification des contrats habitation fondé sur un modèle d'IA. Un nouveau règlement impose, dans cinq mois, d'expliquer à chaque client les facteurs qui ont déterminé son tarif et de documenter les données d'entraînement du modèle. La release prévue dans trois sprints ne couvre pas ces exigences. La charte de l'équipe confie à la Product Owner, Leïla, l'arbitrage du contenu des releases dans l'enveloppe et la date fixées par le comité de direction. La juriste estime le travail à deux sprints. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Demander au comité de direction de redéfinir le contenu et la date de la release au vu de cette nouvelle obligation légale." },
+        { "id": "b", "text": "Transmettre l'analyse de la juriste à Leïla pour qu'elle crée et ordonne les éléments de conformité dans le backlog produit." },
+        { "id": "c", "text": "Proposer aux développeurs d'ajouter les exigences d'explicabilité au sprint en cours pour gagner du temps sur l'échéance." },
+        { "id": "d", "text": "Ajouter l'explicabilité du tarif à la définition de terminé (Definition of Done) pour que chaque incrément respecte le règlement." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "L'escalade est prématurée : deux sprints de travail tiennent largement dans les cinq mois, et la charte donne à Leïla l'autorité d'arbitrer le contenu dans l'enveloppe et la date existantes.",
+        "c": "Le sprint en cours a son objectif ; un nouveau travail passe par le backlog produit, et c'est la Product Owner, non le chef de projet, qui décide de sa priorité.",
+        "d": "La Definition of Done fixe un niveau de qualité commun ; elle ne crée pas le travail fonctionnel à construire (explications au client, documentation des données), qui doit d'abord être décrit et ordonné dans le backlog."
+      },
+      "explanation": "La bonne réponse est b. Le changement réglementaire est certain et chiffré : deux sprints de travail pour une échéance à cinq mois, soit une dizaine de sprints. La charte confie à la Product Owner l'arbitrage du contenu des releases tant que l'enveloppe et la date restent celles du comité de direction, ce qui est le cas ici. Le rôle du chef de projet est d'apporter l'analyse d'impact de la juriste à Leïla, qui transforme les exigences en éléments du backlog produit (product backlog) et décide de leur ordre, en tenant compte de la release prévue. Modifier la Definition of Done peut venir ensuite, mais ne remplace pas ce travail ; l'escalade n'est justifiée que si l'enveloppe ou la date doivent bouger. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Nouvelle réglementation en agile : l'impact va à la PO, qui l'ordonne dans le backlog ; on n'escalade qu'au-delà de son autorité.",
+      "tags": ["env-externe", "conformite", "ia"]
+    },
+    {
+      "id": "BUS-T08-0303",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [1, 2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Fornelia, fabricant d'électroménager, pour le développement d'un four connecté. Le projet suit une approche prédictive : la conception est figée, les références de base sont approuvées et les moules de production sont commandés. Un concurrent vient de lancer un four équivalent, 15 % moins cher, doté d'une reconnaissance des aliments par caméra. Le directeur marketing, partie prenante clé, vous demande d'ajouter cette fonction et estime que le lancement prévu dans sept mois perdrait sinon tout son intérêt commercial. Quelle est la MEILLEURE réponse à lui apporter ?",
+      "options": [
+        { "id": "a", "text": "Lui confirmer que la conception est figée et que la fonction sera étudiée pour la prochaine génération du produit." },
+        { "id": "b", "text": "Faire intégrer la caméra au prototype par le bureau d'études, puis régulariser le changement auprès du CCB à sa prochaine séance." },
+        { "id": "c", "text": "Analyser avec lui l'impact sur la valeur, le coût et le délai, puis soumettre une demande de changement au CCB." },
+        { "id": "d", "text": "Transmettre sa demande au sponsor, seul habilité à décider d'une évolution qui touche la stratégie commerciale du produit." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Refuser par principe revient à ignorer un changement de marché qui peut ruiner la valeur du produit ; une conception figée se modifie par la maîtrise des changements, non par un refus de principe.",
+        "b": "Engager le bureau d'études avant la décision du CCB contourne la maîtrise intégrée des changements, alors que les moules commandés rendent l'impact potentiellement lourd.",
+        "d": "Le sponsor pourra être sollicité par le CCB si l'impact dépasse ses tolérances, mais le chef de projet doit d'abord analyser l'impact et instruire la demande."
+      },
+      "explanation": "La bonne réponse est c. Le lancement d'un concurrent est un changement de l'environnement externe qui peut réduire la valeur attendue du produit. En prédictif, une modification de périmètre suit la maîtrise intégrée des changements (perform integrated change control) : le chef de projet analyse, avec le demandeur, l'impact sur les bénéfices, le coût, le délai et les moules déjà commandés, puis soumet une demande de changement (change request) au comité de contrôle des changements (CCB). Celui-ci décide en connaissance de cause, éventuellement avec le sponsor. Refuser par principe ignore le marché ; lancer le travail avant décision contourne le processus. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Concurrent qui change la donne en prédictif : analyse d'impact sur la valeur et les baselines, puis demande de changement au CCB.",
+      "tags": ["env-externe", "valeur", "gouvernance"]
+    },
+    {
+      "id": "BUS-T08-0304",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [1],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Tomás dirige chez Ferrovia Systems la modernisation de la signalisation d'une ligne régionale. Les équipements suivent un plan prédictif jalonné de revues de phase (phase gates) ; le logiciel de supervision est développé en itérations. Le registre des risques prévoyait des sanctions visant le pays du fournisseur de cartes électroniques : un second fournisseur a été qualifié, et le plan de contingence, financé par la réserve pour aléas (contingency reserve), a été approuvé avec Aïko comme propriétaire du risque (risk owner). Des sanctions viennent d'être adoptées et interdisent toute nouvelle commande auprès du fournisseur initial. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Préparer une analyse d'impact et une demande de changement pour que le CCB autorise le recours au second fournisseur." },
+        { "id": "b", "text": "Informer le sponsor et lui demander de trancher entre le second fournisseur et un report de la revue de phase." },
+        { "id": "c", "text": "Faire préciser par le service juridique la portée exacte des sanctions avant d'engager toute réponse au risque." },
+        { "id": "d", "text": "Demander à Aïko de déclencher le plan de contingence, puis inscrire le point au journal des points à traiter (issue log)." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "L'analyse d'impact et la demande de changement sont la bonne voie pour un changement imprévu ; ici, la réponse a déjà été analysée, approuvée et financée dans la réserve pour aléas : repasser par le CCB retarde sans raison.",
+        "b": "Le plan de contingence entre dans l'autorité déjà accordée au projet ; solliciter le sponsor pour une décision déjà prise est une escalade inutile.",
+        "c": "Les sanctions sont explicites (aucune nouvelle commande) et le second fournisseur est qualifié : attendre une analyse juridique supplémentaire fait perdre le bénéfice de la préparation."
+      },
+      "explanation": "La bonne réponse est d. La tension géopolitique avait été identifiée, analysée et traitée en amont : un second fournisseur qualifié, un plan de contingence approuvé, une réserve pour aléas et un propriétaire du risque. Le risque s'étant produit, il devient un point à traiter (issue) : le propriétaire déclenche la réponse prévue et le point est consigné au journal des points à traiter, puis les parties prenantes sont informées et l'impact sur le backlog du logiciel est vérifié. L'analyse d'impact suivie d'une demande de changement est une bonne pratique pour un changement non anticipé, mais elle est superflue quand la réponse a déjà été approuvée et financée dans la baseline. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Risque géopolitique anticipé qui survient : le propriétaire déclenche le plan de contingence approuvé, sans repasser par le CCB.",
+      "tags": ["env-externe", "risk-responses"]
+    },
+    {
+      "id": "BUS-T08-0305",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une équipe Scrum de Lumen Médias développe la plateforme publicitaire d'un groupe de presse en ligne. Ce mois-ci, les revenus chutent : le principal navigateur du marché a cessé de prendre en charge les cookies tiers sur lesquels repose le ciblage des annonces. L'éditeur du navigateur l'avait annoncé neuf mois plus tôt, mais personne ne l'avait relevé. La Product Owner, Nadia, doit maintenant réordonner tout le backlog produit dans l'urgence. Le chef de projet qui accompagne l'équipe se demande comment éviter que cela se reproduise. Qu'aurait-il fallu faire ?",
+      "options": [
+        { "id": "a", "text": "Réaliser au lancement une analyse complète de l'environnement externe et la faire valider par les parties prenantes." },
+        { "id": "b", "text": "Réserver dans chaque sprint une capacité fixe pour absorber les changements imprévus de l'environnement." },
+        { "id": "c", "text": "Organiser une veille continue de l'environnement externe et en présenter les signaux à Nadia lors de l'affinage du backlog." },
+        { "id": "d", "text": "Confier au chef de projet le suivi des annonces techniques et le droit de réordonner le backlog quand elles l'exigent." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Une analyse au lancement est utile mais ponctuelle : l'annonce est intervenue en cours de route, et seule une analyse continue l'aurait captée.",
+        "b": "Une réserve de capacité absorbe un peu d'imprévu, mais ne détecte rien : neuf mois d'anticipation auraient permis de planifier le travail au lieu de le subir.",
+        "d": "Le chef de projet peut contribuer à la veille, mais l'ordre du backlog produit relève de la Product Owner, pas de lui."
+      },
+      "explanation": "La bonne réponse est c. L'annonce était publique neuf mois à l'avance : le problème n'est pas l'imprévisibilité du changement, mais l'absence d'analyse continue de l'environnement externe. Une veille régulière (technologie, réglementation, marché) dont les signaux sont présentés à la Product Owner lors de l'affinage du backlog (backlog refinement) ou de la Sprint Review lui aurait permis d'évaluer l'impact et d'ordonner le travail d'adaptation à temps. Une analyse faite une seule fois au lancement ne suffit pas, et la priorisation reste la responsabilité de la PO. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "L'environnement externe s'analyse en continu, et ses signaux nourrissent l'affinage du backlog par la PO.",
+      "tags": ["env-externe", "backlog"]
+    },
+    {
+      "id": "BUS-T08-0306",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [2],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour l'équipement d'un centre de recherche universitaire en instruments scientifiques, achetés en dollars alors que le budget est en euros. Le projet est prédictif. La réserve pour aléas couvre une hausse du dollar de 5 % sur les achats restants ; au-delà, le plan de management des coûts impose de soumettre l'écart au CCB. Avec l'inflation aux États-Unis, le dollar s'est apprécié de 11 % depuis l'approbation de la baseline, et 70 % des achats restent à passer dans les huit prochains mois. La direction financière de l'université propose des contrats de change à terme. Quelle est la MEILLEURE action ?",
+      "options": [
+        { "id": "a", "text": "Puiser dans la réserve de management pour couvrir la totalité de l'écart et préserver la référence de base des coûts." },
+        { "id": "b", "text": "Différer les commandes restantes en attendant que le dollar revienne à son niveau de référence." },
+        { "id": "c", "text": "Réduire le nombre d'instruments commandés afin de rester dans le budget approuvé sans solliciter le CCB." },
+        { "id": "d", "text": "Chiffrer l'écart, mobiliser la réserve pour aléas et soumettre le reste au CCB avec la couverture de change proposée." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "La réserve de management, hors baseline, vise les inconnus inconnus et relève du sponsor ; ce risque de change était identifié, et le plan impose de passer par le CCB au-delà de 5 %.",
+        "b": "Différer les commandes est un pari sur le marché des changes qui menace l'échéancier, sans aucune garantie que le taux revienne.",
+        "c": "Réduire le périmètre sans décision du CCB est une action unilatérale qui modifie la baseline et les bénéfices attendus par le centre de recherche."
+      },
+      "explanation": "La bonne réponse est d. La hausse du dollar est un changement économique externe dont l'impact se chiffre : 11 % sur les 70 % d'achats restants. La réserve pour aléas (contingency reserve) absorbe la part prévue de 5 % ; au-delà, le plan de management des coûts fixe la règle : l'écart va au CCB. Le chef de projet y présente l'estimation à terminaison (EAC) révisée et une réponse au risque pour les achats à venir : la couverture de change à terme proposée par la direction financière, qui transfère une partie du risque de fluctuation. Puiser dans la réserve de management, différer les commandes ou réduire le périmètre contournent le processus ou ajoutent du risque. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Choc de change : chiffrer, utiliser la réserve pour aléas dans sa limite, puis CCB pour le reste avec une réponse au risque.",
+      "tags": ["env-externe", "risk-responses", "gouvernance"]
+    },
+    {
+      "id": "BUS-T08-0307",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Juritech et accompagnez une équipe Scrum qui développe, pour des cabinets d'avocats, un outil de recherche de jurisprudence par mots-clés. Un éditeur concurrent vient de présenter un assistant d'IA générative qui rédige des synthèses de jurisprudence en langage naturel, et plusieurs clients demandent si Juritech suivra. Le Product Owner, Bilal, vous consulte. Les développeurs n'ont jamais intégré de grand modèle de langage, et les cabinets exigent par contrat que les documents de leurs clients ne quittent pas leurs propres serveurs. Quelle est la MEILLEURE recommandation à faire à Bilal ?",
+      "options": [
+        { "id": "a", "text": "Ordonner dans le backlog un spike borné qui teste faisabilité, valeur et confidentialité avant tout arbitrage." },
+        { "id": "b", "text": "Placer l'assistant d'IA en tête du backlog produit pour réduire l'écart avec le concurrent dès la prochaine release." },
+        { "id": "c", "text": "Réunir les cabinets clients en atelier pour recueillir leurs attentes sur l'IA générative et réviser la vision du produit." },
+        { "id": "d", "text": "Demander aux développeurs de prototyper l'assistant pendant le sprint en cours, en marge de l'objectif de sprint fixé." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Réordonner tout le backlog sur la seule annonce du concurrent revient à parier sur une fonction dont ni la faisabilité technique ni la conformité aux contrats de confidentialité ne sont établies.",
+        "c": "Écouter les clients est une bonne pratique, mais leurs attentes ne lèvent pas les deux inconnues décisives de l'énoncé : la capacité technique de l'équipe et le maintien des documents sur les serveurs des cabinets.",
+        "d": "Ajouter du travail au sprint en cours, hors objectif de sprint et à la demande du chef de projet, contourne le backlog produit et la décision du Product Owner."
+      },
+      "explanation": "La bonne réponse est a. L'IA générative est une rupture technologique qui peut changer la valeur du produit, mais l'énoncé pose deux inconnues décisives : l'équipe n'a jamais intégré de grand modèle de langage, et les contrats interdisent que les documents quittent les serveurs des cabinets. Avant de réordonner le backlog produit, il faut des preuves : un spike (story d'exploration) borné dans le temps, que Bilal ordonne lui-même dans le backlog, teste la faisabilité d'un modèle hébergé localement, la valeur perçue et la confidentialité des données. L'atelier avec les clients est utile, mais il ne répond à aucune de ces deux inconnues ; il pourra suivre le spike. Le chef de projet conseille, le Product Owner décide. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Rupture technologique incertaine en agile : un spike borné, ordonné par le PO, apporte les preuves avant de réordonner le backlog.",
+      "tags": ["env-externe", "ia", "securite-it"]
+    },
+    {
+      "id": "BUS-T08-0308",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [3],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous dirigez chez Opticom le déploiement de la fibre optique dans une zone rurale. Les travaux de génie civil suivent des phases prédictives avec revues de phase (phase gates) ; le portail d'abonnement est développé en itérations par une Product Owner. Le dossier d'affaires (business case), porté par la sponsor, supposait une subvention publique couvrant 30 % des raccordements. Lors de votre veille mensuelle, vous apprenez que le gouvernement vient de réduire ce programme de moitié, et qu'un opérateur concurrent annonce une offre satellitaire sur la même zone. La revue de la phase 2 a lieu dans trois semaines. Que devez-vous faire ?",
+      "options": [
+        { "id": "a", "text": "Présenter à la revue de phase l'avancement prévu, puis signaler la baisse de la subvention dans le prochain rapport trimestriel." },
+        { "id": "b", "text": "Alerter la sponsor et l'aider à actualiser le dossier d'affaires avant la revue de phase." },
+        { "id": "c", "text": "Réviser vous-même les bénéfices attendus du dossier d'affaires et réduire le périmètre de la phase 2 en conséquence." },
+        { "id": "d", "text": "Demander à la Product Owner de réordonner le backlog du portail pour compenser la baisse de revenus attendue." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La revue de phase doit justement décider de la poursuite au vu d'un dossier d'affaires à jour ; taire un changement qui touche la rentabilité la prive de l'information clé.",
+        "c": "Le chef de projet contribue au dossier d'affaires, mais il appartient à la sponsor ; réduire le périmètre de la phase 2 sans décision de gouvernance est une action unilatérale.",
+        "d": "Le portail ne pèse qu'une petite part de la rentabilité, et réordonner son backlog ne répond pas à la question posée : le projet reste-t-il justifié ?"
+      },
+      "explanation": "La bonne réponse est b. L'analyse continue de l'environnement externe a révélé deux changements, l'un réglementaire et budgétaire (la subvention réduite de moitié), l'autre concurrentiel (l'offre satellitaire), qui touchent directement les hypothèses de rentabilité. Le dossier d'affaires appartient à la sponsor : le chef de projet l'alerte et l'aide à le mettre à jour (revenus, coûts de raccordement, scénarios), afin que la revue de phase décide de poursuivre, d'adapter ou d'arrêter en connaissance de cause. Attendre le rapport trimestriel, réviser seul les bénéfices ou agir uniquement sur le backlog du portail ne permettent pas à la gouvernance de trancher sur la justification du projet. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Hypothèse du business case remise en cause : alerter le sponsor et l'actualiser avant la revue de phase.",
+      "tags": ["env-externe", "gouvernance", "valeur"]
+    },
+    {
+      "id": "BUS-T08-0309",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [1, 3],
+      "approach": "predictive",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Granalia pour l'installation d'une nouvelle ligne de conditionnement de céréales. Le projet est prédictif : les références de base sont approuvées et la mise en service est prévue dans quatorze mois. Une fédération professionnelle signale qu'un projet de règlement européen, encore en discussion, pourrait imposer 30 % de plastique recyclé dans les emballages alimentaires d'ici deux ans. Les machines commandées ne sont pas conçues pour ce type de film. Le texte peut encore évoluer, voire être abandonné. Quelles sont les DEUX actions les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Soumettre au CCB une demande de changement pour adapter dès maintenant les machines au film recyclé." },
+        { "id": "b", "text": "Inscrire ce changement possible au registre des risques, avec un propriétaire et des déclencheurs liés au calendrier législatif." },
+        { "id": "c", "text": "Attendre l'adoption définitive du texte, puisqu'un projet de règlement n'a encore aucune valeur contraignante." },
+        { "id": "d", "text": "Demander au sponsor d'intervenir auprès de la fédération pour peser sur la rédaction du texte et protéger le projet." },
+        { "id": "e", "text": "Évaluer avec le fournisseur des machines le coût et le délai d'une adaptation, afin de préparer un plan de réponse." }
+      ],
+      "correct": ["b", "e"],
+      "distractorRationale": {
+        "a": "Le texte est incertain et peut être abandonné : engager dès maintenant un changement de baseline serait prématuré tant que l'impact n'est pas chiffré et que le déclencheur n'est pas atteint.",
+        "c": "Ne rien faire avant l'adoption laisse trop peu de temps pour adapter des machines déjà commandées ; un changement incertain se gère comme un risque, de façon proactive.",
+        "d": "L'influence réglementaire n'est ni du ressort du projet ni une réponse à son risque ; elle ne réduit en rien l'exposition des machines commandées."
+      },
+      "explanation": "Les bonnes réponses sont b et e. Un projet de règlement encore en discussion n'est pas un changement acquis : c'est une incertitude, donc un risque à inscrire au registre des risques (risk register), avec un propriétaire chargé de suivre le calendrier législatif et des déclencheurs (triggers) explicites, comme l'adoption du texte en première lecture. En parallèle, chiffrer avec le fournisseur le coût et le délai d'une adaptation des machines permet de préparer un plan de réponse prêt à être soumis au CCB si le déclencheur est atteint. C'est l'analyse continue de l'environnement externe : ni réaction prématurée, ni attentisme. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Réglementation encore en projet : un risque avec propriétaire, déclencheurs et réponse chiffrée, pas encore une demande de changement.",
+      "tags": ["env-externe", "conformite", "durabilite", "risk-responses"]
+    },
+    {
+      "id": "BUS-T08-0310",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [2, 3],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 3,
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Panier Frais, enseigne de distribution alimentaire, et accompagnez l'équipe Scrum qui développe l'application de courses en ligne. Un concurrent vient de lancer la livraison en 30 minutes et, sous l'effet de l'inflation, le panier moyen de vos clients a baissé de 9 % en trois mois. Le Product Owner, Ravi, estime que la feuille de route (roadmap) n'est plus adaptée. Le sprint en cours se termine dans quatre jours, et des responsables du marketing réclament des changements sans attendre. Quelles sont les TROIS actions les plus appropriées pour le chef de projet ? (Choisissez 3 réponses.)",
+      "options": [
+        { "id": "a", "text": "Rassembler pour Ravi les données de marché et de comportement client qui éclairent l'évaluation de l'impact." },
+        { "id": "b", "text": "Proposer aux développeurs d'intégrer au sprint en cours une story de livraison express demandée par le marketing." },
+        { "id": "c", "text": "Faciliter un atelier d'affinage où Ravi et les parties prenantes évaluent et priorisent les changements dans le backlog." },
+        { "id": "d", "text": "Geler le backlog jusqu'à la fin de la release pour protéger l'équipe des demandes changeantes du marketing." },
+        { "id": "e", "text": "Demander à l'équipe d'augmenter sa vélocité pour livrer à la fois la feuille de route actuelle et les nouveautés." },
+        { "id": "f", "text": "Inviter les responsables du marketing à la Sprint Review pour examiner l'incrément au regard du nouveau marché." }
+      ],
+      "correct": ["a", "c", "f"],
+      "distractorRationale": {
+        "b": "Modifier le sprint en cours à la demande du marketing contourne le Product Owner et met en péril l'objectif de sprint, à quatre jours de sa fin.",
+        "d": "Geler le backlog empêche l'adaptation alors que le marché a changé ; l'agilité protège le sprint, pas le backlog produit.",
+        "e": "La vélocité est une mesure de capacité, pas un objectif à imposer ; la réponse à un changement de marché est de reprioriser, non de presser l'équipe."
+      },
+      "explanation": "Les bonnes réponses sont a, c et f. Deux changements externes, concurrentiel et économique, remettent en cause la feuille de route. Le chef de projet ne priorise pas à la place du Product Owner : il lui apporte des données factuelles pour évaluer l'impact (a), facilite l'affinage du backlog (backlog refinement) où Ravi et les parties prenantes évaluent et ordonnent les changements (c), et invite le marketing à la Sprint Review, l'événement prévu pour examiner l'incrément et adapter le backlog produit à l'évolution du marché (f). Les demandes pressantes du marketing sont ainsi canalisées dans le cadre Scrum, sans toucher au sprint en cours ni à la capacité de l'équipe. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Marché qui bouge en agile : données au PO, affinage et Sprint Review avec les parties prenantes ; le sprint en cours reste protégé.",
+      "tags": ["env-externe", "backlog", "scrum-roles"]
+    },
+    {
+      "id": "BUS-T08-0311",
+      "version": 1,
+      "domain": "business",
+      "task": 8,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous accompagnez chez Itinéo, éditeur de guides de voyage en ligne, l'équipe Scrum de la Product Owner Mei. Le graphique ci-dessus provient de votre veille mensuelle : trafic du site (indice 100 en janvier) en 2025 et en 2026, et part des recherches de voyage passant par des assistants d'IA générative. D'après ce graphique, quelle est la MEILLEURE interprétation à présenter à Mei ?",
+      "chart": {
+        "kind": "line",
+        "title": "Trafic du site et usage des assistants d'IA",
+        "xLabel": "Mois",
+        "yLabel": "Indice / %",
+        "x": ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août"],
+        "series": [
+          { "name": "Trafic 2026 (indice)", "values": [100, 97, 93, 90, 85, 81, 77, 72] },
+          { "name": "Trafic 2025 (indice)", "values": [100, 96, 93, 95, 99, 101, 103, 102], "style": "dashed" },
+          { "name": "Recherches via IA (%)", "values": [8, 10, 13, 17, 21, 26, 30, 35] }
+        ]
+      },
+      "options": [
+        { "id": "a", "text": "Le recul de 2026 reproduit le creux saisonnier de 2025 : il suffit de surveiller la courbe jusqu'à l'été." },
+        { "id": "b", "text": "Depuis avril, le trafic baisse quand il remontait en 2025, alors que l'IA progresse : un signal à évaluer avec Mei." },
+        { "id": "c", "text": "La progression des assistants d'IA prouve qu'ils causent le recul : la feuille de route doit basculer vers un assistant conversationnel." },
+        { "id": "d", "text": "Le décrochage date de février, mois où l'alerte aurait dû être donnée, puisque le trafic passait déjà sous son niveau de janvier." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Le creux de février-mars est bien saisonnier, mais en 2025 le trafic remontait dès avril, alors qu'en 2026 il continue de baisser jusqu'à 72 en août.",
+        "c": "Les deux courbes évoluent ensemble, ce qui ne prouve pas la causalité ; et la décision de changer la feuille de route revient à la Product Owner, après évaluation.",
+        "d": "En février et en mars, les deux années sont presque identiques (97 contre 96, 93 contre 93) : rien ne distinguait alors 2026 d'une saison normale ; l'écart apparaît en avril."
+      },
+      "explanation": "La bonne réponse est b. La comparaison avec 2025 permet de séparer la saisonnalité du changement structurel : en février et mars, les deux années baissent de la même façon, mais à partir d'avril le trafic 2025 remonte alors que celui de 2026 continue de reculer (90, puis 72 en août). Sur la même période, la part des recherches via des assistants d'IA générative passe de 17 % à 35 %. Ce n'est pas une preuve de causalité, mais un signal fort de rupture technologique dans l'environnement externe. Le chef de projet le présente à la Product Owner, qui en évalue l'impact sur la valeur du produit et décide d'éventuels ajustements du backlog produit. Domaine : Environnement commercial (Business Environment), tâche 8 : Évaluer les changements dans l'environnement commercial externe.",
+      "rule": "Lire un signal de veille : comparer à la saison précédente pour isoler la rupture, puis la soumettre au PO sans conclure à la causalité.",
+      "tags": ["env-externe", "ia", "backlog"]
+    }
+  ]
+}

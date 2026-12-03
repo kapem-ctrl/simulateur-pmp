@@ -1,0 +1,553 @@
+{
+  "domain": "process",
+  "task": 2,
+  "questions": [
+    {
+      "id": "PRO-T02-0301",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [
+        1
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Transalpes Logistique, qui remplace le système de gestion d'entrepôt (WMS) de sa plateforme de Chambéry. Le projet est prédictif : le plan de management des exigences (requirements management plan) est approuvé et le recueil des exigences s'achève dans trois semaines. Les ateliers avec les chefs d'équipe ont produit une liste détaillée. Lors d'un échange informel, un préparateur de l'équipe de nuit vous explique pourtant que ses collègues contournent le WMS actuel par une série de gestes et de fichiers personnels que personne n'a jamais décrits, et qu'ils ont du mal à expliquer loin du quai. Quelle est la MEILLEURE action ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Organiser des séances d'observation de l'équipe de nuit en situation réelle pour décrire ces pratiques sous forme d'exigences."
+        },
+        {
+          "id": "b",
+          "text": "Demander aux chefs d'équipe de compléter la liste des ateliers en y ajoutant les contournements de l'équipe de nuit."
+        },
+        {
+          "id": "c",
+          "text": "Envoyer aux préparateurs de nuit un questionnaire détaillé sur leurs fichiers personnels et leurs gestes de contournement."
+        },
+        {
+          "id": "d",
+          "text": "Inscrire ce constat au registre des risques et traiter ces pratiques lors de la formation des futurs utilisateurs."
+        }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Les chefs d'équipe ont déjà participé aux ateliers sans faire remonter ces pratiques : ils ne les connaissent pas assez pour les décrire à la place des préparateurs.",
+        "c": "Un questionnaire convient pour recueillir des avis auprès d'un grand nombre de personnes, pas pour faire émerger un savoir-faire que les intéressés peinent eux-mêmes à formuler.",
+        "d": "Le risque est réel, mais le noter sans recueillir les exigences laisse un trou dans le périmètre ; la formation arrive bien trop tard pour corriger un système qui ignore ces besoins."
+      },
+      "explanation": "Le détail décisif est que les préparateurs « ont du mal à expliquer » leurs pratiques hors du poste de travail : il s'agit de connaissances tacites. La technique de recueil adaptée est alors l'observation (observation, ou job shadowing) : l'analyste suit l'équipe de nuit pendant son travail et formalise ce qu'il voit, puis fait valider ces exigences par les intéressés. Le recueil des exigences (Collect Requirements) est la base de la définition du périmètre ; un besoin oublié à ce stade devient plus tard une demande de changement coûteuse ou un contournement du nouveau système. La phase de recueil n'étant pas terminée, c'est le bon moment pour combler l'écart, sans attendre la recette ou la formation. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Savoir-faire tacite que les utilisateurs ne savent pas décrire : on l'observe sur le terrain, on ne le demande pas par écrit.",
+      "tags": []
+    },
+    {
+      "id": "PRO-T02-0302",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [
+        2
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez, en approche prédictive, la dématérialisation des demandes d'aides sociales du département de la Haute-Lorvanne. Les exigences sont suivies dans une matrice de traçabilité des exigences (requirements traceability matrix) qui relie chacune à sa source, aux objectifs du projet, aux éléments de la WBS et aux tests de recette. Pour tenir le budget, la directrice financière, membre du comité de pilotage, vous demande de retirer l'exigence E-27, « accusé de réception horodaté envoyé au demandeur », qu'elle juge secondaire. Le plan de management prévoit que toute modification de la référence de base du périmètre passe par le comité de contrôle des changements (CCB), qui siège dans dix jours. Que devez-vous faire en PREMIER ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rédiger la demande de changement de retrait de E-27 et l'inscrire à l'ordre du jour de la prochaine séance du CCB."
+        },
+        {
+          "id": "b",
+          "text": "Retrouver dans la matrice la source de E-27 ainsi que les objectifs et tests qui en dépendent, pour évaluer l'impact."
+        },
+        {
+          "id": "c",
+          "text": "Expliquer à la directrice financière qu'une exigence approuvée ne peut plus être retirée une fois la référence de base validée."
+        },
+        {
+          "id": "d",
+          "text": "Réunir les parties prenantes à l'origine de E-27 pour obtenir leur renoncement à l'exigence avant la séance du CCB."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La demande de changement est bien le bon canal, mais un CCB ne peut pas décider d'un retrait sans analyse d'impact : la déposer avant l'analyse revient à lui soumettre un dossier vide.",
+        "c": "Une référence de base peut évoluer : elle se modifie par la maîtrise intégrée des changements, pas par un refus de principe du chef de projet.",
+        "d": "Chercher à obtenir un renoncement avant d'avoir analysé l'impact préjuge de la décision, qui appartient au CCB, et peut pousser des parties prenantes à abandonner une obligation."
+      },
+      "explanation": "La matrice de traçabilité des exigences sert précisément à ce moment : elle relie chaque exigence à son origine (une partie prenante, un objectif, éventuellement une obligation légale), aux livrables de la WBS et aux tests qui la vérifient. Avant toute décision, le chef de projet l'utilise pour savoir d'où vient E-27 et ce que son retrait toucherait : un accusé de réception horodaté dans une démarche administrative peut répondre à une obligation réglementaire, auquel cas le retirer exposerait le département. Cette analyse alimente ensuite la demande de changement soumise au CCB, qui décide en connaissance de cause. Les deux options attirantes sont la demande de changement immédiate et l'analyse : la première est le bon processus, mais la seconde doit la précéder. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Retrait d'une exigence : la matrice de traçabilité révèle sa source et ses dépendances, puis la demande de changement va au CCB.",
+      "tags": [
+        "conformite",
+        "gouvernance"
+      ]
+    },
+    {
+      "id": "PRO-T02-0303",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [
+        3
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Une cheffe de projet, Amina Rahmouni, dirige en approche prédictive la construction d'un groupe scolaire à énergie positive pour la commune de Saint-Véran-sur-Loue. Elle élabore la structure de découpage du projet (WBS) avec les responsables de lots. L'un des éléments de plus bas niveau s'intitule « Lots techniques » : il regroupe le chauffage, la ventilation double flux, l'électricité et les panneaux photovoltaïques, représente 40 % du budget, s'étale sur quatorze mois et mobilise quatre sous-traitants. Personne ne parvient à l'estimer de façon fiable ni à lui désigner un responsable unique. Quelle est la MEILLEURE action ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conserver l'élément tel quel et lui affecter une réserve pour aléas plus élevée pour couvrir l'incertitude de l'estimation."
+        },
+        {
+          "id": "b",
+          "text": "Dresser dès maintenant la liste des activités de l'échéancier de chacun des quatre sous-traitants concernés."
+        },
+        {
+          "id": "c",
+          "text": "Décomposer l'élément en lots de travail plus petits, chacun estimable et confié à un responsable identifié."
+        },
+        {
+          "id": "d",
+          "text": "Confier l'estimation globale de l'élément au principal sous-traitant, chargé de coordonner les trois autres."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Une réserve plus forte masque le problème sans le traiter : l'élément reste impossible à estimer, à confier et à suivre.",
+        "b": "Les activités se définissent à partir des lots de travail ; les lister avant d'avoir terminé la décomposition du périmètre inverse l'ordre des processus.",
+        "d": "Déléguer l'estimation à un sous-traitant ne crée ni lot maîtrisable ni responsable interne, et lui donne un rôle de coordination qui n'est pas contractualisé."
+      },
+      "explanation": "Un élément de plus bas niveau de la WBS doit être un lot de travail (work package) : un livrable assez petit pour être estimé en coût et en durée, confié à un responsable unique et suivi. « Lots techniques » ne remplit aucune de ces conditions : il faut poursuivre la décomposition (decomposition), par exemple en chauffage, ventilation, électricité et photovoltaïque, jusqu'au niveau où chaque lot est estimable et attribuable. Chaque lot sera ensuite décrit dans le dictionnaire de la WBS (WBS dictionary), puis décomposé en activités lors de la planification de l'échéancier. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Élément de WBS qu'on ne sait ni estimer ni confier : on le décompose encore jusqu'au lot de travail.",
+      "tags": [
+        "durabilite",
+        "estimation"
+      ]
+    },
+    {
+      "id": "PRO-T02-0304",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [
+        2
+      ],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet aux Ateliers ferroviaires de Montbrison, qui rénovent dix rames de tramway pour un exploitant régional selon un plan de management prédictif. Le contrat fixe la réception de la première rame « au plus tard fin mars » ; vous aviez retenu le 15 mars comme objectif interne. Pour tenir cette date, vous avez convié le représentant de l'exploitant à la revue d'acceptation alors que les essais de freinage et de portes prévus au plan de management de la qualité n'étaient pas terminés. Pendant la revue, le client a relevé deux défauts sur les portes, refusé la rame et demandé un audit de vos procédures. Qu'aurait-il fallu faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prévenir le client que les essais étaient en cours et lui proposer une acceptation de la rame sous réserve de leurs résultats."
+        },
+        {
+          "id": "b",
+          "text": "Associer le représentant du client aux essais de freinage et de portes pour mener vérification et acceptation en même temps."
+        },
+        {
+          "id": "c",
+          "text": "Demander au comité de contrôle des changements de retirer les essais de portes du plan de management de la qualité."
+        },
+        {
+          "id": "d",
+          "text": "Terminer les essais prévus, puis présenter au client une rame vérifiée, quitte à décaler la revue de quelques jours."
+        }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "L'acceptation sous réserve est une pratique réelle, mais elle transfère au client la découverte de défauts que l'équipe devait trouver elle-même ; rien dans le contrat n'imposait de prendre ce risque.",
+        "b": "Faire assister le client aux essais peut renforcer la confiance, mais ne remplace pas la vérification interne : le client accepterait un livrable dont l'équipe ne sait pas encore s'il est conforme.",
+        "c": "Supprimer un contrôle de sécurité pour tenir une date interne dégrade la qualité d'un équipement de transport et ne répond à aucun besoin du client."
+      },
+      "explanation": "La maîtrise de la qualité (Control Quality) produit des livrables vérifiés, c'est-à-dire conformes aux exigences selon les contrôles de l'équipe ; la validation du périmètre (Validate Scope) consiste ensuite pour le client à les accepter formellement. L'ordre compte : on ne présente au client que des livrables déjà vérifiés. Ici, le détail décisif est la marge contractuelle : la réception était due « au plus tard fin mars », le 15 mars n'était qu'un objectif interne. Finir les essais et décaler la revue de quelques jours ne violait rien et aurait évité le refus et l'audit. L'acceptation sous réserve, la plus tentante, aurait laissé le client découvrir lui-même les défauts. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "D'abord la maîtrise de la qualité (livrable vérifié), ensuite la validation du périmètre (livrable accepté par le client).",
+      "tags": []
+    },
+    {
+      "id": "PRO-T02-0305",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [
+        1
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le site marchand de l'enseigne de bricolage Maison Tisserand. Pendant le sprint, un développeur a utilisé un assistant de code à base d'IA pour ajouter en une journée un module de recommandations personnalisées fondé sur l'historique d'achat des clients. Ce module ne figure ni dans l'objectif de sprint (Sprint Goal) ni dans le backlog produit. Le développeur, fier du résultat, veut le montrer à la revue de sprint, convaincu qu'il augmentera le panier moyen. Le Product Owner n'est pas encore au courant. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parler au développeur, puis soumettre le module au Product Owner, qui en décidera, en signalant l'usage des données clients."
+        },
+        {
+          "id": "b",
+          "text": "Demander au développeur de retirer le module du code avant la revue de sprint, puisque personne ne l'avait demandé."
+        },
+        {
+          "id": "c",
+          "text": "Laisser le développeur présenter le module à la revue de sprint, où les parties prenantes jugeront de sa valeur réelle."
+        },
+        {
+          "id": "d",
+          "text": "Ajouter le module en tête du backlog produit, puisqu'il est déjà développé et que sa valeur pour l'enseigne paraît évidente."
+        }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Le Scrum Master n'a pas autorité sur le contenu du produit : décider seul du retrait prive le Product Owner d'un arbitrage qui lui revient.",
+        "c": "Présenter le module aux parties prenantes avant que le Product Owner l'ait examiné le court-circuite et expose un traitement de données personnelles non évalué.",
+        "d": "Prioriser le backlog produit est la responsabilité du Product Owner ; le travail déjà fait n'est pas un critère de valeur."
+      },
+      "explanation": "Ajouter une fonctionnalité que personne n'a demandée, même séduisante, est du gold plating : du périmètre non validé, non testé par rapport à des critères d'acceptation et ici potentiellement risqué, puisqu'il exploite des données d'achat sans analyse de conformité. Le Scrum Master, en leader-serviteur, en parle d'abord avec le développeur pour comprendre son intention et rappeler que le périmètre passe par le backlog produit, puis porte le sujet au Product Owner, seul à décider s'il garde, modifie ou retire le module. L'usage d'un assistant d'IA ne change pas la règle : la rapidité de production ne dispense ni de la décision du Product Owner ni de la vérification des données utilisées. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Gold plating en agile : on en parle à l'auteur, puis le Product Owner décide ; ni le SM ni le développeur ne tranchent le périmètre.",
+      "tags": [
+        "ia",
+        "scrum-roles"
+      ]
+    },
+    {
+      "id": "PRO-T02-0306",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [
+        2
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une équipe Scrum développe le portail patient de la clinique des Tilleuls. Sa définition de terminé (Definition of Done) impose notamment un scan de vulnérabilités sans faille critique. La veille de la revue de sprint, la story « Consulter ses résultats d'analyses en ligne » satisfait tous ses critères d'acceptation (acceptance criteria), vérifiés par la Product Owner, Inès Carvalho. Le scan, lancé tardivement, signale une faille critique d'exposition de données. Inès souhaite annoncer la story comme terminée à la revue, puisque la fonctionnalité répond à sa demande, et traiter la faille au sprint suivant. Vous êtes la Scrum Master. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Laisser Inès déclarer la story terminée, puisque l'acceptation relève de sa responsabilité, et placer la correction en tête du backlog."
+        },
+        {
+          "id": "b",
+          "text": "Rappeler que la story ne respecte pas la Definition of Done : elle n'est pas terminée et ne fait pas partie de l'incrément."
+        },
+        {
+          "id": "c",
+          "text": "Demander aux développeurs de prolonger leur journée pour corriger la faille avant la revue et présenter la story comme prévu."
+        },
+        {
+          "id": "d",
+          "text": "Proposer à Inès de présenter la story sur des données fictives, en précisant oralement que la faille reste à corriger."
+        }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "La Product Owner accepte selon les critères d'acceptation, mais elle ne peut pas déroger à la Definition of Done, engagement de toute l'équipe Scrum sur la qualité de l'incrément.",
+        "c": "Imposer des heures supplémentaires est une décision qui n'appartient pas à la Scrum Master ; la correction d'une faille critique bâclée en une soirée risque en outre d'être incomplète.",
+        "d": "Montrer la story comme si elle faisait partie de l'incrément entretient l'ambiguïté sur ce qui est livrable ; un élément non terminé retourne au backlog produit."
+      },
+      "explanation": "Les critères d'acceptation sont propres à chaque story et vérifient qu'elle fait ce que la Product Owner a demandé ; la Definition of Done s'applique à tous les éléments et garantit la qualité de l'incrément. Une story n'est terminée que si les deux sont satisfaits. Ici, la faille critique viole la Definition of Done : la story n'est pas terminée, ne peut pas être présentée comme livrable et retourne au backlog produit, où la Product Owner la priorise avec sa correction. La Scrum Master, garante du cadre, le rappelle à Inès. L'option la plus tentante attribue à la Product Owner un pouvoir qu'elle n'a pas : accepter une story ne permet pas d'écarter la Definition of Done. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Terminé = critères d'acceptation de la story ET Definition of Done ; le PO ne peut pas déroger à la seconde.",
+      "tags": [
+        "securite-it",
+        "scrum-roles"
+      ]
+    },
+    {
+      "id": "PRO-T02-0307",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [
+        3
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet dans une équipe agile qui développe la plateforme d'apprentissage en ligne de l'université de Bréval. La story « En tant qu'enseignant, je veux créer, noter et publier un examen en ligne afin d'évaluer mes étudiants à distance » est jugée trop grosse pour un sprint. En affinage du backlog (backlog refinement), un développeur propose de la découper en trois stories : « Créer les tables de la base de données », « Développer l'API des examens » et « Réaliser les écrans ». Le Product Owner hésite et vous demande votre avis. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accepter ce découpage, qui suit l'ordre logique de réalisation et permet aux développeurs de se répartir le travail."
+        },
+        {
+          "id": "b",
+          "text": "Garder la story entière et l'étaler sur deux sprints, puisqu'elle n'a de valeur pour l'enseignant qu'une fois complète."
+        },
+        {
+          "id": "c",
+          "text": "Suggérer un découpage par étape du parcours de l'enseignant, chaque story livrant un résultat utilisable et testable."
+        },
+        {
+          "id": "d",
+          "text": "Laisser les développeurs découper la story seuls après la planification du sprint, puisque le découpage relève du comment."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Un découpage par couches techniques produit des stories qui n'apportent aucune valeur seules et ne peuvent pas être testées par l'utilisateur : il ne respecte pas INVEST.",
+        "b": "Une story qui dépasse un sprint ne peut pas être terminée dans l'itération : elle retarde le retour d'information au lieu de livrer de la valeur par incréments.",
+        "d": "Le découpage d'une story touche au quoi et à la valeur : il se fait en affinage, avec le Product Owner, avant la planification, et non par les seuls développeurs ensuite."
+      },
+      "explanation": "Une bonne user story respecte les critères INVEST : indépendante (Independent), négociable (Negotiable), porteuse de valeur (Valuable), estimable (Estimable), petite (Small) et testable (Testable). Le découpage par couches techniques, dit horizontal, viole le V et le T : ni « les tables » ni « l'API » ne donnent à l'enseignant quoi que ce soit d'utilisable ou de vérifiable. On préfère un découpage vertical, qui traverse toutes les couches pour une étape du parcours : créer un examen simple, ajouter la notation automatique, publier les notes aux étudiants. Chaque story est alors démontrable en revue de sprint et le Product Owner peut ordonner les morceaux par valeur. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Découper une story : en tranches verticales de valeur pour l'utilisateur (INVEST), jamais en couches techniques.",
+      "tags": [
+        "backlog"
+      ]
+    },
+    {
+      "id": "PRO-T02-0308",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [
+        1
+      ],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "L'ONG Repas Partagés veut une application qui mette en relation commerces alimentaires et associations pour redistribuer les invendus. Le conseil d'administration a dressé une liste de quarante fonctionnalités : messagerie, notation des donateurs, optimisation des tournées, tableau de bord carbone, reçus fiscaux, etc. Le budget couvre six mois de travail d'une petite équipe agile, et personne ne sait encore si les commerçants accepteront de déclarer leurs invendus chaque soir. Vous accompagnez le Product Owner dans la définition du périmètre de la première version. Quelle est la MEILLEURE approche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faire classer les quarante fonctionnalités par le conseil d'administration et les développer dans cet ordre jusqu'à épuisement du budget."
+        },
+        {
+          "id": "b",
+          "text": "Rédiger un cahier des charges complet des quarante fonctionnalités avant le premier sprint pour obtenir l'accord du conseil."
+        },
+        {
+          "id": "c",
+          "text": "Demander à l'équipe d'estimer les quarante fonctionnalités pour savoir combien d'entre elles tiennent dans les six mois."
+        },
+        {
+          "id": "d",
+          "text": "Définir avec le Product Owner un produit minimum viable (MVP) qui vérifie que les commerçants déclarent leurs invendus."
+        }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Classer la liste ne lève pas l'incertitude principale : l'équipe pourrait dépenser une grande partie du budget avant de découvrir que les commerçants ne participent pas.",
+        "b": "Un cahier des charges exhaustif fige quarante fonctionnalités dont la valeur n'est pas démontrée, à l'opposé de l'approche agile choisie.",
+        "c": "Estimer tout le catalogue suppose que la liste est la bonne ; la question n'est pas combien livrer, mais quelle hypothèse vérifier d'abord."
+      },
+      "explanation": "Le scénario contient une hypothèse critique non vérifiée : sans déclaration des invendus par les commerçants, aucune des quarante fonctionnalités n'a de valeur. Le produit minimum viable (minimum viable product, MVP) est la plus petite version du produit qui permet de tester cette hypothèse auprès de vrais utilisateurs, par exemple une saisie rapide des invendus et une alerte aux associations voisines. Les retours obtenus orientent ensuite le backlog produit : on enrichit ce qui fonctionne, on abandonne ce qui ne sert pas. Le périmètre se définit ainsi par la valeur et l'apprentissage, pas par l'exhaustivité de la liste initiale. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Hypothèse clé non vérifiée : on définit un MVP qui la teste avant de construire le reste du catalogue.",
+      "tags": [
+        "valeur"
+      ]
+    },
+    {
+      "id": "PRO-T02-0309",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [
+        1,
+        2
+      ],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "Vous êtes chef de projet chez Hydrénor, un distributeur d'énergie qui déploie 80 000 compteurs communicants. Le projet est hybride : la pose des compteurs et l'adaptation du réseau suivent des phases prédictives, tandis que l'application client de suivi de consommation est développée en sprints par une équipe agile avec une Product Owner. Le régulateur a publié des exigences précises sur la fréquence de relève et la protection des données. Lors du cadrage, le directeur des opérations veut tout figer dans la référence de base du périmètre (scope baseline) ; la responsable marketing veut au contraire faire évoluer l'application au fil des retours clients. Quelles sont les deux actions les PLUS appropriées pour obtenir l'accord sur le périmètre ? (Choisissez 2 réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rédiger dès le cadrage toutes les user stories de l'application et les intégrer à la référence de base du périmètre."
+        },
+        {
+          "id": "b",
+          "text": "Laisser l'équipe agile décider quelles exigences du régulateur seront traitées dans les premières releases de l'application."
+        },
+        {
+          "id": "c",
+          "text": "Inscrire la pose, le réseau et les exigences réglementaires dans la référence de base, avec leur traçabilité vers les textes."
+        },
+        {
+          "id": "d",
+          "text": "Faire arbitrer le désaccord par le sponsor dès maintenant, avant de proposer une organisation du périmètre aux deux directions."
+        },
+        {
+          "id": "e",
+          "text": "Faire valider une vision et des limites de périmètre pour l'application, que la Product Owner détaillera dans le backlog produit."
+        }
+      ],
+      "correct": [
+        "c",
+        "e"
+      ],
+      "distractorRationale": {
+        "a": "Figer toutes les stories dès le cadrage supprime la capacité d'adaptation que justifie le choix d'un développement agile pour l'application.",
+        "b": "Les exigences du régulateur ne sont pas négociables : leur calendrier ne peut pas dépendre d'un choix de l'équipe, et la priorisation du backlog revient de toute façon à la Product Owner.",
+        "d": "L'arbitrage du sponsor peut devenir nécessaire, mais il est prématuré : une proposition qui adapte le niveau de détail à chaque partie peut satisfaire les deux directions."
+      },
+      "explanation": "Le désaccord vient d'une fausse alternative : tout figer ou tout laisser ouvert. Un projet hybride permet d'adapter (tailoring) la définition du périmètre à chaque partie. Les composants stables et réglementés, pose, réseau et exigences du régulateur, entrent dans la référence de base du périmètre, sous maîtrise des changements, avec une traçabilité vers les textes pour prouver la conformité ; les exigences réglementaires qui concernent l'application s'imposent aussi à elle comme contraintes. L'application, elle, est cadrée par une vision et des limites de périmètre validées par les parties prenantes, puis détaillée progressivement dans le backlog produit par la Product Owner au fil des retours clients. Cette proposition répond aux deux directions et rend l'escalade inutile à ce stade. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Hybride : baseline pour ce qui est stable ou réglementé, vision et backlog pour ce qui doit évoluer.",
+      "tags": [
+        "conformite",
+        "tailoring"
+      ]
+    },
+    {
+      "id": "PRO-T02-0310",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [
+        1,
+        3
+      ],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 3,
+      "difficulty": 2,
+      "stem": "Vous êtes Scrum Master d'une équipe qui développe le nouvel espace client de l'opérateur télécom Aérlink. Lors des deux derniers sprints, plusieurs stories ont été refusées en revue : les développeurs et la Product Owner ne mettaient pas la même chose derrière « gérer ses options d'abonnement », et deux stories se sont révélées trop grosses pour être terminées. La Product Owner vous demande comment mieux préparer les éléments du backlog avant la planification du sprint (Sprint Planning). Quelles sont les trois pratiques les PLUS appropriées ? (Choisissez 3 réponses.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Formuler avec les développeurs et un testeur des critères d'acceptation illustrés par des exemples concrets."
+        },
+        {
+          "id": "b",
+          "text": "Faire rédiger par la Product Owner une spécification détaillée de chaque story, validée avant tout échange avec l'équipe."
+        },
+        {
+          "id": "c",
+          "text": "Confier l'estimation des stories au chef de produit marketing, qui connaît le mieux les attentes des abonnés."
+        },
+        {
+          "id": "d",
+          "text": "Découper en affinage du backlog les stories trop grosses en stories plus petites qui apportent chacune de la valeur."
+        },
+        {
+          "id": "e",
+          "text": "Ajouter à la Definition of Done l'accord écrit de la Product Owner sur chaque tâche technique du sprint."
+        },
+        {
+          "id": "f",
+          "text": "Convenir d'une définition de prêt (Definition of Ready) servant de repère à l'équipe, sans en faire une barrière rigide."
+        }
+      ],
+      "correct": [
+        "a",
+        "d",
+        "f"
+      ],
+      "distractorRationale": {
+        "b": "Une spécification écrite seule, sans conversation, reproduit le malentendu : une story est une promesse de discussion entre la Product Owner et les développeurs.",
+        "c": "Ce sont les développeurs, qui feront le travail, qui estiment les stories ; une estimation externe ne vaut pas engagement de l'équipe.",
+        "e": "Les tâches techniques relèvent du comment, décidé par les développeurs ; exiger l'accord de la Product Owner sur chacune alourdit le travail sans clarifier le besoin."
+      },
+      "explanation": "Les deux symptômes ont des remèdes distincts. Le malentendu sur le besoin se traite par des critères d'acceptation construits ensemble, avec des exemples concrets (par exemple « l'abonné ajoute une option internationale et voit le nouveau tarif avant validation ») : la conversation à trois, métier, développement et test, aligne la compréhension. Les stories trop grosses se découpent pendant l'affinage du backlog (backlog refinement) en éléments plus petits qui gardent chacun de la valeur. Une définition de prêt aide l'équipe à vérifier qu'un élément est clair, estimé et assez petit avant la planification, à condition de rester un repère et non une porte bloquante. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Story prête : critères d'acceptation co-construits avec exemples, taille adaptée au sprint, repère de prêt partagé.",
+      "tags": [
+        "backlog"
+      ]
+    },
+    {
+      "id": "PRO-T02-0311",
+      "version": 1,
+      "domain": "process",
+      "task": 2,
+      "enablers": [
+        2,
+        3
+      ],
+      "approach": "hybrid",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet chez Laboratoires Velmont, qui déploie un logiciel de gestion des lots de production. Le projet est hybride : la qualification réglementaire suit des phases prédictives avec revues de phase (phase gates), et le logiciel est développé en sprints avec une Product Owner. Avant la revue de qualification, vous consultez l'extrait de la matrice de traçabilité des exigences ci-dessus. D'après ce tableau, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "table",
+        "title": "Matrice de traçabilité des exigences (extrait)",
+        "columns": [
+          "Exigence",
+          "Source",
+          "WBS / story",
+          "Test",
+          "Statut"
+        ],
+        "rows": [
+          [
+            "E-01 Signature électronique des lots",
+            "Réglementation pharmaceutique",
+            "2.3 / US-14",
+            "TQ-07 réussi",
+            "Validée"
+          ],
+          [
+            "E-02 Piste d'audit inaltérable",
+            "Réglementation pharmaceutique",
+            "2.4 / US-18",
+            "TQ-09 réussi",
+            "Validée"
+          ],
+          [
+            "E-03 Export des lots vers l'ERP",
+            "Direction industrielle",
+            "3.1 / US-22",
+            "TQ-12 en cours",
+            "En test"
+          ],
+          [
+            "E-04 Prévision des rendements par IA",
+            "—",
+            "US-31",
+            "—",
+            "Développée"
+          ],
+          [
+            "E-05 Archivage des dossiers 10 ans",
+            "Réglementation pharmaceutique",
+            "2.6 / US-25",
+            "TQ-15 réussi",
+            "Validée"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Relancer en priorité les essais de E-03 pour présenter une matrice entièrement validée à la revue de qualification."
+        },
+        {
+          "id": "b",
+          "text": "Présenter la matrice telle quelle, puisque toutes les exigences réglementaires y sont déjà validées."
+        },
+        {
+          "id": "c",
+          "text": "Rechercher avec la Product Owner l'origine de E-04, puis faire décider de sa conservation et de sa qualification ou de son retrait."
+        },
+        {
+          "id": "d",
+          "text": "Rédiger et exécuter un test de qualification pour E-04 afin de compléter la traçabilité avant la revue."
+        }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "E-03 a une source, un élément de WBS et un test en cours : son avancement est normal et ne constitue pas l'anomalie du tableau.",
+        "b": "La matrice contient une fonctionnalité développée sans source ni test : la présenter telle quelle à une revue de qualification masque un écart de conformité.",
+        "d": "Tester E-04 donnerait une apparence de traçabilité à une fonctionnalité dont personne n'a encore établi qu'elle fait partie du périmètre : c'est la bonne action au mauvais moment."
+      },
+      "explanation": "Dans une matrice de traçabilité, chaque ligne doit remonter à une source et descendre jusqu'à un test. E-04 n'a ni l'une ni l'autre : une fonction de prévision par IA a été développée sans que personne ne l'ait demandée ni qu'elle soit prévue au plan de qualification. C'est un signe de gold plating, et dans un environnement pharmaceutique réglementé, toute fonction présente dans un système qualifié doit être justifiée et vérifiée. Le chef de projet examine donc d'abord son origine avec la Product Owner ; ensuite, soit la fonction est retenue et suit le circuit prévu (ajout formel au périmètre, critères d'acceptation, test de qualification), soit elle est retirée avant la revue. Domaine : Processus (Process), tâche 2 : Développer et gérer le périmètre du projet.",
+      "rule": "Ligne de matrice sans source ni test : on clarifie son origine et on décide de son sort avant de la tester ou de la présenter.",
+      "tags": [
+        "conformite",
+        "ia"
+      ]
+    }
+  ]
+}

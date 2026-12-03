@@ -1,7 +1,7 @@
 {
   "name": "simulateur-pmp",
   "productName": "Simulateur PMP",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Simulateur d'examen PMP 2026 hors ligne",
   "author": "Emre Capraz",
   "private": true,

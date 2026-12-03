@@ -1,0 +1,319 @@
+{
+  "domain": "people",
+  "task": 8,
+  "questions": [
+    {
+      "id": "PEO-T08-0301",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'une unité de production de vaccins, menée selon une approche prédictive avec un plan de management des communications (communications management plan) approuvé au démarrage. À la fin des études, l'équipe projet passe de 8 à 14 personnes avec l'arrivée des responsables qualification, automatismes et validation. En deux semaines, plusieurs choix de conception ont été arrêtés lors d'échanges bilatéraux sans que les autres personnes concernées en soient informées. Une ingénieure fait remarquer que le nombre de canaux de communication est passé de 28 à 91. Quelle est la MEILLEURE réponse du chef de projet ?",
+      "options": [
+        { "id": "a", "text": "Revoir le plan pour la nouvelle taille d'équipe : qui décide, qui est informé, par quel canal et où les décisions sont consignées." },
+        { "id": "b", "text": "Instaurer une réunion quotidienne avec les quatorze membres afin que chaque choix de conception soit arrêté en présence de tous." },
+        { "id": "c", "text": "Demander au sponsor de limiter les arrivées à quatre personnes, ce qui ramènerait le nombre de canaux sous la barre des soixante-dix." },
+        { "id": "d", "text": "Mettre chaque membre de l'équipe en copie de tous les courriels liés à la conception pour qu'aucune information ne se perde." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "Réunir quatorze personnes chaque jour pour toutes les décisions alourdit fortement le projet et ne précise toujours pas qui décide ni qui doit être informé.",
+        "c": "La taille de l'équipe découle des compétences nécessaires à la qualification et à la validation ; réduire les ressources pour simplifier la communication traite le symptôme au détriment du projet.",
+        "d": "Inonder chacun de courriels augmente le bruit sans structurer la décision : l'information pertinente se noie et les choix restent pris hors de tout cadre."
+      },
+      "explanation": "Le nombre de canaux de communication se calcule par n(n − 1)/2 : 8 × 7/2 = 28, puis 14 × 13/2 = 91. L'équipe a moins que doublé, mais les canaux ont plus que triplé : la complexité croît bien plus vite que l'effectif. L'interprétation utile n'est pas le chiffre lui-même mais sa conséquence : le plan de management des communications, conçu pour huit personnes, ne suffit plus. Le chef de projet le met à jour en précisant qui décide de quoi, qui doit être consulté ou informé, par quels canaux, et en consignant les décisions dans un registre des décisions (decision log) accessible à tous. Multiplier les réunions ou les copies de courriels augmente le volume sans structurer les échanges, et réduire l'équipe sacrifie les compétences nécessaires. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Canaux = n(n − 1)/2 : quand l'équipe grandit, la complexité explose ; on adapte le plan de communication, pas l'effectif.",
+      "tags": []
+    },
+    {
+      "id": "PEO-T08-0302",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Un opérateur télécom développe son nouveau portail client avec une équipe Scrum. Pour tenir une date commerciale, la direction a porté l'équipe de 7 à 13 développeurs en un mois. Depuis, le Daily Scrum dure 40 minutes, des développeurs découvrent en revue de sprint des changements d'interface faits par d'autres, et le Product Owner reçoit des questions contradictoires. Le Scrum Master, Kwame, calcule que les canaux de communication entre développeurs sont passés de 21 à 78. Quelle est la MEILLEURE action de Kwame ?",
+      "options": [
+        { "id": "a", "text": "Désigner un développeur référent chargé de centraliser les échanges techniques et d'en faire la synthèse au Daily Scrum." },
+        { "id": "b", "text": "Partager ce constat en rétrospective et aider les développeurs à examiner une réorganisation en deux équipes sur le même backlog." },
+        { "id": "c", "text": "Répartir les développeurs en deux équipes selon leurs compétences, avec un Daily Scrum distinct et un point commun hebdomadaire." },
+        { "id": "d", "text": "Demander au Product Owner de réduire le périmètre de la release afin que la direction puisse revenir à une équipe de sept." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un référent unique crée un goulot d'étranglement et un intermédiaire qui filtre l'information ; c'est un contrôle hiérarchique contraire à une équipe autogérée.",
+        "c": "Scinder l'équipe est une piste pertinente, mais Kwame la décide seul : dans une équipe Scrum autogérée, ce sont les développeurs qui s'organisent, le Scrum Master facilite.",
+        "d": "Le périmètre relève du Product Owner et de la valeur attendue ; réduire la release pour régler un problème de communication interne traite le symptôme et outrepasse le rôle du Scrum Master."
+      },
+      "explanation": "Avec n(n − 1)/2, 7 développeurs forment 21 canaux et 13 en forment 78 : près de quatre fois plus. Les symptômes (Daily Scrum interminable, changements découverts tardivement) sont typiques d'une équipe devenue trop grande. Le Guide Scrum recommande, dans ce cas, d'envisager plusieurs équipes Scrum cohérentes partageant le même objectif de produit (Product Goal), le même backlog produit et le même Product Owner. Mais l'équipe Scrum est autogérée (self-managing) : Kwame rend le problème visible, apporte la donnée et facilite la décision des développeurs, par exemple en rétrospective. Les répartir lui-même serait la bonne idée portée par la mauvaise personne ; un référent centralisateur crée un goulot ; réduire le périmètre ne relève pas de lui. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Équipe agile devenue trop grande : le Scrum Master rend les canaux visibles et facilite ; les développeurs décident de se réorganiser.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "PEO-T08-0303",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [1],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Vous dirigez la dématérialisation des demandes de permis de construire dans une administration départementale, selon une approche prédictive. Votre plan de management des communications prévoit une lettre d'information mensuelle envoyée aux 400 agents et une foire aux questions (FAQ) sur l'intranet. Les quatre chefs de service concernés sont en désaccord sur la date de bascule vers le nouveau téléservice : deux d'entre eux craignent un afflux de dossiers en période estivale. Vous devez obtenir une décision partagée sous quinze jours. Quelle méthode de communication est la plus adaptée ?",
+      "options": [
+        { "id": "a", "text": "Envoyer aux quatre chefs de service une note argumentée qui présente la date retenue et les mesures prévues." },
+        { "id": "b", "text": "Publier sur l'intranet une analyse des deux options et inviter les chefs de service à la consulter." },
+        { "id": "c", "text": "Réunir les quatre chefs de service pour comparer les options, entendre leurs contraintes et fixer la date." },
+        { "id": "d", "text": "Consacrer un article de la prochaine lettre d'information mensuelle à la date de bascule et à ses raisons." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Une note est une communication poussée (push) : elle informe d'une décision déjà prise, mais ne permet pas de lever un désaccord ni d'obtenir l'adhésion.",
+        "b": "La publication sur l'intranet est une communication tirée (pull), adaptée à un large public qui consulte à son rythme, pas à une décision à construire entre quatre personnes.",
+        "d": "La lettre d'information vise les 400 agents et arrive au mieux dans un mois ; annoncer une date encore contestée risque de raviver le désaccord."
+      },
+      "explanation": "On distingue trois méthodes de communication. La communication interactive (interactive communication), en réunion ou en visioconférence, est la plus efficace pour lever une ambiguïté, résoudre un désaccord ou prendre une décision partagée. La communication poussée (push communication), comme une note ou une lettre d'information, transmet un message à des destinataires définis sans garantir la compréhension. La communication tirée (pull communication), comme une FAQ ou un intranet, convient à un large public qui consulte l'information quand il en a besoin. Ici, quatre personnes doivent s'accorder sur une date en quinze jours : une réunion permet d'entendre les contraintes saisonnières, de comparer les options et de décider ensemble. La lettre et l'intranet restent utiles ensuite pour informer les 400 agents. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Décider ou lever un désaccord : communication interactive ; informer : push ; large public qui consulte : pull.",
+      "tags": ["changement-org"]
+    },
+    {
+      "id": "PEO-T08-0304",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [2, 5],
+      "approach": "agile",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 2,
+      "stem": "Une ONG développe une application de suivi des distributions alimentaires avec une équipe Scrum répartie entre Nairobi et Genève. Les coordinateurs de douze pays demandent chaque semaine au Product Owner où en sont « leurs » fonctionnalités, et certains appellent directement les développeurs. Le Product Owner, Amara, veut rendre l'avancement visible et recueillir l'avis des coordinateurs sans multiplier les comptes rendus ni interrompre l'équipe. Quelles DEUX pratiques répondent le mieux à ce besoin ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Ouvrir aux coordinateurs un accès en lecture au tableau en ligne de l'équipe et à la feuille de route (roadmap) du produit, tenus à jour en continu." },
+        { "id": "b", "text": "Inviter les coordinateurs pays au Daily Scrum pour qu'ils entendent directement l'avancement des fonctionnalités qui les concernent." },
+        { "id": "c", "text": "Inviter les coordinateurs à la revue de sprint, à un horaire compatible avec les fuseaux, pour voir l'incrément et donner leur avis." },
+        { "id": "d", "text": "Demander au Scrum Master d'envoyer chaque vendredi à chacun des douze coordinateurs un compte rendu détaillé de ses fonctionnalités." },
+        { "id": "e", "text": "Faire valider par le Product Owner toute réponse donnée par un développeur à un coordinateur avant qu'elle ne soit transmise." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Le Daily Scrum est l'événement des développeurs pour planifier leur journée ; y inviter douze coordinateurs le transformerait en réunion de statut et nuirait à l'autogestion.",
+        "d": "Douze comptes rendus hebdomadaires constituent exactement la charge de reporting qu'Amara veut éviter ; c'est une communication poussée lourde là où une information tirée suffit.",
+        "e": "Ce contrôle ajoute un circuit de validation et ralentit les échanges, sans rendre l'avancement plus visible pour les coordinateurs."
+      },
+      "explanation": "Les bonnes réponses sont a et c. Un radiateur d'information (information radiator), ici le tableau en ligne de l'équipe et la feuille de route du produit, rend l'avancement visible en permanence : les coordinateurs tirent l'information quand ils en ont besoin (communication pull), sans interrompre les développeurs ni attendre un compte rendu. La revue de sprint (Sprint Review) est l'événement prévu pour que les parties prenantes voient l'incrément et donnent leur avis : c'est la communication interactive qui alimente la boucle de retour et l'affinage du backlog. Organiser une session à un horaire compatible avec les fuseaux respecte des coordinateurs dispersés. Le Daily Scrum appartient aux développeurs, des comptes rendus individuels alourdissent le reporting, et un circuit de validation relève du contrôle plutôt que de la transparence. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "En agile, la transparence passe par des radiateurs d'information (pull) et la revue de sprint (interactive), pas par des rapports individuels.",
+      "tags": ["scrum-roles"]
+    },
+    {
+      "id": "PEO-T08-0305",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [4, 6],
+      "approach": "hybrid",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Vous dirigez la refonte du système de gestion des sinistres d'une compagnie d'assurance. Le projet est hybride : la migration des données suit des phases prédictives, tandis que les écrans des gestionnaires sont développés en sprints avec un Product Owner. Le bureau des projets (PMO) vous transmet son modèle de rapport mensuel, qui exige un « pourcentage d'avancement physique » par lot. L'équipe agile ne mesure pas ce pourcentage, et son backlog évolue à chaque revue. Le premier rapport est attendu dans trois semaines, et vous ignorez quelles décisions le PMO prend à partir de cet indicateur. Que devez-vous faire en PREMIER ?",
+      "options": [
+        { "id": "a", "text": "Calculer pour le lot agile un pourcentage tiré du burnup de release (points terminés sur points estimés) et le signaler comme approximatif." },
+        { "id": "b", "text": "Expliquer au PMO que l'agilité ne mesure pas d'avancement physique et lui transmettre à la place la vélocité des derniers sprints." },
+        { "id": "c", "text": "Demander à la sponsor de dispenser le lot agile du modèle du PMO, puisque la méthode de travail de ce lot est différente." },
+        { "id": "d", "text": "Rencontrer le PMO pour comprendre l'usage de cet indicateur, puis convenir d'indicateurs agiles qui y répondent." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Un pourcentage tiré du burnup peut devenir une solution acceptable, mais le produire avant de connaître l'usage de l'indicateur risque d'éclairer une décision avec un chiffre trompeur, car le périmètre évolue à chaque revue.",
+        "b": "La vélocité est une mesure de planification interne à l'équipe ; l'imposer au PMO sans comprendre son besoin ignore l'exigence de gouvernance et n'aide pas à décider.",
+        "c": "Solliciter la sponsor pour contourner le modèle est une escalade prématurée : le chef de projet n'a même pas encore discuté du besoin avec le PMO."
+      },
+      "explanation": "Avant de produire un rapport, le chef de projet comprend les exigences en matière de rapports : qui l'utilise, pour quelle décision (débloquer un financement, déclencher une alerte, arbitrer des ressources) et avec quel seuil. Ici, l'énoncé précise qu'il ignore justement l'usage de l'indicateur. Rencontrer le PMO permet de clarifier ce besoin, puis de convenir d'indicateurs adaptés au lot agile, par exemple un burnup de release, l'atteinte des objectifs de sprint ou la valeur livrée, qui répondent à la même question. C'est une adaptation (tailoring) du reporting qui soutient la gouvernance au lieu de la contourner. Calculer tout de suite un pourcentage à partir du burnup est la bonne idée au mauvais moment : avec un backlog qui change, le chiffre pourrait induire le PMO en erreur. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Exigence de reporting inadaptée : comprendre d'abord la décision que l'indicateur doit éclairer, puis convenir d'une mesure équivalente.",
+      "tags": ["gouvernance", "tailoring"]
+    },
+    {
+      "id": "PEO-T08-0306",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour le développement d'un nouveau train d'atterrissage chez un équipementier aéronautique, selon une approche prédictive. Chaque mois, vous présentez au comité de pilotage (steering committee) un rapport de 45 pages qui détaille l'avancement de chaque lot. Lors de la dernière séance, la directrice du programme, sponsor du projet, a regretté que le comité « découvre les problèmes en page 30 » : une demande de changement sur un fournisseur de pièces forgées, qui menace un jalon de certification, n'a pas été tranchée faute de temps. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Ajouter en tête du rapport un sommaire détaillé et une page reprenant tous les indicateurs, sans réduire le reste du contenu." },
+        { "id": "b", "text": "Envoyer le rapport une semaine avant chaque séance en demandant aux membres du comité de le lire en entier au préalable." },
+        { "id": "c", "text": "Présenter oralement la demande de changement en début de séance et conserver le rapport actuel pour assurer la traçabilité." },
+        { "id": "d", "text": "Convenir avec la sponsor d'un rapport centré sur les écarts hors tolérance et les décisions attendues, le détail en annexe." }
+      ],
+      "correct": "d",
+      "distractorRationale": {
+        "a": "Un sommaire et une page d'indicateurs facilitent la navigation, mais le comité doit toujours chercher lui-même ce qui demande une décision dans un document inchangé.",
+        "b": "Transférer au comité la charge de lire 45 pages ne corrige pas le format : le rapport ne fait toujours pas ressortir les décisions attendues.",
+        "c": "Mettre la demande de changement en tête de séance règle le cas de ce mois-ci, mais pas la cause : le prochain sujet critique restera enfoui dans le rapport."
+      },
+      "explanation": "Un rapport à la gouvernance n'a de valeur que s'il permet au destinataire de décider. Le comité de pilotage n'a pas besoin du détail de chaque lot, mais des écarts qui dépassent les tolérances, des risques majeurs et des décisions qu'on attend de lui, ici la demande de changement qui menace un jalon de certification. Le chef de projet convient donc avec la sponsor d'un format de gestion par exception : une synthèse courte, les décisions à prendre avec leurs options et impacts, et le détail en annexe pour la traçabilité. Présenter oralement la demande de changement traite le symptôme du mois, et un sommaire ou un envoi anticipé laisse intact un rapport inadapté aux attentes de son commanditaire. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Rapport au comité : les écarts hors tolérance et les décisions attendues d'abord, le détail en annexe.",
+      "tags": ["gouvernance"]
+    },
+    {
+      "id": "PEO-T08-0307",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [1, 2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 3,
+      "stem": "Une clinique privée développe son portail patient avec une équipe Scrum. En milieu de sprint, un développeur découvre qu'une erreur de configuration a rendu des comptes rendus d'examens visibles par d'autres patients pendant quelques heures ; la faille est corrigée dans l'heure. La stratégie de communication du projet renvoie, pour tout incident de sécurité, à la procédure de crise de la clinique : alerte du responsable de la sécurité des systèmes d'information (RSSI) et du délégué à la protection des données (DPO), puis porte-parole unique. Par souci de transparence, le Product Owner veut publier dès ce soir un message d'excuses sur le portail. Quelle est la MEILLEURE réponse de la cheffe de projet ?",
+      "options": [
+        { "id": "a", "text": "Déclencher la procédure de crise en alertant le RSSI et le DPO, qui fixent avec la direction le contenu et le moment du message." },
+        { "id": "b", "text": "Soutenir le Product Owner dans la publication du message ce soir, puis informer le RSSI et le DPO lors de la revue de sprint." },
+        { "id": "c", "text": "Laisser l'équipe terminer le sprint, puis analyser l'incident en rétrospective avant de décider qui doit en être informé." },
+        { "id": "d", "text": "Rédiger avec le Product Owner un message détaillant la cause technique de la faille et l'adresser à tous les patients inscrits." }
+      ],
+      "correct": "a",
+      "distractorRationale": {
+        "b": "La transparence envers les patients est légitime, mais publier avant d'alerter le RSSI et le DPO contourne la procédure de crise et la stratégie de communication du projet.",
+        "c": "Attendre la fin du sprint retarde une alerte qui conditionne des obligations légales de notification ; la rétrospective sert à apprendre de l'incident, pas à décider s'il faut le signaler.",
+        "d": "Un message rédigé par l'équipe projet sans le porte-parole désigné risque d'être inexact ou non conforme, et détailler la cause technique d'une faille peut aggraver l'exposition."
+      },
+      "explanation": "En situation de crise, la communication suit le dispositif prévu à l'avance, ici la procédure de la clinique référencée dans la stratégie de communication du projet. Une fuite de données de santé engage des obligations de notification (au régulateur et, le cas échéant, aux personnes concernées) que le DPO doit évaluer, tandis que le RSSI confirme l'étendue de l'incident. Un porte-parole unique garantit un message exact, cohérent et conforme. La cheffe de projet déclenche donc l'alerte sans attendre. Le souhait de transparence du Product Owner est fondé, et c'est ce qui rend l'option b attirante : les patients seront informés, mais par le canal et au moment décidés dans le cadre de la procédure, pas par l'équipe seule ce soir. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Incident de sécurité : on déclenche la procédure de crise et son porte-parole unique avant toute communication externe.",
+      "tags": ["securite-it", "conformite"]
+    },
+    {
+      "id": "PEO-T08-0308",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [3],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Un équipementier automobile développe le logiciel de pilotage de ses lignes d'assemblage avec une équipe agile répartie entre Lyon, Monterrey et Pune. Les échanges se font en anglais, langue maternelle d'aucun membre. Depuis trois sprints, plusieurs développeurs restent silencieux en rétrospective, et deux fonctionnalités ont été livrées selon une compréhension différente de ce qui avait été convenu lors de l'affinage du backlog (backlog refinement). Interrogés en privé par la Scrum Master, Ingrid, ils disent hésiter à faire répéter leurs collègues. Quelle est la MEILLEURE action d'Ingrid ?",
+      "options": [
+        { "id": "a", "text": "Proposer que les réunions se tiennent désormais en français, langue du site de Lyon où travaille le Product Owner." },
+        { "id": "b", "text": "Faire reformuler chaque décision en fin de séance, la consigner par écrit et ouvrir un canal de questions asynchrone." },
+        { "id": "c", "text": "Demander au Product Owner des user stories bien plus détaillées pour supprimer toute ambiguïté dans les échanges oraux." },
+        { "id": "d", "text": "Inscrire les développeurs concernés à une formation d'anglais professionnel et suivre leurs progrès au fil des sprints." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Passer au français exclurait les sites de Monterrey et de Pune : le problème de compréhension serait simplement déplacé vers d'autres membres de l'équipe.",
+        "c": "Des stories plus détaillées peuvent aider, mais elles remplacent la conversation par la documentation et ne règlent pas la réticence des développeurs à poser des questions.",
+        "d": "Une formation peut être utile à long terme, mais elle fait porter le problème sur les individus et ne corrige pas les malentendus des prochains sprints."
+      },
+      "explanation": "Dans une équipe multilingue, le message émis n'est pas forcément le message reçu. Ingrid met en place une boucle de retour d'information (feedback loop) qui vérifie la compréhension sans exposer personne : la reformulation des décisions en fin de séance fait apparaître les écarts tant qu'il est temps de les corriger, la trace écrite permet de relire à son rythme dans une langue non maternelle, et un canal asynchrone donne la parole à ceux qui hésitent à intervenir à l'oral. Ces pratiques renforcent aussi la sécurité psychologique, puisque demander une précision devient la norme. Changer de langue, détailler davantage les stories ou envoyer les membres en formation ne traite pas la cause immédiate : l'absence de vérification de ce qui a été compris. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Équipe multilingue : vérifier la compréhension par la reformulation, l'écrit et un canal asynchrone, au lieu de supposer que le message est reçu.",
+      "tags": ["leadership"]
+    },
+    {
+      "id": "PEO-T08-0309",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [1, 3],
+      "approach": "hybrid",
+      "type": "multiple",
+      "interaction": "multiple",
+      "selectCount": 2,
+      "difficulty": 3,
+      "stem": "Vous dirigez la construction d'un viaduc ferroviaire. Le génie civil suit un planning prédictif à jalons ; l'application de suivi de chantier est développée en itérations de deux semaines. Les équipes parlent français, turc et portugais. Les réunions de chantier sont traduites en direct par un outil d'IA, qui produit aussi le compte rendu dans les trois langues. La semaine dernière, la consigne « arrêter le coulage du béton au-delà de 60 km/h de vent » a été traduite en turc par « réduire le coulage ». Personne ne l'a relevé avant un incident, sans blessé. Quelles DEUX mesures sont les plus appropriées ? (Choisissez 2 réponses.)",
+      "options": [
+        { "id": "a", "text": "Faire valider par un chef d'équipe bilingue la traduction de chaque consigne de sécurité avant sa diffusion aux équipes." },
+        { "id": "b", "text": "Abandonner l'outil de traduction et faire du français la seule langue des réunions et des comptes rendus de chantier." },
+        { "id": "c", "text": "Demander à chaque équipe de reformuler dans sa langue les consignes critiques en fin de réunion pour vérifier leur compréhension." },
+        { "id": "d", "text": "Ajouter à chaque compte rendu une mention indiquant que la traduction est automatique et que la version française fait foi." },
+        { "id": "e", "text": "Signaler l'erreur à l'éditeur de l'outil et attendre sa correction avant de modifier le déroulement des réunions de chantier." }
+      ],
+      "correct": ["a", "c"],
+      "distractorRationale": {
+        "b": "Imposer le français priverait une partie des équipes d'une compréhension fiable des consignes et accroîtrait le risque qu'on cherche à réduire ; l'outil reste utile s'il est encadré.",
+        "d": "La mention est une bonne pratique de transparence, mais elle reporte la vérification sur des équipes qui ne lisent pas le français : la consigne mal traduite resterait appliquée.",
+        "e": "Signaler l'erreur à l'éditeur est utile, mais attendre sa correction laisse les équipes exposées au même risque dès la prochaine réunion."
+      },
+      "explanation": "Les bonnes réponses sont a et c. Une traduction par IA accélère la communication, mais une consigne de sécurité mal traduite peut avoir des conséquences graves : elle exige une vérification humaine (human in the loop) par une personne qui maîtrise les deux langues avant diffusion. La reformulation par chaque équipe, dans sa langue, ferme la boucle de retour d'information : l'émetteur vérifie que le message reçu est bien celui qu'il a voulu transmettre, ce qui aurait révélé l'écart entre « arrêter » et « réduire ». Ces mesures complètent la stratégie de communication sans renoncer à l'outil. Une mention d'avertissement semble responsable, mais elle ne protège pas ceux qui ne peuvent pas lire la version qui fait foi. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Consigne critique traduite par IA : validation par un humain bilingue et reformulation par les destinataires.",
+      "tags": ["ia"]
+    },
+    {
+      "id": "PEO-T08-0310",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [2],
+      "approach": "agile",
+      "type": "single",
+      "interaction": "single",
+      "difficulty": 1,
+      "stem": "Un éditeur scolaire fait évoluer sa plateforme d'exercices en ligne avec une équipe qui pratique Kanban. Le tableau de l'équipe, affiché dans l'open space et partagé en ligne, sert de radiateur d'information (information radiator) aux enseignants référents et à la direction pédagogique. Quatre cartes sont bloquées depuis dix jours, en attente d'un avis juridique sur l'utilisation de données d'élèves. Un développeur propose de les déplacer dans une colonne masquée « en attente externe » pour ne pas inquiéter la direction avant la rentrée. Quelle est la MEILLEURE réponse ?",
+      "options": [
+        { "id": "a", "text": "Accepter la colonne masquée, puisque les cartes restent visibles pour l'équipe dans l'outil en ligne." },
+        { "id": "b", "text": "Retirer les quatre cartes du tableau et les suivre dans un fichier séparé jusqu'à l'avis juridique." },
+        { "id": "c", "text": "Laisser les cartes visibles avec leur blocage et sa durée, et faire remonter l'attente juridique." },
+        { "id": "d", "text": "Garder les cartes en place, mais reporter après la rentrée le partage du tableau avec la direction." }
+      ],
+      "correct": "c",
+      "distractorRationale": {
+        "a": "Masquer la colonne aux destinataires du radiateur revient à cacher un problème réel ; la direction prendrait ses décisions sur une image faussée.",
+        "b": "Sortir les cartes du tableau fausse le flux et les métriques (temps de cycle, travail en cours) et retire la visibilité sur le blocage.",
+        "d": "Suspendre le partage prive précisément les parties prenantes qui pourraient aider à débloquer l'avis juridique avant la rentrée."
+      },
+      "explanation": "Un radiateur d'information n'a de valeur que s'il montre la situation réelle, y compris les mauvaises nouvelles. Des cartes bloquées depuis dix jours sont une information utile : elles signalent un risque pour la rentrée et une dépendance externe que l'équipe ne peut pas lever seule. La transparence consiste donc à laisser les blocages visibles, avec leur durée, et à faire remonter l'attente juridique vers les personnes capables de l'accélérer, par exemple la direction pédagogique. Masquer, retirer ou différer le partage protège l'équipe à court terme mais dégrade la confiance et prive les parties prenantes de la possibilité d'agir à temps. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Un radiateur d'information montre aussi les blocages : la transparence permet aux parties prenantes d'aider à temps.",
+      "tags": ["kanban"]
+    },
+    {
+      "id": "PEO-T08-0311",
+      "version": 1,
+      "domain": "people",
+      "task": 8,
+      "enablers": [5, 6],
+      "approach": "predictive",
+      "type": "graphic",
+      "interaction": "single",
+      "difficulty": 2,
+      "stem": "Vous êtes chef de projet pour la construction d'un parc éolien terrestre, selon une approche prédictive. Pour le comité de pilotage de demain, un assistant d'IA a généré le tableau de bord ci-dessous à partir de l'outil de planification. La politique de gouvernance fixe le statut rouge à un indice de performance des délais (SPI) inférieur à 0,90. D'après le tableau de bord, quelle est la MEILLEURE action ?",
+      "chart": {
+        "kind": "dashboard",
+        "title": "Tableau de bord généré par l'assistant d'IA",
+        "tiles": [
+          { "label": "Indice de performance des délais (SPI)", "value": "0,84", "status": "ok" },
+          { "label": "Indice de performance des coûts (CPI)", "value": "0,98", "status": "ok" },
+          { "label": "Jalon « Raccordement au réseau »", "value": "30/06, inchangé", "status": "ok" },
+          { "label": "Risques critiques ouverts", "value": "2", "status": "warn" },
+          { "label": "Demandes de changement en attente", "value": "1", "status": "warn" }
+        ],
+        "note": "Généré le 12/05 ; données extraites de l'outil de planification le 28/04."
+      },
+      "options": [
+        { "id": "a", "text": "Transmettre le tableau de bord tel quel, puisque le CPI proche de 1 montre que le projet reste maîtrisé." },
+        { "id": "b", "text": "Contrôler les données dans l'outil source, corriger le statut du SPI et le jalon si besoin, puis diffuser." },
+        { "id": "c", "text": "Proposer au comité de pilotage d'abaisser le seuil rouge à 0,80 pour que le statut affiché reste cohérent." },
+        { "id": "d", "text": "Joindre au tableau de bord une note précisant qu'il a été produit par une IA et peut contenir des erreurs." }
+      ],
+      "correct": "b",
+      "distractorRationale": {
+        "a": "Un CPI favorable ne compense pas un retard : avec un SPI de 0,84, le délai est hors tolérance et le statut vert induirait le comité en erreur.",
+        "c": "Modifier le seuil de gouvernance pour qu'il corresponde à un statut erroné inverse la logique : c'est le rapport qui doit refléter la règle, pas l'inverse.",
+        "d": "Signaler l'usage de l'IA est transparent, mais cela reporte sur le comité une vérification qui incombe au chef de projet ; l'erreur resterait dans le rapport."
+      },
+      "explanation": "Le tableau de bord contient deux signaux d'alerte. Le SPI de 0,84 est sous le seuil de 0,90 fixé par la gouvernance : son statut devrait être rouge, pas vert. Et les données ont été extraites le 28/04, soit deux semaines avant la génération : le jalon de raccordement affiché « inchangé » n'est peut-être plus à jour, d'autant qu'un retard de cette ampleur peut le menacer. Un tableau de bord généré par IA reste un brouillon sous la responsabilité du chef de projet : il contrôle les données dans l'outil source, applique les règles de statut de la gouvernance, corrige ce qui doit l'être, puis diffuse un rapport fiable. Une simple mention de l'IA ne corrige rien, et ajuster le seuil reviendrait à masquer l'écart. Domaine : Humain (People), tâche 8 : Planifier et gérer la communication.",
+      "rule": "Rapport généré par IA : vérifier les données sources et les règles de statut de la gouvernance avant toute diffusion.",
+      "tags": ["ia", "gouvernance", "evm"]
+    }
+  ]
+}
