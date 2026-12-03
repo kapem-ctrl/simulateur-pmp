@@ -1,8 +1,9 @@
 /**
- * npm run bank:blind-export [-- --match lot3,CASE-009 | --ids id1,id2 | --file questions/process/t05.json]
+ * npm run bank:blind-export [-- --match lot3,CASE-009 | --ids id1,id2 | --file questions/process/t05.json] [--chunk 40]
  *
  * Écrit dans content/.review/blind/ les questions SANS corrigé ni explication,
- * pour qu'un relecteur distinct y réponde à l'aveugle. Un fichier par domaine + cases.json.
+ * pour qu'un relecteur distinct y réponde à l'aveugle. Un fichier par domaine + cases.json,
+ * ou, avec --chunk N, des fichiers d'au plus N questions (people-1.json, people-2.json…).
  * Les options sont re-mélangées et renumérotées pour ne rien trahir de la position d'origine.
  * La correspondance numéros → ids est dans content/.review/blind-keymap.json (réservée à bank:blind-check).
  */
@@ -18,6 +19,7 @@ const ids = arg('--ids') ? new Set(arg('--ids')!.split(',')) : null
 const fileFilter = arg('--file')?.replace(/\\/g, '/') ?? null
 // --match accepte plusieurs motifs séparés par des virgules (un seul suffit)
 const matches = arg('--match')?.split(',') ?? null
+const chunk = Number(arg('--chunk') ?? 0)
 const contentDir = resolve(__dirname, '..', 'content')
 const config = JSON.parse(readFileSync(resolve(contentDir, 'bank.config.json'), 'utf-8'))
 const bank = loadBank(contentDir, { renderableKinds: config.renderableExhibitKinds })
@@ -151,8 +153,13 @@ for (const q of bank.questions) {
 }
 
 for (const [g, items] of Object.entries(groups)) {
-  writeFileSync(resolve(outDir, `${g}.json`), JSON.stringify(items, null, 2), 'utf-8')
-  console.log(`${g}.json : ${items.length} question(s)`)
+  const parts = chunk > 0 ? Math.ceil(items.length / chunk) : 1
+  for (let k = 0; k < parts; k++) {
+    const name = parts > 1 ? `${g}-${k + 1}.json` : `${g}.json`
+    const part = chunk > 0 ? items.slice(k * chunk, (k + 1) * chunk) : items
+    writeFileSync(resolve(outDir, name), JSON.stringify(part, null, 2), 'utf-8')
+    console.log(`${name} : ${part.length} question(s)`)
+  }
 }
 writeFileSync(resolve(contentDir, '.review', 'blind-keymap.json'), JSON.stringify(keyMap, null, 2), 'utf-8')
 console.log(`Export dans ${outDir}`)
